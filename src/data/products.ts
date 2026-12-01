@@ -9399,93 +9399,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1769",
-        "title": "Automotive A3-055",
+        "title": "Blue Ford Mustang Shelby GT500 Dual-View Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-055.jpg",
-        "description": "High-quality automotive poster – Automotive A3-055.",
-        "label": "a3-055.jpg"
+        "description": "Metallic blue Ford Mustang Shelby GT500 posed before a towering Cobra grille backdrop with V8 5.2L specs.",
+        "label": "a3-055.jpg",
+        "seoTitle": "Blue Ford Mustang Shelby GT500 Dual-View Poster",
+        "metaDescription": "Metallic blue Ford Mustang Shelby GT500 with twin white racing stripes and Cobra badge posed before a giant front-grille close-up and 771 HP stats.",
+        "seoAltText": "Dark grey studio poster uniting a full front-three-quarter metallic blue Ford Mustang Shelby GT500 with twin white stripes, black wheels, and red calipers in front of a massive head-on close-up of its Cobra grille and hood stripes. White condensed MUSTANG lettering rises behind the roofline beneath FORD, GT500, and SINCE 1969 header text; bottom prints V8 5.2L, 771 HP, 847 NM stats above a five-line Spanish Shelby GT500 summary."
     },
     {
         "id": "p1770",
-        "title": "Automotive A3-056",
+        "title": "Charcoal Porsche 911 GT3 Mesh-Wheel Teal Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-056.jpg",
-        "description": "High-quality automotive poster – Automotive A3-056.",
-        "label": "a3-056.jpg"
+        "description": "Sleek charcoal-grey Porsche 911 coupe with deep-dish mesh wheels and swan-neck wing on a muted teal backdrop.",
+        "label": "a3-056.jpg",
+        "seoTitle": "Charcoal Porsche 911 GT3 Teal Studio Poster",
+        "metaDescription": "Dark grey Porsche 911 992 coupe with vented hood, swan-neck rear wing, and deep-dish BBS mesh wheels on a muted sage-teal backdrop with serif titles.",
+        "seoAltText": "Minimalist sage-teal editorial poster displaying a dark charcoal-grey Porsche 911 992 coupe angled front-three-quarter featuring hood vents, swan-neck rear wing, smooth fenders, and black-centered deep-dish mesh wheels with polished lips. Massive cream serif 911 and Porsche typography spans the upper half beside a top-right monochrome Porsche crest; bottom-left paragraph cites 911 GT3 RS and 518 horsepower."
     },
     {
         "id": "p1771",
-        "title": "Automotive A3-057",
+        "title": "Maserati MC12 Stradale Coastal Skyline Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-057.jpg",
-        "description": "High-quality automotive poster – Automotive A3-057.",
-        "label": "a3-057.jpg"
+        "description": "Vintage-grain harbor poster spotlighting a white-and-blue Maserati MC12 Stradale against an ocean skyline.",
+        "label": "a3-057.jpg",
+        "seoTitle": "Maserati MC12 Stradale Harbor Skyline Poster",
+        "metaDescription": "Pearl-white and royal-blue Maserati MC12 Stradale hypercar parked along a sunlit coastal promenade before a distant skyline and serif typography.",
+        "seoAltText": "Warm grain-textured coastal poster showing a white-and-blue Maserati MC12 Stradale parked along a seawall beside blue ocean water, sailboats, and a high-rise city skyline under puffy clouds. Identifiable details include blue lower skirts, rear wing, Trident grille emblem, blue headlamp pods, roof scoop, and MC12 side script. Deep navy serif MASERATI MC12 and cursive stradale titles fill the sky above a seven-line 6.0L V12 summary."
     },
     {
         "id": "p1772",
-        "title": "Automotive A3-058",
+        "title": "Porsche Carrera Ducktail Pop-Art Stripes Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-058.jpg",
-        "description": "High-quality automotive poster – Automotive A3-058.",
-        "label": "a3-058.jpg"
+        "description": "Clean graphic pop-art illustration of a classic silver Porsche Carrera RS with warm retro silhouette echoes.",
+        "label": "a3-058.jpg",
+        "seoTitle": "Classic Porsche Carrera Ducktail Pop-Art Poster",
+        "metaDescription": "Minimalist white pop-art illustration of a classic silver Porsche 911 Carrera with blue script and Fuchs wheels against stacked warm silhouettes.",
+        "seoAltText": "Crisp white graphic pop-art vector poster portraying a classic silver-white Porsche 911 Carrera coupe in clean left-facing side profile with blue lower Carrera script, blue-spoked Fuchs wheels, amber signals, and signature ducktail rear spoiler. Stacked behind it are six layered Porsche 911 silhouette bands transitioning upward from black and charcoal through red and orange to bright yellow beneath PORSCHE and There is no substitute."
     },
     {
         "id": "p1773",
-        "title": "Automotive A3-059",
+        "title": "Nissan Skyline GT-R R34 Osaka Hunters Garage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-059.jpg",
-        "description": "High-quality automotive poster – Automotive A3-059.",
-        "label": "a3-059.jpg"
+        "description": "Custom silver-and-blue Nissan Skyline GT-R R34 with neon underglow backed by Osaka Hunters Toyo banner collage.",
+        "label": "a3-059.jpg",
+        "seoTitle": "Nissan Skyline GT-R R34 Silver Blue JDM Poster",
+        "metaDescription": "Silver Nissan Skyline GT-R R34 with blue racing stripes, R888 P plate, and blue underglow before Osaka Hunters typography and insets.",
+        "seoAltText": "Dark JDM tuner collage centering a silver Nissan Skyline GT-R R34 wearing blue hood stripes, side livery graphics, R888 P front plate, silver deep-dish five-spoke wheels, rear wing, and neon blue underglow over an oversized background front view bearing TOYO TIRES and Osaka Hunters banners. Bold white NISSAN and blue script SKYLINE sit beside vertical Japanese lettering, 1999 taillight insets, top Nissan/GT-R logos, and RB26DETT copy."
     },
     {
         "id": "p1774",
-        "title": "Automotive A3-060",
+        "title": "1989 Audi 90 Quattro IMSA GTO #4 Heritage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-060.jpg",
-        "description": "High-quality automotive poster – Automotive A3-060.",
-        "label": "a3-060.jpg"
+        "description": "Historic #4 Audi 90 Quattro IMSA GTO race car in white, red, grey, and black livery beside an oversized rear close-up.",
+        "label": "a3-060.jpg",
+        "seoTitle": "1989 Audi 90 Quattro IMSA GTO #4 Race Poster",
+        "metaDescription": "Classic #4 1989 Audi 90 Quattro IMSA GTO endurance racer with white turbofan aero wheels posed before a giant red-wing Audi Sport rear closeup.",
+        "seoAltText": "Clean silver-grey motorsport poster pairing a front-three-quarter #4 1989 Audi 90 Quattro IMSA GTO race car—complete with white Audi/BBS turbofan aero wheels and Audi quattro, Goodyear, Bosch, Shell, and Recaro decals—against a huge background closeup of its white decklid, red rear wing, and Audi Sport quarter panel. Bold red AUDI typography overlapped with black cursive 1989 sits above 710 hp specs and four-ring logo."
     },
     {
         "id": "p1775",
-        "title": "Automotive A3-061",
+        "title": "Green JDM Pop-Up Coupe Flower Meadow Sky Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-061.jpg",
-        "description": "High-quality automotive poster – Automotive A3-061.",
-        "label": "a3-061.jpg"
+        "description": "Emerald-green 90s JDM pop-up-headlight coupe on bronze 6-spoke wheels in a sunlit wildflower field with yellow text.",
+        "label": "a3-061.jpg",
+        "seoTitle": "Green JDM Pop-Up Coupe Wildflower Meadow Poster",
+        "metaDescription": "Metallic green 90s JDM pop-up-headlight sports coupe with bronze wheels and tall rear wing in a blooming meadow under blue skies and yellow text.",
+        "seoAltText": "Bright outdoor conceptual poster showing an emerald-green 1990s JDM pop-up-headlight coupe with front intercooler, amber turn signals, bronze six-spoke wheels, and tall rear wing parked in a blooming wildflower meadow under cumulus clouds. Background prints bold yellow HONDA NSX lettering, overlapping semi-transparent Honda/Acura copy, top yellow ACURA logo, motivational progress-bar box, and 20 25 corner graphics."
     },
     {
         "id": "p1776",
-        "title": "Automotive A3-062",
+        "title": "Blue Porsche 718 Cayman GT4 RS & Miku Anime Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-062.jpg",
-        "description": "High-quality automotive poster – Automotive A3-062.",
-        "label": "a3-062.jpg"
+        "description": "Shark-blue Porsche 718 Cayman GT4 RS paired with Miku Nakano anime crossover art and bold light-blue typography.",
+        "label": "a3-062.jpg",
+        "seoTitle": "Porsche 718 Cayman GT4 RS & Miku Anime Poster",
+        "metaDescription": "Blue Porsche 718 Cayman GT4 RS with carbon hood, yellow calipers, and rear wing paired with Miku Nakano anime artwork and twin bottom-right insets.",
+        "seoAltText": "Deep slate-blue anime crossover poster featuring a cobalt-blue Porsche 718 Cayman GT4 RS coupe with exposed carbon hood, black forged wheels, yellow calipers, and swan-neck wing beside brown-haired anime character Miku Nakano wearing neck headphones, blue sweater, and green skirt. Tall light-blue PORSCHE text sits below 718 CAYMAN GT4 RS and MIKU tag flanked by Porsche crest, Japanese Quintessential Quintuplets header, and 500 PS copy."
     },
     {
         "id": "p1777",
-        "title": "Automotive A3-063",
+        "title": "Pink RWB Porsche 964 Cherry Blossom Drift Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-063.jpg",
-        "description": "High-quality automotive poster – Automotive A3-063.",
-        "label": "a3-063.jpg"
+        "description": "Pastel-pink widebody RWB Porsche 964 kicking up rear tire smoke beneath blooming pink sakura cherry blossoms.",
+        "label": "a3-063.jpg",
+        "seoTitle": "Pink RWB Porsche 964 Cherry Blossom Smoke Poster",
+        "metaDescription": "Pearl-pink RWB Porsche 964 widebody with gold-centered mesh wheels smoking its tires under pink sakura blossoms and bold white 964 cutout numerals.",
+        "seoAltText": "Spring sakura drift poster capturing a pearl-pink widebody RWB Porsche 964 wearing a RAUH-Welt windshield banner, black aero splitters, riveted fenders, bronze-centered mesh wheels, and rear GT wing kicking up dense white rear tire smoke beneath lush pink cherry blossom trees. Giant white cutout 964 numerals speckled with falling pink petals rise behind the car under PORSHE text and above a bottom Porsche crest."
     },
     {
         "id": "p1778",
-        "title": "Automotive A3-064",
+        "title": "White Toyota Supra MK4 A80 Retro Orange Collage",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-064.jpg",
-        "description": "High-quality automotive poster – Automotive A3-064.",
-        "label": "a3-064.jpg"
+        "description": "Vintage cream-and-tangerine editorial JDM collage spotlighting a pearl-white Toyota Supra MK4 A80 and headlamp detail.",
+        "label": "a3-064.jpg",
+        "seoTitle": "White Toyota Supra MK4 A80 Retro Orange Poster",
+        "metaDescription": "Pearl-white Toyota Supra MK4 A80 on polished five-spoke deep-dish wheels paired with orange rear-wing and headlamp inset frames on cream stock.",
+        "seoAltText": "Distressed cream-and-tangerine JDM zine poster anchored at bottom by a pearl-white Toyota Supra MK4 A80 coupe featuring five-spoke polished deep-dish wheels, black front splitter, intercooler, and classic Supra rear wing. An orange left column frames rear taillight and glowing front headlight close-ups beside vertical Japanese text, while the right pairs warped black SUPRA and A80 typography with checkered squares and Twin Turbo Legend notes."
     },
     {
         "id": "p1779",
