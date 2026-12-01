@@ -9759,93 +9759,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1799",
-        "title": "Automotive A3-085",
+        "title": "Turquoise Mansory Mercedes-AMG G63 Dual-View Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-085.jpg",
-        "description": "High-quality automotive poster – Automotive A3-085.",
-        "label": "a3-085.jpg"
+        "description": "Two-tone turquoise and forged-carbon Mansory G63 widebody SUV showcase against a vibrant cyan studio gradient.",
+        "label": "a3-085.jpg",
+        "seoTitle": "Turquoise Mansory Mercedes-AMG G63 SUV Poster",
+        "metaDescription": "Mint-turquoise and forged-carbon Mansory Mercedes-AMG G63 widebody SUV dual-angle poster on cyan-teal gradient with 820+ hp specs.",
+        "seoAltText": "Bright cyan-to-teal gradient studio poster displaying two views of a custom two-tone turquoise and forged-carbon Mansory Mercedes-AMG G63 widebody SUV—rear three-quarter with Mansory spare-tire cover behind and full front-three-quarter with roof light pods, vented carbon bonnet, halo lamps, and black multi-spoke wheels in front. Bold cyan MANSORY G63 typography tops the composition above a German flag, Mansory emblem, and 820+ hp summary."
     },
     {
         "id": "p1800",
-        "title": "Automotive A3-086",
+        "title": "Black & Red Porsche 911 GT3 R Endurance Collage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-086.jpg",
-        "description": "High-quality automotive poster – Automotive A3-086.",
-        "label": "a3-086.jpg"
+        "description": "Stealth black Porsche 911 GT3 R endurance racer with crimson aero accents before a three-panel race triptych.",
+        "label": "a3-086.jpg",
+        "seoTitle": "Black & Red Porsche 911 GT3 R Endurance Poster",
+        "metaDescription": "Black Porsche 911 GT3 R endurance racer in profile over crimson studio stripes and three race-detail panels with 4.2L flat-six specs.",
+        "seoAltText": "Monochrome light-grey and charcoal motorsport poster spotlighting a right-facing profile of a black Porsche 911 GT3 R endurance racer with red splitter, skirt trim, Mobil 1 and BOSS decals, black center-lock wheels, and swan-neck wing. Behind it sit three trapezoidal detail panels—rear GT3 wing, front Mobil 1 nose, and center-lock wheel/red caliper closeup—edged in bold red stripes under Porsche crest and above red 911 GT3 R copy."
     },
     {
         "id": "p1801",
-        "title": "Automotive A3-087",
+        "title": "Purple 2016 Dodge Viper ACR Hangar Showcase Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-087.jpg",
-        "description": "High-quality automotive poster – Automotive A3-087.",
-        "label": "a3-087.jpg"
+        "description": "Glossy metallic purple 2016 Dodge Viper ACR in an industrial hangar beneath towering white DODGE typography.",
+        "label": "a3-087.jpg",
+        "seoTitle": "Purple 2016 Dodge Viper ACR Hangar Wall Poster",
+        "metaDescription": "Metallic purple 2016 Dodge Viper ACR parked on a reflective industrial hangar floor with twin detail insets and giant white DODGE lettering.",
+        "seoAltText": "Reflective industrial warehouse hangar poster showcasing a right-facing front-three-quarter metallic violet 2016 Dodge Viper ACR coupe with vented hood, carbon front aero, dive planes, black forged wheels, and tall ACR rear wing. Massive bold white DODGE lettering rises behind the roof beneath Dodge ram emblem and 2016 Dodge Viper ACR title; footer presents vertical and horizontal front insets, barcode, 645 hp V10 text, and Natã Olivar credit."
     },
     {
         "id": "p1802",
-        "title": "Automotive A3-088",
+        "title": "Orange De Tomaso Pantera Classic Gallery Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-088.jpg",
-        "description": "High-quality automotive poster – Automotive A3-088.",
-        "label": "a3-088.jpg"
+        "description": "Sunlit gallery showcase of a burnt-orange De Tomaso Pantera paired with four wheel, cockpit, and shifter insets.",
+        "label": "a3-088.jpg",
+        "seoTitle": "Orange De Tomaso Pantera Classic Gallery Poster",
+        "metaDescription": "Burnt-orange classic De Tomaso Pantera mid-engine coupe in a sunlit gallery above four nose badge, wheel, gated-shifter, and exhaust insets.",
+        "seoAltText": "Minimalist sunlit modern-gallery poster featuring a glossy burnt-orange classic De Tomaso Pantera coupe in front-three-quarter stance with chrome bumperettes, deep front chin spoiler, hidden headlamps, and wide deep-dish eight-spoke modular wheels. Upper wall prints bold PANTERA and ITALIAN SOUL. AMERICAN HEART.; lower strip pairs four vertical detail panels—emblem, alloy wheel, gated manual shifter cockpit, and rear exhaust—above 5.8L Cleveland V8 specs."
     },
     {
         "id": "p1803",
-        "title": "Automotive A3-089",
+        "title": "Chalk Porsche 911 GT3 RS Crimson Stripe Slate Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-089.jpg",
-        "description": "High-quality automotive poster – Automotive A3-089.",
-        "label": "a3-089.jpg"
+        "description": "Chalk-grey Porsche 911 GT3 RS 992 profile on deep slate-teal with crimson center-lock wheels and floor reflection.",
+        "label": "a3-089.jpg",
+        "seoTitle": "Chalk Porsche 911 GT3 RS Slate & Crimson Poster",
+        "metaDescription": "Chalk-grey Porsche 911 GT3 RS 992 profile with hot-crimson wheels and yellow calipers reflected across bold red studio stripes on slate teal.",
+        "seoAltText": "Dark slate-teal studio poster bisected vertically by vivid crimson stripes beneath towering white PORSCHE lettering and monochrome Porsche crest. Centered in crisp right-facing profile sits a chalk-grey Porsche 911 GT3 RS 992 wearing bright magenta-red center-lock forged wheels, yellow brake calipers, red GT3RS side script, and swan-neck wing reflected over a faded rear PORSCHE GT3 decklid view above red GT3 RS lettering."
     },
     {
         "id": "p1804",
-        "title": "Automotive A3-090",
+        "title": "McLaren MCL39 Orange Risograph Formula 1 Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-090.jpg",
-        "description": "High-quality automotive poster – Automotive A3-090.",
-        "label": "a3-090.jpg"
+        "description": "Papaya-orange and charcoal grainy risograph Formula 1 poster celebrating the McLaren MCL39 race car and drivers.",
+        "label": "a3-090.jpg",
+        "seoTitle": "McLaren MCL39 Papaya Risograph Formula 1 Poster",
+        "metaDescription": "Gritty papaya-orange and black risograph Formula 1 poster showcasing McLaren MCL39 track panels, driver visor eye crops, and bold MCLAREN typography.",
+        "seoAltText": "High-grain charcoal and papaya-orange risograph editorial poster celebrating McLaren Racing, topped by stacked outline and bold orange MCLAREN typography above a wide halftone track action frame of the McLaren F1 car. Lower left displays a second straight-front F1 track frame beneath STRENGTH SPEED CHALLENGE headings, while bottom right pairs MCL39 text, two horizontal helmet-visor driver eye cutouts, and the papaya McLaren swoosh."
     },
     {
         "id": "p1805",
-        "title": "Automotive A3-091",
+        "title": "Red Toyota GR Supra Canyon Drift Graffiti Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-091.jpg",
-        "description": "High-quality automotive poster – Automotive A3-091.",
-        "label": "a3-091.jpg"
+        "description": "Metallic crimson Toyota GR Supra kicking up golden canyon smoke beneath glowing yellow spray-paint street art.",
+        "label": "a3-091.jpg",
+        "seoTitle": "Red Toyota GR Supra Canyon Drift Graffiti Poster",
+        "metaDescription": "Crimson Toyota GR Supra A90 sliding through golden backlit dust on a canyon road beneath bright yellow spray-paint graffiti and plastic-wrap textures.",
+        "seoAltText": "Golden-hour canyon drift action poster featuring a glossy crimson-red Toyota GR Supra A90 coupe sliding across mountain asphalt while backlit amber tire smoke billows behind the rear bumper. Large bright yellow glowing spray-paint street graffiti hovers above the roof beneath MIRMEHDI SEYIDZADA text, framed by torn cellophane highlights, orange brush accents, and bottom-right Parental Advisory and CE icons."
     },
     {
         "id": "p1806",
-        "title": "Automotive A3-092",
+        "title": "British Racing Green Porsche 911 GT3 RS Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-092.jpg",
-        "description": "High-quality automotive poster – Automotive A3-092.",
-        "label": "a3-092.jpg"
+        "description": "Deep emerald-green Porsche 911 GT3 RS 991.2 posed before headlamp, tail, and gold center-lock wheel panels.",
+        "label": "a3-092.jpg",
+        "seoTitle": "British Racing Green Porsche 911 GT3 RS Poster",
+        "metaDescription": "Deep emerald-green Porsche 911 GT3 RS 991.2 with black wheels and red calipers in front of a green triptych featuring wheel and taillight details.",
+        "seoAltText": "Rich forest-green triptych studio poster starring a metallic British Racing Green Porsche 911 GT3 RS 991.2 coupe with black center-lock wheels, red calipers, subtle dark GT3 RS door script, and rear wing over perspective green-tinted floor PORSCHE lettering. Behind it, a central emerald panel prints GT3RS 911 above a muted tail silhouette flanked by pale headlamp and champagne GT3 wheel macros above 525HP speed figures."
     },
     {
         "id": "p1807",
-        "title": "Automotive A3-093",
+        "title": "Classic Cream Lamborghini Countach Forest Art Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-093.jpg",
-        "description": "High-quality automotive poster – Automotive A3-093.",
-        "label": "a3-093.jpg"
+        "description": "Surreal vintage-toned nature art poster suspending a cream wedge Lamborghini Countach among sunlit forest trees.",
+        "label": "a3-093.jpg",
+        "seoTitle": "Classic Cream Lamborghini Countach Forest Poster",
+        "metaDescription": "Surreal sunlit forest collage suspending a cream classic wedge Lamborghini Countach vertically among trees above serif COUNTACH lettering.",
+        "seoAltText": "Surreal vintage-film outdoor collage suspending a classic cream wedge-bodied Lamborghini Countach at a steep nose-down angle among sunlit woodland trees and fern fronds, showcasing pop-up lamp housings, NACA side ducts, gold five-hole dial wheels, and rear wing. Top reads TIMELESS MACHINE CLASSIC COLLECTION; lower forest backdrop frames giant white serif COUNTACH lettering, 1997 accent text, 5.2L V12 summary, and Duebasics."
     },
     {
         "id": "p1808",
-        "title": "Automotive A3-094",
+        "title": "Panda White 1983 Toyota AE86 Sprinter Trueno Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-094.jpg",
-        "description": "High-quality automotive poster – Automotive A3-094.",
-        "label": "a3-094.jpg"
+        "description": "Clean vintage beige archival showcase of a two-tone white-and-black 1983 Toyota AE86 Trueno beneath bold serif type.",
+        "label": "a3-094.jpg",
+        "seoTitle": "Panda White 1983 Toyota AE86 Trueno Poster",
+        "metaDescription": "Classic two-tone white-and-black 1983 Toyota AE86 Sprinter Trueno hatchback on gunmetal 8-spoke wheels over warm cream stock and 130 hp specs.",
+        "seoAltText": "Warm archival off-white studio poster featuring a classic panda-white and black two-tone 1983 Toyota AE86 Sprinter Trueno hatchback angled front-three-quarter with closed pop-up headlights, TRUENO grille badge, AE86 plate, black fender trim, and dark grey eight-spoke Watanabe-style wheels. Towering dark charcoal condensed serif AE86 below TOYOTA dominates the background above 1983 text, 130 hp stats, and the Toyota emblem."
     },
     {
         "id": "p1809",
