@@ -10119,93 +10119,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1829",
-        "title": "Automotive A3-115",
+        "title": "Crimson Toyota GR Supra A90 Dual-View Dark Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-115.jpg",
-        "description": "High-quality automotive poster – Automotive A3-115.",
-        "label": "a3-115.jpg"
+        "description": "Glossy crimson-red Toyota GR Supra A90 with black roof and five-spoke bronze wheels set before giant red SUPRA type.",
+        "label": "a3-115.jpg",
+        "seoTitle": "Crimson Toyota GR Supra A90 Dual-View Poster",
+        "metaDescription": "Metallic crimson Toyota GR Supra A90 coupe with black roof, rear wing, and five-spoke wheels before translucent red SUPRA lettering and insets.",
+        "seoAltText": "Dark charcoal studio poster featuring a glossy metallic crimson Toyota GR Supra A90 coupe angled front-three-quarter with black roof, carbon splitter, rear wing, and dark five-spoke wheels before a huge dimmed front-quarter close-up overlaid by bold crimson SUPRA lettering. Top displays the Toyota oval emblem and red TOYOTA title; bottom pairs two tiny track insets with Alesgafadilah design credit."
     },
     {
         "id": "p1830",
-        "title": "Automotive A3-116",
+        "title": "Black Bugatti Chiron Headlight Smoke Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-116.jpg",
-        "description": "High-quality automotive poster – Automotive A3-116.",
-        "label": "a3-116.jpg"
+        "description": "Stealth black Bugatti Chiron head-on studio showcase emerging from white smoke beneath giant white lettering.",
+        "label": "a3-116.jpg",
+        "seoTitle": "Black Bugatti Chiron Smoke Minimalist Poster",
+        "metaDescription": "Stealth black Bugatti Chiron emerging from billowing white studio smoke with glowing quad-element LED headlamps under huge white BUGATTI text.",
+        "seoAltText": "Dark charcoal minimalist studio poster presenting a symmetrical head-on front view of a glossy black Bugatti Chiron hypercar emerging through billowing white smoke, highlighting its quad-LED headlamp clusters, tan leather seat peaks, silver-lipped horseshoe grille, and red EB oval badge. Massive tall white BUGATTI letters rise out of the smoke above a bottom two-line V16 Tourbillon caption."
     },
     {
         "id": "p1831",
-        "title": "Automotive A3-117",
+        "title": "Emerald Green Porsche 911 GT3 RS Gold Wheels Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-117.jpg",
-        "description": "High-quality automotive poster – Automotive A3-117.",
-        "label": "a3-117.jpg"
+        "description": "Metallic emerald-green Porsche 911 GT3 RS 991.2 with gold wheels backed by the Porsche crest and green stripe.",
+        "label": "a3-117.jpg",
+        "seoTitle": "Emerald Green Porsche 911 GT3 RS Gold Wheels Poster",
+        "metaDescription": "Emerald-green Porsche 911 GT3 RS 991.2 with satin-gold wheels and black rear wing framed against a forest-green Stuttgart crest strip.",
+        "seoAltText": "Clean white-and-emerald editorial poster centering an emerald-green Porsche 911 GT3 RS 991.2 coupe in front-three-quarter angle wearing satin-gold multi-spoke wheels and black rear wing over a green center column displaying the Stuttgart Porsche crest, horizontal black PORSCHE typography, white 911 GT3RS text, and faded red background car crops. Bottom green wedge prints 525 HP, 296 KM/H, M.AHMED credit, and descriptive copy."
     },
     {
         "id": "p1832",
-        "title": "Automotive A3-118",
+        "title": "Pearl White Mitsubishi Lancer Evo X Lime Street Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-118.jpg",
-        "description": "High-quality automotive poster – Automotive A3-118.",
-        "label": "a3-118.jpg"
+        "description": "White Mitsubishi Lancer Evolution X parked on pavement before lush green forest foliage and neon-lime LANCER text.",
+        "label": "a3-118.jpg",
+        "seoTitle": "White Mitsubishi Lancer Evo X Lime Street Poster",
+        "metaDescription": "White Mitsubishi Lancer Evolution X sedan with black multi-spoke wheels and front splitter in front of green trees and bright neon-lime LANCER art.",
+        "seoAltText": "Urban JDM forest-backdrop poster starring a pearl-white Mitsubishi Lancer Evolution X sedan with black front splitter, intercooler grille bearing the silver three-diamond badge, DAVIDMDSGN plate, black multi-spoke wheels, and white rear wing on pavement before dense green foliage. Giant bright lime-yellow condensed LANCER lettering and neon spray-paint strokes frame the car beneath a Portuguese Evo X caption and DM monogram."
     },
     {
         "id": "p1833",
-        "title": "Automotive A3-119",
+        "title": "British Racing Green Porsche 911 992 GT3 Wheel Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-119.jpg",
-        "description": "High-quality automotive poster – Automotive A3-119.",
-        "label": "a3-119.jpg"
+        "description": "British Racing Green Porsche 911 GT3 992 posed before an oversized silver center-lock wheel and yellow caliper macro.",
+        "label": "a3-119.jpg",
+        "seoTitle": "British Racing Green Porsche 911 GT3 Wheel Poster",
+        "metaDescription": "British Racing Green Porsche 911 GT3 992 coupe with yellow calipers backed by a macro close-up of its silver center-lock wheel and golden GT3 script.",
+        "seoAltText": "Detailed automotive macro collage featuring a British Racing Green Porsche 911 GT3 992 coupe with silver forged center-lock wheels, bright yellow brake calipers, carbon hood vents, and swan-neck wing parked in front of a massive close-up of the GT3 center-lock wheel, perforated ceramic rotor, and yellow Porsche caliper. Top prints Japanese corner captions and amber italic GT3 THE PORSCHE 911 992 GT3 above PERIOD CORRECT UK."
     },
     {
         "id": "p1834",
-        "title": "Automotive A3-120",
+        "title": "Vibrant Orange BMW E30 M3 Three-Panel Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-120.jpg",
-        "description": "High-quality automotive poster – Automotive A3-120.",
-        "label": "a3-120.jpg"
+        "description": "Monochrome bright-orange BMW E30 M3 studio showcase on turbine wheels paired with three autumn inset panels.",
+        "label": "a3-120.jpg",
+        "seoTitle": "Orange BMW E30 M3 Three-Panel Studio Poster",
+        "metaDescription": "Vibrant orange BMW E30 M3 coupe on finned aero wheels set on a warm orange studio backdrop beside three autumn rear, cabin, and road inset frames.",
+        "seoAltText": "Monochrome bright-orange studio tribute centering a vibrant orange BMW E30 M3 coupe with matte-black M3 kidney grille, quad headlamps, Sport Evo chin splitter, and finned metallic aero wheels before giant ghosted orange M3 numerals and // E30 /// header. Right column pairs three rounded autumn-foliage insets showing the rear wing, cockpit steering wheel, and dual E30s above ///M3 and 2.3L inline-4 text."
     },
     {
         "id": "p1835",
-        "title": "Automotive A3-121",
+        "title": "Scarlet Red BMW E30 M3 Wet Forest Street Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-121.jpg",
-        "description": "High-quality automotive poster – Automotive A3-121.",
-        "label": "a3-121.jpg"
+        "description": "Wet-asphalt portrait of a scarlet BMW E30 M3 on deep-dish mesh wheels beneath massive red E30 woodland typography.",
+        "label": "a3-121.jpg",
+        "seoTitle": "Scarlet Red BMW E30 M3 Wet Road Street Poster",
+        "metaDescription": "Glossy red classic BMW E30 M3 coupe on polished BBS mesh wheels over rain-wet tarmac before crimson E30 lettering and two red-framed detail insets.",
+        "seoAltText": "Moody wet-tarmac woodland poster spotlighting a glossy scarlet-red classic BMW E30 M3 coupe with M3 grille badge, quad round headlamps, amber signals, and deep-dish polished BBS cross-spoke wheels reflected on rain-slicked pavement before dark autumn trees. Massive crimson E30 typography under BMW and FRANCOESDESIGN headers dominates above two bottom red-bordered headlamp and rear-wing insets with 2.3L S14 summary text."
     },
     {
         "id": "p1836",
-        "title": "Automotive A3-122",
+        "title": "Violet Neon Classic Porsche 911 & 992 Collage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-122.jpg",
-        "description": "High-quality automotive poster – Automotive A3-122.",
-        "label": "a3-122.jpg"
+        "description": "Ultraviolet neon-lit Porsche 911 collage uniting an air-cooled 930 Turbo profile on Fuchs wheels with modern 992 frames.",
+        "label": "a3-122.jpg",
+        "seoTitle": "Violet Classic Porsche 911 & 992 Collage Poster",
+        "metaDescription": "Deep ultraviolet Porsche 911 collage pairing an air-cooled classic 911 Turbo profile on Fuchs wheels with overhead and rear inset frames.",
+        "seoAltText": "Deep ultraviolet-purple automotive collage spotlighting a classic air-cooled Porsche 911 Turbo coupe in crisp left-facing profile on black five-spoke Fuchs wheels with whale-tail spoiler and purple rim reflections below giant lilac PORSCHE lettering and 911 numerals. Top backdrop shows a gleaming violet overhead 911 crop, while bottom pairs PORSCHE 911 GT3 RS copy with two framed purple profile and 992 rear insets."
     },
     {
         "id": "p1837",
-        "title": "Automotive A3-123",
+        "title": "Slate Blue BMW 7 Series E38 Editorial Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-123.jpg",
-        "description": "High-quality automotive poster – Automotive A3-123.",
-        "label": "a3-123.jpg"
+        "description": "Cropped dark slate-blue BMW 7 Series E38 flagship lowered on deep-dish BBS mesh wheels with bold cream serif type.",
+        "label": "a3-123.jpg",
+        "seoTitle": "Slate Blue BMW 7 Series E38 Editorial Poster",
+        "metaDescription": "Lowered dark slate-blue BMW 7 Series E38 executive sedan on polished BBS mesh wheels on a dark teal studio poster with cream serif 7 series title.",
+        "seoAltText": "Minimalist dark slate-teal editorial studio poster presenting the cropped front left quarter of a lowered dark slate-blue BMW 7 Series E38 flagship sedan featuring twin chrome kidney grilles, quad headlamps beneath clear covers, chrome beltline trim, and deep-dish cross-spoke mesh wheels. Large cream serif 7 series BMW typography sits beside a top-right white BMW roundel and 1996 editorial copy."
     },
     {
         "id": "p1838",
-        "title": "Automotive A3-124",
+        "title": "Arancio Orange Lamborghini Revuelto Triptych Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-124.jpg",
-        "description": "High-quality automotive poster – Automotive A3-124.",
-        "label": "a3-124.jpg"
+        "description": "Metallic orange Lamborghini Revuelto flagship hybrid profile set before three vertical Y-LED light slices and crest.",
+        "label": "a3-124.jpg",
+        "seoTitle": "Orange Lamborghini Revuelto Triptych Wall Poster",
+        "metaDescription": "Bright orange Lamborghini Revuelto side profile with black hexagonal wheels posed in front of three vertical Y-LED detail frames on charcoal grey.",
+        "seoAltText": "Clean dark charcoal studio triptych poster spotlighting a crisp right-facing profile of an Arancio orange Lamborghini Revuelto V12 hybrid supercar with black Y-spoke hexagonal wheels and sharp side air intakes ahead of three white-backed vertical panels framing the Y-shaped LED headlights and rear diffuser. Upper crest displays the gold Lamborghini bull shield beside script Lamborghini, top-left wheel crop, and Lamborghini Revuelto copy."
     },
     {
         "id": "p1839",
