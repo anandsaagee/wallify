@@ -1,4 +1,17 @@
-export const products = [
+export interface ProductItem {
+    id: string;
+    title: string;
+    category: string;
+    basePrice: number;
+    image: string;
+    description: string;
+    label: string;
+    seoTitle?: string;
+    metaDescription?: string;
+    seoAltText?: string;
+}
+
+const productsPart1: ProductItem[] = [
     {
         "id": "p1",
         "title": "Abstract 001 – How I Met Your Mother Vintage Duotone TV Poster",
@@ -6506,93 +6519,123 @@ export const products = [
     },
     {
         "id": "p1529",
-        "title": "Automotive A1-081",
+        "title": "Honda Civic Type R FK8 Maroon JDM Vector Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-081.jpg",
-        "description": "High-quality automotive poster – Automotive A1-081.",
-        "label": "a1-081.jpg"
+        "description": "Tuner vector perfection. This detailed comic-style illustration showcases a burgundy Honda Civic Type R FK8 loaded with Varis aero, bronze Rays wheels, and iconic JDM aftermarket badges.",
+        "label": "a1-081.jpg",
+        "seoTitle": "Honda Civic Type R FK8 Maroon Widebody Poster",
+        "metaDescription": "Vector illustration of a burgundy Honda Civic Type R FK8 with Varis aero kit, bronze Rays wheels, GT wing, and JDM tuner sponsor badges.",
+        "seoAltText": "Detailed vector-illustrated JDM automotive poster of a maroon-burgundy Honda Civic Type R FK8 on a dark burgundy background; outlined metallic-gradient HONDA CIVIC lettering with gold script FK8 spans the top above multi-panel detail frames showing the front grille with red Honda emblem and yellow-accented headlights, a close-up of a five-spoke bronze Rays alloy wheel, rear door and GT wing, and front fender vents; the full modified FK8 hatchback sits in front three-quarter view at the bottom with Varis front lip, vented fenders, IKIGAI windshield banner, and Cusco, Bride, HKS, and Varis side decals; eight gold sponsor logos including Cusco, Varis, Rays, HKS, Type R, Morimoto, PJR Studio, and Bride line the bottom."
     },
     {
         "id": "p1530",
-        "title": "Automotive A1-082",
+        "title": "Han Lue VeilSide Mazda RX-7 Tokyo Drift Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-082.jpg",
-        "description": "High-quality automotive poster – Automotive A1-082.",
-        "label": "a1-082.jpg"
+        "description": "Life is simple, you make your choice and you don't look back. This Tokyo Drift tribute poster illustrates Han Lue leaning beside his iconic orange and black VeilSide Mazda RX-7.",
+        "label": "a1-082.jpg",
+        "seoTitle": "Han Lue VeilSide Mazda RX-7 Tokyo Drift Poster",
+        "metaDescription": "Illustrated Tokyo Drift tribute featuring Han Lue leaning on his orange and black VeilSide Mazda RX-7 with Tokyo kanji and movie quote.",
+        "seoAltText": "Retro illustrated movie automotive tribute poster for Han Lue from The Fast and the Furious: Tokyo Drift against a weathered black background; bold silver-and-red HAN LUE block typography spans the top behind a large portrait of Han Lue in a tan jacket beside vertical white 東京 kanji; in the foreground, Han leans in jeans and a dark jacket against the rear quarter of his two-tone orange and black VeilSide Fortune Mazda RX-7 widebody coupe with UK yellow plate J65 GEX, tall black wing, and five-spoke chrome wheels; a stylized receipt print lists HAN LUE TOKYO - JAPAN and MAZDA RX-7, while bottom text features the quote 'LIFE IS SIMPLE, YOU MAKE YOUR CHOICE AND YOU DON'T LOOK BACK.' beside bold VEILSIDE RX-7 lettering and a cinema credit block."
     },
     {
         "id": "p1531",
-        "title": "Automotive A1-083",
+        "title": "Porsche 911 GT3 RS Dark Green Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-083.jpg",
-        "description": "High-quality automotive poster – Automotive A1-083.",
-        "label": "a1-083.jpg"
+        "description": "Where precision meets passion. This deep racing green studio poster presents the Porsche 911 GT3 RS in sharp rear three-quarter profile with swan-neck aero and 525 PS track specs.",
+        "label": "a1-083.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Dark Green Studio Spec Poster",
+        "metaDescription": "British Racing Green Porsche 911 GT3 RS rear three-quarter studio poster with swan-neck wing, bold PORSCHE backdrop, and 525 PS specs.",
+        "seoAltText": "Dark racing-green studio automotive poster featuring a British Racing Green Porsche 911 GT3 RS coupe in rear-left three-quarter view; the Porsche crest and 911 GT3 RS sit centered at the top above huge bold condensed white PORSCHE lettering rising behind the car's tall carbon-fiber swan-neck RS rear wing; the car showcases white-outlined GT3 RS side graphics, black multi-spoke center-lock wheels, illuminated slim red taillight bar, GT3RS rear plate, and deep rear diffuser with dual central exhausts; lower text includes a boxed tagline 'Porsche — Where Precision Meets Passion', bold white GT3 RS title at bottom left, and spec stats 386 kW / 525 PS, 3.2 s, and 296 km/h at bottom right."
     },
     {
         "id": "p1532",
-        "title": "Automotive A1-084",
+        "title": "Ayrton Senna McLaren Honda Retro F1 Quote Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-084.jpg",
-        "description": "High-quality automotive poster – Automotive A1-084.",
-        "label": "a1-084.jpg"
+        "description": "If you no longer go for a gap that exists, you are no longer a racing driver. This vintage folded-print poster honours Ayrton Senna in his iconic yellow helmet and McLaren F1 cockpit.",
+        "label": "a1-084.jpg",
+        "seoTitle": "Ayrton Senna McLaren Honda Vintage F1 Quote Poster",
+        "metaDescription": "Retro folded-paper Ayrton Senna poster in his yellow Nacional helmet inside the Marlboro McLaren Honda F1 car with bold SENNA lettering.",
+        "seoAltText": "Vintage creased-paper motorsport poster honoring Formula 1 champion Ayrton Senna; towering distressed yellow SENNA typography fills the pale blue sky background with thin yellow crosshairs in the upper corners; in the lower foreground, a candid trackside photograph captures Ayrton Senna wearing his iconic yellow, green, and blue Nacional helmet with Honda and Boss visor decals seated in the cockpit of his white-and-red Marlboro McLaren Honda Formula 1 car bearing BOSS and Senna airbox decals and a red side mirror; at bottom right, white uppercase text reads 'IF YOU NO LONGER GO FOR A GAP THAT EXISTS, YOU ARE NO LONGER A RACING DRIVER' alongside a vertical barcode."
     },
     {
         "id": "p1533",
-        "title": "Automotive A1-085",
+        "title": "Bugatti Chiron Hot Pink Water Splash Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-085.jpg",
-        "description": "High-quality automotive poster – Automotive A1-085.",
-        "label": "a1-085.jpg"
+        "description": "Electric pink hypercar drama. A glossy hot-pink and black Bugatti Chiron splashes dynamically through dark water beneath towering pink CHIRON typography and moody shadow cutouts.",
+        "label": "a1-085.jpg",
+        "seoTitle": "Bugatti Chiron Hot Pink Water Splash Hypercar Art",
+        "metaDescription": "Glossy hot-pink and black Bugatti Chiron splashing through dark water against bold pink CHIRON typography and moody multi-angle cutouts.",
+        "seoAltText": "Vibrant dark-toned hypercar poster featuring a two-tone hot pink and black Bugatti Chiron splashing dynamically forward through shallow dark water with glowing pink spray around the tires; massive vertical pink CHIRON block letters rise behind the roofline below jagged white BUGATTI lettering and two tiny headlight detail insets; the dark purple-lit background blends exposed mechanical and side-bodywork cutouts; below the car, bright pink brush text reads BUGATTI CHIRON above white italic history text noting Ettore Bugatti's founding in 1909, framed by ELITE PERFORMANCE at bottom left and ART ENGINEERING at bottom right."
     },
     {
         "id": "p1534",
-        "title": "Automotive A1-086",
+        "title": "Honda S2000 Pink Cherry Blossom JDM Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-086.jpg",
-        "description": "High-quality automotive poster – Automotive A1-086.",
-        "label": "a1-086.jpg"
+        "description": "Sakura petals meet VTEC poise. This Japanese-inspired poster captures a metallic pink Honda S2000 under blooming cherry blossoms with bold katakana branding and classic JDM tuner logos.",
+        "label": "a1-086.jpg",
+        "seoTitle": "Honda S2000 Pink Cherry Blossom JDM Art Poster",
+        "metaDescription": "Metallic pink Honda S2000 roadster parked beneath cherry blossoms on wet cobbles with Japanese katakana typography and JDM tuner logos.",
+        "seoAltText": "Cherry-blossom themed JDM automotive poster showcasing a metallic pink Honda S2000 convertible roadster with black soft top, black front lip splitter, black multi-spoke wheels, and rear GT wing parked on wet stone pavers dusted with pink petals beneath blooming pink sakura trees; a top sponsor strip displays Skunk2 Racing, K-Tuned, Mugen, Buddy Club, and Eibach logos; huge white-outlined Japanese katakana ホンダ and S2000 lettering sits behind the car beside a translucent oversized wheel overlay; the lower section includes a vertical barcode, three close-up detail panels of the windshield, grille, and rear fender, a silver Honda badge, historical text covering 1999–2009 production, and repeated Japanese corporate script along the bottom border."
     },
     {
         "id": "p1535",
-        "title": "Automotive A1-087",
+        "title": "Chevrolet Corvette C6 Monochrome Halftone Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-087.jpg",
-        "description": "High-quality automotive poster – Automotive A1-087.",
-        "label": "a1-087.jpg"
+        "description": "Raw 6.2L V8 contrast. This gritty crumpled-paper halftone poster pairs crisp off-white stippled front and rear views of the Chevrolet Corvette C6 with 430 HP LS3 specifications.",
+        "label": "a1-087.jpg",
+        "seoTitle": "Chevrolet Corvette C6 Monochrome Halftone Poster",
+        "metaDescription": "High-contrast monochrome halftone poster of the Chevrolet Corvette C6 front and rear views with 6.2L LS3 V8 430 HP and 6-speed specs.",
+        "seoAltText": "High-contrast black-and-off-white monochrome halftone poster on a crumpled dark charcoal paper background for the Chevrolet Corvette C6; tall off-white condensed CORVETTE lettering spans the top above C6; two stippled halftone illustrations fill the right side, showing the front three-quarter nose with sleek headlamps and front splitter above the rear three-quarter tail featuring four round taillights, Corvette crossed-flags emblem, and quad center exhausts; vertical cream text along the lower-left edge reads CHEVROLET CORVETTE C6 / 6.2L LS3 V8 / 430 HP / 575 NM / RWD / 6-SPEED."
     },
     {
         "id": "p1536",
-        "title": "Automotive A1-088",
+        "title": "Toyota GR Supra A90 Yellow Street Tuner Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-088.jpg",
-        "description": "High-quality automotive poster – Automotive A1-088.",
-        "label": "a1-088.jpg"
+        "description": "Halftone street-zine attitude. A widebody yellow Toyota GR Supra A90 with rear aero wing commands this graphic mustard-yellow and charcoal tuner poster packed with Japanese kanji.",
+        "label": "a1-088.jpg",
+        "seoTitle": "Toyota GR Supra A90 Yellow Street Tuner Poster",
+        "metaDescription": "Halftone street-tuner poster featuring a widebody yellow Toyota GR Supra A90 with tall rear wing, Japanese kanji, and Kodak graphic style.",
+        "seoAltText": "Graphic halftone street-tuner magazine poster in mustard yellow, grey, and black featuring a yellow Toyota GR Supra A90 coupe in rear-left three-quarter view with widebody fender flares, tall rear wing, Michelin-lettered tires on black wheels, HKS bumper decal, and black California plate reading SUPRA90 ELITE FINISH; vertical bold TUNER typography and white-outlined Japanese kanji 越えて行く frame the left and lower center alongside heavy black Koete and iku lettering; the top-right features a red KODAK badge, small tuner icons, and an editorial paragraph about fifth-generation Supra engineering, while barcode and grid graphics line the left margin."
     },
     {
         "id": "p1537",
-        "title": "Automotive A1-089",
+        "title": "Bugatti Chiron Pur Sport Pink Paint Splatter Art",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-089.jpg",
-        "description": "High-quality automotive poster – Automotive A1-089.",
-        "label": "a1-089.jpg"
+        "description": "1500 HP of quad-turbo attitude. This explosive pink splatter poster showcases the white and exposed-carbon Bugatti Chiron Pur Sport #16 alongside its glowing full-width taillight bar.",
+        "label": "a1-089.jpg",
+        "seoTitle": "Bugatti Chiron Pur Sport Pink Paint Splatter Art",
+        "metaDescription": "White and exposed carbon Bugatti Chiron Pur Sport #16 against bold pink paint splatters, rear taillight glow, and 1500 HP W16 specs.",
+        "seoAltText": "High-contrast white and hot-pink paint-splatter automotive poster showcasing the Bugatti Chiron Pur Sport; at top, bold black BUGATTI block letters are overlaid with bright pink brush script CHIRON and spiky black crosses amid pink paint splatters; the central composition pairs a giant dark exposed-carbon rear three-quarter Chiron Pur Sport with its glowing full-width red LED taillight bar and fixed rear wing directly behind a smaller two-tone white and carbon Chiron Pur Sport #16 facing front-right with red front splitter trim, black multi-spoke wheels, and a JACOB & CO windshield banner; bottom pink splatters frame white spec callouts 1500HP, W16 8.0L, and 1600NM above a descriptive paragraph."
     },
     {
         "id": "p1538",
-        "title": "Automotive A1-090",
+        "title": "Porsche 911 Turbo Black RWB Red Dragon Art Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-090.jpg",
-        "description": "High-quality automotive poster – Automotive A1-090.",
-        "label": "a1-090.jpg"
+        "description": "East meets Stuttgart widebody art. A glossy black widebody Porsche 911 Turbo sits in crisp side profile against hollow 911 TURBO typography and a sweeping red brush-painted dragon.",
+        "label": "a1-090.jpg",
+        "seoTitle": "Porsche 911 Turbo Black RWB Red Dragon Art Poster",
+        "metaDescription": "Black widebody Porsche 911 Turbo side profile set against hollow 911 TURBO typography and a bold red brush-painted Chinese dragon.",
+        "seoAltText": "White minimalist editorial automotive art poster titled DESIGN BY ALEXEY PAZUKHIN at top and marked 2/365 at bottom right; spaced black P O R S C H E lettering flanked by four-point stars sits above hollow black-outlined 911 TURBO block numerals layered behind a vibrant red brush-stroke Chinese dragon coiled around the car; in pure left-facing side profile across the middle sits a gloss black widebody Porsche 911 Turbo 993 coupe with riveted fender flares, deep front lip, black five-spoke wheels, and a tall rear turbo wing; faint grey clouds frame the top and bottom borders above a three-column English editorial essay about the Porsche 911 Turbo."
     },
     {
         "id": "p1539",
@@ -9410,7 +9453,10 @@ export const products = [
         "image": "/assets/automotive/a3-137.jpg",
         "description": "High-quality automotive poster – Automotive A3-137.",
         "label": "a3-137.jpg"
-    },
+    }
+];
+
+const productsPart2: ProductItem[] = [
     {
         "id": "p463",
         "title": "Football 001 Minimalist Football Poster – Premium Matte Finish",
@@ -18505,3 +18551,5 @@ export const products = [
         "label": "tamil-057.webp"
     }
 ];
+
+export const products: ProductItem[] = [...productsPart1, ...productsPart2];
