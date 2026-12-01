@@ -7839,93 +7839,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1639",
-        "title": "Automotive A2-070",
+        "title": "Ferrari F40 Classic Rosso Maple Leaf Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-070.jpg",
-        "description": "High-quality automotive poster – Automotive A2-070.",
-        "label": "a2-070.jpg"
+        "description": "Built in Maranello, made for eternity. This striking Ferrari F40 Classic Rosso poster frames a crisp side profile and taillight close-up with crimson maple leaves and 478 PS V8 specs.",
+        "label": "a2-070.jpg",
+        "seoTitle": "Ferrari F40 Classic Rosso Maple Leaf Spec Poster",
+        "metaDescription": "Rosso Corsa Ferrari F40 side profile and rear wing close-up framed with crimson maple leaves, Enzo Ferrari signature, and 478 PS V8 specs.",
+        "seoAltText": "Editorial white-and-burgundy diagonal-split poster topped by FERRARI F40, PURE PASSION. NO COMPROMISE., Prancing Horse emblem, and a vertical left Ferrari sidebar with Japanese text; a Rosso Corsa Ferrari F40 side profile on silver five-star wheels sits beneath a close-up of the F40 rear wing and round taillights framed by crimson maple leaves; bottom section lists 2.9L TWIN-TURBO V8, 478 PS, 577 Nm, 4.1 SEC 0-100, and 324 KM/H above LEGEND OF THE 80's wreath, MARANELLO ITALY flag, and Enzo Ferrari's signature."
     },
     {
         "id": "p1640",
-        "title": "Automotive A2-071",
+        "title": "Ferrari 296 GTB Crimson Rear Profile Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-071.jpg",
-        "description": "High-quality automotive poster – Automotive A2-071.",
-        "label": "a2-071.jpg"
+        "description": "Born to lead. Shot in rear three-quarter profile against towering black FERRARI lettering on crimson red, this Ferrari 296 GTB poster celebrates 830 PS of V6 hybrid power.",
+        "label": "a2-071.jpg",
+        "seoTitle": "Ferrari 296 GTB Red Rear Three-Quarter Poster",
+        "metaDescription": "Gloss red Ferrari 296 GTB rear three-quarter view against towering black FERRARI lettering on crimson with 830 PS V6 hybrid specifications.",
+        "seoAltText": "Vibrant crimson-on-crimson studio poster marked @blueleaf.agency at top left and the yellow Scuderia Ferrari shield centered above FERRARI 296 GTB; giant condensed black FERRARI lettering rises behind a glossy Rosso Corsa Ferrari 296 GTB shown in rear-right three-quarter stance with black five-star wheels, red calipers, 296 GTB rear plate, and rear diffuser; below sits a thin white-bordered box titled FERRARI — BORN TO LEAD above 610 kW / 830 PS and 2.9 s stats."
     },
     {
         "id": "p1641",
-        "title": "Automotive A2-072",
+        "title": "1969 Phantom R/T Copper Orange Retro Muscle Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-072.jpg",
-        "description": "High-quality automotive poster – Automotive A2-072.",
-        "label": "a2-072.jpg"
+        "description": "Built wild, driven free. Printed in weathered parchment retro style, this custom copper-orange 1969 Phantom R/T muscle coupe poster blends classic racing stripes with bold V8 nostalgia.",
+        "label": "a2-072.jpg",
+        "seoTitle": "1969 Phantom R/T Copper Orange Retro Muscle Print",
+        "metaDescription": "Distressed vintage parchment poster of a copper-orange 1969 Phantom R/T custom fastback muscle car with racing stripes and V8 heritage copy.",
+        "seoAltText": "Weathered vintage parchment-and-black muscle poster topped by distressed black 1969, BUILT WILD. DRIVEN FREE., and giant black PHANTOM lettering beside red-orange R/T typography and an oval PHANTOM R/T badge; a glossy copper-orange 1969 retro fastback muscle coupe with black hood scoop, twin black stripes, R/T grille emblem, and five-spoke chrome wheels sits over vertical black stripes above MUSCLE BY PHANTOM., engine notes, winged R/T crest, and state-of-mind quote."
     },
     {
         "id": "p1642",
-        "title": "Automotive A2-073",
+        "title": "Porsche 911 GT3 RS Yellow Diagonal Art Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-073.jpg",
-        "description": "High-quality automotive poster – Automotive A2-073.",
-        "label": "a2-073.jpg"
+        "description": "296 km/h track clarity. This bold diagonal yellow-and-white Porsche 911 GT3 RS poster pairs a Racing Yellow rear-wing close-up with a crisp white side profile and 525 HP metrics.",
+        "label": "a2-073.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Yellow Diagonal Split Print",
+        "metaDescription": "Diagonal Racing Yellow and white Porsche 911 GT3 RS art poster pairing a rear wing close-up with a white side profile and 525 HP metrics.",
+        "seoAltText": "Clean white-and-yellow diagonal graphic poster featuring the Porsche crest and black PORSCHE wordmark inside a sweeping Racing Yellow band beside faint grey vertical GT3RS lettering; the upper band highlights a rear-left three-quarter view of a yellow Porsche 911 GT3 RS swan-neck wing, taillight strip, and dark wheel; across the lower foreground sits a crisp white GT3 RS side profile on silver multi-spoke wheels with red calipers above italic yellow GT3RS and 296 KMPH / 3.2 S / 525 HP stats."
     },
     {
         "id": "p1643",
-        "title": "Automotive A2-074",
+        "title": "BMW E30 Rose Gold Widebody Plaza Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-074.jpg",
-        "description": "High-quality automotive poster – Automotive A2-074.",
-        "label": "a2-074.jpg"
+        "description": "Timeless lines in metallic rose gold. Parked on red-brick pavers, this widebody BMW E30 coupe pairs smoked quad headlamps and aero-fan wheels with glowing E30 BMW typography.",
+        "label": "a2-074.jpg",
+        "seoTitle": "BMW E30 Rose Gold Widebody Brick Plaza Poster",
+        "metaDescription": "Metallic rose-gold widebody BMW E30 coupe with smoked quad headlamps parked on brick pavers beneath glowing E30 BMW typography.",
+        "seoAltText": "Soft rose-tinted urban plaza poster framed by a thin pink-copper border and dynamic white elliptical swoosh line; a widebody BMW E30 coupe finished in metallic rose-gold copper with smoked quad round headlights, blacked-out kidney grilles, front splitter lip, rear wing, and dark multi-fin aero wheels sits on brick pavement before glowing outlined BMW and script E30 lettering; lower white copy reads BMW E30 above a grey R RESTRICTED rating stamp."
     },
     {
         "id": "p1644",
-        "title": "Automotive A2-075",
+        "title": "Mercedes-AMG GT Black Series Matte Flame Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-075.jpg",
-        "description": "High-quality automotive poster – Automotive A2-075.",
-        "label": "a2-075.jpg"
+        "description": "Most extreme road car energy. Parked on rain-slicked city asphalt before blazing orange AMG GT flames, this matte-black Mercedes-AMG GT Black Series commands 720 hp twin-turbo V8 respect.",
+        "label": "a2-075.jpg",
+        "seoTitle": "Mercedes-AMG GT Black Series Matte Flame Poster",
+        "metaDescription": "Matte-black Mercedes-AMG GT Black Series with orange wheel rings on wet night asphalt before flaming AMG GT typography and 720 hp specs.",
+        "seoAltText": "Dark night-street supercar poster topped by T-012, silver Mercedes-Benz emblem, and REVOLUTION graphic strip above white text reading Most Extreme Road Cars; a matte-black widebody Mercedes-AMG GT Black Series coupe featuring orange-accented headlights, Panamericana grille, fixed rear wing, and black wheels with glowing orange lip rings sits on wet reflective pavement before towering orange-flame AMG GT typography, a small headlight inset, 720 hp caption, WARNING Sarcasm inside box, and barcode."
     },
     {
         "id": "p1645",
-        "title": "Automotive A2-076",
+        "title": "Porsche 911 RWB 964 Black Mustard Gold Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-076.jpg",
-        "description": "High-quality automotive poster – Automotive A2-076.",
-        "label": "a2-076.jpg"
+        "description": "The art of air-cooled engineering. Set against rich mustard gold, this black Rauh-Welt Begriff Porsche 911 (964) showcases its open doors, frunk, rear wing, and red interior.",
+        "label": "a2-076.jpg",
+        "seoTitle": "Porsche 911 RWB 964 Black Open-Doors Gold Poster",
+        "metaDescription": "Mustard-gold studio poster featuring a black Rauh-Welt Begriff Porsche 911 (964) with doors, frunk, and decklid open revealing red leather.",
+        "seoAltText": "Mustard-gold studio poster headed RAUH-WELT BEGRIFF. THE ART OF AIR-COOLED ENGINEERING. FUNCTIONAL ART FORM. PURE PERFORMANCE. above colossal dark charcoal PORSCHE block letters; photographed from a high three-quarter angle sits a gloss black widebody Porsche 911 RWB (964) with RAUH-Welt windscreen banner, bronze-lipped five-spoke wheels, red leather cabin, and frunk hood, both doors, and rear ducktail engine lid opened wide; bottom features a 911 line sketch and 380 BHP spec table."
     },
     {
         "id": "p1646",
-        "title": "Automotive A2-077",
+        "title": "Porsche 911 GT3 RS White Lime Green Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-077.jpg",
-        "description": "High-quality automotive poster – Automotive A2-077.",
-        "label": "a2-077.jpg"
+        "description": "Fresh white and lime-green precision. Set before a crisp diagonal lime stripe and towering charcoal PORSCHE typography, this Porsche 911 GT3 RS pairs track aero with 525 PS flat-six specs.",
+        "label": "a2-077.jpg",
+        "seoTitle": "Porsche 911 GT3 RS White & Lime Green Spec Poster",
+        "metaDescription": "Crisp white studio poster of a Porsche 911 GT3 RS with lime-green mirrors and livery accents against a diagonal green band and 525 PS specs.",
+        "seoAltText": "Crisp white studio poster topped by the Porsche crest and black wordmark over giant condensed charcoal PORSCHE lettering bisected by a vibrant diagonal lime-green stripe; in front-left three-quarter view stands a glossy white Porsche 911 GT3 RS 992 coupe accented with lime-green side mirrors, green GT3 RS side graphics, dark multi-spoke center-lock wheels with yellow calipers, and carbon swan-neck rear wing above five green-accented icons listing 4.0L FLAT-SIX, 525 PS, 465 Nm, 3.2 SEC, and 296 KM/H."
     },
     {
         "id": "p1647",
-        "title": "Automotive A2-078",
+        "title": "Porsche 911 GT3 RS White Green Accent Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-078.jpg",
-        "description": "High-quality automotive poster – Automotive A2-078.",
-        "label": "a2-078.jpg"
+        "description": "Naturally aspirated 4.0L brilliance. Captured on a reflective white studio floor with vivid lime-green mirror caps and GT3 RS stripes, this Porsche 911 GT3 RS poster delivers clean race energy.",
+        "label": "a2-078.jpg",
+        "seoTitle": "Porsche 911 GT3 RS White Green Accent Track Print",
+        "metaDescription": "White Porsche 911 GT3 RS 992 coupe with vibrant lime-green graphics, yellow calipers, and 4.0L naturally aspirated flat-six performance chart.",
+        "seoAltText": "Minimalist studio performance poster on light grey-white featuring the Stuttgart Porsche crest above condensed dark PORSCHE letters crossed by an energetic lime-green diagonal band; a white Porsche 911 GT3 RS 992 coupe with lime-green mirror caps, green front bumper stripe, GT3 RS rocker decal, vented bonnet, and black center-lock wheels sits on a reflective floor above an icon spec bar detailing 4.0L flat-six, 525 PS power, 465 Nm torque, 3.2 sec acceleration, and 296 km/h top speed."
     },
     {
         "id": "p1648",
-        "title": "Automotive A2-079",
+        "title": "Subaru BRZ Cherry Red Stance Widebody Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-079.jpg",
-        "description": "High-quality automotive poster – Automotive A2-079.",
-        "label": "a2-079.jpg"
+        "description": "Extreme camber meets cherry red shine. Framed beneath glowing SUBARU BRZ brush lettering, this widebody Subaru BRZ stance build showcases deep-dish mesh wheels, roll cage, and ducktail aero.",
+        "label": "a2-079.jpg",
+        "seoTitle": "Subaru BRZ Cherry Red Stance Widebody Art Poster",
+        "metaDescription": "Slammed cherry-red widebody Subaru BRZ with extreme negative camber, deep-dish VS mesh wheels, white roll cage, and glowing SUBARU script.",
+        "seoAltText": "Dark dusk stance-build poster crowned by glowing white brush script SUBARU and crimson BRZ lettering above a giant rear three-quarter close-up of a cherry-red widebody Subaru BRZ wearing California plate SICC 86, ducktail spoiler, and visible white interior roll cage; in the foreground sits the full slammed widebody BRZ with black vented hood, extreme negative-cambered deep-dish VS mesh wheels, red BRIDE bucket seats, and swirling red smoke wisps above bottom SUBARU BRZ build copy."
     },
     {
         "id": "p1649",
