@@ -7239,93 +7239,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1589",
-        "title": "Automotive A2-020",
+        "title": "Volkswagen Polo GT TSI Red Black Custom Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-020.jpg",
-        "description": "High-quality automotive poster – Automotive A2-020.",
-        "label": "a2-020.jpg"
+        "description": "Wild custom wrap street energy. Featuring a red, black, and white graffiti-wrapped Volkswagen Polo GT TSI with glowing red U-LED headlights, this multi-angle poster packs DSG tuner flair.",
+        "label": "a2-020.jpg",
+        "seoTitle": "Volkswagen Polo GT TSI Red & Black Custom Poster",
+        "metaDescription": "Custom red, black, and white wrapped Volkswagen Polo GT TSI collage with glowing red U-LED headlights, oversized wheel, and bold polo text.",
+        "seoAltText": "Dynamic multi-angle hatchback tuner poster showcasing a Volkswagen Polo GT TSI wrapped in wild red, black, and white graffiti livery with a TURBOSNAIL plate, N1Concepts banners, and glowing red U-shaped LED headlights; background layers include an oversized dark multi-spoke alloy wheel, rear hatch and front hood close-ups, jagged outlined VOLKSWAGEN lettering, and solid white italic polo typography above a VW roundel, POLO GT TSI title, and 1.0L turbocharged 7-speed DSG copy."
     },
     {
         "id": "p1590",
-        "title": "Automotive A2-021",
+        "title": "BMW M5 Competition Burgundy F90 Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-021.jpg",
-        "description": "High-quality automotive poster – Automotive A2-021.",
-        "label": "a2-021.jpg"
+        "description": "Executive muscle with circuit precision. Set on a glossy burgundy floor, this BMW M5 Competition F90 poster celebrates 617 hp of 4.4L twin-turbo V8 power with gold-bronze trim.",
+        "label": "a2-021.jpg",
+        "seoTitle": "BMW M5 Competition Burgundy F90 Studio Spec Poster",
+        "metaDescription": "Metallic burgundy BMW M5 Competition F90 sedan on a crimson studio floor with bold white BMW typography, 617 hp V8 copy, and rear detail cards.",
+        "seoAltText": "Deep burgundy studio automotive poster topped by a glowing vertical red beam and the BMW roundel; a metallic dark red BMW M5 Competition F90 LCI sedan with gold-bronze kidney grille trim, carbon roof, and black-and-silver split-spoke wheels sits reflected on a crimson floor in front of huge rear-view M5 trunk detail and towering white BMW lettering; below BMW M5 COMPETITION copy detailing its 617 hp 4.4L twin-turbo V8 sit twin framed insets of the wheel/caliper and quad-exhaust rear diffuser."
     },
     {
         "id": "p1591",
-        "title": "Automotive A2-022",
+        "title": "BMW E24 M6 Sharknose Red Mountain Road Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-022.jpg",
-        "description": "High-quality automotive poster – Automotive A2-022.",
-        "label": "a2-022.jpg"
+        "description": "The iconic Sharknose grand tourer. Parked on a winding mountain pass, this glossy red BMW E24 M6 poster pairs timeless quad-headlight lines with deep-dish BBS wheels and M1-derived heritage.",
+        "label": "a2-022.jpg",
+        "seoTitle": "BMW E24 M6 The Sharknose Red Mountain Road Poster",
+        "metaDescription": "Gloss red BMW E24 M6 Sharknose coupe parked on a winding autumn mountain road with deep-dish wheels and 3.5L inline-six heritage text.",
+        "seoAltText": "Scenic alpine-road classic automotive poster headed by red E24 M6 and black THE SHARKNOSE typography below a top-right BMW roundel; a glossy crimson BMW E24 M6 coupe with classic forward-leaning quad round headlights, chrome bumper, deep front air dam, tilted sunroof, and polished-lip dark multi-spoke wheels sits on a curving hillside road framed by forested mountains and autumn foliage; white editorial blocks highlight its 3.5-liter M1-derived inline-six and grand-tourer craftsmanship."
     },
     {
         "id": "p1592",
-        "title": "Automotive A2-023",
+        "title": "Mazda MX-5 NA Purple Widebody Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-023.jpg",
-        "description": "High-quality automotive poster – Automotive A2-023.",
-        "label": "a2-023.jpg"
+        "description": "Small car, big soul. Finished in metallic royal purple with riveted widebody flares and deep-dish wheels, this Mazda MX-5 NA poster celebrates pure Jinba Ittai roadster spirit.",
+        "label": "a2-023.jpg",
+        "seoTitle": "Mazda MX-5 NA Purple Widebody Miata Studio Poster",
+        "metaDescription": "Metallic purple widebody Mazda MX-5 NA Miata on deep-dish wheels with three cockpit and rear detail frames and Jinba Ittai spirit copy.",
+        "seoAltText": "Dark slate studio poster labeled /// MAZDA MX-5 (NA) at top left; a metallic royal-purple widebody Mazda MX-5 Miata NA roadster with riveted fender flares, deep front lip, silver hardtop, + BAD COMPANY + windshield banner, UK plate M409 OFX, deep-dish polished-lip wheels, and subtle purple underglow sits before towering faded MX-5 typography; three right-side inset frames show head-on, aftermarket steering wheel cockpit, and rear views above MAZDA MX-5 (NA) SMALL CAR. BIG SOUL., Mazda katakana マツダ, and JINBA ITTAI."
     },
     {
         "id": "p1593",
-        "title": "Automotive A2-024",
+        "title": "BMW E30 M3 Black Palm Courtyard Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-024.jpg",
-        "description": "High-quality automotive poster – Automotive A2-024.",
-        "label": "a2-024.jpg"
+        "description": "Sunlit classic meets bold street pop. A gloss black BMW E30 M3 on silver BBS mesh wheels poses beneath towering palm trees behind vibrant butter-yellow BMW and E30 lettering.",
+        "label": "a2-024.jpg",
+        "seoTitle": "BMW E30 M3 Black Palm Courtyard Yellow Type Print",
+        "metaDescription": "Gloss black BMW E30 M3 coupe on BBS mesh wheels parked beneath sunlit palm trees behind giant butter-yellow BMW lettering and E30 script.",
+        "seoAltText": "Sun-drenched courtyard automotive poster marked E30 at top right and a white star-e mark at top center; a gloss black BMW E30 M3 coupe with ///M grille badge, twin circular headlamps, amber turn signal, rear wing, and silver-lipped BBS mesh wheels sits parked on shaded pavement in front of tall palm and cypress trees and a sunlit villa facade; oversized black-outlined butter-yellow BMW block letters and matching yellow handwritten E30 script dominate the center above subtle yellow paint splashes."
     },
     {
         "id": "p1594",
-        "title": "Automotive A2-025",
+        "title": "BMW X7 Blue Split-Headlight Maroon Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-025.jpg",
-        "description": "High-quality automotive poster – Automotive A2-025.",
-        "label": "a2-025.jpg"
+        "description": "Commanding three-row luxury. Finished in slate metallic blue on gleaming deep-dish mesh wheels, this BMW X7 poster contrasts split-headlight design with deep maroon studio minimalism.",
+        "label": "a2-025.jpg",
+        "seoTitle": "BMW X7 Blue Split-Headlight Maroon Studio Poster",
+        "metaDescription": "Metallic slate-blue BMW X7 luxury SUV on deep-dish silver mesh wheels framed against a deep maroon studio backdrop and cream X7 typography.",
+        "seoAltText": "Minimalist deep maroon studio poster with a cream border and white BMW roundel at top right; giant cream serif X7 and BMW headlines tower above a metallic slate-blue BMW X7 LCI SUV shown in front-left three-quarter view featuring its split LED headlights, illuminated-style large vertical kidney grille, silver roof rails, and custom polished deep-dish silver mesh wheels; left and bottom cream text highlight the spacious three-row Sports Activity Vehicle and BMW Curved Display."
     },
     {
         "id": "p1595",
-        "title": "Automotive A2-026",
+        "title": "Lamborghini Huracán EVO Metallic Gold Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-026.jpg",
-        "description": "High-quality automotive poster – Automotive A2-026.",
-        "label": "a2-026.jpg"
+        "description": "Pure golden V10 presence. Rolling beneath dramatic studio spotlights, this metallic gold Lamborghini Huracán EVO poster glows against backlit white LAMBORGHINI typography.",
+        "label": "a2-026.jpg",
+        "seoTitle": "Lamborghini Huracán EVO Metallic Gold Studio Print",
+        "metaDescription": "Metallic gold-yellow Lamborghini Huracán EVO rolling under twin studio spotlights with glowing LAMBORGHINI text and 640 hp V10 specs.",
+        "seoAltText": "Dark spotlight-lit studio supercar poster topped by the gold-and-black Lamborghini shield crest over glowing condensed white LAMBORGHINI lettering and a ghostly front silhouette backdrop; a metallic gold-yellow Lamborghini Huracán EVO coupe rolls dynamically front-right across dark asphalt with sharp Y-shaped LED daytime lights and gloss black wheels; glowing white HURACAN EVO lettering sits above Indonesian copy noting its 5.2-liter V10 producing 640 hp and 600 Nm, signed BRIANDSATYA."
     },
     {
         "id": "p1596",
-        "title": "Automotive A2-027",
+        "title": "Porsche 911 GT3 RS Shark Blue Side Profile Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-027.jpg",
-        "description": "High-quality automotive poster – Automotive A2-027.",
-        "label": "a2-027.jpg"
+        "description": "Track aerodynamics in vibrant blue. This crisp white studio profile poster showcases a Shark Blue Porsche 911 GT3 RS with red brake calipers beneath towering sky-blue PORSCHE letters.",
+        "label": "a2-027.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Shark Blue Side Profile Poster",
+        "metaDescription": "Minimalist white profile poster of a Shark Blue Porsche 911 GT3 RS backed by towering sky-blue PORSCHE lettering and 518 hp track metrics.",
+        "seoAltText": "Clean white minimalist side-profile poster dominated by towering sky-blue condensed PORSCHE typography; across the center sits a left-facing full profile of a Shark Blue Porsche 911 GT3 RS 992 coupe with carbon swan-neck rear wing, black GT3 RS door graphic, fender louvers, grey multi-spoke center-lock wheels, and red brake calipers; below a bold black rule, condensed 911 GT3 RS sits beside Power (hp) 518 hp, Acceleration 0 - 100 km/h 3.2s, and Top speed 296 km/h over an athletic training essay."
     },
     {
         "id": "p1597",
-        "title": "Automotive A2-028",
+        "title": "BMW E46 M3 GTR White Forest Green Retro Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-028.jpg",
-        "description": "High-quality automotive poster – Automotive A2-028.",
-        "label": "a2-028.jpg"
+        "description": "Homologation icon in forest green. Framed by cream borders and a subtle geometric triangle, this retro poster spotlights a white widebody BMW E46 M3 GTR with ALMS V8 history.",
+        "label": "a2-028.jpg",
+        "seoTitle": "BMW E46 M3 GTR White Forest Green Retro Print",
+        "metaDescription": "Forest-green retro poster featuring a white widebody BMW E46 M3 GTR on BBS mesh wheels with ALMS homologation history and cream serif type.",
+        "seoAltText": "Textured forest-green retro automotive poster with a pale cream border and white BMW roundel at top right; bold cream serif typography reads E46 and BMW M3 GTR above an editorial paragraph recounting its ALMS racing roots, 4.0L P60B40 V8, and Need for Speed: Most Wanted fame; in the lower right foreground, a white widebody BMW E46 M3 GTR front-left crop with vented hood, hood pins, amber corners, silver BBS mesh wheels, and Recaro seat sits over a light green triangle."
     },
     {
         "id": "p1598",
-        "title": "Automotive A2-029",
+        "title": "Chevrolet Corvette C8 Torch Red Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-029.jpg",
-        "description": "High-quality automotive poster – Automotive A2-029.",
-        "label": "a2-029.jpg"
+        "description": "Mid-engine, limitless. This clean light-grey studio showcase presents the Torch Red Chevrolet Corvette C8 Stingray with cockpit and taillight insets plus 495 hp LT2 V8 specifications.",
+        "label": "a2-029.jpg",
+        "seoTitle": "Chevrolet Corvette C8 Torch Red Mid-Engine Poster",
+        "metaDescription": "Torch Red Chevrolet Corvette C8 Stingray studio poster with cockpit and rear detail panels, crossed-flags emblem, and 495 hp LT2 V8 specs.",
+        "seoAltText": "Clean off-white and light-grey studio showcase poster topped by the Corvette crossed-flags emblem, CHEVROLET CORVETTE C8, and MID-ENGINE. LIMITLESS.; three dark vertical detail panels showcase the C8 rear taillights and quad exhausts, flat-bottom steering wheel and digital cockpit, and sharp front nose above a full Torch Red Corvette C8 coupe with black five-split-spoke wheels and red calipers; bottom caption AMERICAN ICON — REIMAGINED FOR A NEW ERA sits above five spec icons listing 6.2 L V8 (LT2), 2.9s 0-60 mph, 495 HP, RWD, and 194 MPH top speed."
     },
     {
         "id": "p1599",
