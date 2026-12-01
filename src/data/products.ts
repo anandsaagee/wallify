@@ -6639,13 +6639,13 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1539",
-        "title": "Porsche 911 GT3 RS White Minimalist Spec Poster",
+        "title": "White Porsche 911 GT3 RS Ice-Blue Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-091.jpg",
         "description": "Clean track focus. This minimalist pale ice-blue poster pairs a white Porsche 911 GT3 RS in rear three-quarter view with towering black typography, a classic 911 sketch, and 526PS specs.",
         "label": "a1-091.jpg",
-        "seoTitle": "Porsche 911 GT3 RS White Minimalist Spec Poster",
+        "seoTitle": "White Porsche 911 GT3 RS Ice-Blue Spec Poster",
         "metaDescription": "Minimalist ice-blue Porsche 911 GT3 RS rear three-quarter poster with bold black PORSCHE lettering, classic 911 sketch, and 526PS track specs.",
         "seoAltText": "Minimalist pale ice-blue automotive spec poster titled Design by Designotype with the Porsche crest centered at the top; a white Porsche 911 GT3 RS coupe in rear-right three-quarter view sits across towering condensed black PORSCHE lettering, displaying its swan-neck carbon rear wing, glowing light strip, GT3 RS side decal, and black center-lock wheels; faint watermark 911 RS numerals sit behind an editorial quote box reading 'Athletes know: top performance requires more than perfect conditions and luck...'; at bottom left is a monochrome sketch of a classic 911 coupe and at bottom right a spec list reading 386kW/526PS, 3,2s 0-100km/h, and 296km/h Top Speed."
     },
