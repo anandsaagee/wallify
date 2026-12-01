@@ -9879,93 +9879,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1809",
-        "title": "Automotive A3-095",
+        "title": "Acid Green Porsche 911 GT3 RS Hangar Wall Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-095.jpg",
-        "description": "High-quality automotive poster – Automotive A3-095.",
-        "label": "a3-095.jpg"
+        "description": "Acid-green Porsche 911 GT3 RS 992 parked outside a corrugated steel hangar beneath bold neon-lime PORSCHE type.",
+        "label": "a3-095.jpg",
+        "seoTitle": "Acid Green Porsche 911 GT3 RS Hangar Poster",
+        "metaDescription": "Acid-green Porsche 911 GT3 RS 992 with black center-lock wheels outside an industrial hangar under tall neon-lime PORSCHE lettering.",
+        "seoAltText": "Industrial corrugated steel hangar poster showcasing an acid-green Porsche 911 GT3 RS 992 coupe seen rear-three-quarter with a 992 3RS plate, black center-lock wheels, dark GT3RS lower door script, and swan-neck rear wing casting sharp sun shadows across tarmac. Towering lime-green condensed PORSCHE typography spans the hangar siding below SHANEDITZ._ and the Stuttgart crest; footer pairs an overhead inset photo with 4.0L 518-hp specs."
     },
     {
         "id": "p1810",
-        "title": "Automotive A3-096",
+        "title": "Bubblegum Pink Toyota Supra MK4 Triptych Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-096.jpg",
-        "description": "High-quality automotive poster – Automotive A3-096.",
-        "label": "a3-096.jpg"
+        "description": "Custom pastel-pink Toyota Supra MK4 A80 stance build backed by three cropped pink angle frames and bubbly text.",
+        "label": "a3-096.jpg",
+        "seoTitle": "Bubblegum Pink Toyota Supra MK4 Triptych Poster",
+        "metaDescription": "Pastel bubblegum-pink Toyota Supra MK4 A80 with black deep-dish wheels and GT wing before three cropped pink photo frames and 2JZ specs.",
+        "seoAltText": "Pastel-pink studio poster spotlighting a custom bubblegum-pink Toyota Supra MK4 A80 coupe with carbon front bumper canards, matte black deep-dish multi-spoke wheels, and tall rear GT wing reflected subtly in front of chunky glossy Supra bubble script and three vertical pink close-up frames (front headlamp, side rear spoiler, and quad taillights). Torn white brush lettering reads TOYOTA SUPRA MK4 above 5.6 S, 250 KM, and 280 HP stats."
     },
     {
         "id": "p1811",
-        "title": "Automotive A3-097",
+        "title": "Maroon Dodge Challenger & Toji Fushiguro Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-097.jpg",
-        "description": "High-quality automotive poster – Automotive A3-097.",
-        "label": "a3-097.jpg"
+        "description": "Dark metallic maroon Dodge Challenger crossover poster featuring Jujutsu Kaisen character Toji Fushiguro.",
+        "label": "a3-097.jpg",
+        "seoTitle": "Maroon Dodge Challenger & Toji Fushiguro Poster",
+        "metaDescription": "Deep maroon Dodge Challenger rear-three-quarter with glowing red taillights paired with anime character Toji Fushiguro under white DODGE text.",
+        "seoAltText": "Dark atmospheric anime crossover poster presenting a metallic maroon Dodge Challenger coupe in rear-three-quarter view with glowing red dual-ring taillights and black multi-spoke wheels alongside Jujutsu Kaisen character Toji Fushiguro standing in a black tee and white pants, plus a translucent grinning Toji portrait behind a faded dark Challenger nose. Giant white DODGE block letters top bottom DODGE CHALLENGER X TOJI FUSHIGRO copy."
     },
     {
         "id": "p1812",
-        "title": "Automotive A3-098",
+        "title": "1969 Dodge Charger R/T Diagonal Muscle Collage",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-098.jpg",
-        "description": "High-quality automotive poster – Automotive A3-098.",
-        "label": "a3-098.jpg"
+        "description": "Warm cream-and-crimson diagonal editorial collage celebrating the cherry-red 1969 Dodge Charger R/T and Mopar 383 V8.",
+        "label": "a3-098.jpg",
+        "seoTitle": "1969 Dodge Charger R/T Diagonal Muscle Poster",
+        "metaDescription": "Metallic cherry-red 1969 Dodge Charger R/T profile cutting diagonally across cream frames showing Mopar 383 V8, Magnum wheel, and tail details.",
+        "seoAltText": "Warm cream-and-burgundy diagonal editorial collage anchored through the center by a clean left-facing profile of a metallic dark-red 1969 Dodge Charger R/T featuring a black vinyl top, black rear tail stripe, and chrome Magnum 500 wheels with white-letter BFGoodrich tires. An angled central strip layers a 383 Four Barrel Mopar engine bay, Radial T/A wheel macro, Charger R/T badge, and 1969 HEMI POWER rear view with mirrored serif titles."
     },
     {
         "id": "p1813",
-        "title": "Automotive A3-099",
+        "title": "Black Porsche Sports Coupe Triptych Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-099.jpg",
-        "description": "High-quality automotive poster – Automotive A3-099.",
-        "label": "a3-099.jpg"
+        "description": "Sleek black mid-engine Porsche coupe paired with angled headlamp, grille, and Porsche 918 Spyder engine frames.",
+        "label": "a3-099.jpg",
+        "seoTitle": "Black Porsche Coupe & 918 Spyder Triptych Poster",
+        "metaDescription": "Glossy black mid-engine Porsche coupe in sleek monochrome studio contrast framed by angled headlamp, track front, and 918 Spyder rear panels.",
+        "seoAltText": "High-contrast black-and-white diagonal triptych poster starring a glossy black mid-engine Porsche coupe with black multi-spoke wheels over a clean white floor below three angled frames: left clear headlamp closeup, center black Porsche front carrying plate TG 5252, and right rear engine decklid stamped PORSCHE 918 Spyder. Top corners read PORSCHE and 911; lower footer displays PORSCHE 911 TURBO and 2019 banner text."
     },
     {
         "id": "p1814",
-        "title": "Automotive A3-100",
+        "title": "LBWK Toyota GR Supra & Tanjiro Kamado Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-100.jpg",
-        "description": "High-quality automotive poster – Automotive A3-100.",
-        "label": "a3-100.jpg"
+        "description": "Black-and-mint neon-trimmed Liberty Walk Toyota GR Supra A90 paired with Demon Slayer protagonist Tanjiro Kamado.",
+        "label": "a3-100.jpg",
+        "seoTitle": "LBWK Toyota GR Supra & Tanjiro Kamado Poster",
+        "metaDescription": "Matte black Liberty Walk Toyota GR Supra A90 with neon-mint pinstripe edges and Tanjiro Kamado anime artwork over giant green SUPRA letters.",
+        "seoAltText": "Grainy dark anime crossover poster pairing a widebody matte charcoal Liberty Walk Toyota GR Supra A90 outlined in glowing mint-green pinstripes with Demon Slayer hero Tanjiro Kamado wearing his checkered green-and-black haori and carrying a katana. Behind sits a massive mint-trimmed GR Supra nose closeup below huge mint-green SUPRA block typography, Tanjiro Kamado bio with Japanese kanji, and two rear-view and eye detail insets."
     },
     {
         "id": "p1815",
-        "title": "Automotive A3-101",
+        "title": "Liquid Silver Toyota Supra MK4 Mint Street Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-101.jpg",
-        "description": "High-quality automotive poster – Automotive A3-101.",
-        "label": "a3-101.jpg"
+        "description": "Metallic silver Toyota Supra MK4 A80 with carbon hood and GTR-KLR plate charging forward under mint spray text.",
+        "label": "a3-101.jpg",
+        "seoTitle": "Silver Toyota Supra MK4 Carbon Hood Street Poster",
+        "metaDescription": "Liquid-silver Toyota Supra MK4 A80 with carbon hood, smoked headlamps, and GTR-KLR plate in rolling motion beneath white TOYOTA and mint text.",
+        "seoAltText": "Pastel mint-to-white sky street poster capturing a liquid-silver Toyota Supra MK4 A80 coupe rolling forward with a woven carbon hood, smoked dark headlights, GTR-KLR front plate, black front splitter, deep-dish mesh wheels, and iconic rear hoop wing. Towering white vertical TOYOTA lettering overlapped with halftone mint spray-paint SUPRA script fills the background above TOYOTA SUPRA MK4 heritage copy."
     },
     {
         "id": "p1816",
-        "title": "Automotive A3-102",
+        "title": "Speed Yellow Porsche 911 GT3 RS Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-102.jpg",
-        "description": "High-quality automotive poster – Automotive A3-102.",
-        "label": "a3-102.jpg"
+        "description": "Vibrant Speed Yellow Porsche 911 GT3 RS 992 rear-three-quarter studio showcase with 525 PS and WLTP figures.",
+        "label": "a3-102.jpg",
+        "seoTitle": "Speed Yellow Porsche 911 GT3 RS Minimalist Poster",
+        "metaDescription": "Golden Speed Yellow Porsche 911 GT3 RS 992 rear-three-quarter with black center-lock wheels, LED light bar, and rear wing on sunny yellow.",
+        "seoAltText": "Saturated golden-yellow studio spec poster spotlighting a rear-three-quarter Speed Yellow Porsche 911 GT3 RS 992 coupe with black forged center-lock wheels, dark GT3 RS door graphic, black diffuser with dual exhausts, red full-width light bar, and swan-neck wing beneath huge dark PORSCHE letters and Stuttgart crest. Bottom prints a dashed athlete quote over ghosted 911 RS numerals alongside 386 kW/525 PS and WLTP icons."
     },
     {
         "id": "p1817",
-        "title": "Automotive A3-103",
+        "title": "Slate Blue Skoda Octavia BBS Mesh Burgundy Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-103.jpg",
-        "description": "High-quality automotive poster – Automotive A3-103.",
-        "label": "a3-103.jpg"
+        "description": "Clean lowered slate-blue Skoda Octavia sedan on deep-dish cross-spoke BBS wheels over rich burgundy studio walls.",
+        "label": "a3-103.jpg",
+        "seoTitle": "Slate Blue Skoda Octavia BBS Burgundy Poster",
+        "metaDescription": "Lowered dark slate-blue Skoda Octavia fourth-generation sedan on polished cross-spoke BBS wheels posed against a deep burgundy serif poster.",
+        "seoAltText": "Rich dark burgundy editorial studio poster featuring a lowered dark slate-blue fourth-generation Skoda Octavia liftback sedan angled front-three-quarter on polished-lip deep-dish cross-spoke BBS wheels with chrome window and grille surrounds. Huge cream serif Octavia and Skoda titles top the composition opposite a white circular Skoda emblem top-right, alongside an editorial paragraph citing 1959 heritage and mild-hybrid tech."
     },
     {
         "id": "p1818",
-        "title": "Automotive A3-104",
+        "title": "Graphite BMW M4 F82 Purple Blossom Puddle Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-104.jpg",
-        "description": "High-quality automotive poster – Automotive A3-104.",
-        "label": "a3-104.jpg"
+        "description": "Metallic graphite BMW M4 F82 reflected in a petal-strewn rain puddle under blooming violet blossoms and script text.",
+        "label": "a3-104.jpg",
+        "seoTitle": "Graphite BMW M4 F82 Purple Blossom Poster",
+        "metaDescription": "Dark graphite BMW M4 F82 coupe with rear wing parked beside a rain puddle sprinkled with purple petals beneath a blooming purple tree and QR tag.",
+        "seoAltText": "Dreamy twilight street poster showing a glossy metallic graphite BMW M4 F82 coupe with glowing angel-eye headlights, black kidney grilles, black multi-spoke wheels, and rear GT wing reflected in a rain puddle scattered with purple flower petals beneath a vibrant purple-blossoming tree. Huge white vertical BMW lettering paired with violet cursive the fastest ever spans above a 1916 BMW history paragraph and QR code."
     },
     {
         "id": "p1819",
