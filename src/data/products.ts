@@ -8559,93 +8559,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1699",
-        "title": "Automotive A2-130",
+        "title": "McLaren Senna Blue Studio Collage Wall Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-130.jpg",
-        "description": "High-quality automotive poster – Automotive A2-130.",
-        "label": "a2-130.jpg"
+        "description": "Sleek slate-blue McLaren Senna multi-angle studio poster with bold Senna typography and Luxury Series styling.",
+        "label": "a2-130.jpg",
+        "seoTitle": "McLaren Senna Blue Multi-Angle Studio Poster",
+        "metaDescription": "Satin-blue McLaren Senna hypercar wall poster combining three upper angle panels, bold Senna lettering, and a dramatic front-three-quarter showcase.",
+        "seoAltText": "Dark slate-blue studio poster of a satin-blue McLaren Senna hypercar featuring three upper panels—rear three-quarter with swan-neck wing and slim LED taillights, front center view, and side aero intake—above large bold white SENNA typography and a full foreground front-three-quarter McLaren Senna with carbon bonnet vents and orange brake calipers. Top corners show Luxury SERIES text, the white McLaren swoosh logo, and an abstract emblem; bottom white caption reads Dominant Elegance with a four-line paragraph."
     },
     {
         "id": "p1700",
-        "title": "Automotive A2-131",
+        "title": "Custom Widebody Collection Crimson Wall Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-131.jpg",
-        "description": "High-quality automotive poster – Automotive A2-131.",
-        "label": "a2-131.jpg"
+        "description": "Bold crimson poster uniting four custom widebody icons—Skyline R34, McLaren Senna, off-road Charger, and red BMW M4.",
+        "label": "a2-131.jpg",
+        "seoTitle": "Custom Widebody Cars Crimson Collection Poster",
+        "metaDescription": "Deep red automotive poster showcasing a silver Skyline R34, white McLaren Senna, lifted off-road Dodge Charger, and widebody BMW M4 coupe.",
+        "seoAltText": "Crimson-red graphic poster topped with a dark red graffiti tag reading GRAFFITI and tall white COLLECTION lettering, layering four modified cars from top to bottom: a silver Nissan Skyline GT-R R34 widebody with blue intake trim, a pearl-white McLaren Senna side profile, a lifted red and black 1971 Dodge Charger off-road widebody with WB door graphics and knobby tires, and a widebody red BMW M4 G82 coupe with a rear GT wing. Bottom left shows an OUTCAST tag, Aero & Force text, barcode, and summary block."
     },
     {
         "id": "p1701",
-        "title": "Automotive A2-132",
+        "title": "McLaren Senna Dihedral Doors Studio Wall Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-132.jpg",
-        "description": "High-quality automotive poster – Automotive A2-132.",
-        "label": "a2-132.jpg"
+        "description": "Silver-blue McLaren Senna showcased with dihedral doors raised in a crisp grey editorial wall poster.",
+        "label": "a2-132.jpg",
+        "seoTitle": "McLaren Senna Dihedral Doors Grey Studio Poster",
+        "metaDescription": "Ice-blue McLaren Senna hypercar with both dihedral doors open against towering dark McLaren typography and editorial spec readouts on textured grey.",
+        "seoAltText": "Textured grey studio poster featuring an ice-blue McLaren Senna hypercar photographed front-three-quarter with both dihedral doors raised open, exposing dark carbon bodywork, orange brake calipers, silver multi-spoke wheels, amber lower bumper vents, and rear wing. Tall charcoal-black MCLAREN lettering spans behind the car beneath Ride of Dreams header text; lower text lists McLaren Senna, printed spec figures (0/100 km/h 3.1 S, 620 PS, 331 km/h), white McLaren swoosh logo, and two footer columns."
     },
     {
         "id": "p1702",
-        "title": "Automotive A2-133",
+        "title": "McLaren Senna GTR Concept Industrial Garage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-133.jpg",
-        "description": "High-quality automotive poster – Automotive A2-133.",
-        "label": "a2-133.jpg"
+        "description": "Moody matte-gunmetal Senna GTR concept glowing on a wet hangar floor framed by bold red typography.",
+        "label": "a2-133.jpg",
+        "seoTitle": "McLaren Senna GTR Concept Red Garage Poster",
+        "metaDescription": "Matte gunmetal McLaren Senna GTR AI concept poster in an amber-lit industrial hangar with glowing halo taillights and bold red McLaren lettering.",
+        "seoAltText": "Dark industrial warehouse poster bordered in matte black showing a rear-three-quarter matte-gunmetal McLaren Senna GTR AI concept parked on a wet concrete floor reflecting warm amber hangar light and glowing red oval taillights. Towering bright red condensed MCLAREN lettering stands behind the tall rear wing and diffuser, framed by red spray-paint strokes top-left and bottom-right. Top text reads CAR POSTER AI CONCEPT DZGN, McLaren logo, DESIGN BY YUDHA FAZA, SENNA GTR; footer prints fan-made AI concept notes."
     },
     {
         "id": "p1703",
-        "title": "Automotive A2-134",
+        "title": "Scuderia Ferrari Formula 1 #44 & #16 Heritage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-134.jpg",
-        "description": "High-quality automotive poster – Automotive A2-134.",
-        "label": "a2-134.jpg"
+        "description": "Deep crimson Scuderia Ferrari Formula 1 poster uniting cars #44 and #16 with team crest and circuit map.",
+        "label": "a2-134.jpg",
+        "seoTitle": "Scuderia Ferrari F1 #44 & #16 Heritage Poster",
+        "metaDescription": "Crimson and black Scuderia Ferrari Formula 1 poster showcasing front #44 and side #16 race cars, yellow shield crest, circuit map, and team history.",
+        "seoAltText": "Dark crimson and black Formula 1 tribute poster featuring a symmetrical front view of the red #44 Scuderia Ferrari F1 car with hp, Shell, AWS, IBM, and UniCredit livery overlapping huge light-grey vertical FERRARI letters, plus a side-profile #16 Ferrari F1 car along the bottom beside a white circuit track outline. Top displays SCUDERIA FERRARI, Formula 1 logo, and driver legacy quote mentioning Schumacher, Lauda, and Raikkonen; lower left adds the yellow Ferrari shield crest and founding history."
     },
     {
         "id": "p1704",
-        "title": "Automotive A2-135",
+        "title": "Porsche 911 GT3 RS Lizard Green Track Smoke Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-135.jpg",
-        "description": "High-quality automotive poster – Automotive A2-135.",
-        "label": "a2-135.jpg"
+        "description": "Vivid Lizard Green Porsche 911 GT3 RS trailing white tire smoke on track with neon-green PORSCHE typography.",
+        "label": "a2-135.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Green Track Smoke Poster",
+        "metaDescription": "Lizard Green Porsche 911 GT3 RS 991.2 rear-three-quarter action poster drifting through white tire smoke with neon PORSCHE lettering and tail detail.",
+        "seoAltText": "Overcast motorsport poster showcasing a Lizard Green Porsche 911 GT3 RS 991.2 coupe in rear-three-quarter action surrounded by white tire smoke on dark asphalt, complete with black center-lock wheels, yellow calipers, GT3 RS door decals, German S GO 5090 plate, dual center exhaust, and black-strut rear wing. Translucent bright-lime PORSCHE and white GT3RSR text sit between a large faded close-up of the car's rear wing above and bottom Porsche crest, white PORSCHE wordmark, and four-line caption."
     },
     {
         "id": "p1705",
-        "title": "Automotive A2-136",
+        "title": "White BMW E36 Widebody Stance Show Hall Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-136.jpg",
-        "description": "High-quality automotive poster – Automotive A2-136.",
-        "label": "a2-136.jpg"
+        "description": "Low-slung white widebody BMW E36 coupe with deep-dish polished wheels and bold E36 editorial typography.",
+        "label": "a2-136.jpg",
+        "seoTitle": "White BMW E36 Widebody Stance Show Poster",
+        "metaDescription": "Custom white widebody BMW E36 coupe with riveted arches, polished deep-dish wheels, and roll cage under huge E36 typography and orange Japanese text.",
+        "seoAltText": "Dark indoor car-show poster featuring a low stanced white BMW E36 coupe with riveted widebody fenders, amber corner turn signals, deep-dish polished lip wheels, visible interior roll cage, and rear wing parked on a glossy dark floor beneath ceiling light strips. Huge white italic E36 lettering sits behind the roof topped by orange Japanese katakana characters; lower left prints a bold BMW E36 heading and a compact French-language history paragraph on the third-generation 3 Series."
     },
     {
         "id": "p1706",
-        "title": "Automotive A2-137",
+        "title": "Silver & Blue Nissan Skyline GT-R R34 Bridge Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-137.jpg",
-        "description": "High-quality automotive poster – Automotive A2-137.",
-        "label": "a2-137.jpg"
+        "description": "Custom silver-and-blue Skyline GT-R R34 beneath towering red cable-stayed bridge spans with detail insets.",
+        "label": "a2-137.jpg",
+        "seoTitle": "Nissan Skyline GT-R R34 Silver Blue Bridge Poster",
+        "metaDescription": "Silver Nissan Skyline GT-R R34 with blue racing stripes and aluminum rear wing parked beneath a twin-pylon red cable bridge with detail insets.",
+        "seoAltText": "Moody overcast street poster displaying a silver Nissan Skyline GT-R R34 coupe sporting blue hood stripes, side geometric graphics, NX bumper decal, deep-dish five-spoke wheels with cambered stance, and tall rear aluminum wing below twin red cable-stayed bridge towers and massive white NISSAN text overlaid with GT R34. Bottom right includes two close-up insets of the front headlamp and rear wing, while bottom left prints a NISSAN GT R34 heading with Japanese script and Skyline heritage text."
     },
     {
         "id": "p1707",
-        "title": "Automotive A2-138",
+        "title": "Porsche 911 GT3 RS Grey & Red Racing Stripe Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-138.jpg",
-        "description": "High-quality automotive poster – Automotive A2-138.",
-        "label": "a2-138.jpg"
+        "description": "Chalk-grey Porsche 911 GT3 RS 992 profile with red forged wheels mirrored across crimson studio stripes.",
+        "label": "a2-138.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Grey Red Wheels Studio Poster",
+        "metaDescription": "Chalk-grey Porsche 911 GT3 RS 992 profile with red center-lock wheels and yellow calipers over crimson studio stripes, Porsche crest, and specs.",
+        "seoAltText": "Warm grey-and-beige gradient studio poster split vertically by crimson racing stripes and topped by PORSCHE lettering, the gold Porsche crest, faint 911 numerals, STUTTGART GERMANY on the left, and misspelled PORSHE MOTORSPORT on the right. Centered in crisp right-facing profile sits a chalk-grey Porsche 911 GT3 RS 992 with red center-lock wheels, yellow calipers, red GT3RS door script, and swan-neck wing reflected below above 911 GT3 RS text, printed stats, and 01/911 mark."
     },
     {
         "id": "p1708",
-        "title": "Automotive A2-139",
+        "title": "Cream Retro GT Coupe Overhead Restomod Wall Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-139.jpg",
-        "description": "High-quality automotive poster – Automotive A2-139.",
-        "label": "a2-139.jpg"
+        "description": "Warm overhead vintage-style studio poster of a cream retro GT restomod coupe with tan leather cabin and red stripe.",
+        "label": "a2-139.jpg",
+        "seoTitle": "Cream Retro GT Coupe Overhead Restomod Poster",
+        "metaDescription": "Warm sand-toned overhead poster depicting a cream custom retro GT sports coupe with twin red racing stripe, tan bucket seats, and red Nissan headline.",
+        "seoAltText": "Warm beige vintage-toned poster viewed from a steep overhead front angle showing a cream custom retro-styled GT coupe featuring round covered headlights, chrome fender mirrors, louvered bonnet with a scoop, red centerline racing stripe, red hood roundel, Le H'ari script, Le Hari front plate, tan bucket seats, and wood-rimmed steering wheel. Top displays bold crimson Nissan lettering; bottom prints gold GTR-R35 poster text and GT-R copy contrasting with the classic-styled concept coupe."
     },
     {
         "id": "p1709",
