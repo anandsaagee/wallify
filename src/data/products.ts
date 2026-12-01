@@ -8919,93 +8919,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1729",
-        "title": "Automotive A3-015",
+        "title": "Crimson Porsche 911 GT3 RS Top-Down Minimalist Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-015.jpg",
-        "description": "High-quality automotive poster – Automotive A3-015.",
-        "label": "a3-015.jpg"
+        "description": "Scarlet-red minimalist overhead view of a Guards Red Porsche 911 GT3 RS 992 over dark burgundy typography.",
+        "label": "a3-015.jpg",
+        "seoTitle": "Crimson Porsche 911 GT3 RS Top-Down Studio Poster",
+        "metaDescription": "Guards Red Porsche 911 GT3 RS 992 viewed top-down diagonally across a bright red studio backdrop with dark PORSCHE typography and 525PS text.",
+        "seoAltText": "Bright red overhead studio poster looking straight down at a Guards Red Porsche 911 GT3 RS 992 angled diagonally over massive dark maroon PORSCHE lettering. Visible features include black hood NACA ducts, vented front fenders, glass rear engine grille, swan-neck wing, and front splitter. Top-left caption notes precision engineering; right reads SPORTS CAR; bottom displays GTR lettering, faint top-right tag strokes, and 525PS 0-100km/h print."
     },
     {
         "id": "p1730",
-        "title": "Automotive A3-016",
+        "title": "Floral Dark Teal Porsche 911 GT3 RS Collage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-016.jpg",
-        "description": "High-quality automotive poster – Automotive A3-016.",
-        "label": "a3-016.jpg"
+        "description": "Custom floral-livery dark teal Porsche 911 GT3 RS layered before a Porsche crest strip and twin chalk cutouts.",
+        "label": "a3-016.jpg",
+        "seoTitle": "Floral Teal Porsche 911 GT3 RS Collage Wall Poster",
+        "metaDescription": "Custom dark teal Porsche 911 GT3 RS profile with gold botanical door graphics set before a diagonal Porsche crest banner and twin light crops.",
+        "seoAltText": "Editorial collage poster centering a left-facing dark teal-blue Porsche 911 GT3 RS with subtle gold botanical floral door decals, black forged wheels, red calipers, and rear wing over a diagonal grey center strip displaying a large 3D Porsche crest flanked by chalk-white front headlamp and rear taillight crops. Dark teal lower half prints spaced cream-and-red PORCHE 911 GT3 RS text alongside the Stuttgart crest, performance copy, 525 PS stats, and bottom ZA DESIGNS credit."
     },
     {
         "id": "p1731",
-        "title": "Automotive A3-017",
+        "title": "Mercedes-Benz S-Class Deep Burgundy Luxury Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-017.jpg",
-        "description": "High-quality automotive poster – Automotive A3-017.",
-        "label": "a3-017.jpg"
+        "description": "Navy Mercedes-Benz S-Class W223 sedan on deep-dish mesh wheels posed against a rich burgundy editorial backdrop.",
+        "label": "a3-017.jpg",
+        "seoTitle": "Mercedes-Benz S-Class W223 Burgundy Luxury Poster",
+        "metaDescription": "Deep navy Mercedes-Benz S-Class W223 luxury sedan lowered on multi-spoke mesh wheels over a rich burgundy studio poster with cream serif titles.",
+        "seoAltText": "Deep maroon-burgundy editorial studio poster featuring a lowered navy-blue Mercedes-Benz S-Class W223 sedan in crisp front-three-quarter view sporting a chrome slatted grille, standing star hood emblem, and deep-dish silver cross-spoke wheels. Large cream serif S class and Mercedes titles fill the upper background opposite a white Mercedes star emblem, paired with a paragraph detailing crumple zones, airbags, and MBUX hyperscreen."
     },
     {
         "id": "p1732",
-        "title": "Automotive A3-018",
+        "title": "Black Porsche 911 GT3 RS Dusk Double-Exposure Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-018.jpg",
-        "description": "High-quality automotive poster – Automotive A3-018.",
-        "label": "a3-018.jpg"
+        "description": "Moody coastal double-exposure blending two generations of black Porsche 911 GT3 RS with neon-red 911 outlines.",
+        "label": "a3-018.jpg",
+        "seoTitle": "Black Porsche 911 GT3 RS Dusk Coastal Poster",
+        "metaDescription": "Black Porsche 911 GT3 RS double-exposure poster pairing a sunset LED taillight glow above a matte-black 991 coupe with red outline 911 numerals.",
+        "seoAltText": "Dark atmospheric double-exposure poster layering a sunset-illuminated black Porsche 911 GT3 RS 992 rear quarter with glowing red taillight bar beneath translucent white PORSCHE lettering over a monochrome coastal harbor portrait of a matte-black Porsche 911 GT3 RS 991 coupe. Bold red outlined 911 numerals bridge both vehicles above a bottom-left red PORSCHE 911 GT3 RS title, descriptive paragraph, and two close-up corner detail frames."
     },
     {
         "id": "p1733",
-        "title": "Automotive A3-019",
+        "title": "White Volkswagen Polo GT TSI Misty Meadow Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-019.jpg",
-        "description": "High-quality automotive poster – Automotive A3-019.",
-        "label": "a3-019.jpg"
+        "description": "Pearl white Volkswagen Polo GT hatchback photographed in a misty meadow with overlapping rear shot and spec list.",
+        "label": "a3-019.jpg",
+        "seoTitle": "White Volkswagen Polo GT TSI Meadow Spec Poster",
+        "metaDescription": "White Volkswagen Polo GT TSI five-door hatchback in a misty wildflower meadow backed by tall VOLKSWAGEN lettering, brush POLO title, and spec sheet.",
+        "seoAltText": "Atmospheric misty wildflower meadow poster centering a white five-door Volkswagen Polo hatchback (bearing Kerala plate KL 36G 0014, red-accent honeycomb grille, machined alloys, and black roof) beneath a translucent upper rear-quarter view labeled GT TSI. Giant vertical black VOLKSWAGEN typography stands behind glowing cream POLO script between corner VW and monogram emblems, while lower left lists engine specs and a five-star safety rating."
     },
     {
         "id": "p1734",
-        "title": "Automotive A3-020",
+        "title": "Alpine White BMW E36 M3 Aura Garage Wall Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-020.jpg",
-        "description": "High-quality automotive poster – Automotive A3-020.",
-        "label": "a3-020.jpg"
+        "description": "Clean Alpine White BMW E36 M3 coupe on polished cross-spoke alloys framed by cool garage lighting and AURA script.",
+        "label": "a3-020.jpg",
+        "seoTitle": "Alpine White BMW E36 M3 Aura Garage Poster",
+        "metaDescription": "White BMW E36 M3 coupe lowered on deep-dish cross-spoke wheels inside a misty workshop garage beneath jagged AURA street-art lettering.",
+        "seoAltText": "Cool smoky industrial garage poster spotlighting a white BMW E36 M3 coupe on polished-lip silver mesh wheels in front of a towering faded close-up of the E36 front fender and kidney grille. Bright white jagged AURA lettering accented in neon yellow slashes across the center above faint yellow AIXAL door graffiti, AIXALDESIGN header credit, bottom BMW E36 label, and a concise 1990-1998 production summary."
     },
     {
         "id": "p1735",
-        "title": "Automotive A3-021",
+        "title": "Gentian Blue Porsche 911 GT3 RS Sketch Blueprint Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-021.jpg",
-        "description": "High-quality automotive poster – Automotive A3-021.",
-        "label": "a3-021.jpg"
+        "description": "Deep metallic blue Porsche 911 GT3 RS 992 profile framed by crisp line sketches, Porsche crest, and specs.",
+        "label": "a3-021.jpg",
+        "seoTitle": "Gentian Blue Porsche 911 GT3 RS Blueprint Poster",
+        "metaDescription": "Deep navy-blue Porsche 911 GT3 RS 992 profile over crisp white-and-navy technical line sketches, split PORSCHE title, and 525 hp figures.",
+        "seoAltText": "Clean navy-and-white graphic studio poster presenting a Gentian Blue Porsche 911 GT3 RS 992 in crisp left-facing profile featuring silver center-lock wheels, white PORSCHE lower door script, and swan-neck wing. Behind it, a central navy strip bearing the Porsche crest and interlocking white-and-navy PORSCHE 911 GT3RS titles splits subtle technical line drawings of the headlamp and rear wing above a navy bottom wedge showing 525 HP, 296 KM/H, and 3.2 S."
     },
     {
         "id": "p1736",
-        "title": "Automotive A3-022",
+        "title": "Speed Yellow Porsche 911 GT3 RS Top-Down Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-022.jpg",
-        "description": "High-quality automotive poster – Automotive A3-022.",
-        "label": "a3-022.jpg"
+        "description": "Vibrant golden-yellow aerial view of a Porsche 911 GT3 RS 992 set diagonally on bold amber-yellow minimalism.",
+        "label": "a3-022.jpg",
+        "seoTitle": "Yellow Porsche 911 GT3 RS Aerial Minimalist Poster",
+        "metaDescription": "Speed Yellow Porsche 911 GT3 RS 992 photographed top-down at a diagonal on vibrant amber yellow behind bold dark typography and carbon aero.",
+        "seoAltText": "Vivid yellow overhead minimalist poster viewing a Racing Yellow Porsche 911 GT3 RS 992 coupe straight from above at a sharp diagonal across dark olive-brown PORSCHE block typography, highlighting hood vents, glass engine bay brace, black front bumper trim, and wide yellow-endplate rear wing. Top corner quotes timeless design; right reads SPORTS CAR; bottom footer displays GTR lettering and 525PS 0-100km/h print over amber yellow."
     },
     {
         "id": "p1737",
-        "title": "Automotive A3-023",
+        "title": "Emerald Green Classic Porsche 911 Turbo Retro Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-023.jpg",
-        "description": "High-quality automotive poster – Automotive A3-023.",
-        "label": "a3-023.jpg"
+        "description": "Retro Bauhaus-inspired studio print of an emerald green 1975-1977 Porsche 911 Turbo 930 on gold mesh wheels.",
+        "label": "a3-023.jpg",
+        "seoTitle": "Green Classic Porsche 911 Turbo 930 Retro Poster",
+        "metaDescription": "Vintage cream-and-cobalt poster of an emerald-green Porsche 911 Turbo 930 with gold mesh wheels, whale-tail spoiler, and 1975-1977 chassis specs.",
+        "seoAltText": "Retro cream-and-cobalt graphic print spotlighting an emerald-green classic Porsche 911 Turbo 930 coupe in right-facing three-quarter view featuring wide rear fenders, whale-tail spoiler, gold-centered deep-dish mesh wheels, and round headlamps in front of a royal blue rectangle and bold white classic text. Upper border shows misspelled porshche text, tricolor bar, and 911 turbo headline; footer lists 250-260 km/h speed, 260-282hp power, RWD drive, and 1975-1977."
     },
     {
         "id": "p1738",
-        "title": "Automotive A3-024",
+        "title": "Custom Blue & Black Volkswagen Polo GT2000 Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-024.jpg",
-        "description": "High-quality automotive poster – Automotive A3-024.",
-        "label": "a3-024.jpg"
+        "description": "Custom black-and-blue wrapped Volkswagen Polo GT street hatchback with red halo lights and cracked typography.",
+        "label": "a3-024.jpg",
+        "seoTitle": "Blue & Black Volkswagen Polo GT Street Hatch Poster",
+        "metaDescription": "Custom black-and-electric-blue Volkswagen Polo GT hatchback poster with red-halo headlamps, black wheels, and distressed GT2000 lettering.",
+        "seoAltText": "High-energy custom street-tuner collage featuring a black Volkswagen Polo GT hatchback wrapped in electric-blue lightning decals and GT2 door graphics, red-lit projector headlights, GT200 front plate, and matte black alloys over pavement haze. Stacked behind it are zoomed blue rear-quarter and LED headlamp crops intersected by huge cracked white GT2000 lettering, top FAX_DESIGNS, POLO GT, and VW badge, plus a 1.0L TSI summary paragraph below."
     },
     {
         "id": "p1739",
