@@ -6879,93 +6879,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1559",
-        "title": "Automotive A1-111",
+        "title": "Maserati GranTurismo Rose Gold Widebody Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-111.jpg",
-        "description": "High-quality automotive poster – Automotive A1-111.",
-        "label": "a1-111.jpg"
+        "description": "Italian grand touring luxury in mirror-chrome rose gold. This canyon-road Maserati GranTurismo widebody poster blends 4.7L V8 454 hp specs with bold peach MASERATI typography.",
+        "label": "a1-111.jpg",
+        "seoTitle": "Maserati GranTurismo Rose Gold Chrome Canyon Art",
+        "metaDescription": "Rose-gold mirror-chrome Maserati GranTurismo widebody coupe on a sunlit canyon road with 4.7L V8 454 hp specs and peach MASERATI typography.",
+        "seoAltText": "Canyon-road automotive poster topped by MASERATI, a gold trident emblem, and GRAN TURISMO above towering peach condensed MASERATI lettering; in the foreground sits a widebody Maserati GranTurismo wrapped in mirror-chrome rose-gold copper with black concave wheels, deep front splitter, vented hood, and a TOYO TIRES windscreen banner; lower-left text reads 'Maserati GranTurismo - Engine: 4.7L V8 - Horsepower: 454 hp' above an overview paragraph and FoxyRealm signature, alongside two orange Maserati detail insets at bottom right."
     },
     {
         "id": "p1560",
-        "title": "Automotive A1-112",
+        "title": "Nissan Silvia S15 Pink Drift Smoke Collage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-112.jpg",
-        "description": "High-quality automotive poster – Automotive A1-112.",
-        "label": "a1-112.jpg"
+        "description": "Sideways style in bright pink. Credited to AIXALDESIGN, this layered drift poster captures a widebody pink Nissan Silvia S15 shredding tires in pink smoke across sweeping Silvia script.",
+        "label": "a1-112.jpg",
+        "seoTitle": "Nissan Silvia S15 Pink Drift Smoke Collage Print",
+        "metaDescription": "Bright pink widebody Nissan Silvia S15 drifting amid pink tire smoke with sweeping white Silvia script and 1999–2002 Spec-R heritage text.",
+        "seoAltText": "Layered track-drift automotive poster credited AIXALDESIGN at top; two action views of a bubblegum-pink widebody Nissan Silvia S15 drift coupe with vented carbon bonnet, intercooler, black wheels, and dark windscreen banners flank huge sweeping white brush-script Silvia lettering amid thick clouds of pink-tinted tire smoke; the lower foreground car slides hard across dark track asphalt with pink motion streaks at the bottom corners above white text covering 1999–2002 S15 production and the Spec-R trim."
     },
     {
         "id": "p1561",
-        "title": "Automotive A1-113",
+        "title": "Dodge Challenger SRT Lime Green Widebody Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-113.jpg",
-        "description": "High-quality automotive poster – Automotive A1-113.",
-        "label": "a1-113.jpg"
+        "description": "Unapologetic American muscle. A vivid lime-green widebody Dodge Challenger SRT with black splash graphics and glowing amber halo headlight dominates this dynamic three-angle collage.",
+        "label": "a1-113.jpg",
+        "seoTitle": "Dodge Challenger SRT Lime Green Widebody Poster",
+        "metaDescription": "Lime-green Dodge Challenger SRT widebody with black splash graphics, glowing amber halo headlight, and bold white DODGE brush lettering.",
+        "seoAltText": "Multi-layer muscle car poster in vivid lime green and black featuring three views of a widebody Dodge Challenger SRT decorated with torn black splash graphics and white multi-spoke wheels against leafy trees; the upper shot shows the front fascia with a glowing amber halo headlight, the middle layer highlights the black spoiler and glowing red taillight over distressed white DODGE lettering, and the bottom view shows the full lowered widebody Challenger on tarmac above black uppercase text praising the Challenger SRT."
     },
     {
         "id": "p1562",
-        "title": "Automotive A1-114",
+        "title": "BMW E36 3-Series Vintage Sepia Collage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-114.jpg",
-        "description": "High-quality automotive poster – Automotive A1-114.",
-        "label": "a1-114.jpg"
+        "description": "The car that does it all. Crafted in creased sepia newspaper style, this BMW E36 tribute combines M-bumper coupe photography with 1990–2000 touring car and drift history.",
+        "label": "a1-114.jpg",
+        "seoTitle": "BMW E36 3-Series Vintage Sepia Newspaper Poster",
+        "metaDescription": "Creased vintage sepia newspaper-collage poster of the 1990–2000 BMW E36 coupe with front, side, and hood emblem close-ups and touring history.",
+        "seoAltText": "Creased vintage sepia-and-charcoal newspaper-collage poster titled BMW E36 and THE CAR THAT DOES IT ALL; upper panels pair a monochrome side profile thumbnail on the left with a warm sepia close-up of a BMW hood emblem on the right; across the middle sits a lowered BMW E36 coupe with five-spoke wheels, GT rear wing, and windscreen banner; the bottom pairs a dead-on front view at right with two columns of historical notes covering 1990–2000 production, 1993–1995 touring championships, and drifting popularity."
     },
     {
         "id": "p1563",
-        "title": "Automotive A1-115",
+        "title": "Mazda RX-7 FD White JDM Rising Sun Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-115.jpg",
-        "description": "High-quality automotive poster – Automotive A1-115.",
-        "label": "a1-115.jpg"
+        "description": "Rotary spirit on pure white. A pearl-white Mazda RX-7 FD fitted with aggressive black front aero canards and a carbon GT wing stands before a bold crimson Rising Sun circle.",
+        "label": "a1-115.jpg",
+        "seoTitle": "Mazda RX-7 FD White JDM Rising Sun Spec Poster",
+        "metaDescription": "Pearl-white Mazda RX-7 FD with carbon front splitter and GT wing posed in front of a crimson Rising Sun circle and vertical Japanese text.",
+        "seoAltText": "Minimalist white Japanese JDM poster headed by giant black RX-7 block typography and framed by LIMITED EDITION badges at top and bottom right plus a JDM emblem at bottom left; a pearl-white Mazda RX-7 FD coupe with vented bonnet, deep black carbon front splitter and canards, deep-dish silver five-spoke wheels, and tall GT rear wing sits angled in front of a crisp red Rising Sun circle; vertical black text down the right reads MAZDA マツダ RX-7 FD ロータリースピリット beside pointer lines and technical spec layout blocks."
     },
     {
         "id": "p1564",
-        "title": "Automotive A1-116",
+        "title": "Ferrari F40 Rosso Corsa Clean Gradient Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-116.jpg",
-        "description": "High-quality automotive poster – Automotive A1-116.",
-        "label": "a1-116.jpg"
+        "description": "Engineered by Nicola Materazzi. This crisp white poster spotlights the 1987–1992 Rosso Corsa Ferrari F40 in rear three-quarter view against towering red-gradient FERRARI typography.",
+        "label": "a1-116.jpg",
+        "seoTitle": "Ferrari F40 Rosso Corsa Clean Red Gradient Poster",
+        "metaDescription": "Minimalist white poster showcasing a Rosso Corsa Ferrari F40 rear three-quarter view against towering red-gradient FERRARI typography.",
+        "seoAltText": "Minimalist off-white supercar poster with stacked Ferrari F40 branding at top left and the yellow Ferrari shield at top right; giant vertical red-to-coral gradient FERRARI lettering rises behind a Rosso Corsa Ferrari F40 coupe shown in rear-right three-quarter view, highlighting its iconic full-width rear wing, quad round taillights, NACA side vents, louvered rear deck, and silver five-star wheels; bottom typography reads 'The all-new Ferrari F40 1987 — to 1992.' next to ENGINEERED BY NICOLA MATERAZZI and two historical columns."
     },
     {
         "id": "p1565",
-        "title": "Automotive A1-117",
+        "title": "2025 BMW M3 Competition Green Minimalist Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-117.jpg",
-        "description": "High-quality automotive poster – Automotive A1-117.",
-        "label": "a1-117.jpg"
+        "description": "Refined twin-turbo precision. Styled in clean cream minimalism, this 2025 BMW M3 Competition poster showcases the deep metallic green sports sedan with full 503 hp inline-6 specs.",
+        "label": "a1-117.jpg",
+        "seoTitle": "2025 BMW M3 Competition Dark Green Spec Poster",
+        "metaDescription": "Isle of Man green 2025 BMW M3 Competition sedan on a warm cream backdrop with bold green M3 lettering and 503 hp twin-turbo inline-6 specs.",
+        "seoAltText": "Clean minimalist warm-cream automotive spec poster topped by black BMW text and giant dark forest-green M3 block lettering; centered in front-left three-quarter view is a deep metallic green 2025 BMW M3 Competition sedan featuring dark multi-spoke alloy wheels, blue brake calipers, and signature vertical kidney grille; below the car, dark grey editorial copy describes its 3.0L twin-turbo inline-6 and all-wheel-drive dynamics above a five-column bottom spec strip reading Engine 3.0L, Horsepower 503 hp, 0-100 km/h 3.4 seconds, Top Speed 290 km/h, and Torque 479 lb-ft."
     },
     {
         "id": "p1566",
-        "title": "Automotive A1-118",
+        "title": "Kimi Räikkönen Ferrari 2007 F1 Iceman Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-118.jpg",
-        "description": "High-quality automotive poster – Automotive A1-118.",
-        "label": "a1-118.jpg"
+        "description": "Just leave me alone, I know what to do. This retro screenprint-style tribute poster honours 2007 Ferrari world champion Kimi Räikkönen with victory poses and his scarlet F1 car.",
+        "label": "a1-118.jpg",
+        "seoTitle": "Kimi Räikkönen Ferrari 2007 F1 Champion Tribute",
+        "metaDescription": "Retro stencil tribute poster for 2007 F1 champion Kimi Räikkönen featuring his red Ferrari F1 car, victory poses, and Abu Dhabi radio quote.",
+        "seoAltText": "Retro red, navy, and slate-blue stencil tribute poster for Formula 1 driver Kimi Räikkönen; team stints MCLAREN 2002-2006, FERRARI 2007–2009, and ALFA ROMEO 2019-2021 line the top above his famous 2012 Abu Dhabi radio quote; three celebratory stencil illustrations of Räikkönen in his Scuderia Ferrari suit and helmet rise behind the 2007 scarlet Ferrari F1 car; bold black KIMI RAIKKONEN lettering sits below FERRARI 2007 and above FORMULA 1 WORD CHAMPION, a bio paragraph on 'The Iceman', BORN 10.17.1979, and Ahkha Studios credit."
     },
     {
         "id": "p1567",
-        "title": "Automotive A1-119",
+        "title": "Porsche 911 GT3 RS Forest Green Gold Wheels Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-119.jpg",
-        "description": "High-quality automotive poster – Automotive A1-119.",
-        "label": "a1-119.jpg"
+        "description": "A legend in the automotive world. Finished in metallic forest green on gold multi-spoke wheels, this Porsche 911 GT3 RS poster pairs emerald PORSCHE lettering with classic Stuttgart heritage.",
+        "label": "a1-119.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Forest Green Gold Wheels Art",
+        "metaDescription": "Metallic forest-green Porsche 911 GT3 RS on gold multi-spoke wheels set against emerald green 911 PORSCHE typography and Stuttgart crest.",
+        "seoAltText": "Emerald-green studio gradient automotive poster headed A LEGEND IN THE AUTOMOTIVE WORLD over stacked dark green 911 PORSCHE lettering and a translucent background close-up of a green Porsche rear fender and taillight; in the foreground sits a metallic forest-green Porsche 911 GT3 RS coupe in front-right three-quarter view with gold multi-spoke wheels, vented front fenders, front chin spoiler, and fixed rear wing; bottom left features white PORSCHE 911 heritage copy since 1964 opposite the full-color Porsche crest at bottom right."
     },
     {
         "id": "p1568",
-        "title": "Automotive A1-120",
+        "title": "Toyota Supra Mk4 Red Widebody Streetwear Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-120.jpg",
-        "description": "High-quality automotive poster – Automotive A1-120.",
-        "label": "a1-120.jpg"
+        "description": "Streetwear grit meets JDM royalty. This dark red-on-black poster showcases a gloss red widebody Toyota Supra Mk4 on deep-dish wheels framed against Japanese kanji and bold streetwear icons.",
+        "label": "a1-120.jpg",
+        "seoTitle": "Toyota Supra Mk4 Red Widebody Streetwear Poster",
+        "metaDescription": "Dark grunge streetwear poster of a gloss red widebody Toyota Supra Mk4 with tall rear wing, Japanese kanji backdrop, and close-up insets.",
+        "seoAltText": "Gritty black-and-red streetwear-inspired JDM poster headed by distressed red TOYOTA typography, a Toyota emblem, MK4 SUPRA, and punk graphic icons; the main light-grey fabric-textured frame shows a gloss red widebody Toyota Supra Mk4 coupe in rear-right three-quarter angle with tall rear wing, riveted wide fenders, deep-dish black-centered wheels, single exhaust, and a dark Japanese kanji 車 backdrop; red grenade and P9 graphics line the right margin, while the bottom displays two inset close-ups of the rear wheel arch and front stance beside an atom emblem."
     },
     {
         "id": "p1569",
