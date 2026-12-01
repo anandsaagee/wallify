@@ -9279,93 +9279,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1759",
-        "title": "Automotive A3-045",
+        "title": "Silver BMW M3 GTR E46 Studio Motorsport Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-045.jpg",
-        "description": "High-quality automotive poster – Automotive A3-045.",
-        "label": "a3-045.jpg"
+        "description": "Metallic silver BMW M3 GTR E46 studio showcase with side-exit exhaust, hood louvers, and bold BMW lettering.",
+        "label": "a3-045.jpg",
+        "seoTitle": "Silver BMW M3 GTR E46 Studio Motorsport Poster",
+        "metaDescription": "Metallic silver BMW M3 GTR E46 widebody track coupe with side-exit exhaust, rear GT wing, and twin detail insets behind bold white BMW typography.",
+        "seoAltText": "Dark slate studio poster showcasing a metallic silver BMW M3 GTR E46 coupe in crisp front-three-quarter stance featuring side-exit twin exhausts, vented bonnet, multi-spoke silver racing wheels, widened fenders, and tall black rear GT wing. Giant white vertical BMW lettering below M3 GTR and top-center BMW roundel overlays an oversized steel-grey headlamp closeup; footer pairs brush-script BMW M3 GTR, two grille and wing insets, and endurance text."
     },
     {
         "id": "p1760",
-        "title": "Automotive A3-046",
+        "title": "Red BMW M1 Iconic 80s Blueprint Collage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-046.jpg",
-        "description": "High-quality automotive poster – Automotive A3-046.",
-        "label": "a3-046.jpg"
+        "description": "Bright red BMW M1 mid-engine classic poster uniting wireframe blueprints, Motorsport stripes, and three detail shots.",
+        "label": "a3-046.jpg",
+        "seoTitle": "Red BMW M1 Iconic 80s Blueprint Studio Poster",
+        "metaDescription": "Vibrant orange-red classic BMW M1 supercar posed over blue-and-red M stripes, technical wireframe drawings, and cockpit/rear detail frames.",
+        "seoAltText": "Black-and-charcoal studio poster highlighting an orange-red BMW M1 mid-engine coupe facing left with black side trim, louver slats, turbine alloy wheels, and a BMW M1 front plate beneath bold BMW ///M1 typography and diagonal Motorsport blue-red stripes. Upper half shows white front and side wireframe schematics opposite a BMW roundel and BORN IN THE 80s BUILT TO BE ICONIC text; bottom strip pairs rear, cockpit steering-wheel, and profile insets."
     },
     {
         "id": "p1761",
-        "title": "Automotive A3-047",
+        "title": "Rosso Ferrari SF90 Stradale Rolling Track Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-047.jpg",
-        "description": "High-quality automotive poster – Automotive A3-047.",
-        "label": "a3-047.jpg"
+        "description": "Dynamic track rolling shot of a Rosso red Ferrari SF90 Stradale hybrid supercar with yellow calipers and crest.",
+        "label": "a3-047.jpg",
+        "seoTitle": "Red Ferrari SF90 Stradale Rolling Track Poster",
+        "metaDescription": "Rosso Corsa red Ferrari SF90 Stradale speeding in rolling track motion beneath bold white SF90 lettering, Scuderia crest, and hybrid summary.",
+        "seoAltText": "High-speed rolling track photograph featuring a bright red Ferrari SF90 Stradale coupe with contrasting black roof, yellow brake calipers inside black forged wheels, yellow fender shield, and carbon splitter streaking right over motion-blurred asphalt beneath overcast skies. Huge bold white SF90 and spaced FERRARI typography rise above the roof under CAR_POSTERHUB header; bottom pairs FERRARI SF90 hybrid copy with a large yellow Ferrari shield."
     },
     {
         "id": "p1762",
-        "title": "Automotive A3-048",
+        "title": "Black Classic Ford Mustang Fastback Desert Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-048.jpg",
-        "description": "High-quality automotive poster – Automotive A3-048.",
-        "label": "a3-048.jpg"
+        "description": "Moody purple-sunset highway poster of a gloss black classic Ford Mustang fastback with glowing red taillights.",
+        "label": "a3-048.jpg",
+        "seoTitle": "Black Classic Ford Mustang Highway Dusk Poster",
+        "metaDescription": "Glossy black classic Ford Mustang fastback with tri-bar red taillights and black deep-dish wheels speeding down a dusk desert highway.",
+        "seoAltText": "Moody purple-and-amber sunset highway poster capturing a rear-three-quarter glossy black classic Ford Mustang fastback restomod with bright red tri-bar taillights, Classic Recreations rear plate, black deep-dish wheels, and motion-blurred desert asphalt. Large white condensed MUSTANG text stands behind 1976 and THE STALLION RIDERS headlines below a white Ford oval top right; footer displays Mustang pony emblem, barcode, and 1976 Mustang tribute copy."
     },
     {
         "id": "p1763",
-        "title": "Automotive A3-049",
+        "title": "Crimson Toyota Supra MK4 A80 Highway Speed Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-049.jpg",
-        "description": "High-quality automotive poster – Automotive A3-049.",
-        "label": "a3-049.jpg"
+        "description": "Candy-red Toyota Supra MK4 A80 rolling highway action poster with halo lamps, rear GT wing, and 2JZ-GTE specs.",
+        "label": "a3-049.jpg",
+        "seoTitle": "Crimson Toyota Supra MK4 A80 Highway Poster",
+        "metaDescription": "Candy-red JDM Toyota Supra MK4 A80 coupe with halo projector lamps, deep splitter, and GT wing speeding past blurred trees under white SUPRA text.",
+        "seoAltText": "Dynamic rolling highway action shot of a metallic crimson Toyota Supra MK4 A80 coupe bearing front plate L10 VEF, halo projector headlights, front splitter with side vents, matte black wheels, and tall black GT rear wing speeding right past motion-blurred green trees. Massive white SUPRA typography below spaced TOYOTA text sits above bottom-left TOYOTA SUPRA MK4 2JZ-GTE narrative and bottom-right white Toyota emblem."
     },
     {
         "id": "p1764",
-        "title": "Automotive A3-050",
+        "title": "Emerald Green Classic Ford Mustang Smoke Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-050.jpg",
-        "description": "High-quality automotive poster – Automotive A3-050.",
-        "label": "a3-050.jpg"
+        "description": "Emerald-green classic Ford Mustang fastback drifting through smoke beneath teal lighting and bold white lettering.",
+        "label": "a3-050.jpg",
+        "seoTitle": "Emerald Green Classic Ford Mustang Drift Poster",
+        "metaDescription": "Emerald-green classic Ford Mustang fastback with twin hood scoops drifting in swirling smoke beneath a giant tinted front closeup and MUSTANG text.",
+        "seoAltText": "Teal-tinted automotive action poster showing a classic emerald-green Ford Mustang fastback coupe with black hood vents, pins, chrome front bumper, and wide black-centered wheels emerging from swirling tire smoke beneath huge white MUSTANG lettering and a towering dark teal closeup of the car's grille and headlights. Bottom left includes a framed burnout thumbnail beside MUSTANG FORD CLASSIC copy, paired with a bottom-right barcode."
     },
     {
         "id": "p1765",
-        "title": "Automotive A3-051",
+        "title": "Matte Black McLaren 750S Minimalist Triptych Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-051.jpg",
-        "description": "High-quality automotive poster – Automotive A3-051.",
-        "label": "a3-051.jpg"
+        "description": "Clean minimalist off-white studio poster framing a stealth matte-black McLaren 750S in profile and three trapezoids.",
+        "label": "a3-051.jpg",
+        "seoTitle": "Matte Black McLaren 750S Minimalist Poster",
+        "metaDescription": "Stealth matte-black McLaren 750S supercar in sleek studio profile below three black angled trapezoid panels and wide minimalist typography.",
+        "seoAltText": "Clean minimalist off-white studio poster featuring a sleek matte-black McLaren 750S coupe in right-facing side profile over a subtle floor shadow between sleek futuristic MCLAREN header lettering and 750S footer text. Rising behind the car are three angled black trapezoid showcase panels revealing rear taillights with 750S plate, symmetrical head-on cockpit with blue harnesses, and front-three-quarter LED headlamp detail."
     },
     {
         "id": "p1766",
-        "title": "Automotive A3-052",
+        "title": "Pink & Black Honda Civic Type R EK9 JDM Collage",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-052.jpg",
-        "description": "High-quality automotive poster – Automotive A3-052.",
-        "label": "a3-052.jpg"
+        "description": "Y2K pink-and-black JDM scrapbook poster of a silver Honda Civic Type R EK9 with carbon hood and perched cat.",
+        "label": "a3-052.jpg",
+        "seoTitle": "Pink & Black Honda Civic Type R EK9 JDM Poster",
+        "metaDescription": "Y2K pink-and-black JDM collage featuring a silver Honda Civic Type R EK9 with carbon hood, red bucket seats, stacked CIVIC wireframes, and hood cat.",
+        "seoAltText": "Retro Y2K pink-and-black JDM collage starring a silver Honda Civic Type R EK9 hatchback with a glossy carbon-fiber hood, red Honda nose badge, red bucket seats, and black deep-dish wheels, surrounded by upper rear and pink-tinted front EK9 frames, stacked pink outline CIVIC echoes, bottom EK9 TYPE R rear inset, and a bottom-right photo of a tabby-and-white cat sitting on the carbon hood under pink HONDA CIVIC JDM Japanese text."
     },
     {
         "id": "p1767",
-        "title": "Automotive A3-053",
+        "title": "Black 1969 Ford Mustang Boss 429 Detail Collage",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-053.jpg",
-        "description": "High-quality automotive poster – Automotive A3-053.",
-        "label": "a3-053.jpg"
+        "description": "Collector collage of a glossy black 1969 Ford Mustang Boss 429 showcasing hood scoop, Magnum wheels, and taillights.",
+        "label": "a3-053.jpg",
+        "seoTitle": "Black 1969 Ford Mustang Boss 429 Collage Poster",
+        "metaDescription": "Glossy black 1969 Ford Mustang Boss 429 fastback collector poster pairing vertical grille, Polyglas GT wheel, and taillight panels on textured grey.",
+        "seoAltText": "Grain-textured cool-grey collector collage spotlighting a glossy black 1969 Ford Mustang Boss 429 fastback in left-facing front-three-quarter angle complete with massive black hood scoop, BOSS 429 fender badge, front spoiler, Magnum 500 wheels, and white-letter Goodyear Polyglas GT tires. Behind it, three vertical photo strips detail the grille, Polyglas wheel, and tri-bar taillights beneath a tricolor pony crest over faint red 1969 and GT MUSTANG."
     },
     {
         "id": "p1768",
-        "title": "Automotive A3-054",
+        "title": "Crimson Porsche 911 GT3 RS #7 Racing Stripe Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-054.jpg",
-        "description": "High-quality automotive poster – Automotive A3-054.",
-        "label": "a3-054.jpg"
+        "description": "Deep metallic-red #7 Porsche 911 GT3 RS 991.2 poster with white racing stripes, glossy floor reflection, and insets.",
+        "label": "a3-054.jpg",
+        "seoTitle": "Crimson Porsche 911 GT3 RS #7 Striped Wall Poster",
+        "metaDescription": "Metallic crimson #7 Porsche 911 GT3 RS 991.2 with silver-white center racing stripes reflected on crimson studio glass beside two square rear insets.",
+        "seoAltText": "Deep crimson motorsport studio poster highlighting a metallic red Porsche 911 GT3 RS 991.2 coupe sporting twin silver-white racing stripes, #7 door number plates, PORSCHE side script, black center-lock wheels, and rear wing mirrored on a dark red floor beneath warped white PORSCHE lettering and an oversized rear-wing backdrop. Top corners hold the Porsche crest and Design By @pinvogue.in; bottom displays PORSCHE GT3 RS and two square wheel and rear insets."
     },
     {
         "id": "p1769",
