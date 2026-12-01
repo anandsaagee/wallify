@@ -8079,93 +8079,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1659",
-        "title": "Automotive A2-090",
+        "title": "Porsche 911 GT3 RS Acid Yellow Outlined 911 Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-090.jpg",
-        "description": "High-quality automotive poster – Automotive A2-090.",
-        "label": "a2-090.jpg"
+        "description": "High-voltage Stuttgart track focus. An acid-yellow Porsche 911 GT3 RS 992 sits beneath crisp white outlined 911 numerals, a huge rear wing close-up, and 518 PS performance metrics.",
+        "label": "a2-090.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Acid Yellow Outlined 911 Art",
+        "metaDescription": "Acid-yellow Porsche 911 GT3 RS parked before white outlined 911 numerals and an oversized rear wing close-up with 518 PS flat-six track specs.",
+        "seoAltText": "Bold close-up and studio hybrid poster featuring an acid-yellow Porsche 911 GT3 RS 992 coupe with black vented bonnet, GT3 RS door decals, and black center-lock wheels parked in front of tall thin white outlined 911 numerals and a massive background crop of its yellow rear wing, LED taillight bar, and rear wheel; bottom section displays the full-color Porsche crest, white PORSCHE 911 GT3RS typography, and lined specs listing 385 kW / 518 PS, 3.0 S 0-100 km/h, and 296 km/h top speed."
     },
     {
         "id": "p1660",
-        "title": "Automotive A2-091",
+        "title": "Mercedes-Benz 190E Evo II Charcoal Collage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-091.jpg",
-        "description": "High-quality automotive poster – Automotive A2-091.",
-        "label": "a2-091.jpg"
+        "description": "DTM homologation rarity — only 502 built. Set on clean cool grey, this Mercedes-Benz 190E 2.5-16 Evolution II collage pairs a crisp side profile with three close-up badge and wing panels.",
+        "label": "a2-091.jpg",
+        "seoTitle": "Mercedes-Benz 190E Evo II Charcoal Collage Poster",
+        "metaDescription": "Grey editorial collage of a dark charcoal Mercedes-Benz 190E 2.5-16 Evo II in full profile with chrome 190 E badge and 235 hp DTM specs.",
+        "seoAltText": "Cool light-grey editorial collage poster topped by the chrome Mercedes three-pointed star and Mercedes-Benz serif wordmark; three vertical detail panels highlight the Evo II rear wing and AMG trunk badge, front-left headlamp, and upright chrome hood ornament above a right-facing profile of a dark charcoal Mercedes-Benz 190E 2.5-16 Evolution II sedan with multi-spoke Evo alloys; bottom features a chrome 190 E emblem, 502-unit production essay, and 235 HP / 245 NM / 1340 KG / 250 KM/H stats."
     },
     {
         "id": "p1661",
-        "title": "Automotive A2-092",
+        "title": "BMW 530d F10 Emerald Teal Eagle Tuner Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-092.jpg",
-        "description": "High-quality automotive poster – Automotive A2-092.",
-        "label": "a2-092.jpg"
+        "description": "Fierce custom diesel presence. Wrapped in metallic emerald teal with glowing cyan halo headlights and carbon hood, this BMW 530d F10 commands the road beneath a staring bald eagle.",
+        "label": "a2-092.jpg",
+        "seoTitle": "BMW 530d F10 Emerald Teal Eagle Tuner Art Poster",
+        "metaDescription": "Metallic emerald-teal BMW 530d F10 sedan with glowing cyan halo headlights beneath an eagle graphic and bold MARATHAKAM street styling.",
+        "seoAltText": "Dark teal custom tuner collage poster signed PICSTION · STUDIO at bottom; a metallic emerald-teal BMW 530d F10 M-Sport sedan featuring a black vented bonnet, glowing cyan halo angel-eye headlights, black kidney grilles, and Kerala license plate KL 45 W 5554 sits straight-on in front of a rear three-quarter view, stylized MARATHAKAM lettering, outlined EAGLE text, and a fierce bald eagle portrait with glowing cyan eyes above sharp cyan bmw 530d typography."
     },
     {
         "id": "p1662",
-        "title": "Automotive A2-093",
+        "title": "Porsche 911 GT3 R Black Red X Motorsport Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-093.jpg",
-        "description": "High-quality automotive poster – Automotive A2-093.",
-        "label": "a2-093.jpg"
+        "description": "Endurance race-car minimalism. Crossing warm grey-cream with a bold crimson X, this Porsche 911 GT3 R poster layers a black-and-red profile over three track detail panels.",
+        "label": "a2-093.jpg",
+        "seoTitle": "Porsche 911 GT3 R Black Red X Motorsport Poster",
+        "metaDescription": "Black Porsche 911 GT3 R endurance race car profile layered across three detail panels over a bold crimson X on warm cream studio paper.",
+        "seoAltText": "Warm light-grey motorsport poster crossed diagonally by a giant dark crimson X and topped by PORSCHE and the Stuttgart crest; a black Porsche 911 GT3 R race coupe with red front lip, red rocker trim, BOSS and Mobil 1 decals, Michelin tires, and carbon rear wing sits in right-facing profile across three angled background photo panels showing front, rear GT3 R wing, and rear wheel details above red 911 GT3 R title and 4.0L flat-six copy."
     },
     {
         "id": "p1663",
-        "title": "Automotive A2-094",
+        "title": "BMW M4 F82 White BBS Mesh Wheel Smoke Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-094.jpg",
-        "description": "High-quality automotive poster – Automotive A2-094.",
-        "label": "a2-094.jpg"
+        "description": "The ultimate driving machine on deep-dish BBS rims. Framed in swirling white smoke beneath a giant forged BBS wheel hub, this Alpine-white BMW M4 F82 celebrates 431 hp twin-turbo poise.",
+        "label": "a2-094.jpg",
+        "seoTitle": "BMW M4 F82 White BBS Mesh Wheel Smoke Art Poster",
+        "metaDescription": "Alpine-white BMW M4 F82 coupe on deep-dish BBS wheels emerging from white tire smoke beneath an oversized silver forged BBS wheel hub.",
+        "seoAltText": "Cool slate-blue tuner studio poster marked with ///M at top left, BMW roundel at top right, and DESIGNED BY EXPNSVX along the left border; an Alpine-white BMW M4 F82 coupe with carbon roof, black front lip, and silver-lipped BBS mesh wheels emerges from white tire smoke beneath a huge close-up of a silver forged multi-spoke BBS wheel hub showing LM434 and drilled rotor; bottom text reads BMW M4 over 431 hp 3.0L twin-turbo copy, THE ULTIMATE DRIVING MACHINE, BBS logo, and R-rated badge."
     },
     {
         "id": "p1664",
-        "title": "Automotive A2-095",
+        "title": "BMW 02 Series Classic 1966–1977 Retro Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-095.jpg",
-        "description": "High-quality automotive poster – Automotive A2-095.",
-        "label": "a2-095.jpg"
+        "description": "The original sports sedan. Celebrated against warm cream paper and diagonal BMW Motorsport stripes, this 1966–1977 off-white BMW 02 poster pairs timeless charm with a side schematic.",
+        "label": "a2-095.jpg",
+        "seoTitle": "BMW 02 Series Classic 1966–1977 Retro Wall Poster",
+        "metaDescription": "Retro cream poster of a classic off-white BMW 02 two-door sports sedan over diagonal M stripes with side blueprint sketch and 1966–1977 copy.",
+        "seoAltText": "Retro cream editorial poster topped by bold black BMW 02 lettering, THE ORIGINAL SPORTS SEDAN. 1966–1977, and a classic BMW roundel at top right; an off-white vintage BMW 02 two-door sports sedan with round headlamps, chrome bumper overriders, twin vertical kidney grille, and steel hubcap wheels sits front-left across bold diagonal blue, navy, and red M stripes above BUILT FOR DRIVERS. MADE TO LAST., a fine-line side schematic, and RWD 4-cylinder copy."
     },
     {
         "id": "p1665",
-        "title": "Automotive A2-096",
+        "title": "Porsche 911 GT3 RS Pastel Pink Track Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-096.jpg",
-        "description": "High-quality automotive poster – Automotive A2-096.",
-        "label": "a2-096.jpg"
+        "description": "Bespoke pastel pink meets 525 hp track aero. Framed in soft cocoa tones with three blush detail panels, this Porsche 911 GT3 RS showcases modified-cam flat-six precision.",
+        "label": "a2-096.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Pastel Pink Track Spec Poster",
+        "metaDescription": "Pastel blush-pink Porsche 911 GT3 RS coupe on bronze wheels framed against cocoa tones, three pink aero detail panels, and 525 hp copy.",
+        "seoAltText": "Soft cocoa-brown motorsport poster headed PORSCHE MOTORSPORT, Stuttgart crest, and white script GT3RS above three staggered pastel-pink vertical close-up panels depicting the rear deck, black wheel and swan-neck wing, and round LED headlight; in the foreground sits a pastel pink Porsche 911 GT3 RS 991.2 coupe on bronze multi-spoke center-lock wheels above crisp white PORSCHE 911 GT3RS lettering, 386 kW / 525 hp engineering copy, and 525 HP / 296 KM/H / 3.2 S stats."
     },
     {
         "id": "p1666",
-        "title": "Automotive A2-097",
+        "title": "Ferrari Enzo Rosso Corsa Crimson Sketch Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-097.jpg",
-        "description": "High-quality automotive poster – Automotive A2-097.",
-        "label": "a2-097.jpg"
+        "description": "Limited to 399 units, honoring Maranello's founder. Set against a bold crimson band and technical pencil sketches, this Rosso Corsa Ferrari Enzo poster celebrates 651 hp V12 glory.",
+        "label": "a2-097.jpg",
+        "seoTitle": "Ferrari Enzo Rosso Corsa Crimson & Sketch Poster",
+        "metaDescription": "Rosso Corsa Ferrari Enzo full side profile over a crimson vertical stripe and pencil sketches — 651 hp 6.0L V12 limited-to-399 tribute art.",
+        "seoAltText": "Crisp white-and-crimson supercar tribute poster headed FERRARI, ENZO, and the yellow Scuderia Ferrari shield; a Rosso Corsa Ferrari Enzo sits in left-facing full side profile with five-star silver wheels and red calipers centered across a deep crimson band, split red-and-white ENZO FERRARI typography, and subtle grey pencil sketches of the Enzo front and tail; bottom crimson wedge lists 651 HP, 355 KM/H, and 3.6 s 0-100 above 6.0L V12 heritage copy, LIMITED TO 399 UNITS, and Italian flag."
     },
     {
         "id": "p1667",
-        "title": "Automotive A2-098",
+        "title": "BMW E30 3 Series Silver Creased Vintage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-098.jpg",
-        "description": "High-quality automotive poster – Automotive A2-098.",
-        "label": "a2-098.jpg"
+        "description": "Freude am Fahren on creased vintage paper. Reflected on rain-slicked tarmac before classic diagonal Motorsport stripes, a champagne-silver BMW E30 3 Series embodies timeless balance.",
+        "label": "a2-098.jpg",
+        "seoTitle": "BMW E30 3 Series Silver Creased Vintage Poster",
+        "metaDescription": "Weathered folded-paper vintage poster of a champagne-silver BMW E30 3 Series on wet tarmac before classic blue-navy-red Motorsport stripes.",
+        "seoAltText": "Folded and weathered vintage parchment poster topped by bold charcoal BMW lettering, The Ultimate Driving Machine, Freude am Fahren, and a weathered BMW roundel at top right; a champagne-silver BMW E30 3 Series two-door coupe wearing a BMW 3 SERIES front plate, quad circular headlamps, amber signals, and silver basketweave BBS wheels stands reflected on wet pavement in front of slanted light-blue, navy, and red Motorsport stripes."
     },
     {
         "id": "p1668",
-        "title": "Automotive A2-099",
+        "title": "Porsche 911 GT3 RS White Forest Green Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-099.jpg",
-        "description": "High-quality automotive poster – Automotive A2-099.",
-        "label": "a2-099.jpg"
+        "description": "Sharp green contrast on pure white aero. Framed beneath sage-green PORSCHE typography, this white Porsche 911 GT3 RS 992 pairs forest-green center-lock wheels with black carbon vents.",
+        "label": "a2-099.jpg",
+        "seoTitle": "Porsche 911 GT3 RS White & Forest Green Art Print",
+        "metaDescription": "Minimalist ice-grey poster featuring a white Porsche 911 GT3 RS with forest-green wheels and mirrors beneath bold sage PORSCHE lettering.",
+        "seoAltText": "Minimalist ice-grey studio poster dominated by tall sage-green condensed PORSCHE typography rising behind a crisp white Porsche 911 GT3 RS 992 coupe customized with forest-green mirror caps, green GT3 RS rocker stripes, green multi-spoke center-lock wheels, black vented carbon bonnet, and rear swan-neck wing; bottom left features twin square insets of the green wheel and round LED headlight opposite green THE 911 GT3RS headline and athletic mindset copy."
     },
     {
         "id": "p1669",
