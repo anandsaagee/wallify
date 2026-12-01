@@ -7119,93 +7119,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1579",
-        "title": "Automotive A2-010",
+        "title": "BMW E30 M3 Alpine White Teal Editorial Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-010.jpg",
-        "description": "High-quality automotive poster – Automotive A2-010.",
-        "label": "a2-010.jpg"
+        "description": "Clean Bavarian contrast. Set against deep emerald teal, this editorial poster frames an Alpine-white BMW E30 M3 front quarter with black mesh wheels and crisp white serif headlines.",
+        "label": "a2-010.jpg",
+        "seoTitle": "BMW E30 M3 Alpine White Teal Editorial Poster",
+        "metaDescription": "Alpine white BMW E30 M3 front-quarter close-up on black mesh wheels with bold white E30 BMW M3 typography on a teal studio backdrop.",
+        "seoAltText": "Minimalist deep emerald-teal automotive poster topped by bold white serif E30 and BMW M3 headlines beside the BMW roundel and an abstract A emblem at top right; Indonesian editorial copy beneath the headline recounts 1982–1994 BMW E30 series history above a crisp front-left crop of an Alpine-white BMW E30 M3 coupe showing its twin round headlamps, ///M3 kidney grille badge, deep carbon splitter lip, amber indicator, and black mesh deep-dish wheels."
     },
     {
         "id": "p1580",
-        "title": "Automotive A2-011",
+        "title": "Porsche 911 RSR #91 PRO Red Motorsport Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-011.jpg",
-        "description": "High-quality automotive poster – Automotive A2-011.",
-        "label": "a2-011.jpg"
+        "description": "Pure endurance racing minimalism. Against a vivid crimson canvas, the #91 PRO Porsche 911 RSR GTE race car commands attention in full side profile before bold white PORSCHE type.",
+        "label": "a2-011.jpg",
+        "seoTitle": "Porsche 911 RSR #91 PRO Red Motorsport Poster",
+        "metaDescription": "Minimalist crimson poster featuring the #91 PRO Porsche 911 RSR GTE race car in full side profile with DHL livery and white PORSCHE backdrop.",
+        "seoAltText": "Minimalist solid crimson-red motorsport poster featuring a crisp left-facing full side profile of the #91 PRO Porsche 911 RSR GTE endurance race car in white, black, and red factory livery; visible race details include the green 91 PRO number plate, DHL, Porsche Design, Mobil 1, and adidas rear wing decals, black center-lock wheels on Michelin slicks, and tall rear GT wing positioned in front of massive bold white condensed PORSCHE typography."
     },
     {
         "id": "p1581",
-        "title": "Automotive A2-012",
+        "title": "Nissan GT-R R35 Liberty Walk Silver Widebody Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-012.jpg",
-        "description": "High-quality automotive poster – Automotive A2-012.",
-        "label": "a2-012.jpg"
+        "description": "The supercar killer goes widebody. Captured in a sleek concrete studio, this silver Liberty Walk LBWK Nissan GT-R R35 poster showcases quad exhausts and bold brush-stroke R35 lettering.",
+        "label": "a2-012.jpg",
+        "seoTitle": "Nissan GT-R R35 Liberty Walk Silver Widebody Art",
+        "metaDescription": "Silver Liberty Walk LBWK Nissan GT-R R35 rear three-quarter view with quad exhausts, tall wing, and bold white R35 brush lettering.",
+        "seoAltText": "Modern concrete studio JDM poster topped by condensed white NISSANGTR typography and brief twin-turbo AWD callouts; a silver Liberty Walk LBWK widebody Nissan GT-R R35 coupe sits in low rear-right three-quarter view displaying its tall LBWK rear wing, Armytrix and Liberty Walk decals, quad titanium exhausts, red round taillights, ZHUOHAO plate, and wide black-and-bronze wheels against massive white brush-painted R35 numerals and bottom NISSAN supercar-killer text."
     },
     {
         "id": "p1582",
-        "title": "Automotive A2-013",
+        "title": "Mercedes-Benz W211 E-Class AMG M156 Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-013.jpg",
-        "description": "High-quality automotive poster – Automotive A2-013.",
-        "label": "a2-013.jpg"
+        "description": "One man, one engine. This clean white catalog poster spotlights the black 2006–2009 Mercedes-Benz W211 E-Class AMG with a detailed 3D M156 6.2L V8 cutaway and four close-up views.",
+        "label": "a2-013.jpg",
+        "seoTitle": "Mercedes-Benz W211 E-Class AMG M156 Spec Poster",
+        "metaDescription": "Technical catalog poster for the black 2006–2009 Mercedes-Benz W211 E-Class AMG featuring a 3D M156 6.2L V8 cutaway and 514 HP specs.",
+        "seoAltText": "Clean white catalog-style automotive spec poster headed MERCEDES-BENZ W211 E-CLASS alongside a silver three-pointed star emblem at top right; a gloss black 2006–2009 W211 E-Class AMG sedan sits in front-left three-quarter view on five-spoke AMG wheels above a 3D cutaway illustration of the M156 6.2L naturally aspirated V8 listing 514 HP, 465 lb-ft, RWD, and 1,840 kg; four bottom detail cards show Interior, Parte Trasera, Rines, and Motor M156 alongside Spanish AMG philosophy text and Vista Lateral profile."
     },
     {
         "id": "p1583",
-        "title": "Automotive A2-014",
+        "title": "BMW M3 GTR E46 Silver Blue Homologation Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-014.jpg",
-        "description": "High-quality automotive poster – Automotive A2-014.",
-        "label": "a2-014.jpg"
+        "description": "Rare German homologation magic. Set on clean warm cream, this side-profile BMW M3 GTR E46 poster pairs iconic silver-and-blue racing stripes with 380 hp 4.0L V8 specs.",
+        "label": "a2-014.jpg",
+        "seoTitle": "BMW M3 GTR E46 Blue & Silver Livery Spec Poster",
+        "metaDescription": "Cream minimalist profile poster of the silver-and-blue BMW M3 GTR E46 homologation special with navy M3 GTR type and 380 hp 4.0L V8 specs.",
+        "seoAltText": "Clean warm-cream minimalist spec poster topped by black BMW and oversized navy-blue M3 GTR block typography; across the center sits a left-facing full side profile of the silver-and-blue BMW M3 GTR E46 coupe with vented hood, wide fenders, multi-spoke wheels with red brake calipers, visible roll cage, and rear GT wing; bottom narrative highlights its 10 road-legal homologation units above five spec columns listing Engine 4.0L, Horsepower 380 hp, 0-100 km/h 4.8 seconds, Top Speed 295 km/h, and Torque 269 lb-ft."
     },
     {
         "id": "p1584",
-        "title": "Automotive A2-015",
+        "title": "Rolls-Royce Black Luxury Crimson Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-015.jpg",
-        "description": "High-quality automotive poster – Automotive A2-015.",
-        "label": "a2-015.jpg"
+        "description": "An on-road airplane. Framed against deep crimson studio walls, this commanding black Rolls-Royce luxury sedan showcases the illuminated Pantheon grille and Spirit of Ecstasy hood ornament.",
+        "label": "a2-015.jpg",
+        "seoTitle": "Rolls-Royce Black Luxury Sedan Red Studio Poster",
+        "metaDescription": "Gloss black Rolls-Royce luxury sedan showcasing the Pantheon grille and Spirit of Ecstasy against a deep crimson backdrop with 585 HP specs.",
+        "seoAltText": "Deep crimson-red studio poster headed by faint translucent GHOST lettering, THE ROLLS ROYCE in stencil serif font beside the Spirit of Ecstasy emblem, and white serif text reading 'An On Road Airplane'; the lower half captures a close front-left view of a gloss black Rolls-Royce luxury sedan featuring its vertical Pantheon grille, rectangular LED headlamps, polished dish wheel, and German license plate MN RR 1 above a red footer listing 585 HP, 250 KM/H, and 900NM."
     },
     {
         "id": "p1585",
-        "title": "Automotive A2-016",
+        "title": "BMW E46 M-Sport White Sedan Blueprint Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-016.jpg",
-        "description": "High-quality automotive poster – Automotive A2-016.",
-        "label": "a2-016.jpg"
+        "description": "Precision, performance, perfection. This crisp technical blueprint poster pairs a white modified BMW E46 M-Sport sedan on 5-spoke wheels with full orthographic engineering drawings.",
+        "label": "a2-016.jpg",
+        "seoTitle": "BMW E46 M-Sport White Sedan Blueprint Spec Poster",
+        "metaDescription": "Clean white technical blueprint poster of a modified white BMW E46 M-Sport sedan with orthographic schematics and 3.0L inline-6 details.",
+        "seoAltText": "Crisp black-on-white technical blueprint poster titled BMW E46 M-SPORT SEDAN, PRECISION. PERFORMANCE. PERFECTION., and 3.0L INLINE-6 (MODIFIED), 6-SPEED MANUAL, RWD; surrounding orthographic line schematics show top, front, dual side, rear, and wheel dimensions around a central studio cutout of a white modified BMW E46 sedan with vented hood, blue angel-eye headlights, dapper. windscreen banner, five-spoke silver wheels, and plate 37 XZ 666 above a bottom icon spec row."
     },
     {
         "id": "p1586",
-        "title": "Automotive A2-017",
+        "title": "BMW E30 M3 Cherry Red City Motion Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-017.jpg",
-        "description": "High-quality automotive poster – Automotive A2-017.",
-        "label": "a2-017.jpg"
+        "description": "High-revving urban classic. Captured rolling down a motion-blurred city avenue, this glossy cherry-red BMW E30 M3 poster blends glowing round headlights with clean M3 street typography.",
+        "label": "a2-017.jpg",
+        "seoTitle": "BMW E30 M3 Cherry Red City Rolling Action Poster",
+        "metaDescription": "Motion-blurred cherry-red BMW E30 M3 rolling down a city street with illuminated round headlights and bold white M3 block lettering.",
+        "seoAltText": "Dynamic urban rolling-shot poster capturing a glossy cherry-red BMW E30 M3 coupe cruising down a motion-blurred downtown street lined with stone buildings; illuminated twin circular headlamps, warm amber bumper lights, ///M3 kidney grille badge, and dark multi-spoke wheels stand out against towering bold white M3 block lettering rising behind the roofline above a white-and-tricolour BMW ///M3 badge and three-line heritage caption."
     },
     {
         "id": "p1587",
-        "title": "Automotive A2-018",
+        "title": "BMW E30 M3 Red Urban Street Drive Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-018.jpg",
-        "description": "High-quality automotive poster – Automotive A2-018.",
-        "label": "a2-018.jpg"
+        "description": "Celebrated driver's icon on city tarmac. This rolling street-photography poster spotlights a red BMW E30 M3 with lit amber fog lamps against crisp architectural motion blur.",
+        "label": "a2-018.jpg",
+        "seoTitle": "BMW E30 M3 Red Urban Street Drive Wall Poster",
+        "metaDescription": "Dynamic rolling city photograph of a glossy red BMW E30 M3 coupe with glowing amber fog lamps and clean BMW ///M3 motorsport typography.",
+        "seoAltText": "Action-blurred city street automotive poster featuring a glossy crimson BMW E30 M3 two-door coupe driving front-left down a wide urban boulevard; warm headlights and amber indicator lamps glow below a black-slatted kidney grille wearing the ///M3 badge, framed against giant white M3 backdrop typography, architectural reflections across the windscreen, a clean BMW ///M3 logo, and footer text praising the E30 M3's motorsport pedigree."
     },
     {
         "id": "p1588",
-        "title": "Automotive A2-019",
+        "title": "Ferrari 296 GTB Rosso Corsa Hybrid Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-019.jpg",
-        "description": "High-quality automotive poster – Automotive A2-019.",
-        "label": "a2-019.jpg"
+        "description": "830 HP twin-turbo V6 hybrid power. Illuminated by glowing crimson sparks, this Ferrari 296 GTB poster pairs a Rosso Corsa profile with four rear and engine-bay detail insets.",
+        "label": "a2-019.jpg",
+        "seoTitle": "Ferrari 296 GTB Rosso Corsa Hybrid V6 Spec Poster",
+        "metaDescription": "Fiery crimson studio poster of the Ferrari 296 GTB with four rear and V6 engine detail insets, yellow shield badge, and 830 HP hybrid specs.",
+        "seoAltText": "Fiery crimson studio poster dusted with glowing orange sparks and topped by the yellow Scuderia Ferrari shield; four upper detail frames show rear fender, symmetrical taillight, rear deck, and red-covered V6 engine bay views above white FERRARI 296 GTB lettering; below sits a Rosso Corsa Ferrari 296 GTB coupe in front-left three-quarter view with five-spoke silver wheels and yellow calipers above its 610 kW (830 hp) 3.0L twin-turbo V6 hybrid summary and bottom stats 830 HP | 2.9 S | 330 KM/H."
     },
     {
         "id": "p1589",
