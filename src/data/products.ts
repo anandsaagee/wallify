@@ -7719,93 +7719,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1629",
-        "title": "Automotive A2-060",
+        "title": "Audi Sport Quattro S1 Group B Rally Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-060.jpg",
-        "description": "High-quality automotive poster – Automotive A2-060.",
-        "label": "a2-060.jpg"
+        "description": "Pikes Peak and Group B legend. Roaring through a sunlit forest stage with six rally lamps and HB Audi Team livery, this Audi Sport Quattro S1 poster celebrates 5-cylinder turbo fury.",
+        "label": "a2-060.jpg",
+        "seoTitle": "Audi Sport Quattro S1 Group B Rally Forest Poster",
+        "metaDescription": "HB Audi Team Group B Audi Sport Quattro S1 rally car blasting down a sunlit forest stage with fog lamps, yellow AUDI QUATTRO type, and S1 outline.",
+        "seoAltText": "Forest tarmac rally poster topped by the four Audi rings, bold yellow AUDI QUATTRO lettering, and an oversized yellow-outlined S1 monogram; in the foreground, a white, yellow, and red HB Audi Team Audi Sport Quattro S1 Group B rally coupe with Castrol and Michelin decals, six round auxiliary rally lamps, wide boxy fender flares, and tall rear wing blasts down a shaded woodland road above bottom yellow text noting 1984–1985 2.1L five-cylinder turbo 450–500+ hp performance."
     },
     {
         "id": "p1630",
-        "title": "Automotive A2-061",
+        "title": "BMW 6 Series Cherry Red Teal Minimalist Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-061.jpg",
-        "description": "High-quality automotive poster – Automotive A2-061.",
-        "label": "a2-061.jpg"
+        "description": "Tailored touring poise. Framed in cream borders on deep slate teal, this minimalist poster spotlights a metallic cherry-red BMW 6 Series lowered on deep-dish silver mesh wheels.",
+        "label": "a2-061.jpg",
+        "seoTitle": "BMW 6 Series Cherry Red Teal Minimalist Art Poster",
+        "metaDescription": "Minimalist slate-teal poster showcasing a metallic cherry-red BMW 6 Series lowered on deep-dish silver mesh wheels with cream 6 series typography.",
+        "seoAltText": "Minimalist slate-teal editorial poster framed by a pale cream border with a white BMW roundel at top right; bold cream serif typography reads 6 series and BMW above an editorial text block on the left; in the lower right foreground sits a front-left crop of a glossy cherry-red BMW 6 Series Gran Turismo sporting LCI LED headlights, black kidney grilles, and custom deep-dish silver mesh BBS-style wheels over a centered white bottom tagline."
     },
     {
         "id": "p1631",
-        "title": "Automotive A2-062",
+        "title": "Bugatti Chiron Pur Sport Ice Blue Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-062.jpg",
-        "description": "High-quality automotive poster – Automotive A2-062.",
-        "label": "a2-062.jpg"
+        "description": "1,499 horsepower of quad-turbo W16 engineering. Styled in grainy cyan distress, this poster spotlights an ice-blue Bugatti Chiron Pur Sport #16 beneath towering white BUGATTI letters.",
+        "label": "a2-062.jpg",
+        "seoTitle": "Bugatti Chiron Pur Sport Ice Blue Distressed Art",
+        "metaDescription": "Distressed cyan studio poster of an ice-blue Bugatti Chiron Pur Sport #16 with white BUGATTI lettering, 1,499 hp W16 copy, and cabin detail.",
+        "seoAltText": "Distressed grainy cyan-teal hypercar poster marked with the EB monogram, cursive Chiron script, and abhie at the top over colossal white BUGATTI lettering; an ice-blue Bugatti Chiron Pur Sport coupe with #16 horseshoe grille, French-flag mirror accent, black five-spoke wheels, and fixed carbon rear wing sits parked front-left above white BUGATTI CHIRON text covering 2016–2024 8.0L W16 1,499 hp and 420 km/h specs beside twin interior and badge insets."
     },
     {
         "id": "p1632",
-        "title": "Automotive A2-063",
+        "title": "Toyota Supra Mk4 Silver x Gojo Anime Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-063.jpg",
-        "description": "High-quality automotive poster – Automotive A2-063.",
-        "label": "a2-063.jpg"
+        "description": "Limitless forest cruise. Parked along a misty pine road, a clean silver Toyota Supra Mk4 teams up with Jujutsu Kaisen's Satoru Gojo beneath Japanese kanji and giant white SUPRA lettering.",
+        "label": "a2-063.jpg",
+        "seoTitle": "Toyota Supra Mk4 Silver x Gojo Anime Road Poster",
+        "metaDescription": "Misty forest-road anime crossover featuring a silver Toyota Supra Mk4 and Jujutsu Kaisen's Satoru Gojo beneath bold white SUPRA lettering.",
+        "seoAltText": "Foggy pine-forest road anime crossover poster featuring white Japanese kanji 五条 悟 above colossal white condensed SUPRA typography; parked across dark asphalt is a clean silver Toyota Supra Mk4 coupe on dark five-spoke deep-dish wheels with tall rear wing, alongside Jujutsu Kaisen character Satoru Gojo in black sunglasses, grey hoodie, and dark jacket flashing a peace sign; bottom details include cursive Supra script, UST HAD badge, and an introductory caption."
     },
     {
         "id": "p1633",
-        "title": "Automotive A2-064",
+        "title": "BMW M4 G82 White Graffiti Warehouse Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-064.jpg",
-        "description": "High-quality automotive poster – Automotive A2-064.",
-        "label": "a2-064.jpg"
+        "description": "Street-art meets Bavarian coupe aggression. Centered inside an industrial warehouse, this pearl-white BMW M4 G82 pops with blue laser-style lights and glowing spray-paint graffiti.",
+        "label": "a2-064.jpg",
+        "seoTitle": "BMW M4 G82 White Graffiti Warehouse Studio Poster",
+        "metaDescription": "Pearl-white BMW M4 G82 coupe with blue laser-style headlamps in an industrial warehouse beneath glowing blue-and-white BABY graffiti lettering.",
+        "seoAltText": "Industrial steel warehouse automotive street-art poster credited MIRMEHDI SEYIDZADA at top; a pearl-white BMW M4 G82 coupe featuring tall black vertical kidney grilles, aggressive carbon front splitter, blue-accented LED headlights, carbon roof, and satin black multi-spoke concave wheels sits dead-center beneath a glowing spray-painted halo and drippy blue-and-white BABY graffiti tag, accented with white spray marks, Parental Advisory, and MV logos at bottom right."
     },
     {
         "id": "p1634",
-        "title": "Automotive A2-065",
+        "title": "BMW 3.0 CSL #25 Batmobile Vintage Race Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-065.jpg",
-        "description": "High-quality automotive poster – Automotive A2-065.",
-        "label": "a2-065.jpg"
+        "description": "Freude am Fahren in classic 1970s livery. This textured vintage print celebrates the iconic #25 BMW 3.0 CSL Batmobile coupe with tricolour M stripes and Bavarian Motor Works banner.",
+        "label": "a2-065.jpg",
+        "seoTitle": "BMW 3.0 CSL #25 Vintage Batmobile Race Poster",
+        "metaDescription": "Retro motorsport print of the iconic #25 BMW 3.0 CSL Batmobile race coupe in classic tricolour M stripes with FREUDE AM FAHREN banner.",
+        "seoAltText": "Weathered vintage motorsport print topped by the classic BMW MOTORSPORT roundel logo and slanted black BMW 3.0 CSL typography framed by sweeping blue, navy, and red M stripes; in front-right three-quarter stance sits the iconic white #25 BMW 3.0 CSL Batmobile touring race car wearing a red Bavarian Motor Works windscreen banner, cross-taped quad round headlamps, Dunlop air dam decal, side-exit exhaust, wide arches, and rear wing above FREUDE AM FAHREN."
     },
     {
         "id": "p1635",
-        "title": "Automotive A2-066",
+        "title": "Pagani Zonda R Carbon Fiber Track Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-066.jpg",
-        "description": "High-quality automotive poster – Automotive A2-066.",
-        "label": "a2-066.jpg"
+        "description": "I don't design dreams, I engineer obsessions. Finished in exposed carbon with gold pinstripes, this museum-tan Pagani Zonda R poster highlights 750 HP V12 track-only mastery.",
+        "label": "a2-066.jpg",
+        "seoTitle": "Pagani Zonda R Exposed Carbon Fiber Spec Poster",
+        "metaDescription": "Museum-tan editorial spec poster of the exposed carbon Pagani Zonda R track hypercar with wireframe profile, 750 hp V12 specs, and moon backdrop.",
+        "seoAltText": "Museum-tan editorial spec poster headed PAGANI AUTOMOBILI, EST. 1992, bold PAGANI wordmark, Horacio Pagani signature, and ZONDA R; an exposed carbon-fiber Pagani Zonda R track hypercar with gold pinstriping and Zonda R door script sits on glossy dark stone beneath a misty full moon and technical wireframe side drawing; left text lists 6.0L V12, 750 HP, 1070 KG, 8,500 RPM, and RWD beside TRACK ONLY NOT FOR ROAD USE and Horacio Pagani's obsession quote."
     },
     {
         "id": "p1636",
-        "title": "Automotive A2-067",
+        "title": "Lamborghini Huracán Tecnica Red Wheel Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-067.jpg",
-        "description": "High-quality automotive poster – Automotive A2-067.",
-        "label": "a2-067.jpg"
+        "description": "640 HP naturally aspirated V10 intensity. Framed beneath a towering chrome A13 wheel close-up, twin views of a red-and-black Lamborghini Huracán Tecnica emerge from dramatic tire smoke.",
+        "label": "a2-067.jpg",
+        "seoTitle": "Lamborghini Huracán Tecnica Red Wheel Smoke Poster",
+        "metaDescription": "Red-and-black Lamborghini Huracán Tecnica amid billowing smoke beneath an oversized chrome A13 wheel close-up and 640 hp V10 specs.",
+        "seoAltText": "High-impact dark street-tuner poster topped by B&O, charging bull emblem, and A13 WHEELS over an enormous chrome Y-spoke wheel hub with red Lamborghini caliper and white HURACAN lettering; emerging from white tire smoke sit two views of a gloss red-and-black Lamborghini Huracán Tecnica (rear three-quarter with RPS L22 plate and front three-quarter) above white LAMBORGHINI title, 5.2 V10 / 350 KM/S / 640 HP specs, red-on-white TÉCNICA script, and DESIGNED BY EXPNSVX."
     },
     {
         "id": "p1637",
-        "title": "Automotive A2-068",
+        "title": "1969 Ford Mustang Boss 429 Green Retro Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-068.jpg",
-        "description": "High-quality automotive poster – Automotive A2-068.",
-        "label": "a2-068.jpg"
+        "description": "More than a car — it's a legend. Printed in distressed vintage parchment style, this 1969 Ford Mustang Boss 429 poster pairs dark green muscle with a classic 429 CI V8 engine cutout.",
+        "label": "a2-068.jpg",
+        "seoTitle": "1969 Ford Mustang Boss 429 Green Vintage Poster",
+        "metaDescription": "Aged parchment retro poster featuring a dark green 1969 Ford Mustang Boss 429 fastback, 429 CI V8 engine illustration, and 375 hp muscle specs.",
+        "seoAltText": "Distressed aged-parchment vintage muscle poster topped by slate-blue 1969, BUILT FOR DRIVERS. BORN TO BE WILD., and bold black MUSTANG lettering above a running black pony and tri-color stripes; a dark forest-green 1969 Ford Mustang Boss 429 fastback with hood scoop, 1969 plate, and chrome Magnum 500 wheels sits above MORE THAN A CAR. IT'S A LEGEND., BOSS 429 429 CI V8 375 HP 4-speed manual specs, detailed V8 engine drawing, quote, and blue FORD MUSTANG EST. 1964 footer."
     },
     {
         "id": "p1638",
-        "title": "Automotive A2-069",
+        "title": "Porsche 911 GT3 RS Blush Pink Cocoa Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-069.jpg",
-        "description": "High-quality automotive poster – Automotive A2-069.",
-        "label": "a2-069.jpg"
+        "description": "Soft blush meets 860 kg of downforce. Set against warm cocoa brown, this pastel pink Porsche 911 GT3 RS on bronze center-lock wheels shines beneath three crisp detail panels.",
+        "label": "a2-069.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Blush Pink Cocoa Studio Poster",
+        "metaDescription": "Soft blush-pink Porsche 911 GT3 RS on bronze center-lock wheels set against cocoa-brown studio backdrop, vertical detail strips, and 525 hp specs.",
+        "seoAltText": "Warm cocoa-brown studio poster topped by PORSCHE MOTORSPORT, Stuttgart crest, and italic GT3RS script above three staggered blush-tinted detail strips showing the rear deck, swan-neck wing and black rear wheel, and round headlamp; in front sits a pastel blush-pink Porsche 911 GT3 RS 991.2 coupe on bronze center-lock wheels with black aero trim above wide white PORSCHE 911 GT3RS typography, 860-kg downforce copy, and 525 HP | 296 KM/H | 3.2 S stats."
     },
     {
         "id": "p1639",
