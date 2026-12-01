@@ -8319,93 +8319,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1679",
-        "title": "Automotive A2-110",
+        "title": "Mercedes-Benz CLS Slate Grey Burgundy Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-110.jpg",
-        "description": "High-quality automotive poster – Automotive A2-110.",
-        "label": "a2-110.jpg"
+        "description": "Four-door coupe elegance. Finished in metallic slate grey on silver-lip BBS mesh wheels, this 2015 Mercedes-Benz CLS shines against rich burgundy tones and bold cream serif type.",
+        "label": "a2-110.jpg",
+        "seoTitle": "Mercedes-Benz CLS Slate Grey Burgundy Studio Art",
+        "metaDescription": "Metallic slate-grey 2015 Mercedes-Benz CLS four-door coupe on BBS mesh wheels against deep burgundy studio tones and cream CLS typography.",
+        "seoAltText": "Minimalist deep burgundy studio poster topped by a white Mercedes three-pointed star at top right above huge cream serif CLS and Mercedes headlines; a metallic slate-grey 2015 Mercedes-Benz CLS four-door coupe featuring diamond grille, LED headlamps, and deep-dish BBS mesh wheels sits on a crimson studio floor beside an editorial paragraph noting the 2004 segment launch and 5.5-liter AMG biturbo variants."
     },
     {
         "id": "p1680",
-        "title": "Automotive A2-111",
+        "title": "Nissan 180SX Candy Red Drift Kanji Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-111.jpg",
-        "description": "High-quality automotive poster – Automotive A2-111.",
-        "label": "a2-111.jpg"
+        "description": "Late-80s drift legend in candy red. Carve mountain bends with this Nissan 180SX poster showcasing an exposed roll cage, intercooler, carbon GT wing, and towering Nissan kanji.",
+        "label": "a2-111.jpg",
+        "seoTitle": "Nissan 180SX Candy Red Drift Kanji Forest Poster",
+        "metaDescription": "Candy-red Nissan 180SX widebody drift coupe with carbon GT wing and roll cage on a mountain bend beneath huge white Nissan kanji.",
+        "seoAltText": "Mountain-pass drift poster marked THE CAR SERIES, NISSAN, and 180SX across the top edge; colossal bold white Japanese kanji 日産 (Nissan) rise behind a glossy candy-red Nissan 180SX drift coupe sporting an S14-style front end, vented hood, exposed roll cage, front intercooler, black deep-dish wheels, and tall carbon GT wing carving a dark forested corner above bottom-left 1980s drift-icon copy."
     },
     {
         "id": "p1681",
-        "title": "Automotive A2-112",
+        "title": "BMW M4 GT3 Yellow Wildflower Sunset Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-112.jpg",
-        "description": "High-quality automotive poster – Automotive A2-112.",
-        "label": "a2-112.jpg"
+        "description": "Golden-hour race presence amid wildflowers. Lit by warm sunset beams, this metallic yellow-gold BMW M4 GT3 widebody coupe gleams in a vast field of orange-yellow blossoms.",
+        "label": "a2-112.jpg",
+        "seoTitle": "BMW M4 GT3 Yellow Wildflower Meadow Sunset Art",
+        "metaDescription": "Metallic olive-gold BMW M4 GT3 race car parked amid blooming golden wildflowers at sunset beneath bold FONTES Alegres typography.",
+        "seoAltText": "Warm sunset wildflower-field automotive poster featuring a top ruler scale, fy emblem, and giant white FONTES typography with yellow script Alegres; parked in a glowing field of golden-orange blossoms beneath soft sunset rays sits a metallic olive-yellow BMW M4 GT3 race car sporting FELPY side decals, glowing amber DRL headlights, vented hood, and tall rear GT wing above a bottom caption and barcode."
     },
     {
         "id": "p1682",
-        "title": "Automotive A2-113",
+        "title": "Max Verstappen #33 4x Champion Red Bull Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-113.jpg",
-        "description": "High-quality automotive poster – Automotive A2-113.",
-        "label": "a2-113.jpg"
+        "description": "Four consecutive crowns: 2021–2024. Set against a deep navy triple-arch backdrop, this Oracle Red Bull Racing tribute celebrates Max Verstappen #33 with his championship F1 car.",
+        "label": "a2-113.jpg",
+        "seoTitle": "Max Verstappen #33 4x Champion Red Bull F1 Poster",
+        "metaDescription": "Max Verstappen Oracle Red Bull Racing tribute poster celebrating his 2021–2024 F1 titles with victory pose, car profile, and #33 badge.",
+        "seoAltText": "Deep navy Formula 1 champion tribute poster topped by the white F1 logo and ORACLE Red Bull RACING mark over three arched monochrome portrait panels of Max Verstappen; in the foreground, Verstappen raises both index fingers in his Oracle Red Bull racing suit and white-and-red helmet above a side profile of his Oracle Red Bull Honda F1 race car, championship years 2021 2022 2023 2024, and bold footer MAX VERSTAPPEN | 33."
     },
     {
         "id": "p1683",
-        "title": "Automotive A2-114",
+        "title": "Porsche 911 GT3 RS Chalk Green Forest Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-114.jpg",
-        "description": "High-quality automotive poster – Automotive A2-114.",
-        "label": "a2-114.jpg"
+        "description": "Evergreen track presence. Framed by misty pine silhouettes, this chalk-grey Porsche 911 GT3 RS 992 pairs emerald-green center-lock wheels and swan-neck aero with 525 PS specs.",
+        "label": "a2-114.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Chalk & Green Forest Art Print",
+        "metaDescription": "Chalk-grey Porsche 911 GT3 RS with forest-green center-lock wheels framed against evergreen PORSCHE typography and 525 ps track metrics.",
+        "seoAltText": "Forest-green bordered studio poster labeled THE PORSCHE 911 GT3 RS and MADE BY DAVID COELLO at top corners over cursive white GT3RS and towering pine-textured white PORSCHE lettering; a chalk-grey Porsche 911 GT3 RS 992 coupe with forest-green multi-spoke center-lock wheels, green GT3 RS side stripe, and carbon swan-neck rear wing sits in rear-left three-quarter view above 386KW/525PS, 3.2 SECONDS, 296 KM/H specs, 860 kg downforce copy, and a green Porsche crest."
     },
     {
         "id": "p1684",
-        "title": "Automotive A2-115",
+        "title": "McLaren 720S White x Obanai Iguro Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-115.jpg",
-        "description": "High-quality automotive poster – Automotive A2-115.",
-        "label": "a2-115.jpg"
+        "description": "Precision of a serpent meets supercar agility. This Anime x Cars crossover pairs a pearl-white McLaren 720S with open dihedral doors and Demon Slayer's Obanai Iguro perched on the hood.",
+        "label": "a2-115.jpg",
+        "seoTitle": "McLaren 720S White x Obanai Iguro Anime Art Print",
+        "metaDescription": "Pearl-white McLaren 720S with dihedral doors raised featuring Demon Slayer's Obanai Iguro perched on the hood under bold MCLAREN text.",
+        "seoAltText": "Dark plum-indigo Anime x Cars crossover poster credited @furridzns beside McLaren x Demon Slayer branding and bold white 720S MCLAREN typography; Demon Slayer character Obanai Iguro in his black-and-white striped haori with white serpent Kaburamaru perches atop the hood of a pearl-white McLaren 720S with both dihedral doors lifted open; bottom section features a manga eye close-up inset, Obanai Iguro x Mclaren 720s title, McLaren mark, and serpent precision quote."
     },
     {
         "id": "p1685",
-        "title": "Automotive A2-116",
+        "title": "Koenigsegg Jesko Attack White Ghost Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-116.jpg",
-        "description": "High-quality automotive poster – Automotive A2-116.",
-        "label": "a2-116.jpg"
+        "description": "Extreme 1,400 kg downforce artistry. Framed beneath gold GHOST typography and the Koenigsegg shield, a pearl-white Jesko Attack with exposed carbon aero shines alongside anime flair.",
+        "label": "a2-116.jpg",
+        "seoTitle": "Koenigsegg Jesko Attack White Ghost Anime Poster",
+        "metaDescription": "Pearl-white Koenigsegg Jesko Attack hypercar with exposed carbon aero and active rear wing beneath gold GHOST typography and 1,400 kg specs.",
+        "seoAltText": "Cool slate-blue hypercar poster topped by the Koenigsegg shield, black Koenigsegg wordmark, and towering gold GHOST lettering; a pearl-white Koenigsegg Jesko Attack with exposed carbon roof stripe, gold aero pinstripes, carbon five-spoke Aircore wheels, red leather cabin, and high-downforce rear wing stands beside an anime character holding a dark sword over bottom outlined ATTACK lettering and 800–1,400 kg downforce copy."
     },
     {
         "id": "p1686",
-        "title": "Automotive A2-117",
+        "title": "Bugatti Chiron Black Orange Stripes Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-117.jpg",
-        "description": "High-quality automotive poster – Automotive A2-117.",
-        "label": "a2-117.jpg"
+        "description": "Chase the impossible past 400 km/h. This sleek black-and-tan highway poster spotlights a gloss black Bugatti Chiron with fiery orange hood stripes and 1,500 hp W16 power.",
+        "label": "a2-117.jpg",
+        "seoTitle": "Bugatti Chiron Black & Orange Stripes Road Poster",
+        "metaDescription": "Gloss black Bugatti Chiron with vivid orange racing stripes cruising dark tarmac beneath sand-tan CHIRON typography and 1,500 hp W16 copy.",
+        "seoAltText": "Black-and-sand-tan hypercar highway poster topped by four vertical photo slices of a black-and-orange Bugatti Chiron front fascia above bold sand-tan CHIRON block letters; cruising diagonally across striped dark asphalt sits a gloss black Bugatti Chiron with twin vibrant orange hood and roof stripes, black wheels, and quad LED headlamps above the black EB monogram and 1,500 hp 8.0-liter W16 400+ km/h copy."
     },
     {
         "id": "p1687",
-        "title": "Automotive A2-118",
+        "title": "Mercedes-AMG GT Gunmetal Widebody Graffiti Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-118.jpg",
-        "description": "High-quality automotive poster – Automotive A2-118.",
-        "label": "a2-118.jpg"
+        "description": "Autumn street stance concept. Parked dead-center on a tree-lined road, this gunmetal widebody Mercedes-AMG GT pops with a Panamericana grille and dripping emerald BABY graffiti.",
+        "label": "a2-118.jpg",
+        "seoTitle": "Mercedes-AMG GT Gunmetal Widebody Graffiti Poster",
+        "metaDescription": "Gunmetal widebody Mercedes-AMG GT concept parked on an autumn avenue beneath a glowing white halo and dripping emerald BABY graffiti tag.",
+        "seoAltText": "Moody autumn-street automotive concept poster marked MIRMEHDI SEYIDZADA at top and THIS IS FAN ART AND IS NOT REAL AI CONCEPT at upper left; a slammed metallic gunmetal widebody Mercedes-AMG GT coupe featuring a Panamericana vertical-slat grille, carbon front splitter, vented fenders, deep-dish black wheels, and rear wing sits centered on double yellow lines beneath a glowing white halo and dripping emerald-green BABY graffiti tag."
     },
     {
         "id": "p1688",
-        "title": "Automotive A2-119",
+        "title": "Ferrari F40 Rosso Corsa Red Trio Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-119.jpg",
-        "description": "High-quality automotive poster – Automotive A2-119.",
-        "label": "a2-119.jpg"
+        "description": "The ultimate expression of pure performance. Set in glowing crimson with three close-up panels of the red bucket seats, rear wing, and headlamps, this Ferrari F40 brings 471 hp V8 magic.",
+        "label": "a2-119.jpg",
+        "seoTitle": "Ferrari F40 Rosso Corsa Red Trio Spec Wall Poster",
+        "metaDescription": "Rosso Corsa Ferrari F40 on Speedline wheels set in deep crimson with three detail panels of the red cockpit, taillight, and 471 hp specs.",
+        "seoAltText": "Monochrome deep crimson Ferrari F40 spec poster marked F40 1987 - 1992 at top left over colossal dark red F40 backdrop numerals and three right-hand square insets depicting the rear F40 XXX taillights, red bucket-seat interior, and smoked headlamp; a Rosso Corsa Ferrari F40 coupe wearing front plate F40 XXX and silver five-star Speedline wheels sits on a reflective red floor above the yellow Ferrari badge, FERRARI F40 title, and 2.9L twin-turbo V8 471 hp / 324 km/h / 4.1s / 1100 kg icons."
     },
     {
         "id": "p1689",
