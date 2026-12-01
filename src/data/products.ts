@@ -9519,93 +9519,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1779",
-        "title": "Automotive A3-065",
+        "title": "Black & Gold Porsche 911 GT3 RS Tunnel Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-065.jpg",
-        "description": "High-quality automotive poster – Automotive A3-065.",
-        "label": "a3-065.jpg"
+        "description": "Black-and-gold Porsche 911 GT3 RS race build glowing inside a sunlit concrete tunnel with giant 911 typography.",
+        "label": "a3-065.jpg",
+        "seoTitle": "Black & Gold Porsche 911 GT3 RS Tunnel Poster",
+        "metaDescription": "Black Porsche 911 GT3 RS with bronze racing stripe, amber lights, and #365 livery inside a sunlit concrete tunnel under bold 911 text.",
+        "seoAltText": "Sunlight-streaked concrete tunnel poster highlighting a black-and-bronze Porsche 911 GT3 RS 991.2 race car wearing a bronze hood stripe, #365 door plate, GT3 skirt graphic, PORSCHE windshield banner, bronze wing endplates, and glowing amber headlights. Massive white 911 block numbers beneath spaced P O R S C H E fill the tunnel background, topped by GRAPHIC BY FINS&FENDERS and paired with a bottom Porsche crest and GT3 RS summary."
     },
     {
         "id": "p1780",
-        "title": "Automotive A3-066",
+        "title": "Silver Classic Porsche 959 Halftone Retro Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-066.jpg",
-        "description": "High-quality automotive poster – Automotive A3-066.",
-        "label": "a3-066.jpg"
+        "description": "Retro halftone dot-print tribute pairing the silver Porsche 959 Group B icon with an oversized taillight macro.",
+        "label": "a3-066.jpg",
+        "seoTitle": "Silver Porsche 959 Halftone Vintage Wall Poster",
+        "metaDescription": "Vintage navy halftone print showcasing a silver Porsche 959 twin-turbo AWD supercar beneath an oversized rear light-bar closeup and bold 959 numerals.",
+        "seoAltText": "Retro coarse halftone screenprint poster on deep navy blue featuring a crisp left-facing front-three-quarter silver Porsche 959 coupe with five-spoke wheels and integrated rear spoiler parked below an oversized halftone closeup of the 959 full-width red taillight panel and side bumper vents. Upper right displays condensed cream 959 numerals while the lower right shows the Stuttgart Porsche crest, PORSCHE wordmark, and AWD flat-six footer text."
     },
     {
         "id": "p1781",
-        "title": "Automotive A3-067",
+        "title": "Red Ferrari 488 GTB Studio & Cockpit Collage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-067.jpg",
-        "description": "High-quality automotive poster – Automotive A3-067.",
-        "label": "a3-067.jpg"
+        "description": "Scarlet-red Ferrari 488 GTB supercar studio poster with neon crown graffiti, cockpit inset, and V8 stats.",
+        "label": "a3-067.jpg",
+        "seoTitle": "Red Ferrari 488 GTB Studio & Cockpit Poster",
+        "metaDescription": "Rosso red Ferrari 488 GTB crimson studio showcase with yellow calipers, leather steering-wheel inset, crown graffiti, and 670 HP stats.",
+        "seoAltText": "Rich scarlet-red studio poster centering a Rosso Corsa Ferrari 488 GTB coupe with gloss black multi-spoke wheels, yellow brake calipers, and side intake scoops reflected on a crimson floor in front of huge cream FERRARI letters topped by glowing neon-red crown graffiti and 488 GTB. Lower section pairs a silver Ferrari shield, barcode 4880 GTB, red leather steering-wheel inset, attitude quote, and 670 HP / 3.9L V8 twin-turbo icons."
     },
     {
         "id": "p1782",
-        "title": "Automotive A3-068",
+        "title": "Volcano Orange McLaren P1 Neon Garage Floor Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-068.jpg",
-        "description": "High-quality automotive poster – Automotive A3-068.",
-        "label": "a3-068.jpg"
+        "description": "Orange McLaren P1 hypercar gleaming on a wet garage floor lit by glowing yellow street graffiti typography.",
+        "label": "a3-068.jpg",
+        "seoTitle": "Orange McLaren P1 Yellow Graffiti Garage Poster",
+        "metaDescription": "Orange McLaren P1 hybrid hypercar parked in a reflective dark garage illuminated by glowing bright yellow graffiti typography and white McLaren logo.",
+        "seoAltText": "Moody reflective workshop garage poster spotlighting a golden-orange McLaren P1 hypercar with exposed carbon side aero panels, black multi-spoke wheels, yellow calipers, and active rear spoiler mirrored on a glossy wet floor. Glowing bright yellow hand-drawn graffiti spelling MCLAREN and P1 illuminates the dark garage wall below a white McLaren header logo and ICHIGO tag, paired with FEARLESSLY FORWARD and 375-unit summary text below."
     },
     {
         "id": "p1783",
-        "title": "Automotive A3-069",
+        "title": "Blue Liberty Walk Honda NSX NA1 Modern Villa Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-069.jpg",
-        "description": "High-quality automotive poster – Automotive A3-069.",
-        "label": "a3-069.jpg"
+        "description": "Metallic cobalt-blue Liberty Walk widebody Honda NSX NA1 reflected on wet stone outside a modern glass residence.",
+        "label": "a3-069.jpg",
+        "seoTitle": "Blue Liberty Walk Honda NSX NA1 Villa Poster",
+        "metaDescription": "Cobalt-blue LB-Works widebody Honda NSX NA1 coupe with black 5-spoke wheels and rear GT wing parked on wet pavement outside a sleek glass villa.",
+        "seoAltText": "Architectural wet-pavement JDM poster displaying a cobalt-blue Liberty Walk LB-Works widebody Honda NSX NA1 coupe with riveted fender flares, carbon front splitter, black five-spoke wheels, LIBERTY WALK windshield banner, and tall rear wing mirrored below outside a glass-and-concrete house. Towering translucent HONDA NSX letters rise into the sky under 001 JDM LEGENDS and Japanese badges; bottom lists 3.0L V6 VTEC and 270HP specs."
     },
     {
         "id": "p1784",
-        "title": "Automotive A3-070",
+        "title": "Silver Nissan 240SX S13 Stance & Mesh Wheel Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-070.jpg",
-        "description": "High-quality automotive poster – Automotive A3-070.",
-        "label": "a3-070.jpg"
+        "description": "Slammed silver Nissan 240SX S13 with sleepy pop-up headlights set before a towering mesh wheel and Rising Sun type.",
+        "label": "a3-070.jpg",
+        "seoTitle": "Silver Nissan 240SX S13 Stance & Wheel Poster",
+        "metaDescription": "Lowered silver JDM Nissan 240SX S13 with half-raised pop-up headlights and cambered mesh wheels backed by a huge wheel macro and bold 240SX letters.",
+        "seoAltText": "Gritty car-meet collage featuring a slammed silver Nissan 240SX S13 fastback with half-open pop-up headlights, vented dark hood, front intercooler, aggressive bumper, and cambered multi-piece polished mesh wheels posed in front of a monochrome macro closeup of a deep-dish mesh wheel and silver quarter panel. Bold white 240SX block typography accented by a red Rising Sun disc spans the center beneath NISSAN and above 1988-1998 S13/S14 specs."
     },
     {
         "id": "p1785",
-        "title": "Automotive A3-071",
+        "title": "Sky Blue BMW M4 GT3 Straight-Front Motorsport Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-071.jpg",
-        "description": "High-quality automotive poster – Automotive A3-071.",
-        "label": "a3-071.jpg"
+        "description": "Symmetrical monochrome sky-blue portrait of a BMW M4 GT3 endurance racer with glowing orange seats and specs.",
+        "label": "a3-071.jpg",
+        "seoTitle": "Sky Blue BMW M4 GT3 Front Symmetry Race Poster",
+        "metaDescription": "Metallic sky-blue BMW M4 GT3 race car in symmetrical head-on view showcasing carbon hood vents, orange bucket seats, swan-neck wing, and 590 HP stats.",
+        "seoAltText": "Monochrome sky-blue motorsport studio poster presenting a symmetrical dead-on front portrait of a sky-blue BMW M4 GT3 race car with twin carbon hood extractors, black GT3 kidney grilles, glowing angular LED headlights, dive planes, high rear GT wing, and bright orange cockpit bucket seats. Large faded sky-blue BMW block letters fill the upper backdrop; bottom text displays BMW M4 GT3, 590 horsepower, and 300+ km/h stats."
     },
     {
         "id": "p1786",
-        "title": "Automotive A3-072",
+        "title": "Crimson Classic Porsche 911 Turbo Cinema Blur Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-072.jpg",
-        "description": "High-quality automotive poster – Automotive A3-072.",
-        "label": "a3-072.jpg"
+        "description": "Cinematic red metallic classic Porsche 911 Turbo 930 bathed in warm backlight and framed by red motion-blur bokeh.",
+        "label": "a3-072.jpg",
+        "seoTitle": "Crimson Classic Porsche 911 Turbo Cinema Poster",
+        "metaDescription": "Glossy crimson classic Porsche 911 Turbo 930 with Fuchs wheels and whale-tail spoiler framed by warm sunset haze and cinematic bokeh streaks.",
+        "seoAltText": "Atmospheric movie-poster style artwork featuring a gleaming metallic crimson classic Porsche 911 Turbo 930 coupe with whale-tail spoiler, black accordion bumpers, amber indicators, and classic black-centered five-spoke Fuchs wheels on sunlit tarmac framed by dramatic crimson and charcoal foreground blur. Upper header reads AI CONTENT CREATOR CAPTURES JUDD'S; lower section presents clean red PORSCHE lettering over tiny stylized billing credits."
     },
     {
         "id": "p1787",
-        "title": "Automotive A3-073",
+        "title": "Neon Lime Porsche 911 GT3 RS Wheel Portal Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-073.jpg",
-        "description": "High-quality automotive poster – Automotive A3-073.",
-        "label": "a3-073.jpg"
+        "description": "Acid-lime Porsche 911 GT3 RS emerging through a glowing Brixton Forged wheel barrel with bubbly retro typography.",
+        "label": "a3-073.jpg",
+        "seoTitle": "Acid Lime Porsche 911 GT3 RS Wheel Portal Poster",
+        "metaDescription": "Acid-lime Porsche 911 GT3 RS 991.2 speeding through a glowing Brixton Forged deep-dish wheel portal wrapped in 70s-style neon-green typography.",
+        "seoAltText": "Vibrant neon-lime digital automotive manipulation showing an acid-yellow-green Porsche 911 GT3 RS 991.2 coupe with carbon hood and GT3 RS side script emerging from inside a giant glowing Brixton Forged step-lip wheel barrel wrapped in golden sunflare. Bubbly neon-lime retro script spelling Porsche arches across the top beside white GT3RS text, accented by brushed PORSCHE art, blurred bottom specs, and POSTER BY zypuxh."
     },
     {
         "id": "p1788",
-        "title": "Automotive A3-074",
+        "title": "Violet Purple Porsche 911 GT3 RS Dual-View Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-074.jpg",
-        "description": "High-quality automotive poster – Automotive A3-074.",
-        "label": "a3-074.jpg"
+        "description": "Iridescent ultraviolet Porsche 911 GT3 RS 992 with cobalt-blue center-lock wheels and a purple side profile inset.",
+        "label": "a3-074.jpg",
+        "seoTitle": "Violet Purple Porsche 911 GT3 RS Studio Poster",
+        "metaDescription": "Iridescent violet-purple Porsche 911 GT3 RS 992 with cobalt center-lock wheels, swan-neck wing, and profile inset on deep violet studio.",
+        "seoAltText": "Monochrome deep-violet studio poster spotlighting a glossy iridescent purple Porsche 911 GT3 RS 992 coupe with metallic royal-blue center-lock wheels, front fender louvers, black aero splitter, and swan-neck wing framed beneath lavender 911 and tall PORSCHE block typography. Lower panel prints light violet PORSCHE 911 GT3 RS lettering over stylized footer copy beside a crisp left-facing side profile inset of the same purple GT3 RS."
     },
     {
         "id": "p1789",
