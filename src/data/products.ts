@@ -10359,30 +10359,39 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1849",
-        "title": "Automotive A3-135",
+        "title": "Mercedes-AMG Petronas W15 #44 Formula 1 Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-135.jpg",
-        "description": "High-quality automotive poster – Automotive A3-135.",
-        "label": "a3-135.jpg"
+        "description": "Symmetrical stone-grey Formula 1 editorial poster spotlighting the #44 Mercedes-AMG Petronas W15 race car.",
+        "label": "a3-135.jpg",
+        "seoTitle": "Mercedes-AMG Petronas W15 #44 Formula 1 Poster",
+        "metaDescription": "Symmetrical front view of the #44 Mercedes-AMG Petronas W15 Formula 1 car with teal Petronas livery against towering emerald MERCEDES lettering.",
+        "seoAltText": "Clean off-white Formula 1 technical grid poster featuring a dead-on front view of the #44 Mercedes-AMG Petronas W15 race car wearing black, silver, and Petronas-teal livery with SAP, Akodis, Pirelli, and Petronas Syntium sponsors. Towering teal vertical MERCEDES lettering spans behind the rear wing beneath AMG Petronas and 20 24 headers, framed by left W15 spec gauges, diagonal teal bars, coordinates, and the Formula 1 emblem."
     },
     {
         "id": "p1850",
-        "title": "Automotive A3-136",
+        "title": "Metallic Purple Lamborghini Diablo Wedge Collage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-136.jpg",
-        "description": "High-quality automotive poster – Automotive A3-136.",
-        "label": "a3-136.jpg"
+        "description": "Custom metallic violet Lamborghini Diablo wedge build on deep-dish mesh wheels framed by four white detail crops.",
+        "label": "a3-136.jpg",
+        "seoTitle": "Purple Lamborghini Diablo Wedge Collage Poster",
+        "metaDescription": "Metallic violet widebody Lamborghini wedge coupe on gold-center deep-dish mesh wheels framed by four white bodywork insets and serif title.",
+        "seoAltText": "Deep plum-violet editorial collage featuring a glossy purple custom widebody Lamborghini Diablo-era wedge supercar riding on gold-centered deep-dish mesh wheels with stepped chrome lips in front of blurred macro bodywork and bold white serif DIABLO lettering. Upper margin layers four overlapping white-bordered nose, roof, and headlight insets above a barcode, gold Lamborghini bull crest, spec banner, and twin purple text blocks."
     },
     {
         "id": "p1851",
-        "title": "Automotive A3-137",
+        "title": "Ultraviolet Purple McLaren 765LT Dual-View Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-137.jpg",
-        "description": "High-quality automotive poster – Automotive A3-137.",
-        "label": "a3-137.jpg"
+        "description": "Iridescent ultraviolet McLaren 765LT supercar in sleek studio profile backed by an overhead view and rear insets.",
+        "label": "a3-137.jpg",
+        "seoTitle": "Ultraviolet Purple McLaren 765LT Studio Poster",
+        "metaDescription": "Iridescent purple McLaren 765LT coupe in sleek side profile beneath giant lilac McLAREN letters, overhead view, and twin rear taillight insets.",
+        "seoAltText": "Vibrant ultraviolet monochrome studio poster showcasing a glowing purple McLaren 765LT Longtail supercar in crisp left-facing side profile with black multi-spoke wheels, orange brake calipers, sculpted side doors, and raised rear wing beneath bold lilac McLAREN typography and a top-down violet roof closeup. Bottom displays italic lilac 765LT header, lightweight supercar copy, and two stacked rear exhaust and tail insets."
     }
 ];
 
