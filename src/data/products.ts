@@ -7959,93 +7959,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1649",
-        "title": "Automotive A2-080",
+        "title": "1970 Dodge Challenger R/T Purple Classic Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-080.jpg",
-        "description": "High-quality automotive poster – Automotive A2-080.",
-        "label": "a2-080.jpg"
+        "description": "Classic muscle, pure attitude. Finished in Plum Crazy purple with a shaker hood scoop and white-letter radial tires, this 1970 Dodge Challenger R/T poster celebrates Street Legends.",
+        "label": "a2-080.jpg",
+        "seoTitle": "1970 Dodge Challenger R/T Purple Classic Poster",
+        "metaDescription": "Plum Crazy purple 1970 Dodge Challenger R/T with shaker hood scoop, white-letter tires, rear taillight inset, and bold DODGE studio lettering.",
+        "seoAltText": "Plum-purple classic muscle studio poster dominated by towering faded lilac DODGE lettering behind a glossy Plum Crazy purple 1970 Dodge Challenger R/T coupe with shaker hood scoop, quad round headlamps, hood pins, DODGE front plate, and five-spoke chrome wheels with BFGoodrich white-letter tires; bottom left pairs STREET LEGENDS, kanji 伝説, rear taillight inset, and VIN barcode above CLASSIC MUSCLE. PURE ATTITUDE. heritage text and a purple US flag emblem."
     },
     {
         "id": "p1650",
-        "title": "Automotive A2-081",
+        "title": "Ford GT Sapphire Blue White Stripes Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-081.jpg",
-        "description": "High-quality automotive poster – Automotive A2-081.",
-        "label": "a2-081.jpg"
+        "description": "Inspired by the legendary GT40. Draped in metallic sapphire blue with twin white racing stripes, this Ford GT poster pairs aerodynamic carbon styling with midnight studio drama.",
+        "label": "a2-081.jpg",
+        "seoTitle": "Ford GT Sapphire Blue White Stripes Studio Poster",
+        "metaDescription": "Metallic sapphire-blue Ford GT supercar with twin white racing stripes on a midnight navy backdrop beneath bold FORD gradient typography.",
+        "seoAltText": "Deep midnight-navy supercar poster marked Ford GT40 at top left, white Ford oval at top center, and Design by rdzgraphix at top right over colossal ice-blue-to-white gradient FORD lettering; a metallic sapphire-blue Ford GT coupe with twin white racing stripes, flying buttresses, red calipers, and silver five-split-spoke wheels sits angled front-left above white Ford GT typography, twin headlight and wheel thumbnails, and twin-turbo V6 summary copy."
     },
     {
         "id": "p1651",
-        "title": "Automotive A2-082",
+        "title": "1988 Ferrari F40 Royal Purple Coastal Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-082.jpg",
-        "description": "High-quality automotive poster – Automotive A2-082.",
-        "label": "a2-082.jpg"
+        "description": "Raw 1988 speed in rare royal purple. Framed beneath three coastal mountain road close-ups, this metallic purple Ferrari F40 pairs Speedline five-star wheels with classic Italian heritage.",
+        "label": "a2-082.jpg",
+        "seoTitle": "1988 Ferrari F40 Royal Purple Coastal Collage Art",
+        "metaDescription": "Metallic royal-purple 1988 Ferrari F40 coupe on five-star Speedline wheels framed beneath three coastal detail strips and Scuderia shield.",
+        "seoAltText": "Cool concrete-grey collage poster topped by the yellow Scuderia Ferrari shield over three coastal cliffside photo panels showing the front hood, center-lock five-star Speedline wheel hub, and F40 embossed rear wing; below sits a metallic royal-purple 1988 Ferrari F40 coupe in front-left three-quarter view with smoked headlamp covers, yellow fender shields, and NACA side ducts overlapping giant lilac 1988 numerals, black FERRARI F40 title, and LUXURYBET88 footer text."
     },
     {
         "id": "p1652",
-        "title": "Automotive A2-083",
+        "title": "BMW M3 E30 Cherry Red Autumn Barn Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-083.jpg",
-        "description": "High-quality automotive poster – Automotive A2-083.",
-        "label": "a2-083.jpg"
+        "description": "A motorsport icon among fallen autumn leaves. Inside a rustic timber garage, a glossy cherry-red BMW M3 E30 sits on BBS mesh wheels beneath bold white BMW lettering and red E30 script.",
+        "label": "a2-083.jpg",
+        "seoTitle": "BMW M3 E30 Cherry Red Autumn Barn Garage Poster",
+        "metaDescription": "Gloss cherry-red BMW M3 E30 coupe parked on golden fallen leaves inside a rustic warehouse garage beneath bold white BMW lettering.",
+        "seoAltText": "Moody timber-barn garage poster dusted with golden autumn leaves across the floor; a glossy cherry-red BMW M3 E30 coupe with twin circular headlamps, black-slatted chrome kidney grilles, amber front indicators, front chin spoiler, rear wing, and silver-lipped BBS mesh wheels sits parked angled front-left in front of towering white BMW block typography topped by thin red cursive E30 script, above bold white BMW M3 E30 title and motorsport legacy copy."
     },
     {
         "id": "p1653",
-        "title": "Automotive A2-084",
+        "title": "Nissan Skyline GT-R R34 Teal Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-084.jpg",
-        "description": "High-quality automotive poster – Automotive A2-084.",
-        "label": "a2-084.jpg"
+        "description": "Where timeless JDM design meets raw twin-turbo power. Finished in electric turquoise teal on gunmetal alloys, this Nissan Skyline GT-R R34 poster pops with white graffiti lettering.",
+        "label": "a2-084.jpg",
+        "seoTitle": "Nissan Skyline GT-R R34 Teal Dark Studio Poster",
+        "metaDescription": "Metallic turquoise-teal Nissan Skyline GT-R R34 coupe on gunmetal wheels framed with graffiti NISSAN GTR lettering and close-up insets.",
+        "seoAltText": "Dark slate-and-teal studio JDM poster topped by a white Nissan circle badge over an oversized turquoise R34 fender and mirror close-up; cyan SKYLINE and giant white NISSAN typography rise behind a metallic turquoise-teal Nissan Skyline GT-R R34 coupe with gunmetal multi-spoke wheels, red brake calipers, front intercooler, and rear wing; below sit white jagged graffiti NISSAN GTR lettering, twin wheel and headlight detail insets, and English Skyline heritage copy."
     },
     {
         "id": "p1654",
-        "title": "Automotive A2-085",
+        "title": "Vintage Classic Coupe Golden Halftone Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-085.jpg",
-        "description": "High-quality automotive poster – Automotive A2-085.",
-        "label": "a2-085.jpg"
+        "description": "A quiet reminder that great design never ages. Framed in golden halftone sunlight, a classic bronze-red American vintage coupe rests in tall grass beneath cream TIMELESS typography.",
+        "label": "a2-085.jpg",
+        "seoTitle": "Vintage Classic Coupe Golden Halftone Meadow Art",
+        "metaDescription": "Golden halftone print of a classic bronze-red American vintage coupe parked in sunlit meadow grass beneath towering cream TIMELESS letters.",
+        "seoAltText": "Warm halftone-textured vintage automotive poster labeled POSTER DESIGN, VINTAGE., and LEGACY. with a top-right barcode and sketched stars at bottom left; colossal condensed cream TIMELESS lettering rises behind a classic two-tone bronze-red American vintage two-door coupe with chrome bumpers, quad headlights, and whitewall tires parked in sunlit meadow grass beneath leafy trees, above footer text reading 'A QUIET REMINDER THAT GREAT DESIGN NEVER AGES.'"
     },
     {
         "id": "p1655",
-        "title": "Automotive A2-086",
+        "title": "BMW E30 Silver Classic BBS Mesh Alley Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-086.jpg",
-        "description": "High-quality automotive poster – Automotive A2-086.",
-        "label": "a2-086.jpg"
+        "description": "1982–1994 timeless rear-wheel-drive style. Parked on gravel beside a corrugated garage, this silver BMW E30 on classic BBS mesh wheels pops with bold white graffiti typography.",
+        "label": "a2-086.jpg",
+        "seoTitle": "BMW E30 Silver Classic BBS Mesh Urban Alley Print",
+        "metaDescription": "Metallic silver BMW E30 coupe on basketweave BBS mesh wheels parked in an urban alley under white BMW graffiti and 1982–1994 copy.",
+        "seoAltText": "Urban alley street poster topped by a white BMW roundel over an oversized close-up of a silver BBS basketweave wheel and tire; a clean metallic silver BMW E30 with quad circular headlights, amber bumper signals, chin valence, and silver mesh wheels sits on gravel beside a garage beneath dynamic white brush-graffiti BMW lettering and stacked E30 text; bottom left features 1982-1994 French sports-icon copy opposite a hollow white ///M outline at bottom right."
     },
     {
         "id": "p1656",
-        "title": "Automotive A2-087",
+        "title": "Mercedes-AMG GT 63 Candy Red Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-087.jpg",
-        "description": "High-quality automotive poster – Automotive A2-087.",
-        "label": "a2-087.jpg"
+        "description": "Four-door twin-turbo V8 authority. Reflected on a glossy crimson studio floor, this candy-red Mercedes-AMG GT 63 pairs a Panamericana grille and rear wing with street graffiti flair.",
+        "label": "a2-087.jpg",
+        "seoTitle": "Mercedes-AMG GT 63 Candy Red Studio Luxury Poster",
+        "metaDescription": "Candy-red Mercedes-AMG GT 63 4-Door Coupe with Panamericana grille on a crimson studio floor beneath giant white MERCEDES lettering.",
+        "seoAltText": "Crimson studio luxury performance poster topped by a dark red halo graffiti tag and ///AMG logo over colossal white MERCEDES block letters; a glossy candy-red Mercedes-AMG GT 63 4-Door Coupe with Panamericana vertical-slat grille, black multi-spoke wheels, red brake calipers, and fixed rear wing stands reflected on a red floor above white MERCEDES AMG GT 63 typography, vertical barcode, rear-angle inset thumbnail, and 4.0L V8 description."
     },
     {
         "id": "p1657",
-        "title": "Automotive A2-088",
+        "title": "Chevrolet Corvette C8 Orange Graffiti Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-088.jpg",
-        "description": "High-quality automotive poster – Automotive A2-088.",
-        "label": "a2-088.jpg"
+        "description": "Mid-engine Corvette energy under open sky. Parked on wet tarmac beneath bold orange stacked CORVETTE street lettering, this Torch-orange Corvette C8 pairs split aero details with V8 legacy.",
+        "label": "a2-088.jpg",
+        "seoTitle": "Chevrolet Corvette C8 Orange Street Graffiti Art",
+        "metaDescription": "Torch-orange Chevrolet Corvette C8 coupe on wet tarmac beneath bold orange stacked CORVETTE graffiti lettering and aerodynamic detail insets.",
+        "seoAltText": "Bright blue-sky street-art automotive poster marked with a checkered icon and CE at top right; stacked hand-drawn orange CORVETTE graffiti lettering rises with a white spray-painted X behind a glossy orange-red Chevrolet Corvette C8 Stingray coupe with black five-spoke red-lipped wheels and carbon aero splitter parked on wet tarmac; lower layout includes two framed insets of the side intake and front bumper alongside 2020 C8 mid-engine heritage notes."
     },
     {
         "id": "p1658",
-        "title": "Automotive A2-089",
+        "title": "Porsche 911 964 Signal Orange RWB Mesh Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-089.jpg",
-        "description": "High-quality automotive poster – Automotive A2-089.",
-        "label": "a2-089.jpg"
+        "description": "Widebody 964 sculpture in Signal Orange. Set before an oversized gold BBS mesh wheel close-up and sweeping white Porsche script, this classic Porsche 964 radiates air-cooled attitude.",
+        "label": "a2-089.jpg",
+        "seoTitle": "Porsche 911 964 Signal Orange RWB Mesh Poster",
+        "metaDescription": "Signal-orange widebody Porsche 911 (964) on gold BBS mesh wheels framed beneath cursive white Porsche script and oversized rear wing detail.",
+        "seoAltText": "Warm sunset-copper studio poster featuring a colossal background close-up of a Signal Orange widebody Porsche 911 (964) rear fender, tall ducktail-biplane wing, and deep-dish BBS RS mesh wheel overlaid with flowing white cursive Porsche script; in the foreground sits the full Signal Orange widebody 964 coupe with gold BBS mesh wheels and Recaro bucket seats above PORSCHE 964 title, Stuttgart crest, 1988–1994 history copy, and coastal rear-angle thumbnail."
     },
     {
         "id": "p1659",
