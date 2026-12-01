@@ -9999,93 +9999,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1819",
-        "title": "Automotive A3-105",
+        "title": "White BMW M3 CS Touring F81 Wagon Smoke Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-105.jpg",
-        "description": "High-quality automotive poster – Automotive A3-105.",
-        "label": "a3-105.jpg"
+        "description": "Custom Alpine White BMW M3 CS Touring F81 build on BBS mesh wheels surrounded by tire smoke and F81 graffiti.",
+        "label": "a3-105.jpg",
+        "seoTitle": "White BMW M3 CS Touring F81 Wagon Smoke Poster",
+        "metaDescription": "Custom white BMW M3 CS Touring F81 sports wagon on gold-center BBS mesh wheels emerging from white smoke before bold F81 graffiti lettering.",
+        "seoAltText": "Smoky grey automotive collage centering a custom Alpine White BMW M3 CS Touring F81 wagon wearing German plate B YE 63, carbon front splitter, aggressive fender vents, and polished deep-dish BBS mesh wheels with gold centers emerging from dense white smoke. Behind it looms a giant wheel-arch closeup stamped BBS beneath fluffy white hand-lettered F81 and BMW graffiti, 2019 Essen Motor Show Fullcartuning story copy, and bottom absolutely. text."
     },
     {
         "id": "p1820",
-        "title": "Automotive A3-106",
+        "title": "White Nissan GT-R R35 Liberty Walk Mount Fuji Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-106.jpg",
-        "description": "High-quality automotive poster – Automotive A3-106.",
-        "label": "a3-106.jpg"
+        "description": "Widebody white Nissan GT-R R35 with yellow headlights posed beneath autumn maple leaves and Mount Fuji skyline.",
+        "label": "a3-106.jpg",
+        "seoTitle": "White Nissan GT-R R35 Liberty Walk Mt Fuji Poster",
+        "metaDescription": "Widebody white Nissan GT-R R35 with yellow headlights, riveted arches, and black wing parked before Mount Fuji under bright yellow NISSAN text.",
+        "seoAltText": "Twilight Japanese scenic poster spotlighting a widebody white Nissan GT-R R35 featuring riveted fender flares, bright yellow-tinted headlights, front splitter rods, black deep-dish wheels, CarPhysics windshield strip, and tall GT wing on stone pavement beneath red maple branches and snow-capped Mount Fuji. Vivid chartreuse NISSAN block letters and white script R35 dominate the sky above bottom-left 565 hp specs and a framed GT-R inset."
     },
     {
         "id": "p1821",
-        "title": "Automotive A3-107",
+        "title": "Silver BMW M3 E30 Technical Spec Sheet Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-107.jpg",
-        "description": "High-quality automotive poster – Automotive A3-107.",
-        "label": "a3-107.jpg"
+        "description": "Clean museum editorial spec sheet poster of a silver BMW M3 E30 featuring blueprints, 1982-1994 history, and specs.",
+        "label": "a3-107.jpg",
+        "seoTitle": "Silver BMW M3 E30 Technical Spec Sheet Poster",
+        "metaDescription": "Silver classic BMW M3 E30 collector spec sheet on pale grey combining studio portrait, measured side blueprint, 1982-1994 history, and BMW roundel.",
+        "seoAltText": "Detailed light-grey museum spec-sheet poster featuring a silver BMW M3 E30 coupe angled front-three-quarter wearing BMW M3 plate, M tricolor grille badge, quad round lamps, and deep-dish five-spoke wheels beneath bold black BMW E30 and SHEER DRIVING PLEASURE headers. Right side displays a measured side profile with 164.5 cm width, 138 cm height, and 432.5 cm length dimensions beside BMW roundel, Claus Luthe credits, and engine displacement stats."
     },
     {
         "id": "p1822",
-        "title": "Automotive A3-108",
+        "title": "Black Mercedes-Benz W124 Coupe Aero Monoblock Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-108.jpg",
-        "description": "High-quality automotive poster – Automotive A3-108.",
-        "label": "a3-108.jpg"
+        "description": "Gloss black two-tone Mercedes-Benz W124 coupe on polished aero disc wheels set before brutalist concrete arches.",
+        "label": "a3-108.jpg",
+        "seoTitle": "Black Mercedes-Benz W124 Coupe Brutalist Poster",
+        "metaDescription": "Gloss black two-tone Mercedes-Benz W124 coupe lowered on polished aero monoblock wheels before monochrome concrete architecture and white text.",
+        "seoAltText": "Monochrome architectural street poster highlighting a lowered black two-tone Mercedes-Benz W124 coupe with grey lower body cladding, classic chrome grille, amber turn signals, and polished flat-face aero monoblock wheels parked before sweeping brutalist concrete columns and ramps. Giant stacked white MERCEDES BENZ typography rises behind the cabin below a top-left three-pointed star and above Bruno Sacco W124 tribute copy."
     },
     {
         "id": "p1823",
-        "title": "Automotive A3-109",
+        "title": "Red Bull Racing Honda #1 Formula 1 Top-Down Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-109.jpg",
-        "description": "High-quality automotive poster – Automotive A3-109.",
-        "label": "a3-109.jpg"
+        "description": "Bird's-eye overhead studio shot of the #1 Red Bull Racing Honda Formula 1 car over bold white lettering on navy.",
+        "label": "a3-109.jpg",
+        "seoTitle": "Red Bull Racing Honda #1 F1 Top-Down Navy Poster",
+        "metaDescription": "Overhead navy Formula 1 poster centering the #1 Red Bull Racing Honda race car across bold white RED BULL typography and team twin-bull crest.",
+        "seoAltText": "Deep midnight-navy overhead motorsport poster presenting a straight bird's-eye top-down photograph of the #1 Red Bull Racing Honda Formula 1 car showcasing yellow-and-red bull livery on the nose and engine cover, Oracle, Citrix, Esso, and Honda sponsors, and yellow-sidewalled slick tires. Giant bold white RED BULL letters cross beneath the chassis below the twin-bull Red Bull header logo, stylized footer print, and Advaith Parimisetti credit."
     },
     {
         "id": "p1824",
-        "title": "Automotive A3-110",
+        "title": "Black Mercedes-Benz W140 S-Class Green Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-110.jpg",
-        "description": "High-quality automotive poster – Automotive A3-110.",
-        "label": "a3-110.jpg"
+        "description": "Distressed forest-green editorial poster spotlighting a black Mercedes-Benz W140 S-Class nose and serif typography.",
+        "label": "a3-110.jpg",
+        "seoTitle": "Black Mercedes-Benz W140 S-Class Green Poster",
+        "metaDescription": "Vintage textured forest-green poster featuring the cropped front fascia and AMG-style wheels of a black 1991 Mercedes-Benz W140 S-Class flagship.",
+        "seoAltText": "Textured emerald-green vintage editorial poster focusing on a cropped left front-quarter studio view of a lowered glossy black Mercedes-Benz W140 S-Class luxury sedan displaying its slatted chrome grille, standing three-pointed star ornament, rectangular clear headlamps, and black five-spoke star wheels with polished lips. Upper left features classic cream serif Mercedes W140 lettering above a 1991 V12 heritage paragraph."
     },
     {
         "id": "p1825",
-        "title": "Automotive A3-111",
+        "title": "Grey Ford Mustang Akatsuki Naruto Crossover Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-111.jpg",
-        "description": "High-quality automotive poster – Automotive A3-111.",
-        "label": "a3-111.jpg"
+        "description": "Gunmetal S550 Ford Mustang with red Akatsuki hood cloud paired with straw-hat shinobi crossover art and insets.",
+        "label": "a3-111.jpg",
+        "seoTitle": "Grey Ford Mustang Akatsuki Naruto Crossover Poster",
+        "metaDescription": "Dark charcoal S550 Ford Mustang with red Akatsuki hood decal and Steeda banner paired with masked Naruto crossover artwork over bold red MUSTANG text.",
+        "seoAltText": "Smoky dark anime crossover poster pairing a dead-on front charcoal-grey S550 Ford Mustang featuring a Steeda windshield banner, glowing left headlight lens flare, Cobra-badged grille, and red Akatsuki cloud hood decal with a straw-hatted black-cloak Akatsuki shinobi behind the roof. Giant red MUSTANG letters flanked by white FORD and GT 2019 overlay a zoomed rear Mustang taillight panel below NARUTO and pony corner badges."
     },
     {
         "id": "p1826",
-        "title": "Automotive A3-112",
+        "title": "Red 1966 Ford Mustang Shelby GT350 Heritage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-112.jpg",
-        "description": "High-quality automotive poster – Automotive A3-112.",
-        "label": "a3-112.jpg"
+        "description": "Classic crimson-and-white striped 1966 Ford Mustang Shelby GT350 framed on textured grey with checkered insets.",
+        "label": "a3-112.jpg",
+        "seoTitle": "Red 1966 Ford Mustang Shelby GT350 Heritage Poster",
+        "metaDescription": "Red 1966 Ford Mustang GT350 fastback with twin white racing stripes and rocker script framed on crimson with checkered flag rear and grille insets.",
+        "seoAltText": "Tactile oatmeal-grey textured collector print framing a deep crimson square centered with a crisp side-front view of a red 1966 Ford Mustang GT350 fastback boasting twin white hood stripes, white G.T. 350 rocker striping, hood scoop, and silver 10-spoke wheels. Bold red header reads Ford mustang and 1966 above crisp Shelby G.T cursive script, while bottom horizontal strips combine black-and-white checkered bars with rear and pony-grille insets."
     },
     {
         "id": "p1827",
-        "title": "Automotive A3-113",
+        "title": "Crimson Widebody Toyota Supra MK4 Samurai Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-113.jpg",
-        "description": "High-quality automotive poster – Automotive A3-113.",
-        "label": "a3-113.jpg"
+        "description": "Deep red hycade widebody Toyota Supra MK4 paired with a katana-wielding samurai warrior against scarlet and white type.",
+        "label": "a3-113.jpg",
+        "seoTitle": "Crimson Toyota Supra MK4 Hycade Samurai Poster",
+        "metaDescription": "Deep crimson hycade widebody Toyota Supra MK4 rear-three-quarter with katana samurai illustration, white SUPRA letters, and two front-wheel insets.",
+        "seoAltText": "Textured deep-crimson anime crossover poster spotlighting a rear-three-quarter metallic red hycade widebody Toyota Supra MK4 fitted with deep bronze-lip aero wheels, vented fenders, hycade plate, and wide Supra wing beside a katana-drawing kimono samurai warrior. Giant white SUPRA block typography beneath Toyoto Supra MK4 sits above Jasurbek Botiraliev header credits, 2JZ-GTE 276 hp specs bottom left, and two square wheel/nose insets."
     },
     {
         "id": "p1828",
-        "title": "Automotive A3-114",
+        "title": "Rosso Ferrari SF90 Maroon Triptych Study Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-114.jpg",
-        "description": "High-quality automotive poster – Automotive A3-114.",
-        "label": "a3-114.jpg"
+        "description": "Sleek Rosso Corsa Ferrari SF90 Stradale profile fronted across three vertical white-backed rear and nose slices.",
+        "label": "a3-114.jpg",
+        "seoTitle": "Rosso Ferrari SF90 Maroon Triptych Studio Poster",
+        "metaDescription": "Rosso red Ferrari SF90 Stradale side profile with yellow calipers posed across three vertical rear and nose cutout panels on deep maroon with crest.",
+        "seoAltText": "Deep burgundy-maroon studio triptych poster centering a crisp left-facing profile of a Rosso red Ferrari SF90 Stradale with black 10-spoke wheels, yellow calipers, side aero intake, and black sill in front of three white-backed vertical detail panels showing the quad-lamp rear and sculpted nose. Upper corners display serif Ferrari, the yellow Ferrari shield, and a top-right wheel macro above bold white Ferrari SF90 and 20 24 corner numbers."
     },
     {
         "id": "p1829",
