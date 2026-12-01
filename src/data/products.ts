@@ -6999,93 +6999,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1569",
-        "title": "Automotive A1-121",
+        "title": "BMW M3 E46 CSL Silver Metallic Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-121.jpg",
-        "description": "High-quality automotive poster – Automotive A1-121.",
-        "label": "a1-121.jpg"
+        "description": "Speed isn't everything — precision is key. This textured silver-and-slate studio poster celebrates the collector BMW M3 E46 CSL with its 3.2L inline-six specs and M stripe heritage.",
+        "label": "a1-121.jpg",
+        "seoTitle": "BMW M3 E46 CSL Silver Metallic Studio Spec Poster",
+        "metaDescription": "Gritty silver studio poster of the BMW M3 E46 CSL coupe with textured M3 lettering, 355 hp 3.2L inline-six specs, and BMW roundel heritage.",
+        "seoAltText": "Textured silver-and-slate industrial studio poster headed by the quote 'Speed isn't everything precision is key.' and slanted stripe bars; a silver metallic BMW M3 E46 CSL coupe sits on glossy concrete in front of giant distressed silver M3 lettering and BMW M3 E46 CSL title; the lower half features the BMW roundel beside BAYERISCHE MOTOREN WERKE and SPORT CAR at left, paired at right with CSL summary text and specs listing 3.2L inline-six, 355 hp @ 7,900 rpm, 273 lb-ft, 6-speed manual, 0-60 mph 4.8s, 155 mph top speed, and 1,385 kg weight."
     },
     {
         "id": "p1570",
-        "title": "Automotive A2-001",
+        "title": "Porsche 911 GT3 RS White Gold Wheels Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-001.jpg",
-        "description": "High-quality automotive poster – Automotive A2-001.",
-        "label": "a2-001.jpg"
+        "description": "Forest green meets Stuttgart gold. A crisp white Porsche 911 GT3 RS on gold center-lock wheels commands this studio composition beneath shattered gold 911 GT3RS typography.",
+        "label": "a2-001.jpg",
+        "seoTitle": "Porsche 911 GT3 RS White & Gold Wheels Studio Art",
+        "metaDescription": "White Porsche 911 GT3 RS on gold center-lock wheels set against forest-green backdrop, shattered gold 911 GT3RS typography, and Stuttgart crest.",
+        "seoAltText": "Two-tone dark forest-green and warm off-white studio poster topped by the Porsche crest and white PORSCHE wordmark; towering distressed gold 911 GT3RS lettering overlaid with flying dark shards rises behind a white Porsche 911 GT3 RS coupe shown in front-left three-quarter angle with gold multi-spoke center-lock wheels, black GT3 RS side decal, vented hood, swan-neck rear wing, and a 911 front plate; bottom caption recounts Porsche 911 heritage since 1964 above the ENES KING ™ mark."
     },
     {
         "id": "p1571",
-        "title": "Automotive A2-002",
+        "title": "Ford GT Candy Red Butterfly Doors Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-002.jpg",
-        "description": "High-quality automotive poster – Automotive A2-002.",
-        "label": "a2-002.jpg"
+        "description": "Built for performance, engineered for greatness. This glowing crimson-and-black studio poster frames a metallic candy-red Ford GT with both butterfly doors raised open.",
+        "label": "a2-002.jpg",
+        "seoTitle": "Ford GT Candy Red Butterfly Doors Studio Poster",
+        "metaDescription": "Candy-red Ford GT with white racing stripes and butterfly doors raised beneath glowing red FORD GT typography and close-up LED & wheel insets.",
+        "seoAltText": "Glowing dark crimson-and-black studio poster topped by the Ford oval, FORD PERFORMANCE, and FORD GT above towering backlit red FORD GT lettering; a metallic candy-red Ford GT supercar with twin white racing stripes, black multi-spoke wheels, red brake calipers, and both butterfly doors open wide sits reflected on a glossy floor; twin red-framed detail insets highlight the LED headlight and front wheel above a boxed caption reading FORD GT — BUILT FOR PERFORMANCE. ENGINEERED FOR GREATNESS., CAR SERIES 001 MAY 2024, and a bottom barcode."
     },
     {
         "id": "p1572",
-        "title": "Automotive A2-003",
+        "title": "BMW M3 E30 Bright Red Crimson Minimalist Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-003.jpg",
-        "description": "High-quality automotive poster – Automotive A2-003.",
-        "label": "a2-003.jpg"
+        "description": "Timeless motorsport red. Set on a rich crimson canvas, this clean editorial poster showcases a glossy red BMW E30 M3 front quarter under classic white italic E30 BMW M3 typography.",
+        "label": "a2-003.jpg",
+        "seoTitle": "BMW M3 E30 Bright Red Minimalist Crimson Poster",
+        "metaDescription": "Bright red BMW E30 M3 front-quarter close-up on basketweave alloys paired with crisp white italic E30 BMW M3 lettering on a rich crimson backdrop.",
+        "seoAltText": "Minimalist deep crimson studio poster featuring large crisp white italic serif E30 and BMW M3 headlines in the upper left above a five-line white italic motorsport tribute paragraph; in the lower right sits a glossy bright-red BMW E30 M3 front-left crop highlighting its twin round headlights, ///M3 kidney grille badge, bumper valence, and grey basketweave BBS-style wheels; centered at the very bottom is small white credit text reading 'Design of the entire poster was developed by VVAuto.posters'."
     },
     {
         "id": "p1573",
-        "title": "Automotive A2-004",
+        "title": "Lamborghini Huracán LBWK Red Grunge Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-004.jpg",
-        "description": "High-quality automotive poster – Automotive A2-004.",
-        "label": "a2-004.jpg"
+        "description": "Raw Liberty Walk energy. Styled with gritty grain, doodles, and torn-paper edges, this dark red poster highlights a widebody LBWK Lamborghini Huracán beneath vertical white HURACAN type.",
+        "label": "a2-004.jpg",
+        "seoTitle": "Lamborghini Huracán LBWK Red Grunge Street Poster",
+        "metaDescription": "Gritty dark grunge poster of a red-and-black Liberty Walk widebody Lamborghini Huracán with torn-paper border and bold vertical HURACAN type.",
+        "seoAltText": "Gritty grain-textured dark crimson street poster labeled HURACAN POSTER DESIGNED BY @VUCIFER and n°112 with hand-drawn skull and demon doodles at top; a red-and-black Liberty Walk LBWK widebody Lamborghini Huracán with DOZE and A13 graphics, vented carbon bonnet, black wheels, and GT wing sits in front of a zoomed red Huracán background, white LAMBORGHINI crest header, and tall distressed white HURACAN letters; a torn white paper strip separates two framed rear and aerial track insets at bottom."
     },
     {
         "id": "p1574",
-        "title": "Automotive A2-005",
+        "title": "Dodge Challenger SRT Hellcat Black Widebody Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-005.jpg",
-        "description": "High-quality automotive poster – Automotive A2-005.",
-        "label": "a2-005.jpg"
+        "description": "Supercharged dark presence. Layered in three aggressive angles, a gloss black Dodge Challenger SRT Hellcat Widebody on bronze five-spoke wheels dominates bold white DODGE lettering.",
+        "label": "a2-005.jpg",
+        "seoTitle": "Dodge Challenger SRT Hellcat Black Widebody Print",
+        "metaDescription": "Gloss black Dodge Challenger SRT Hellcat Widebody on bronze 5-spoke wheels layered behind bold white and outlined DODGE street typography.",
+        "seoAltText": "Layered street muscle poster topped by SRT at left and a white Hellcat head emblem at right; three stacked angles of a gloss black Dodge Challenger SRT Hellcat Widebody on bronze five-spoke wheels with red brake calipers fill the frame — a close-up front wheel and SRT grille at top, rear spoiler and taillight slice behind bold solid and outlined white DODGE lettering in the center, and the full widebody coupe on concrete below above white text describing Dodge SRT Charger and Challenger muscle."
     },
     {
         "id": "p1575",
-        "title": "Automotive A2-006",
+        "title": "Toyota GR Supra Mk5 Red Wing Streetwear Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-006.jpg",
-        "description": "High-quality automotive poster – Automotive A2-006.",
-        "label": "a2-006.jpg"
+        "description": "Street-savvy JDM silhouette. Framed in gritty black-and-crimson grunge graphics, this red Toyota GR Supra Mk5 poster pairs rear aero wing styling with gothic headlines and inline-6 notes.",
+        "label": "a2-006.jpg",
+        "seoTitle": "Toyota GR Supra Mk5 Red Wing Grunge Gothic Poster",
+        "metaDescription": "Grunge streetwear poster of a red Toyota GR Supra Mk5 with tall wing, black wheel close-up, gothic typography, and 382-hp inline-6 overview.",
+        "seoAltText": "Gritty black-and-red streetwear poster headed by glowing red gothic TOYOTA lettering; a main light-toned frame showcases a gloss red Toyota GR Supra Mk5 A90 in rear-right three-quarter view with tall rear wing, rear diffuser, black multi-spoke wheels, Verus aero decal, and black plate E OU beneath red star accents and gothic white SUPRA MK5 lettering; red Toyota emblem and crosshair symbols line the right edge above two bottom insets showing the full front three-quarter car, a close-up black wheel with red caliper, and text noting its 382-hp 3.0L inline-6 engine."
     },
     {
         "id": "p1576",
-        "title": "Automotive A2-007",
+        "title": "BMW M2 Competition Candy Red Stance Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-007.jpg",
-        "description": "High-quality automotive poster – Automotive A2-007.",
-        "label": "a2-007.jpg"
+        "description": "The Beast on bagged stance. Finished in vivid candy metallic red on silver concave wheels, this BMW M2 Competition F87 poster pairs dual front-and-rear angles with industrial silos.",
+        "label": "a2-007.jpg",
+        "seoTitle": "BMW M2 Competition Candy Red Stance Car Poster",
+        "metaDescription": "Slammed candy-red BMW M2 Competition F87 on silver concave wheels against an industrial refinery backdrop with front and rear NFS-plate views.",
+        "seoAltText": "Dynamic tuner collage poster set against blurred industrial factory silos and white graffiti script; a slammed metallic candy-red BMW M2 Competition F87 coupe with carbon roof, front splitter, black kidney grille, and silver concave multi-spoke wheels sits low in front-right three-quarter angle beneath a larger rear view showing the carbon lip spoiler, M2 Competition badge, and Need for Speed license plate; bold white bottom-left text reads THE BEAST above a BMW M GmbH caption and small BMW M2 COMPETITION inset at bottom right."
     },
     {
         "id": "p1577",
-        "title": "Automotive A2-008",
+        "title": "Lamborghini Huracán White Dark Charcoal Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-008.jpg",
-        "description": "High-quality automotive poster – Automotive A2-008.",
-        "label": "a2-008.jpg"
+        "description": "Hexagonal carbon sharpness. A pearl-white Lamborghini Huracán with red brake calipers stands poised before dark charcoal HURACÁN typography and 5.2L naturally aspirated V10 specs.",
+        "label": "a2-008.jpg",
+        "seoTitle": "Lamborghini Huracán White Dark Charcoal Art Print",
+        "metaDescription": "Pearl-white Lamborghini Huracán coupe with red calipers on a matte dark charcoal backdrop featuring white HURACÁN type and 5.2L V10 specs.",
+        "seoAltText": "Matte dark-charcoal automotive poster headed by handwritten white script Lamborghini above towering white condensed HURACÁN lettering overlaid across a faded background side profile of the car; in the foreground on dark tarmac sits a pearl-white Lamborghini Huracán coupe in front-right three-quarter view featuring black Y-spoke wheels, red brake calipers, black side mirrors, and forged carbon rocker trim; bottom white specs read Top Speed 325km/h, 5.2-liter V10, and 560-600Nm beneath a Gallardo heritage note."
     },
     {
         "id": "p1578",
-        "title": "Automotive A2-009",
+        "title": "Porsche 911 GT3 RS White 5-Spoke Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-009.jpg",
-        "description": "High-quality automotive poster – Automotive A2-009.",
-        "label": "a2-009.jpg"
+        "description": "Clean track minimalism. This warm off-white collage pairs a white Porsche 911 GT3 RS on matte black five-spoke wheels with rear-wing detail strips and 525 HP performance metrics.",
+        "label": "a2-009.jpg",
+        "seoTitle": "Porsche 911 GT3 RS White 5-Spoke Minimalist Print",
+        "metaDescription": "Clean off-white studio collage of a white Porsche 911 GT3 RS with matte black 5-spoke wheels, rear-wing photo strips, and 525 HP track specs.",
+        "seoAltText": "Clean off-white studio collage poster topped by wide black PORSCHE typography; three staggered vertical photo strips show rear wing and taillight views flanking a center close-up of a matte black five-spoke center-lock wheel, with the Porsche crest at top right; in the foreground sits a white Porsche 911 GT3 RS 992 coupe with vented bonnet, black fender louvers, GT3 RS door graphic, and swan-neck wing; bold black PORSCHE 911 lettering sits alongside 525 HP, 295KM, and 3.2 S stats above a short descriptive footer."
     },
     {
         "id": "p1579",
