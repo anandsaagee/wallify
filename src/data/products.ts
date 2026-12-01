@@ -10239,93 +10239,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1839",
-        "title": "Automotive A3-125",
+        "title": "Black Mercedes-Benz 500E Coupe Triptych Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-125.jpg",
-        "description": "High-quality automotive poster – Automotive A3-125.",
-        "label": "a3-125.jpg"
+        "description": "Clean white-framed classic Mercedes-Benz 500E coupe showcase uniting Aero wheel, trunk badge, and hood ornament.",
+        "label": "a3-125.jpg",
+        "seoTitle": "Black Mercedes-Benz 500E Coupe Triptych Poster",
+        "metaDescription": "Black Mercedes-Benz W124 coupe on polished deep-dish aero wheels before three vertical detail panels showing a monoblock wheel, 500E trunk, and star.",
+        "seoAltText": "Crisp white German editorial poster featuring a glossy black Mercedes-Benz W124 coupe angled front-three-quarter with classic slatted grille, amber corner lamps, and deep-dish polished aero monoblock wheels ahead of three vertical detail frames (silver aero wheel, rear decklid stamped 500E, and standing hood star emblem). Top displays a German tricolor flag above 500E MERCEDES; footer shows the silver star and BEST OR NOTHING."
     },
     {
         "id": "p1840",
-        "title": "Automotive A3-126",
+        "title": "White & Pink McLaren Senna Dusty Rose Street Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-126.jpg",
-        "description": "High-quality automotive poster – Automotive A3-126.",
-        "label": "a3-126.jpg"
+        "description": "Custom pearl-white and pastel-pink McLaren Senna hypercar staged in dusty rose graffiti and barcode minimalism.",
+        "label": "a3-126.jpg",
+        "seoTitle": "White & Pink McLaren Senna Dusty Rose Poster",
+        "metaDescription": "Pearl-white and pastel-pink McLaren Senna with pink forged center-lock wheels, rear wing, and headlight inset on dusty mauve with graffiti script.",
+        "seoAltText": "Dusty mauve-rose streetwear automotive poster featuring a custom pearl-white and pastel-pink McLaren Senna hypercar sporting pink multi-spoke wheels, pink front splitter and side skirts, dark door intake panels, and pink-tipped swan-neck rear wing beneath giant white MCLAREN and SENNA letters plus dark burgundy graffiti tag. White corner squiggles frame bottom OUTCAST branding, barcode, headlight inset, and Ayrton Senna bio copy."
     },
     {
         "id": "p1841",
-        "title": "Automotive A3-127",
+        "title": "Black & Gold Porsche 911 GT3 RS Clean Tunnel Print",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-127.jpg",
-        "description": "High-quality automotive poster – Automotive A3-127.",
-        "label": "a3-127.jpg"
+        "description": "Clean unbranded concrete tunnel edition featuring a black-and-bronze Porsche 911 GT3 RS with amber headlights.",
+        "label": "a3-127.jpg",
+        "seoTitle": "Black & Gold Porsche 911 GT3 RS Clean Tunnel Print",
+        "metaDescription": "Borderless concrete tunnel portrait of a black-and-bronze #365 Porsche 911 GT3 RS 991.2 with glowing amber lamps and giant white 911 typography.",
+        "seoAltText": "Clean borderless architectural tunnel poster showcasing a glossy dark navy-black Porsche 911 GT3 RS 991.2 race build wearing bronze hood stripes, mirror caps, wing endplates, #365 door plate, and glowing yellow headlights on sun-striped concrete. Towering white 911 numerals beneath P O R S C H E fill the tunnel corridor above bottom-left PORSCHE GT3 RS 502-hp text and the bottom-right Stuttgart crest."
     },
     {
         "id": "p1842",
-        "title": "Automotive A3-128",
+        "title": "Lewis Hamilton Scuderia Ferrari Profile F1 Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-128.jpg",
-        "description": "High-quality automotive poster – Automotive A3-128.",
-        "label": "a3-128.jpg"
+        "description": "Monochrome portrait of Formula 1 icon Lewis Hamilton in Ferrari overalls before a scarlet Prancing Horse panel.",
+        "label": "a3-128.jpg",
+        "seoTitle": "Lewis Hamilton Scuderia Ferrari Portrait Poster",
+        "metaDescription": "Black-and-white profile portrait of Lewis Hamilton wearing Ferrari overalls against a scarlet Prancing Horse column and bold red HAMILTON lettering.",
+        "seoAltText": "Vintage cream textured Formula 1 editorial poster starring a sharp left-facing black-and-white side profile portrait of Lewis Hamilton dressed in dark Ferrari overalls featuring Peroni Nastro Azzurro 0.0%, DXC Technology, and Scuderia shield patches set against a vertical crimson rectangle bearing the black Prancing Horse. Top displays the red F1 logo; bottom overlays silver cursive LEWIS across red condensed HAMILTON lettering."
     },
     {
         "id": "p1843",
-        "title": "Automotive A3-129",
+        "title": "Scuderia Ferrari SF-25 Top-Down Crimson F1 Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-129.jpg",
-        "description": "High-quality automotive poster – Automotive A3-129.",
-        "label": "a3-129.jpg"
+        "description": "Bird's-eye studio view of the #16/#44 Scuderia Ferrari SF-25 Formula 1 car over bold FERRARI SF-25 typography.",
+        "label": "a3-129.jpg",
+        "seoTitle": "Scuderia Ferrari SF-25 Top-Down Crimson F1 Poster",
+        "metaDescription": "Overhead crimson Formula 1 poster showcasing the #16 and #44 Scuderia Ferrari SF-25 race car with white hp engine cover and vertical FERRARI text.",
+        "seoAltText": "Deep crimson overhead studio motorsport poster presenting a straight bird's-eye top view of the Scuderia Ferrari SF-25 Formula 1 race car bearing #16 on the nosecone, twin #16 and #44 numbers on the white hp rear engine cover, and Shell, AWS, IBM, Peroni, VGW Play, and V-Power sponsors. Vertical white-outlined FERRARI lettering runs down the left side balanced by solid white SF-25 typography along the right."
     },
     {
         "id": "p1844",
-        "title": "Automotive A3-130",
+        "title": "Burgundy 1968 Chevrolet Camaro Z/28 Legend Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-130.jpg",
-        "description": "High-quality automotive poster – Automotive A3-130.",
-        "label": "a3-130.jpg"
+        "description": "Distressed burgundy vintage showcase of a striped Chevrolet Camaro Z/28 with Trans-Am blueprint and 302 V8 specs.",
+        "label": "a3-130.jpg",
+        "seoTitle": "Burgundy 1968 Chevrolet Camaro Z/28 Muscle Poster",
+        "metaDescription": "Deep burgundy vintage poster of a classic Chevrolet Camaro Z/28 with white stripes, wireframe side drawing, Cross-Ram badge, and 302 V8 stats.",
+        "seoAltText": "Distressed deep-burgundy heritage muscle-car poster featuring a metallic burgundy classic Chevrolet Camaro Z/28 with twin white hood stripes, Z/28 grille badge, and rally wheels anchored above CLASSIC AMERICAN LEGEND typography. Upper sections stack three paint swatches, white wireframe Camaro blueprint, vintage Chevrolet bowtie, stacked CAMARO Z/28 titles, Cross-Ram badge, 1968 Trans-Am copy, and 302ci V8 specs."
     },
     {
         "id": "p1845",
-        "title": "Automotive A3-131",
+        "title": "Crimson Toyota Supra MK4 Rear Stance Scarlet Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-131.jpg",
-        "description": "High-quality automotive poster – Automotive A3-131.",
-        "label": "a3-131.jpg"
+        "description": "Studio scarlet portrait of a rear-three-quarter crimson Toyota Supra MK4 beneath huge black TOYOTA typography.",
+        "label": "a3-131.jpg",
+        "seoTitle": "Crimson Toyota Supra MK4 Rear Stance Poster",
+        "metaDescription": "Glossy crimson Toyota Supra MK4 A80 rear-three-quarter studio view with hoop wing and black wheels over glowing red glass and black TOYOTA type.",
+        "seoAltText": "Vibrant scarlet-red studio poster spotlighting a rear-three-quarter crimson Toyota Supra MK4 A80 coupe with black multi-spoke wheels, classic curved Supra rear spoiler, single exhaust tip, and Supra license plate reflected on red floor glass beneath massive black TOYOTA lettering. Upper margin shows the white Toyota emblem and spaced TOYOTA SUPRA MK4 title, balanced by bottom 330 PS, 4.9 s, and 250 km/h speed stats."
     },
     {
         "id": "p1846",
-        "title": "Automotive A3-132",
+        "title": "Matte Purple Widebody Nissan GT-R R35 & Gohan Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-132.jpg",
-        "description": "High-quality automotive poster – Automotive A3-132.",
-        "label": "a3-132.jpg"
+        "description": "Matte purple Liberty Walk Nissan GT-R R35 with bronze wheels paired with Super Saiyan 2 Gohan Dragon Ball Z art.",
+        "label": "a3-132.jpg",
+        "seoTitle": "Purple Widebody Nissan GT-R R35 & Gohan DBZ Poster",
+        "metaDescription": "Matte purple widebody Nissan GT-R R35 on bronze wheels paired with glowing Super Saiyan 2 Gohan Dragon Ball Z artwork under violet SKYLINE text.",
+        "seoAltText": "Moody purple anime crossover poster pairing a matte violet Liberty Walk widebody Nissan GT-R R35 featuring carbon hood vents, bronze five-split-spoke wheels, and tall GT wing with Super Saiyan 2 Gohan glowing in golden aura atop the hood against faded Cell imagery and purple SKYLINE letters. Headers feature GT-R badge, DRAGON BALL Z logo, vertical Japanese Gohan text, GT-R R34 caption, and two corner insets."
     },
     {
         "id": "p1847",
-        "title": "Automotive A3-133",
+        "title": "Red Mitsubishi 3000GT VR-4 Rear Track Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-133.jpg",
-        "description": "High-quality automotive poster – Automotive A3-133.",
-        "label": "a3-133.jpg"
+        "description": "Scarlet studio portrait of a red Mitsubishi 3000GT VR-4 sporting five-spoke alloys, quad exhaust, and VR-4 specs.",
+        "label": "a3-133.jpg",
+        "seoTitle": "Red Mitsubishi 3000GT VR-4 Rear Studio Poster",
+        "metaDescription": "Guards Red Mitsubishi 3000GT VR-4 rear-three-quarter with gunmetal 5-spoke wheels, quad exhaust, and active aero wing on red studio backdrop.",
+        "seoAltText": "Vibrant red studio poster showcasing a glossy red Mitsubishi 3000GT VR-4 coupe in crisp rear-three-quarter angle displaying a rear diffuser with quad exhaust tips, red hoop wing, V50 FKH yellow plate, dark three-diamond tail panel, and gunmetal five-spoke wheels before giant black 3000GT VR-4 typography. Header reads MITSUBISHI MOTORS LEGEND LIVES ON beside Japanese script and bottom 320 PS / 4.8 s / 250 km/h stats."
     },
     {
         "id": "p1848",
-        "title": "Automotive A3-134",
+        "title": "Pine Green Classic Porsche 911 Retro Stripe Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-134.jpg",
-        "description": "High-quality automotive poster – Automotive A3-134.",
-        "label": "a3-134.jpg"
+        "description": "Minimalist vintage cream pop-art illustration of a forest-green 1964 Porsche 911 with warm rainbow silhouettes.",
+        "label": "a3-134.jpg",
+        "seoTitle": "Green Classic Porsche 911 Retro Silhouette Poster",
+        "metaDescription": "Retro cream pop-art print featuring a pine-green classic 1964 Porsche 911 profile before warm stepped silhouettes, crest, and Neunelf summary.",
+        "seoAltText": "Clean off-white vintage pop-art poster presenting a clean left-facing vector side illustration of a dark pine-green early classic Porsche 911 coupe with chrome trim and champagne wheels parked ahead of five stepped Porsche 911 silhouette bands ranging from charcoal through red and orange to yellow. Distressed black PORSCHE typography paired with red italic 911 sits above Neunelf 1964 copy and a monochrome Stuttgart crest."
     },
     {
         "id": "p1849",
