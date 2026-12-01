@@ -6759,93 +6759,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1549",
-        "title": "Automotive A1-101",
+        "title": "McLaren Senna Silver Dihedral Doors Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-101.jpg",
-        "description": "High-quality automotive poster – Automotive A1-101.",
-        "label": "a1-101.jpg"
+        "description": "Ride of dreams. Finished in ice silver with both dihedral doors raised wide, this matte grey studio McLaren Senna poster highlights pure twin-turbo V8 track aero.",
+        "label": "a1-101.jpg",
+        "seoTitle": "McLaren Senna Silver Dihedral Doors Studio Poster",
+        "metaDescription": "Ice-silver McLaren Senna hypercar with dihedral doors raised against matte grey MCLAREN typography and Ride of Dreams studio spec layout.",
+        "seoAltText": "Matte medium-grey studio hypercar poster titled Ride of Dreams at the top; an ice-silver McLaren Senna sits in front three-quarter view with both dihedral doors raised, exposed carbon hood intake and rear wing, orange brake calipers and front bumper intake highlights, and multi-spoke silver wheels in front of towering condensed black MCLAREN lettering; lower-left white typography reads McLaren Senna above twin descriptive paragraphs and the white McLaren swoosh logo, while lower-right lists 0 / 100 km/h 3.1 S, Power (PS) 620 PS, and Top Speed 331 km/h."
     },
     {
         "id": "p1550",
-        "title": "Automotive A1-102",
+        "title": "Porsche 911 GT3 R Black Red Motorsport Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-102.jpg",
-        "description": "High-quality automotive poster – Automotive A1-102.",
-        "label": "a1-102.jpg"
+        "description": "Built to conquer the track. This clean motorsport poster showcases the black-and-red Porsche 911 GT3 R endurance racer against three angled race collage frames and 565 HP flat-six specs.",
+        "label": "a1-102.jpg",
+        "seoTitle": "Porsche 911 GT3 R Black & Red Motorsport Poster",
+        "metaDescription": "Black and red Porsche 911 GT3 R race car profile framed against three track collage panels, Mobil 1 livery, and 565 hp 4.2L flat-six notes.",
+        "seoAltText": "Warm light-grey motorsport poster signed @madeby.raunak with a Porsche crest at bottom right and PORSCHE wordmark at top center; a black Porsche 911 GT3 R race car with red splitter trim, red roof stripe, Mobil 1 and BOSS sponsor decals, Michelin slicks, and tall carbon rear wing sits in crisp right-facing side profile across three angled background photo panels showing front-left headlight, rear GT3 R wing, and front-right track angles; red headline 911 GT3 R sits above a thin ruled paragraph noting its 4.2L naturally aspirated 565-horsepower flat-six engine."
     },
     {
         "id": "p1551",
-        "title": "Automotive A1-103",
+        "title": "McLaren 765LT Spider White Palm Graffiti Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-103.jpg",
-        "description": "High-quality automotive poster – Automotive A1-103.",
-        "label": "a1-103.jpg"
+        "description": "Open-top LT aggression. Set beneath sunlit palm trees, this white-and-black McLaren 765LT Spider poster pairs a quad-exhaust rear detail shot with bold orange graffiti accents.",
+        "label": "a1-103.jpg",
+        "seoTitle": "McLaren 765LT Spider White Palm Patio Art Poster",
+        "metaDescription": "White and black McLaren 765LT Spider parked under sunlit palms paired with a quad-exhaust rear close-up and bold orange graffiti styling.",
+        "seoAltText": "Sunlit outdoor automotive collage poster featuring a white-and-black McLaren 765LT Spider parked on stone pavers beneath golden palm trees; the upper half displays an oversized rear view showing the quad central titanium exhaust outlets, rear mesh grille, carbon diffuser, and Montana F1 DNA plate beneath orange hand-drawn 765LT outlines and a McLaren logo; white brush-drawn MCLAREN lettering, bold XX marks, and bright orange paint splatters frame the open-top front three-quarter car with black bonnet and orange splitter accents."
     },
     {
         "id": "p1552",
-        "title": "Automotive A1-104",
+        "title": "1966 Ford GT40 #61 Le Mans Sunset Endurance Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-104.jpg",
-        "description": "High-quality automotive poster – Automotive A1-104.",
-        "label": "a1-104.jpg"
+        "description": "Twenty-four hours, one road, no finish line. This cinematic Le Mans 1966 tribute frames the #61 black-and-yellow Ford GT40 against a desert sunset and towering ENDURE typography.",
+        "label": "a1-104.jpg",
+        "seoTitle": "1966 Ford GT40 #61 Le Mans Sunset Endurance Art",
+        "metaDescription": "Classic #61 black and yellow Ford GT40 at desert sunset under giant ENDURE serif typography — 1966 Le Mans 24H endurance tribute poster.",
+        "seoAltText": "Atmospheric retro endurance racing poster set at sunset across an open desert horizon with a glowing peach sun and distant mountain ridge; tall cream serif typography spelling ENDURE dominates the sky above coral-orange text reading BUILT TO OUTLAST THE NIGHT; in the foreground, a classic black-and-yellow #61 Ford GT40 race car with #61 roundels on nose and door, FORD G.T. side stripe, wide tires, and fender-mounted mirrors sits angled on dark tarmac; white serif caption below reads 'Twenty-four hours. One road. No finish line.' over 'LE MANS · 24H · 1966' and CINEARTE."
     },
     {
         "id": "p1553",
-        "title": "Automotive A1-105",
+        "title": "BMW E30 Red BBS Mesh Warehouse Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-105.jpg",
-        "description": "High-quality automotive poster – Automotive A1-105.",
-        "label": "a1-105.jpg"
+        "description": "1982–1994 3-Series icon. Photographed in a wet industrial warehouse, this vivid cherry-red BMW E30 coupe poster pairs BBS mesh wheels and brush E30 lettering with classic M details.",
+        "label": "a1-105.jpg",
+        "seoTitle": "BMW E30 Red BBS Mesh Wheels Warehouse Art Poster",
+        "metaDescription": "Gloss red BMW E30 coupe on BBS mesh wheels reflected on a wet warehouse floor beneath distressed BMW lettering and red brush E30 script.",
+        "seoAltText": "Industrial dark warehouse automotive poster credited GRIDNCO CREATED BY at top; a glossy cherry-red BMW E30 coupe with ///M grille badge, quad round headlamps, amber bumper signals, front lip spoiler, rear wing, and silver-lip BBS mesh wheels sits in front-left three-quarter view on a wet reflective concrete floor in front of tall warehouse windows; giant weathered white BMW block lettering overlaid with dynamic red brush-stroke E30 spans the upper background; bottom left reads 1982 – 1994 3-SERIES, center lists ENGINE 1.8L – 2.5L I4, POWER 113 – 192 HP, and DRIVETRAIN RWD above an ///M logo, and bottom right shows two detail close-ups of the headlights and BBS wheel."
     },
     {
         "id": "p1554",
-        "title": "Automotive A1-106",
+        "title": "BMW 7-Series E38 Black Alpina Road Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-106.jpg",
-        "description": "High-quality automotive poster – Automotive A1-106.",
-        "label": "a1-106.jpg"
+        "description": "Executive presence on misty autumn asphalt. This moody poster showcases a black BMW E38 7-Series fitted with an Alpina front lip and multi-spoke wheels backed by bold white BMW lettering.",
+        "label": "a1-106.jpg",
+        "seoTitle": "BMW 7-Series E38 Black Alpina Autumn Road Poster",
+        "metaDescription": "Black BMW E38 7-Series luxury sedan with Alpina lip and multi-spoke wheels on an autumn road against towering white BMW typography.",
+        "seoAltText": "Moody autumn road automotive poster signed car.poster.esthetic featuring a gloss black BMW 7-Series E38 sedan parked diagonally on damp asphalt with lit warm halogen headlights, silver multi-spoke Alpina-style wheels, an ALPINA front chin spoiler, and European plate 8XM; colossal white condensed BMW lettering fills the misty forested background behind the car; lower-left white title BMW 7-SERIES E38 sits above two Russian paragraphs detailing 1994–2001 luxury sedan history, two framed close-ups of the 740iL taillight trunk badge and front headlamp, and lower-right specs listing Power (PS) 326 PS, 0 - 100 km/h 6.6 SEC, and Top Speed 250 KM/H."
     },
     {
         "id": "p1555",
-        "title": "Automotive A1-107",
+        "title": "Max Verstappen #33 Red Bull F1 Pop-Art Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-107.jpg",
-        "description": "High-quality automotive poster – Automotive A1-107.",
-        "label": "a1-107.jpg"
+        "description": "Four-time champion tribute. Styled in bold navy and crimson pop-art, this Max Verstappen Oracle Red Bull Racing poster celebrates race number 33 with 127 podiums and 3,444 career points.",
+        "label": "a1-107.jpg",
+        "seoTitle": "Max Verstappen #33 Red Bull F1 Navy Tribute Print",
+        "metaDescription": "Pop-art Formula 1 tribute poster for four-time champion Max Verstappen #33 in Oracle Red Bull Racing kit on a navy and crimson grid backdrop.",
+        "seoAltText": "Navy-blue and crimson graphic pop-art Formula 1 driver tribute poster labeled MAX VERSTAPPEN and ORACLE RED BULL RACING at the top corners; red italic title THE DUTCH LION crowns oversized red VERSTAPPEN block typography behind a tilted white-outlined diamond frame containing a vector-style celebration pose of Max Verstappen in his white-and-red Red Bull helmet and navy driving suit with Oracle, Bybit, Honda, and Mobil 1 sponsor logos beside a Red Bull emblem; bottom-left red typography highlights WORLD CHAMPION X4, GRAND PRIX ENTERED 233, CAREER POINTS 3444, and PODIUMS 127 next to hollow red outlined numerals 33 at bottom right."
     },
     {
         "id": "p1556",
-        "title": "Automotive A1-108",
+        "title": "Nissan Silvia S13 200SX White Drift Motion Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-108.jpg",
-        "description": "High-quality automotive poster – Automotive A1-108.",
-        "label": "a1-108.jpg"
+        "description": "Sideways through tire smoke. Captured in dynamic motion blur, a white Nissan Silvia S13 / 200SX drifts around a bend under vintage cream NISSAN lettering and Japanese hiragana.",
+        "label": "a1-108.jpg",
+        "seoTitle": "Nissan Silvia S13 200SX White Drift Smoke Poster",
+        "metaDescription": "Motion-blurred white Nissan Silvia S13 / 200SX drifting through tire smoke under bold cream NISSAN block typography and Japanese hiragana.",
+        "seoAltText": "Motion-blurred drift photography poster labeled NISSAN, GRAPHIC BY @FVBBRI_DESIGN, and SINCE 1933 across the top border; Japanese hiragana にっさん sits above towering distressed cream NISSAN lettering behind a white Nissan Silvia S13 / 200SX coupe seen from behind sliding sideways through thick tire smoke with glowing red taillights and a decklid spoiler; lower-left cream text titled NISSAN 200SX recounts the mid-1988 S13 Silvia launch and Japanese Car of the Year award above a Spotify code bar, balanced by a round Nissan emblem at bottom right."
     },
     {
         "id": "p1557",
-        "title": "Automotive A1-109",
+        "title": "BMW M3 E30 Forest Green Custom Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-109.jpg",
-        "description": "High-quality automotive poster – Automotive A1-109.",
-        "label": "a1-109.jpg"
+        "description": "Iconic, timeless, unstoppable. Finished in rich metallic forest green, this custom BMW M3 E30 studio poster highlights deep-dish BBS mesh wheels, Recaro plaid seats, and BMW M Power detail.",
+        "label": "a1-109.jpg",
+        "seoTitle": "BMW M3 E30 Forest Green Custom Spec Studio Print",
+        "metaDescription": "Metallic green custom BMW M3 E30 studio poster with BBS mesh wheels, Recaro plaid interior, and BMW M Power engine bay detail panels.",
+        "seoAltText": "Deep forest-green studio automotive poster headed BMW M3 E30 CUSTOM at top left and THE LEGEND LIVES ON 1986 - 1991 at top right over giant faint E30 background text; a metallic dark green custom BMW M3 E30 coupe with ///M3 grille and front plate, deep front splitter, rear wing, and black-centered silver-lip BBS mesh wheels sits reflected on a glossy green floor; bottom left features bold BMW M3 E30 typography, ICONIC. TIMELESS. UNSTOPPABLE., and a spec column listing 2.3L S14B23, 200 HP @ 6,750 RPM, 5-SPEED MANUAL, RWD, and 1,200 KG beside three stacked detail frames labeled AGGRESSIVE STANCE, S14 INLINE-6 engine bay, and RECARO SPORT INTERIOR."
     },
     {
         "id": "p1558",
-        "title": "Automotive A1-110",
+        "title": "Toyota Supra Yellow x Zenitsu Anime Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-110.jpg",
-        "description": "High-quality automotive poster – Automotive A1-110.",
-        "label": "a1-110.jpg"
+        "description": "Thunder meets turbo. This anime crossover poster pairs a slammed yellow widebody Toyota Supra with Demon Slayer's Agatsuma Zenitsu beneath glowing amber SUPRA lettering and katakana.",
+        "label": "a1-110.jpg",
+        "seoTitle": "Toyota Supra Yellow x Zenitsu Anime Crossover Art",
+        "metaDescription": "Lowered yellow widebody Toyota Supra paired with Demon Slayer's Agatsuma Zenitsu beneath glowing amber SUPRA typography and katakana.",
+        "seoAltText": "Dark rocky-landscape anime crossover poster featuring Japanese katakana トヨタ・スープラ above huge glowing amber-yellow SUPRA lettering; in the foreground on dark gravel sits a slammed yellow widebody Toyota Supra with modern sleek headlights, deep-dish mesh wheels, rear wing, and a Japanese plate on the dash, alongside Demon Slayer anime character Agatsuma Zenitsu standing next to the driver's door in his yellow-and-orange patterned haori; centered at the bottom are a gold K monogram, TOYOTA X AGATSUMA ZENITSU, and small amber text explaining the Supra name's Latin meaning."
     },
     {
         "id": "p1559",
