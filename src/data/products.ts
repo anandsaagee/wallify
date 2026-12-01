@@ -7359,93 +7359,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1599",
-        "title": "Automotive A2-030",
+        "title": "Porsche 911 GT3 RS Bright Red Center-Lock Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-030.jpg",
-        "description": "High-quality automotive poster – Automotive A2-030.",
-        "label": "a2-030.jpg"
+        "description": "Track-honed crimson engineering. Credited to FINS&FENDERS, this poster frames a vivid red Porsche 911 GT3 RS on silver Y-spoke center-lock wheels against an oversized RS wheel hub.",
+        "label": "a2-030.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Bright Red Center-Lock Poster",
+        "metaDescription": "Bright red Porsche 911 GT3 RS on silver center-lock Y-spoke wheels parked before an oversized RS wheel hub and towering white PORSCHE letters.",
+        "seoAltText": "Studio automotive poster credited GRAPHIC BY FINS&FENDERS at the top corners; a bright red Porsche 911 GT3 RS 992 coupe with silver Y-spoke center-lock wheels, carbon fender louvers, vented hood, and swan-neck rear wing sits in front-right three-quarter stance against towering condensed white PORSCHE lettering and an enormous background close-up of a silver center-lock RS wheel cap; bottom black typography reads PORSCHE GT3 RS TURBO above a 502-hp naturally aspirated 7-speed dual-clutch summary."
     },
     {
         "id": "p1600",
-        "title": "Automotive A2-031",
+        "title": "Mercedes-Benz 190E Evo II Black Creased Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-031.jpg",
-        "description": "High-quality automotive poster – Automotive A2-031.",
-        "label": "a2-031.jpg"
+        "description": "1990 Geneva Motor Show legend. Styled on textured creased paper, this black Mercedes-Benz 190E 2.5-16 Evolution II poster highlights its towering Evo II wing and 17-inch six-spoke wheels.",
+        "label": "a2-031.jpg",
+        "seoTitle": "Mercedes-Benz 190E Evo II Black Creased Poster",
+        "metaDescription": "Creased retro editorial poster of a black 1990 Mercedes-Benz 190E 2.5-16 Evolution II showcasing its iconic tall rear wing and 6-spoke alloys.",
+        "seoAltText": "Creased-paper retro editorial poster signed @MYKHARTZ showcasing a gloss black 1990 Mercedes-Benz 190E 2.5-16 Evolution II sedan; the upper background features an angled close-up of the tall adjustable Evo II rear wing, chrome Mercedes three-pointed star emblems, and tri-color taillights behind bold white Mercedes-Benz 190e evo II typography; the foreground displays a full side-front stance on six-spoke silver wheels with flared arches above a Portuguese paragraph recounting its 1990 Geneva debut."
     },
     {
         "id": "p1601",
-        "title": "Automotive A2-032",
+        "title": "Porsche 911 Turbo Classic Green Sketch Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-032.jpg",
-        "description": "High-quality automotive poster – Automotive A2-032.",
-        "label": "a2-032.jpg"
+        "description": "Elegance in every curve. Set on a geometric dark green and white split layout, this classic Porsche 911 Turbo poster pairs an olive-green side profile with monochrome blueprint sketches.",
+        "label": "a2-032.jpg",
+        "seoTitle": "Porsche 911 Turbo Classic Green Sketch Art Poster",
+        "metaDescription": "Olive green classic Porsche 911 Turbo side profile flanked by monochrome technical drawings on a dark green studio split with 473 hp specs.",
+        "seoAltText": "Geometric split dark forest-green and white automotive poster topped by the full-color Porsche crest and PORSCHE 911 TURBO typography; an olive-green classic air-cooled Porsche 911 Turbo 930 coupe with whale-tail spoiler and black-centered Fuchs-style wheels sits in crisp left-facing side profile flanked by large monochrome technical line drawings of the rear deck and round front headlamp; lower dark-green wedge lists POWER 473Hp, TOP SPEED 360Km, and 0 - 100 KM/H 3.4s above Indonesian copy and a German flag bar."
     },
     {
         "id": "p1602",
-        "title": "Automotive A2-033",
+        "title": "Mercedes-Benz W124 Brabus 900E Black Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-033.jpg",
-        "description": "High-quality automotive poster – Automotive A2-033.",
-        "label": "a2-033.jpg"
+        "description": "Timeless W124 attitude, Brabus-tuned. On a crisp white studio background, a gloss black Mercedes-Benz W124 Brabus sedan commands attention with custom aero bumpers and red brake calipers.",
+        "label": "a2-033.jpg",
+        "seoTitle": "Mercedes-Benz W124 Brabus 900E Black Sedan Poster",
+        "metaDescription": "Minimalist white poster showcasing a gloss black Brabus-tuned Mercedes-Benz W124 sedan with black grille, red calipers, and W124 900E badge.",
+        "seoAltText": "Minimalist white studio automotive poster headed by arched black serif MERCEDES BENZ BRABUS typography; centered in front-left three-quarter view sits a gloss black Brabus-tuned Mercedes-Benz W124 four-door sedan featuring a blacked-out vertical slat grille, aggressive custom lower bumper intakes, black five-spoke wheels with red brake calipers and B center caps, and a BRABUS front plate; W124 900E sits at bottom right above a brief caption and the silver Mercedes-Benz star logo."
     },
     {
         "id": "p1603",
-        "title": "Automotive A2-034",
+        "title": "Nissan Skyline GT-R R34 Gloss Pink Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-034.jpg",
-        "description": "High-quality automotive poster – Automotive A2-034.",
-        "label": "a2-034.jpg"
+        "description": "Godzilla in bold bubblegum pink. Framed dead-on from the front, this gloss pink Nissan Skyline GT-R R34 poster spotlights the RB26DETT JDM icon with headlight inset and barcode branding.",
+        "label": "a2-034.jpg",
+        "seoTitle": "Nissan Skyline GT-R R34 Gloss Pink Front Poster",
+        "metaDescription": "Vibrant pink studio poster featuring a gloss pink Nissan Skyline GT-R R34 front-on under bold white NISSAN SKYLINE lettering and R34 specs.",
+        "seoAltText": "Monochrome bubblegum-pink studio poster marked Designed by Dewan Shopneel Shakhir at top right and a white Nissan circle emblem at top left; towering white condensed NISSAN and SKYLINE GTR R34 typography rises behind a gloss pink Nissan Skyline GT-R R34 coupe photographed straight-on from the front, displaying its red GT-R grille badge, dual round projector lamps, front intercooler, and tall rear wing; bottom details include a barcode above NISSAN, a square headlight close-up, and a dashed-border GTR R34 history box."
     },
     {
         "id": "p1604",
-        "title": "Automotive A2-035",
+        "title": "Lamborghini Huracán LBWK Red Tornado Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-035.jpg",
-        "description": "High-quality automotive poster – Automotive A2-035.",
-        "label": "a2-035.jpg"
+        "description": "Torn-paper street attitude. This grainy dark crimson collage pairs a Liberty Walk widebody Lamborghini Huracán in DOZE livery with distressed white HURACAN type and track insets.",
+        "label": "a2-035.jpg",
+        "seoTitle": "Lamborghini Huracán LBWK Red Tornado Grunge Art",
+        "metaDescription": "Dark grain-textured collage poster featuring a red-and-black Liberty Walk Lamborghini Huracán with DOZE livery and torn-paper detail strip.",
+        "seoAltText": "Film-grain dark red collage poster marked n°112 and DESIGNED BY @VUCIFER with sketched monster doodles; a crimson-and-black Liberty Walk widebody Lamborghini Huracán sporting DOZE and A13 graphics, exposed carbon vented bonnet, rear GT wing, and black multi-spoke wheels sits beneath tall white vertical HURACAN lettering and a yellow-and-black Lamborghini crest; a horizontal torn white paper border separates two framed rear and aerial track photos at the base."
     },
     {
         "id": "p1605",
-        "title": "Automotive A2-036",
+        "title": "Dodge Viper Red Black Stripes V10 Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-036.jpg",
-        "description": "High-quality automotive poster – Automotive A2-036.",
-        "label": "a2-036.jpg"
+        "description": "American V10 fury. Against a coral-red backdrop, this Dodge Viper poster showcases a red-and-black striped coupe with three vertical aero close-ups and 640 HP 8.4L V10 specs.",
+        "label": "a2-036.jpg",
+        "seoTitle": "Dodge Viper Red & Black Stripes 8.4L V10 Poster",
+        "metaDescription": "Coral-red studio collage of a red and black-striped Dodge Viper coupe with three aero close-up panels, Viper fang crest, and 640 hp V10 specs.",
+        "seoAltText": "Coral-red automotive collage poster topped by the black-and-white Viper fang emblem and italic white VIPER logo; three vertical light-framed panels show the rear wing and taillights, rolling front wheel, and black hood stripe beside a full gloss red Dodge Viper coupe with twin black racing stripes, lit headlamps, front splitter canards, black five-spoke wheels, and tall rear wing; bold white DODGE VIPER sits above 1988–1989 origin text and bottom stats 640 HP, 325 KM/H, and 8.4 L."
     },
     {
         "id": "p1606",
-        "title": "Automotive A2-037",
+        "title": "Ferrari SF-25 #16 & #44 F1 Aerial Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-037.jpg",
-        "description": "High-quality automotive poster – Automotive A2-037.",
-        "label": "a2-037.jpg"
+        "description": "Scuderia speed from directly above. This striking white-and-crimson Formula 1 poster frames the Ferrari SF-25 (#16 and #44) against bold FERRARI typography and driver autograph graphic.",
+        "label": "a2-037.jpg",
+        "seoTitle": "Ferrari SF-25 #16 & #44 Formula 1 Aerial Poster",
+        "metaDescription": "Top-down aerial poster of the scarlet Ferrari SF-25 Formula 1 car (#16 and #44) over bold crimson FERRARI lettering and SF script.",
+        "seoAltText": "Vertical motorsport poster arranged sideways on a crisp white backdrop framed by Ferrari and Formula 1 logos, a Marlboro red-and-white block, yellow Scuderia Ferrari shield, and a signed #16 Charles Leclerc emblem; a top-down overhead shot of the scarlet Ferrari SF-25 Formula 1 car bearing #16, #44, Shell V-Power, HP, AWS, IBM, and Peroni decals is centered over massive crimson FERRARI letters and black cursive SF script beside SF-25 editorial text."
     },
     {
         "id": "p1607",
-        "title": "Automotive A2-038",
+        "title": "1967 Ford Mustang Fastback Autumn Park Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-038.jpg",
-        "description": "High-quality automotive poster – Automotive A2-038.",
-        "label": "a2-038.jpg"
+        "description": "Classic V8 pony car nostalgia. Parked on leaf-covered grass beneath autumn trees, this dark green 1967 Ford Mustang fastback poster pairs bold red MUSTANG 1967 type with 355 hp specs.",
+        "label": "a2-038.jpg",
+        "seoTitle": "1967 Ford Mustang Fastback Autumn Park Art Poster",
+        "metaDescription": "Nostalgic autumn park poster featuring a dark green 1967 Ford Mustang fastback parked on fallen leaves behind bold red MUSTANG 1967 type.",
+        "seoAltText": "Warm nostalgic autumn automotive poster signed @darned.designs; a dark metallic green 1967 Ford Mustang fastback with chrome bumper, five-spoke Torq Thrust-style wheels, white-letter radial tires, and black YHR614E front plate sits parked on fallen leaves beneath overhanging tree branches; tall condensed crimson MUSTANG 1967 lettering rises behind the car beneath white top specs Power 355Hp, Top speed 140Mph, and 0-100km/h 6.5s, above 1967 redesign heritage copy."
     },
     {
         "id": "p1608",
-        "title": "Automotive A2-039",
+        "title": "Mercedes-Benz 190E Evo II Silver W201 Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-039.jpg",
-        "description": "High-quality automotive poster – Automotive A2-039.",
-        "label": "a2-039.jpg"
+        "description": "End-of-W201-era homologation legend. Set against deep forest green, this studio poster showcases a metallic silver Mercedes-Benz 190E Evolution II with classic six-spoke alloys and high wing.",
+        "label": "a2-039.jpg",
+        "seoTitle": "Mercedes-Benz 190E Evo II Silver W201 Studio Art",
+        "metaDescription": "Dark forest-green studio poster highlighting a silver Mercedes-Benz 190E Evolution II W201 homologation sedan with cream 190E typography.",
+        "seoAltText": "Dark forest-green studio automotive poster featuring a silver three-pointed Mercedes star at top right above colossal cream serif 190E and MERCEDES-BENZ headlines; a metallic silver Mercedes-Benz 190E Evolution II W201 four-door sedan with flared fenders, deep front apron, amber corner signals, silver six-spoke Evo II alloy wheels, and tall rear wing stands reflected on a dark green floor beside cream Evolution II history text and a bottom footer reading MERCEDES-BENZ 190E EVOLUTION II — W201, 1989–1993."
     },
     {
         "id": "p1609",
