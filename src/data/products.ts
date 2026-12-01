@@ -6639,93 +6639,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1539",
-        "title": "Automotive A1-091",
+        "title": "Porsche 911 GT3 RS White Minimalist Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-091.jpg",
-        "description": "High-quality automotive poster – Automotive A1-091.",
-        "label": "a1-091.jpg"
+        "description": "Clean track focus. This minimalist pale ice-blue poster pairs a white Porsche 911 GT3 RS in rear three-quarter view with towering black typography, a classic 911 sketch, and 526PS specs.",
+        "label": "a1-091.jpg",
+        "seoTitle": "Porsche 911 GT3 RS White Minimalist Spec Poster",
+        "metaDescription": "Minimalist ice-blue Porsche 911 GT3 RS rear three-quarter poster with bold black PORSCHE lettering, classic 911 sketch, and 526PS track specs.",
+        "seoAltText": "Minimalist pale ice-blue automotive spec poster titled Design by Designotype with the Porsche crest centered at the top; a white Porsche 911 GT3 RS coupe in rear-right three-quarter view sits across towering condensed black PORSCHE lettering, displaying its swan-neck carbon rear wing, glowing light strip, GT3 RS side decal, and black center-lock wheels; faint watermark 911 RS numerals sit behind an editorial quote box reading 'Athletes know: top performance requires more than perfect conditions and luck...'; at bottom left is a monochrome sketch of a classic 911 coupe and at bottom right a spec list reading 386kW/526PS, 3,2s 0-100km/h, and 296km/h Top Speed."
     },
     {
         "id": "p1540",
-        "title": "Automotive A1-092",
+        "title": "Porsche 911 GT3 Orange Black Front Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-092.jpg",
-        "description": "High-quality automotive poster – Automotive A1-092.",
-        "label": "a1-092.jpg"
+        "description": "Precision, power, passion. Captured dead-on under glowing crimson studio lights, this two-tone matte black and orange Porsche 911 GT3 race car exudes pure track-focused intensity.",
+        "label": "a1-092.jpg",
+        "seoTitle": "Porsche 911 GT3 Orange & Matte Black Front Poster",
+        "metaDescription": "Front-on studio shot of a matte black and orange Porsche 911 GT3 race car against glowing red studio light and towering white PORSCHE text.",
+        "seoAltText": "Dramatic dark-red studio automotive poster featuring a two-tone matte black and vibrant orange Porsche 911 GT3 race car photographed dead-on from the front; the car wears a PORSCHE windscreen banner, visible interior roll cage, glowing quad-LED circular headlamps, central orange bonnet stripe with hood vents, and aggressive front splitter reflected on a glossy dark floor; towering white condensed PORSCHE typography spans behind the roofline beneath spaced white text reading BUILT FOR PERFORMANCE, with PRECISION. POWER. PASSION. centered along the dark lower reflection."
     },
     {
         "id": "p1541",
-        "title": "Automotive A1-093",
+        "title": "Nissan Silvia S15 Spec R Orange JDM Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-093.jpg",
-        "description": "High-quality automotive poster – Automotive A1-093.",
-        "label": "a1-093.jpg"
+        "description": "1999 JDM drift royalty. A burnt-orange metallic Nissan Silvia S15 Spec R on white deep-dish five-spoke wheels shines against an oversized OZ alloy wheel backdrop and bold S15 branding.",
+        "label": "a1-093.jpg",
+        "seoTitle": "Nissan Silvia S15 Spec R Orange JDM Night Poster",
+        "metaDescription": "Metallic burnt-orange 1999 Nissan Silvia S15 Spec R on white deep-dish wheels framed against oversized silvia S15 type and dark alloy backdrop.",
+        "seoAltText": "Dark night-street JDM poster from the Cars x japan series with a white Nissan logo at top right; a metallic burnt-orange 1999 Nissan Silvia S15 Spec R coupe with black roof, lowered stance, deep-dish white five-spoke wheels, custom aero front bumper, and bucket seats sits in front-right three-quarter angle on dark asphalt over faint ghost text reading THE S15; behind the car, bold white lowercase silvia typography and orange script S15 overlay a huge moody wheel close-up with an OZ-style center cap; bottom text titled 1999 S15 SILVIA SPEC R details its chassis upgrades and six-speed manual transmission."
     },
     {
         "id": "p1542",
-        "title": "Automotive A1-094",
+        "title": "Porsche 911 GT3 RS Yellow Dark Garage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-094.jpg",
-        "description": "High-quality automotive poster – Automotive A1-094.",
-        "label": "a1-094.jpg"
+        "description": "Race bred, road ready. This dark industrial garage poster showcases the Signal Yellow Porsche 911 GT3 RS in crisp side profile beneath dramatic close-ups of its LED light, Michelin tire, and wing.",
+        "label": "a1-094.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Signal Yellow Dark Garage Art",
+        "metaDescription": "Signal yellow Porsche 911 GT3 RS profile in a dark industrial garage with headlight, Michelin wheel, and rear aero close-up panels.",
+        "seoAltText": "Dark industrial garage automotive poster showcasing a Signal Yellow Porsche 911 GT3 RS; the upper half features three angled vertical panels under outlined PORSCHE typography and taglines ENGINEERED FOR MORE, RACE BRED ROAD READY, and PURE PERFORMANCE NO COMPROMISES, highlighting close-ups of a circular LED headlamp, a black forged center-lock wheel wrapped in a Michelin Pilot Sport Cup 2 tire with yellow Porsche caliper, and the carbon swan-neck rear wing with LED taillight bar and GT3 RS script; below sits a full right-facing side profile on wet concrete above the Porsche crest, PORSCHE 911 GT3 RS title, and four performance specs: 525 HP Power, 465 Nm Torque, 296 km/h Top Speed, and 1,450 kg Weight."
     },
     {
         "id": "p1543",
-        "title": "Automotive A1-095",
+        "title": "Ferrari F40 Rosso Corsa Retro Film Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-095.jpg",
-        "description": "High-quality automotive poster – Automotive A1-095.",
-        "label": "a1-095.jpg"
+        "description": "The final Ferrari approved by Enzo himself. This grainy vintage print poster pairs the Rosso Corsa Ferrari F40 with a dramatic rear wing embossed close-up and 1987–1992 twin-turbo V8 specs.",
+        "label": "a1-095.jpg",
+        "seoTitle": "Ferrari F40 Rosso Corsa Vintage Film Spec Poster",
+        "metaDescription": "Grainy retro film poster of a Rosso Corsa Ferrari F40 paired with an extreme close-up of the F40 rear wing, Twin-Turbo V8 specs, and barcodes.",
+        "seoAltText": "Grainy vintage-film textured poster honoring the Rosso Corsa Ferrari F40; the upper background features a sweeping close-up of the red rear wing stamped with F40 and cooling louvers, overlaid top-right with spec data including 2,936 cc twin-turbocharged Tipo F120A/F120D V8, 1987-1992 production, 478 PS power output, and Maranello assembly alongside Enzo Ferrari anniversary notes; the foreground shows a vibrant red Ferrari F40 coupe in side three-quarter view with silver five-star wheels and yellow shield badge; bottom-left bold white FERRARI F40 lettering sits above Nicola Materazzi design notes, industrial icons, and twin barcodes."
     },
     {
         "id": "p1544",
-        "title": "Automotive A1-096",
+        "title": "Porsche 911 GT3 RS Cyan Blue Studio Reflection Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-096.jpg",
-        "description": "High-quality automotive poster – Automotive A1-096.",
-        "label": "a1-096.jpg"
+        "description": "Track aerodynamics in vibrant cyan. Captured on a mirror-like slate studio floor, this blue Porsche 911 GT3 RS poster features bold rear-three-quarter styling and flat-six performance cards.",
+        "label": "a1-096.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Cyan Blue Mirror Floor Poster",
+        "metaDescription": "Vibrant cyan Porsche 911 GT3 RS rear three-quarter reflection on a slate studio floor with 525 HP flat-six and 318 km/h performance specs.",
+        "seoAltText": "Sleek slate-grey and cyan studio poster featuring a bright cyan-blue Porsche 911 GT3 RS coupe in rear-right three-quarter stance reflected crisply on a glossy dark floor; tall condensed cyan PORSCHE lettering rises behind the car beneath white PORSCHE 911 GT3 RS header text and a blue top badge reading DESIGN PROFESSIONAL OF SMARTPHONE; the lower section frames white PORSCHE 911 GT3 RS typography with Indonesian track-car copy, four white spec pills displaying 525 HP Max Power, 3,2 D 0-100 KM/J, 318 KM/J Top Speed, and 4.0L NAF-6 Machine, and a bottom credit reading Created By @dransz_."
     },
     {
         "id": "p1545",
-        "title": "Automotive A1-097",
+        "title": "Volkswagen Polo GT Emerald Green Tuner Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-097.jpg",
-        "description": "High-quality automotive poster – Automotive A1-097.",
-        "label": "a1-097.jpg"
+        "description": "Sharp stance in emerald metallic. This street-tuner poster highlights a lowered green Volkswagen Polo GT with glowing LED fog lamps against an oversized alloy wheel and neon geometric frame.",
+        "label": "a1-097.jpg",
+        "seoTitle": "Volkswagen Polo GT Emerald Green Hatchback Poster",
+        "metaDescription": "Slammed emerald-green Volkswagen Polo GT on multi-spoke dark alloys framed by a glowing green diamond and giant VOLKSWAGEN wheel backdrop.",
+        "seoAltText": "Emerald-green street-tuner automotive poster featuring a metallic green Volkswagen Polo GT five-door hatchback in front-right three-quarter stance with black roof, lowered suspension, dark multi-spoke wheels, glowing LED fog lights, GT grille badge, and Indian Kerala license plate KL 44 G 4447; behind the car sits an oversized close-up of a dark multi-spoke alloy wheel overlaid with a glowing mint-green diamond outline and bold outlined VOLKSWAGEN POLO GT lettering; top-right icons include KDM and VW logos beneath ROCK BAGAROS text, while bottom white text titled POLO GT praises its turbocharged performance and build quality."
     },
     {
         "id": "p1546",
-        "title": "Automotive A1-098",
+        "title": "BMW M3 GTR E46 #42 Motorsport Legend Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-098.jpg",
-        "description": "High-quality automotive poster – Automotive A1-098.",
-        "label": "a1-098.jpg"
+        "description": "Forged on the Nürburgring. This dark industrial pit-garage poster celebrates the iconic #42 BMW M3 GTR E46 endurance racer with split aero close-ups, P60 V8 specs, and tricolour M stripes.",
+        "label": "a1-098.jpg",
+        "seoTitle": "BMW M3 GTR E46 #42 Motorsport Heritage Poster",
+        "metaDescription": "Iconic #42 BMW M3 GTR E46 in classic white, blue, and red Motorsport livery on glossy concrete with P60 V8 specs and Nürburgring map badge.",
+        "seoAltText": "Dark industrial motorsport poster celebrating the #42 BMW M3 GTR E46 endurance race car; three upper split panels show the blue-and-red striped rear wing and taillights, a tight wheel close-up with Michelin Pilot Sport Cup 2 tire, drilled disc, and red M caliper, and a door detail reading ///M3 GTR flanked by RACE BRED LEGEND and NÜRBURGRING INSPIRED PERFORMANCE; below bold BMW ///M3 GTR and ULTIMATE. UNCOMPROMISING. UNFORGETTABLE. typography, the full #42 white-blue-red BMW Motorsport coupe sits on wet garage concrete with visible roll cage, side-exit exhaust, and rear GT wing; bottom icons highlight P60 V8 ENGINE, 444 HP (DETUNED), RWD DRIVETRAIN, and a Nürburgring track silhouette."
     },
     {
         "id": "p1547",
-        "title": "Automotive A1-099",
+        "title": "1967 Toyota 2000GT Red Japanese Retro Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-099.jpg",
-        "description": "High-quality automotive poster – Automotive A1-099.",
-        "label": "a1-099.jpg"
+        "description": "Japan's first true grand tourer. Printed in bold crimson and cream Japanese screenprint style, this 1967 Toyota 2000GT tribute features Mount Fuji artwork, katakana headlines, and inline-6 specs.",
+        "label": "a1-099.jpg",
+        "seoTitle": "1967 Toyota 2000GT Red Japanese Retro Print Poster",
+        "metaDescription": "Red-and-cream Japanese retro screenprint poster of the 1967 Toyota 2000GT with Mount Fuji art, katakana typography, and 2.0L inline-6 specs.",
+        "seoAltText": "Bold red-and-cream Japanese screenprint-style retro poster for the 1967 Toyota 2000GT marked DESIGN BY RATZ DESIGNER and LIMITED POSTER EDITION 08/09 ©2025; large red TOYOTA 2000GT and katakana 日本製スポーツカー headlines sit above red halftone artwork of Mount Fuji inside a rising sun, a rear three-quarter driving view, and a full right-facing profile illustration of the 1967 Toyota 2000GT coupe; surrounding Japanese vertical lettering and English notes highlight its Yamaha collaboration and status as Japan's first grand tourer, accompanied by a front-view thumbnail, Toyota badge, R-restricted stamp, barcode, and specs listing 2.0L INLINE-6 210 HP, 240 KM/H Top Speed, 6.5 SEC 0-100, and 975 KG Weight."
     },
     {
         "id": "p1548",
-        "title": "Automotive A1-100",
+        "title": "Porsche 911 GT3 RS Red Sky Gradient Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-100.jpg",
-        "description": "High-quality automotive poster – Automotive A1-100.",
-        "label": "a1-100.jpg"
+        "description": "There is no substitute. A vivid crimson Porsche 911 GT3 RS stands out against a cool sky-blue gradient, bold coral 911 PORSCHE typography, and the classic Stuttgart crest.",
+        "label": "a1-100.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Red Sky Blue Crest Art Poster",
+        "metaDescription": "Crimson-red Porsche 911 GT3 RS rear three-quarter against sky-blue studio gradient, coral 911 PORSCHE type, and Porsche Stuttgart crest.",
+        "seoAltText": "Clean studio automotive poster on a smooth sky-blue gradient background; bold red text at top reads 'There is no substitute' above two symmetrical dark editorial text blocks and tall coral-red stacked 911 PORSCHE lettering rising behind the car; in the lower foreground, a glossy crimson-red Porsche 911 GT3 RS 992 coupe sits in rear-left three-quarter view featuring black multi-spoke wheels, GT3 RS door graphic, carbon swan-neck rear wing, illuminated full-width taillight bar, dual center exhausts, and blue-banded plate 02-874-DL; centered at the bottom are the full-color Porsche Stuttgart crest and black PORSCHE wordmark."
     },
     {
         "id": "p1549",
