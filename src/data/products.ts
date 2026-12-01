@@ -9159,93 +9159,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1749",
-        "title": "Automotive A3-035",
+        "title": "Koenigsegg Jesko Attack Torn-Paper Orange Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-035.jpg",
-        "description": "High-quality automotive poster – Automotive A3-035.",
-        "label": "a3-035.jpg"
+        "description": "Mixed-media torn-paper collage contrasting metallic orange Koenigsegg Jesko Attack paint with raw monochrome texture.",
+        "label": "a3-035.jpg",
+        "seoTitle": "Koenigsegg Jesko Attack Orange Torn-Paper Poster",
+        "metaDescription": "Metallic orange Koenigsegg Jesko Attack hypercar in a torn-paper textured collage blending black-and-white carbon details with red ATTACK typography.",
+        "seoAltText": "Textured white torn-paper mixed-media poster starring a right-facing Koenigsegg Jesko Attack hypercar transitioning diagonally between monochrome grey and vibrant metallic orange with black center-lock wheels, orange brake calipers, front splitter, and towering rear wing. Behind the car sits giant black-and-red ATTACK typography crossed by handwritten white Jesko script, topped by the Koenigsegg shield crest above bottom V8 downforce copy."
     },
     {
         "id": "p1750",
-        "title": "Automotive A3-036",
+        "title": "Red Ferrari LaFerrari Dihedral Doors Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-036.jpg",
-        "description": "High-quality automotive poster – Automotive A3-036.",
-        "label": "a3-036.jpg"
+        "description": "Symmetrical grey studio view of a red Ferrari LaFerrari with open dihedral doors, tricolor stripe, and V12 specs.",
+        "label": "a3-036.jpg",
+        "seoTitle": "Red Ferrari LaFerrari Doors Open Grey Studio Poster",
+        "metaDescription": "Rosso Corsa red Ferrari LaFerrari hypercar head-on with open butterfly doors, Italian tricolor accent, red-framed FERRARI title, and 949 HP specs.",
+        "seoAltText": "Mist-grey and charcoal studio poster presenting a symmetrical dead-on front view of a red Ferrari LaFerrari hypercar with both butterfly doors raised open showing yellow Ferrari fender shields, sculpted twin-vent hood, and black splitter. Upper backdrop prints an Italian green-white-red flag stripe, yellow Ferrari crest, Puro Ferrari script, and LA above red-boxed cutout FERRARI letters; bottom lists 2013 To 2016, Engine V12, Power 949HP, 0-60MPH 2.4S, and 218MPH."
     },
     {
         "id": "p1751",
-        "title": "Automotive A3-037",
+        "title": "Teal BMW M3 E30 Speedhunters Widebody Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-037.jpg",
-        "description": "High-quality automotive poster – Automotive A3-037.",
-        "label": "a3-037.jpg"
+        "description": "Custom teal widebody BMW M3 E30 poster pairing X-taped quad headlamps and Speedhunters banner with yellow graffiti.",
+        "label": "a3-037.jpg",
+        "seoTitle": "Teal BMW M3 E30 Widebody Graffiti Wall Poster",
+        "metaDescription": "Custom teal widebody BMW M3 E30 with X-taped headlamps, Speedhunters banner, and deep splitter framed by bright yellow street graffiti and specs.",
+        "seoAltText": "Teal studio collage featuring an aggressive widebody teal BMW M3 E30 coupe with SPEEDHUNTERS windshield banners, white X-taped quad headlamps, M3 grille badge, riveted fender flares, deep aero splitter, and turbofan-style wheels stacked both in full lower front-three-quarter angle and an oversized upper head-on crop. Bright yellow and white brush graffiti reads BMW M3 E30 above 1986 origin copy, M tricolor stripe top-left, and 200 PS / 235 km/h stats."
     },
     {
         "id": "p1752",
-        "title": "Automotive A3-038",
+        "title": "Red Porsche 911 Carrera 964 Lawn Collage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-038.jpg",
-        "description": "High-quality automotive poster – Automotive A3-038.",
-        "label": "a3-038.jpg"
+        "description": "Guards Red Porsche 911 Carrera 964 slammed on polished mesh wheels before three vertical autumn photo panels.",
+        "label": "a3-038.jpg",
+        "seoTitle": "Red Porsche 911 Carrera 964 Lawn Collage Poster",
+        "metaDescription": "Lowered Guards Red Porsche 911 Carrera 964 coupe on polished mesh wheels parked on green grass beneath red PORSCHE header and 964 photo triptych.",
+        "seoAltText": "Clean off-white outdoor editorial collage spotlighting a lowered Guards Red Porsche 911 Carrera 964 coupe bearing Austrian plate ND PP 911 and multi-piece polished silver mesh wheels parked on green lawn grass in front of dark hedges. Three vertical photo panels rise behind the car displaying autumn rear, road, and headlamp details around bold red 964 numerals, topped by red PORSCHE ® letters and bottom PORSCHE CARRERA corners."
     },
     {
         "id": "p1753",
-        "title": "Automotive A3-039",
+        "title": "Bugatti La Voiture Noire Dark Front Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-039.jpg",
-        "description": "High-quality automotive poster – Automotive A3-039.",
-        "label": "a3-039.jpg"
+        "description": "Dramatic black studio portrait of the bespoke Bugatti La Voiture Noire beneath towering white BUGATTI typography.",
+        "label": "a3-039.jpg",
+        "seoTitle": "Bugatti La Voiture Noire Black Front Poster",
+        "metaDescription": "Glossy black Bugatti La Voiture Noire hypercar photographed head-on beneath huge tall white BUGATTI typography and bespoke 1,500 hp W16 summary.",
+        "seoAltText": "Dark black studio poster showcasing a dead-on symmetrical front portrait of the one-off black Bugatti La Voiture Noire hypercar highlighting its silver center dorsal trim line, red oval Bugatti badge above the black mesh horseshoe grille, pixelated LED headlamps, and sculpted intake vents. Massive tall white BUGATTI lettering fills the backdrop over a dark faded car silhouette and a four-line W16 luxury paragraph below."
     },
     {
         "id": "p1754",
-        "title": "Automotive A3-040",
+        "title": "Michael Schumacher Ferrari Pit Lane Vintage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-040.jpg",
-        "description": "High-quality automotive poster – Automotive A3-040.",
-        "label": "a3-040.jpg"
+        "description": "Grainy retro pit-stop photo of Michael Schumacher in his Ferrari cockpit framed by bold THE RED ONE typography.",
+        "label": "a3-040.jpg",
+        "seoTitle": "Michael Schumacher Ferrari Pit Stop Vintage Poster",
+        "metaDescription": "Grainy retro Ferrari Formula 1 pit-lane photograph of Michael Schumacher in his red cockpit framed by bold white and crimson THE RED ONE lettering.",
+        "seoAltText": "Film-grain vintage motorsport poster showing Formula 1 driver Michael Schumacher in his red helmet with visor open seated inside a scarlet Ferrari F1 cockpit surrounded by pit crew mechanics beneath bright lens flare. Bold arched serif typography spells white THE, deep red RED behind the driver, and white ONE stamped with a black galloping horse silhouette, finished with DFMADETHIS. top-left and MICHAEL SCHUMACHER bottom center."
     },
     {
         "id": "p1755",
-        "title": "Automotive A3-041",
+        "title": "Forest Green 1989 Porsche 911 Carrera Street Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-041.jpg",
-        "description": "High-quality automotive poster – Automotive A3-041.",
-        "label": "a3-041.jpg"
+        "description": "Glossy forest-green 1989 Porsche 911 G-Series on Fuchs wheels beneath arched bubble graffiti PORSCHE lettering.",
+        "label": "a3-041.jpg",
+        "seoTitle": "Forest Green 1989 Porsche 911 G-Series Poster",
+        "metaDescription": "Glossy dark green 1989 Porsche 911 G-Series coupe with black-center Fuchs wheels and Carrera spoiler under bold arched white PORSCHE lettering.",
+        "seoAltText": "Atmospheric garden-driveway poster picturing a deep forest-green 1989 Porsche 911 G-Series coupe seen rear-three-quarter on classic black-centered five-spoke Fuchs wheels with polished rims, black impact bumper bellows, rear spoiler, and full-width red tail reflector beneath dense green tree leaves. Large white embossed graffiti PORSCHE script arches above the roof between THE CAR SERIES and 911 19891 corner text above 3.2L flat-six copy."
     },
     {
         "id": "p1756",
-        "title": "Automotive A3-042",
+        "title": "White Liberty Walk Ferrari F40 Wet Track Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-042.jpg",
-        "description": "High-quality automotive poster – Automotive A3-042.",
-        "label": "a3-042.jpg"
+        "description": "Widebody white Liberty Walk Ferrari F40 speeding over wet rain-slicked tarmac beneath slanted white and red F40 text.",
+        "label": "a3-042.jpg",
+        "seoTitle": "White Liberty Walk Ferrari F40 Wet Track Poster",
+        "metaDescription": "Custom white Liberty Walk widebody Ferrari F40 with red door circle speeding across a rain-soaked track beneath giant slanted white and red F40 text.",
+        "seoAltText": "Motion-blurred wet tarmac poster capturing a custom white Liberty Walk widebody Ferrari F40 with a bold red door roundel, LIBERTY WALK windshield banner, Toyo Tires hood branding, black multi-spoke wheels, and towering rear wing mirrored cleanly on rain-slicked asphalt. Giant slanted white F40 letters accented with a bold red circle span the dark distressed sky under FERRARI EXQUISITE F40 header text and bottom twin-turbo V8 copy."
     },
     {
         "id": "p1757",
-        "title": "Automotive A3-043",
+        "title": "Red 1969 Ford Mustang Mach 1 Selective Color Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-043.jpg",
-        "description": "High-quality automotive poster – Automotive A3-043.",
-        "label": "a3-043.jpg"
+        "description": "Selective-color poster of a crimson 1969 Ford Mustang Mach 1 fastback against monochrome forest trees and red text.",
+        "label": "a3-043.jpg",
+        "seoTitle": "Red 1969 Ford Mustang Mach 1 Fastback Poster",
+        "metaDescription": "Selective-color crimson 1969 Ford Mustang Mach 1 fastback side profile with rear window louvers against black-and-white woods and bold red lettering.",
+        "seoAltText": "Selective-color editorial poster showcasing a glossy crimson-red 1969 Ford Mustang Mach 1 fastback in crisp left-facing profile featuring blackout hood trim, Mach 1 side stripe, rear window louvers, decklid wing, and black Magnum-style wheels with raised white-letter tires rolling past black-and-white trees and roadside grass. Towering crimson MUSTANG block typography stands behind white script Ford and italic 1969 numerals above bottom tribute text."
     },
     {
         "id": "p1758",
-        "title": "Automotive A3-044",
+        "title": "Ayrton Senna McLaren Formula 1 Track Heritage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-044.jpg",
-        "description": "High-quality automotive poster – Automotive A3-044.",
-        "label": "a3-044.jpg"
+        "description": "Retro grain Formula 1 tribute capturing Ayrton Senna driving the iconic red-and-white McLaren beneath giant SENNA text.",
+        "label": "a3-044.jpg",
+        "seoTitle": "Ayrton Senna McLaren F1 Heritage Track Poster",
+        "metaDescription": "Textured cream retro Formula 1 poster depicting Ayrton Senna in his red-and-white McLaren F1 race car beneath giant coral-red SENNA typography.",
+        "seoAltText": "Vintage grain-textured Formula 1 poster printed on warm off-white stock depicting Ayrton Senna in his signature yellow-green-blue helmet driving the red-and-white McLaren Shell Goodyear race car (#8) left-to-right across track asphalt and blue-white curbing. Towering coral-red condensed SENNA lettering spans the entire upper half above a lower white biographical caption reading AYRTON SENNA 1960-1994 summarizing his three F1 titles."
     },
     {
         "id": "p1759",
