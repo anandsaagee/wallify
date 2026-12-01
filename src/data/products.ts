@@ -8439,93 +8439,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1689",
-        "title": "Automotive A2-120",
+        "title": "Ferrari F40 Crimson Poppy Floral Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-120.jpg",
-        "description": "High-quality automotive poster – Automotive A2-120.",
-        "label": "a2-120.jpg"
+        "description": "Legend, passion, heritage in full bloom. This artistic Ferrari F40 poster weaves vibrant red poppy blossoms across the Rosso Corsa bodywork and white-and-crimson diagonal split.",
+        "label": "a2-120.jpg",
+        "seoTitle": "Ferrari F40 Crimson Poppy Floral Diagonal Art",
+        "metaDescription": "Rosso Corsa Ferrari F40 adorned with red poppy blossoms over a white-and-crimson diagonal stripe with 478 hp V8 specs and Maranello tribute.",
+        "seoAltText": "White-and-crimson diagonal-split automotive art poster featuring floating red poppy blossoms; a Rosso Corsa Ferrari F40 coupe on black five-star center-lock wheels sits in left-facing profile adorned with red poppies across its door and rear wing, beneath an extreme close-up of the F40-embossed rear wing; left edge carries vertical FERRARI, Prancing Horse emblem, and Italian flag bar, while the lower red stripe displays F40, 2.9L TWIN-TURBO V8 / 478 HP / 577 NM / 4.1 SEC / 324 KM/H / 1987–1992 specs, signature, and MARANELLO ITALY."
     },
     {
         "id": "p1690",
-        "title": "Automotive A2-121",
+        "title": "Bugatti Chiron Pur Sport #16 Royal Blue Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-121.jpg",
-        "description": "High-quality automotive poster – Automotive A2-121.",
-        "label": "a2-121.jpg"
+        "description": "Quad-turbo W16 hypercar dominance. Captured straight-on in glossy metallic royal blue with a #16 horseshoe grille, this Bugatti Chiron Pur Sport commands attention beneath bold BUGATTI type.",
+        "label": "a2-121.jpg",
+        "seoTitle": "Bugatti Chiron Pur Sport #16 Royal Blue Poster",
+        "metaDescription": "Royal-blue Bugatti Chiron Pur Sport #16 dead-on front view beneath cursive Chiron and towering white BUGATTI typography with 1,479 hp specs.",
+        "seoAltText": "Cream-bordered royal-blue hypercar poster marked design by @3buunya with bottom-left QR code and bottom-right barcode; giant translucent white BUGATTI block typography overlaid with thin cursive Chiron script rises behind a dead-on front shot of a metallic royal-blue Bugatti Chiron Pur Sport featuring a #16 horseshoe grille, central black hood stripe, quad LED headlights, and exposed carbon front splitter above 1,479-hp 8.0L W16 490+ km/h copy."
     },
     {
         "id": "p1691",
-        "title": "Automotive A2-122",
+        "title": "Shelby Mustang GT500 Track Orange Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-122.jpg",
-        "description": "High-quality automotive poster – Automotive A2-122.",
-        "label": "a2-122.jpg"
+        "description": "Born from legend, engineered for the track. Set on glowing burnt orange with twin white racing stripes and Cobra grille emblem, this widebody Shelby Mustang packs 760 hp V8 muscle.",
+        "label": "a2-122.jpg",
+        "seoTitle": "Shelby Mustang GT500 Track Orange & White Poster",
+        "metaDescription": "Bright orange widebody Shelby Mustang track race car with white racing stripes, Cobra badge, and 760 hp 5.2L V8 specs on burnt-orange backdrop.",
+        "seoAltText": "Warm burnt-orange studio racing poster topped by the coiled silver Cobra crest, SHELBY, and GT5000 above colossal faded orange GT5000 numerals; a glossy bright orange widebody Shelby Mustang track coupe wearing twin white-and-black racing stripes, Cobra grille badge, roll cage, hood pins, and wide rear GT wing sits dead-on reflected across the floor above a boxed GT5000 banner and four icons listing 760 HP, 3.1 s 0-100 KM/H, 320 KM/H, and 5.2L V8."
     },
     {
         "id": "p1692",
-        "title": "Automotive A2-123",
+        "title": "BMW 3 Series Mint Green Widebody Coupe Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-123.jpg",
-        "description": "High-quality automotive poster – Automotive A2-123.",
-        "label": "a2-123.jpg"
+        "description": "Standout mint widebody stance. Featuring riveted fender flares, deep-dish mint-lipped wheels, and halo headlights, this BMW 3 Series coupe poster pairs two track insets with street specs.",
+        "label": "a2-123.jpg",
+        "seoTitle": "BMW 3 Series Mint Green Widebody Coupe Art Poster",
+        "metaDescription": "Mint-green riveted widebody BMW 3 Series coupe on deep-dish mint-lip wheels framed against bold E30 BMW typography and twin track insets.",
+        "seoAltText": "Mint-green and grey street-stance poster headed by solid white E and teal-outlined 30 overlaid on huge transparent BMW typography with a BMW roundel and heartbeat line; in the foreground sits a glossy mint-green riveted-widebody BMW E36 coupe with halo angel-eye headlamps, deep front splitter, rear wing, and deep-dish mint-lipped black wheels; bottom section shows two small rear and front-quarter thumbnails beside BMW 3 Series E30 typography and ~170 PS / 8.0 s / 215 km/h stats."
     },
     {
         "id": "p1693",
-        "title": "Automotive A2-124",
+        "title": "Toyota GR Supra A90 x Chisato Tactical Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-124.jpg",
-        "description": "High-quality automotive poster – Automotive A2-124.",
-        "label": "a2-124.jpg"
+        "description": "Anime tactical precision meets A90 turbo agility. This graphic crossover features a steel-grey widebody Toyota GR Supra A90 alongside Lycoris Recoil's Chisato Nishikigi and blueprint lines.",
+        "label": "a2-124.jpg",
+        "seoTitle": "Toyota GR Supra A90 x Chisato Anime Tactical Art",
+        "metaDescription": "Steel-grey widebody Toyota GR Supra A90 paired with Lycoris Recoil's Chisato Nishikigi, Japanese kanji, target reticles, and blueprint specs.",
+        "seoAltText": "Graphic black, crimson, and cream anime-automotive poster headed TOYOTA SUPRA A90, TACTICAL, and CHISATO FROM LYCORIS RECOIL beside vertical Japanese kanji 錦木千束; anime protagonist Chisato Nishikigi in her red Lycoris uniform with handgun is illustrated behind a steel-grey widebody Toyota GR Supra A90 vector illustration with black five-spoke wheels, red calipers, and rear GT wing, flanked by target reticles, rear and side wireframe blueprints, and Chisato bio notes."
     },
     {
         "id": "p1694",
-        "title": "Automotive A2-125",
+        "title": "Porsche 911 GT3 RS Crimson Bronze Pit Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-125.jpg",
-        "description": "High-quality automotive poster – Automotive A2-125.",
-        "label": "a2-125.jpg"
+        "description": "9,000 rpm battle cry on wet pit tarmac. Illuminated beneath towering white PORSCHE lettering and fiery reflections, this crimson Porsche 911 GT3 RS gleams on gold-bronze wheels.",
+        "label": "a2-125.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Crimson Bronze Wheels Poster",
+        "metaDescription": "Gloss crimson Porsche 911 GT3 RS on gold five-spoke wheels over wet pit tarmac with towering white PORSCHE lettering and 9,000 rpm battle cry.",
+        "seoAltText": "Smoky pit-garage automotive poster topped by glowing graffiti 911 GT3 RS above colossal backlit white PORSCHE typography and an extreme rear-quarter Porsche background; a glossy crimson Porsche 911 GT3 RS 991.2 coupe on gold-bronze five-spoke center-lock wheels with carbon front lip and rear wing sits reflected across wet tarmac with glowing orange track stripes above REDLINEREAPER lettering and 9,000 RPM redline tribute text."
     },
     {
         "id": "p1695",
-        "title": "Automotive A2-126",
+        "title": "Toyota GR Supra Mk5 Bright Red Forest Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-126.jpg",
-        "description": "High-quality automotive poster – Automotive A2-126.",
-        "label": "a2-126.jpg"
+        "description": "Built to reignite the thrill of driving. Set before mist-draped forest pines and bold crimson SUPRA typography, this bright red Toyota GR Supra Mk5 packs 382 hp inline-6 energy.",
+        "label": "a2-126.jpg",
+        "seoTitle": "Toyota GR Supra Mk5 Bright Red Forest Side Poster",
+        "metaDescription": "Bright red Toyota GR Supra Mk5 A90 side profile set before colossal crimson SUPRA typography, forest mist, and 382-hp inline-six specs.",
+        "seoAltText": "Dramatic dark misty-forest poster labeled THE TOYOTA GR SUPRA MK5, Toyota badge, and OXURE STUDIO at top above colossal bright crimson condensed SUPRA block letters; a glossy red Toyota GR Supra Mk5 A90 coupe sits in crisp left-facing full side profile with two-tone black-and-silver split-spoke wheels on dark asphalt above the quote 'BUILT TO REIGNITE THE THRILL OF DRIVING', script Supra logo, 382-hp copy, 250 KW/340 PS / 4.1 SECONDS / 250 KM/H icons, and SANSHITSU barcode."
     },
     {
         "id": "p1696",
-        "title": "Automotive A2-127",
+        "title": "Porsche 911 #911 Silver White WEC Race Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-127.jpg",
-        "description": "High-quality automotive poster – Automotive A2-127.",
-        "label": "a2-127.jpg"
+        "description": "Racing-inspired precision on glossy white. Bisected by a bold crimson stripe, this #911 Porsche endurance racer poster layers factory striped livery with WEC pit action.",
+        "label": "a2-127.jpg",
+        "seoTitle": "Porsche 911 #911 Silver & White WEC Race Poster",
+        "metaDescription": "Silver-and-white #911 Porsche endurance race car reflected on white floor over a crimson diagonal stripe with fiawec.com action panels.",
+        "seoAltText": "Clean white-and-crimson WEC motorsport poster featuring the full-color Porsche Stuttgart crest over black-and-white PORSCHE 911 GT3RS typography; a right-facing profile of the #911 Porsche endurance race car wearing silver-and-white striped Mobil 1 and adidas livery sits reflected cleanly on a white studio floor in front of a slanted crimson band and two faded background race views marked fiawec.com above 4.0-liter naturally aspirated flat-six copy."
     },
     {
         "id": "p1697",
-        "title": "Automotive A2-128",
+        "title": "BMW 8 Series E31 Black 850CSi Burgundy Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-128.jpg",
-        "description": "High-quality automotive poster – Automotive A2-128.",
-        "label": "a2-128.jpg"
+        "description": "1990s V12 grand touring flagship. Set against deep studio burgundy, this obsidian-black BMW 8 Series E31 850CSi showcases sleek retracted pop-up lamps and silver BBS mesh wheels.",
+        "label": "a2-128.jpg",
+        "seoTitle": "BMW 8 Series E31 Black 850CSi Burgundy Art Poster",
+        "metaDescription": "Obsidian-black BMW E31 8 Series coupe on silver mesh wheels set on a deep burgundy studio backdrop with cream 8 series typography and V12 copy.",
+        "seoAltText": "Deep burgundy minimalist studio poster topped by colossal cream serif 8 series and BMW headlines beside a white BMW roundel at top right; an obsidian-black BMW 8 Series E31 coupe with sleek retracted pop-up headlights, low twin kidney grille, amber corners, and silver-lip BBS mesh wheels sits front-left on a crimson floor beside historical text celebrating the 1990 E31 850CSi 5.6L V12 (380 hp) and 6-speed manual."
     },
     {
         "id": "p1698",
-        "title": "Automotive A2-129",
+        "title": "Porsche 911 GT3 RS Dusty Rose Mauve Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-129.jpg",
-        "description": "High-quality automotive poster – Automotive A2-129.",
-        "label": "a2-129.jpg"
+        "description": "Born from racing, built for more. Finished in bespoke metallic dusty rose with yellow calipers and twin detail frames, this Porsche 911 GT3 RS 992 celebrates 9,000 rpm flat-six fury.",
+        "label": "a2-129.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Dusty Rose Mauve Spec Poster",
+        "metaDescription": "Metallic dusty-rose Porsche 911 GT3 RS 992 with yellow calipers framed by rear wing and LED headlight insets and 525 hp flat-six specs.",
+        "seoAltText": "Dusty mauve-rose studio spec poster topped by spray-paint PORRSCHE graffiti, crown icon, and bold distressed white PORSCHE 911 GT3 RS typography; a metallic dusty-rose Porsche 911 GT3 RS 992 coupe with black center-lock wheels, yellow calipers, GT3 RS door graphic, carbon bonnet vents, and swan-neck rear wing sits above the Stuttgart crest, GT3 RS barcode, two close-up insets of the rear wing and round LED headlamp, and five spec icons: 4.0 L, 525 hp, 9,000 rpm, 296 km/h, and 3.2 s."
     },
     {
         "id": "p1699",
