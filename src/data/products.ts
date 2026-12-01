@@ -8679,93 +8679,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1709",
-        "title": "Automotive A2-140",
+        "title": "Porsche 911 Turbo S Red & Itachi Uchiha Coastal Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-140.jpg",
-        "description": "High-quality automotive poster – Automotive A2-140.",
-        "label": "a2-140.jpg"
+        "description": "Metallic cherry-red Porsche 911 Turbo S 992 paired with Itachi Uchiha crossover art against a coastal harbor.",
+        "label": "a2-140.jpg",
+        "seoTitle": "Porsche 911 Turbo S Red Itachi Crossover Poster",
+        "metaDescription": "Metallic crimson Porsche 911 Turbo S 992 coupe with Akatsuki cloak Itachi Uchiha artwork, Japanese typography, and coastal backdrop.",
+        "seoAltText": "Square coastal poster blending a metallic cherry-red Porsche 911 Turbo S 992 coupe with bronze-tinted center-lock wheels, rear fender intakes, and tan seat next to anime character Itachi Uchiha in a red-cloud Akatsuki cloak making a hand seal. Towering red PORSCHE letters span the blurred harbor town background beneath 911, Japanese text for Itachi Uchiha, and the Porsche crest; lower left displays PORSCHE TURBO S, Japanese script, technical summary, and a headlight inset."
     },
     {
         "id": "p1710",
-        "title": "Automotive A2-141",
+        "title": "BMW E30 M3 DTM #10 Red Touring Race Car Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-141.jpg",
-        "description": "High-quality automotive poster – Automotive A2-141.",
-        "label": "a2-141.jpg"
+        "description": "Vibrant crimson studio profile of the #10 DEKRA BMW E30 M3 DTM race car over massive white BMW typography.",
+        "label": "a2-141.jpg",
+        "seoTitle": "BMW E30 M3 DTM #10 DEKRA Red Race Poster",
+        "metaDescription": "Red BMW E30 M3 DTM touring race car in crisp side profile wearing #10 DEKRA livery and Motorsport stripes on a bold crimson backdrop.",
+        "seoAltText": "Deep crimson studio poster depicting a red BMW E30 M3 DTM race car in left-facing side profile over a glossy red floor beneath huge off-white BMW block lettering. The car features a #10 DEKRA door number plate, diagonal blue-navy-red Motorsport livery stripes, white rear quarter panel with M3 emblem, Castrol, BBS, and RECARO sponsor decals, red interior roll cage, black mesh racing wheels, and a tall rear wing carrying BMW roundel endplates; top right displays a gold AS monogram."
     },
     {
         "id": "p1711",
-        "title": "Automotive A2-142",
+        "title": "Porsche 911 GT3 RS Speed Yellow Track Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-142.jpg",
-        "description": "High-quality automotive poster – Automotive A2-142.",
-        "label": "a2-142.jpg"
+        "description": "Vivid yellow Porsche 911 GT3 RS 992 rear-three-quarter poster with giant black typography and performance specs.",
+        "label": "a2-142.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Yellow Studio Spec Poster",
+        "metaDescription": "Speed-yellow Porsche 911 GT3 RS 992 rear-three-quarter poster on a vibrant yellow backdrop with giant black lettering and track stats.",
+        "seoAltText": "Monochrome bright-yellow studio spec poster starring a yellow Porsche 911 GT3 RS 992 coupe in rear-three-quarter view showing black forged center-lock wheels, yellow calipers, GT3RS side script, swan-neck 4.0 wing, full-width LED tail light bar, dual center exhausts, and diffuser in front of tall matte-black PORSCHE lettering. Top caption reads PORSCHE 911 GT3 RS; bottom left box highlights Porsche — Where Precision Meets Passion alongside bottom-right 525 PS and 3.2 s stats."
     },
     {
         "id": "p1712",
-        "title": "Automotive A2-143",
+        "title": "Red BMW E30 M3 Classic Front Quarter Burgundy Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-143.jpg",
-        "description": "High-quality automotive poster – Automotive A2-143.",
-        "label": "a2-143.jpg"
+        "description": "Clean classic red BMW E30 M3 front fascia showcase with serif E30 headline and 1986 heritage text.",
+        "label": "a2-143.jpg",
+        "seoTitle": "Red BMW E30 M3 Classic Serif Heritage Poster",
+        "metaDescription": "Classic red BMW E30 M3 front-quarter studio portrait on deep burgundy with quad round headlamps, black mesh wheel, and E30 serif typography.",
+        "seoAltText": "Rich dark-burgundy studio poster featuring a cropped front-three-quarter view of a classic bright red BMW E30 M3 highlighting twin kidney grilles with M tricolor badge, quad round headlights, bumper fog lights, amber turn signals, and black mesh alloy wheel with machined lip. Upper half shows large off-white serif E30 and BMW M3 titles beside an outline BMW roundel and an eight-line paragraph detailing its 1986 debut and four-cylinder inline engine."
     },
     {
         "id": "p1713",
-        "title": "Automotive A2-144",
+        "title": "Sage Green Porsche 911 Restomod City Motion Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-144.jpg",
-        "description": "High-quality automotive poster – Automotive A2-144.",
-        "label": "a2-144.jpg"
+        "description": "Motion-blurred sage green widebody Porsche 911 restomod cornering across an urban crosswalk with gold wheels.",
+        "label": "a2-144.jpg",
+        "seoTitle": "Sage Green Porsche 911 City Motion Blur Poster",
+        "metaDescription": "Sage-green widebody Porsche 911 coupe with deep-dish gold five-spoke wheels in motion blur on a city street beneath cream PORSCHE typography.",
+        "seoAltText": "Dynamic motion-blur street photograph of a sage-green classic widebody Porsche 911 restomod with LED halo headlamps, amber indicators, and bronze-gold five-spoke deep-dish wheels carving across white urban crosswalk markings. Towering cream PORSCHE block letters blurred with horizontal streaks stand behind the roofline accented by green script 911, while lower text adds Porsche crest top center, italicized white spec copy, a barcode bottom left, and Mu Shahid .CO logo."
     },
     {
         "id": "p1714",
-        "title": "Automotive A2-145",
+        "title": "Pearl White Mazda RX-8 Rear Street Stance Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-145.jpg",
-        "description": "High-quality automotive poster – Automotive A2-145.",
-        "label": "a2-145.jpg"
+        "description": "Rear-view pearl white Mazda RX-8 under autumn trees featuring katakana lettering and rotary tribute quote.",
+        "label": "a2-145.jpg",
+        "seoTitle": "Pearl White Mazda RX-8 Rear Rotary Street Poster",
+        "metaDescription": "Pearl-white Mazda RX-8 rear stance poster parked beneath autumn trees with triangular rotary diffuser accent and bold white Japanese katakana.",
+        "seoAltText": "Moody street poster looking straight at the rear of a pearl-white Mazda RX-8 coupe centered over double yellow road lines under dark autumn tree branches. Visible details include round multi-element taillights, Mazda and RX-8 badges, Midnight Garage Boss Company window decals, California 6JNZ187 SevenStock license plate, tucked rear stance, and black rear diffuser with triangular rotary center cutout. Large white Japanese katakana for Mazda spans above; top quotes 9,000 rpm wills."
     },
     {
         "id": "p1715",
-        "title": "Automotive A3-001",
+        "title": "Dark Widebody BMW M3 E30 Halftone Classic Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-001.jpg",
-        "description": "High-quality automotive poster – Automotive A3-001.",
-        "label": "a3-001.jpg"
+        "description": "Halftone vintage-textured graphic poster of a widebody dark charcoal BMW M3 E30 with rear louver and red vents.",
+        "label": "a3-001.jpg",
+        "seoTitle": "Widebody BMW M3 E30 Charcoal Halftone Poster",
+        "metaDescription": "Halftone graphic poster of a matte-charcoal widebody BMW M3 E30 with rear louvers, glowing red vent slats, and giant cream CLASSIC typography.",
+        "seoAltText": "Gritty vintage halftone graphic poster showing a rear-three-quarter modified charcoal-black widebody BMW M3 E30 fitted with boxed vented fender arches glowing red inside, rear window louvers, M3 trunk wing, horizontal striped red-and-amber LED taillights, AXG license plate, deep rear diffuser, dual left exhaust, and red-ringed black mesh wheels. Huge cream CLASSIC block lettering spans the dark backdrop above BMW M3 E30 1986-1991, 192-220 HP stats, and handwritten BMW logo."
     },
     {
         "id": "p1716",
-        "title": "Automotive A3-002",
+        "title": "Black Rolls-Royce Luxury Sedan Crimson Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-002.jpg",
-        "description": "High-quality automotive poster – Automotive A3-002.",
-        "label": "a3-002.jpg"
+        "description": "Deep crimson editorial poster of a glossy black Rolls-Royce luxury sedan front fascia with bold stencil typography.",
+        "label": "a3-002.jpg",
+        "seoTitle": "Black Rolls-Royce Sedan Crimson Studio Poster",
+        "metaDescription": "Deep crimson studio poster spotlighting a black Rolls-Royce luxury sedan with illuminated Pantheon grille, Spirit of Ecstasy, and German plate.",
+        "seoAltText": "Deep crimson-red luxury automotive poster spotlighting a close front-three-quarter view of a black Rolls-Royce flagship sedan (with Phantom-style rectangular headlamps) featuring its vertical chrome Pantheon grille, Spirit of Ecstasy hood ornament, MN RR 1 German license plate, and polished disc wheel. Upper text displays faded GHOST lettering behind THE ROLLS ROYCE stencil title and An On Road Airplane caption; footer prints stylized poster stats."
     },
     {
         "id": "p1717",
-        "title": "Automotive A3-003",
+        "title": "Orange Mercedes-AMG GT Black Series Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-003.jpg",
-        "description": "High-quality automotive poster – Automotive A3-003.",
-        "label": "a3-003.jpg"
+        "description": "Vibrant orange minimalist studio poster starring an orange Mercedes-AMG GT Black Series with dual-tier carbon wing.",
+        "label": "a3-003.jpg",
+        "seoTitle": "Orange Mercedes-AMG GT Black Series Studio Poster",
+        "metaDescription": "Vivid orange studio poster featuring a metallic-orange Mercedes-AMG GT Black Series coupe with carbon splitter, rear wing, and tall white lettering.",
+        "seoAltText": "Monochrome bright-orange minimalist poster starring an orange Mercedes-AMG GT Black Series coupe positioned front-three-quarter on a clean orange studio floor, highlighting wide vertical-slat Panamericana grille with AMG badge, vented carbon hood, front canards, side carbon skirts, black forged wheels, and towering dual-plane rear wing. Tall stretched white MERCEDES typography stands behind the cabin beneath a white Mercedes star emblem, handwritten signature, and quote."
     },
     {
         "id": "p1718",
-        "title": "Automotive A3-004",
+        "title": "Porsche 911 GT3 RS Yellow Triptych Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-004.jpg",
-        "description": "High-quality automotive poster – Automotive A3-004.",
-        "label": "a3-004.jpg"
+        "description": "Bright yellow Porsche 911 GT3 RS 992 studio triptych uniting wheel and headlamp details with bold floor lettering.",
+        "label": "a3-004.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Yellow Triptych Spec Poster",
+        "metaDescription": "Speed-yellow Porsche 911 GT3 RS 992 coupe with satin bronze center-lock wheels set against a yellow-and-white headlight and wheel macro triptych.",
+        "seoAltText": "Vibrant yellow and soft grey triptych poster featuring a bright yellow Porsche 911 GT3 RS 992 coupe in front-three-quarter view with carbon hood vents, satin-bronze multi-spoke center-lock wheels, red calipers, GT3RS door decals, and swan-neck wing parked above angled perspective white PORSCHE lettering. Center yellow banner carries the Porsche crest, 911 GT3RS title, and faded rear car silhouette flanked by translucent headlamp and wheel close-ups plus bottom speed stats."
     },
     {
         "id": "p1719",
