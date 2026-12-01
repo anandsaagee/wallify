@@ -6386,93 +6386,123 @@ export const products = [
     },
     {
         "id": "p1519",
-        "title": "Automotive A1-071",
+        "title": "Lamborghini Huracán Tecnica Green Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-071.jpg",
-        "description": "High-quality automotive poster – Automotive A1-071.",
-        "label": "a1-071.jpg"
+        "description": "Pure V10 precision. This dark studio poster spotlights the 2023 Lamborghini Huracán Tecnica in metallic lime green with aggressive rear aero details and full performance specifications.",
+        "label": "a1-071.jpg",
+        "seoTitle": "Lamborghini Huracán Tecnica Green V10 Car Poster",
+        "metaDescription": "2023 Lamborghini Huracán Tecnica in metallic lime green on a dark studio backdrop — dual-angle supercar poster with 640 HP V10 specs.",
+        "seoAltText": "Dark studio automotive spec poster for the 2023 Lamborghini Huracán Tecnica featuring two views of the supercar in metallic lime green; the upper image shows a close-up of the rear quarter, black diffuser, fixed rear wing, and green-and-black WARNING tape pattern around the exhausts behind large distressed white brush lettering reading HURACAN; the lower foreground shows a full front three-quarter profile with dark grey five-twin-spoke wheels and green brake calipers; a Lamborghini shield sits at top left and an Italian tricolour flag at top right; below the car white text reads LAMBORGHINI HURACAN TECNICA above a short overview and a six-column spec bar listing Power 640 HP, Engine V10, Top Speed 325 KM/H, 0-100KM/H 3.2 S, Torque 417 LB-FT, and Weight 1,379 KG."
     },
     {
         "id": "p1520",
-        "title": "Automotive A1-072",
+        "title": "BMW E30 M3 Yellow Graffiti Street Art Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-072.jpg",
-        "description": "High-quality automotive poster – Automotive A1-072.",
-        "label": "a1-072.jpg"
+        "description": "Built for DTM, bred for the streets. This vibrant yellow BMW E30 M3 poster blends classic twin-headlight German engineering with bold graffiti typography and sunlit palm reflections.",
+        "label": "a1-072.jpg",
+        "seoTitle": "BMW E30 M3 Yellow Graffiti Street Style Car Poster",
+        "metaDescription": "Close-up front view of a yellow BMW E30 M3 framed with bold yellow graffiti BMW lettering, palm reflections, and DTM-inspired heritage text.",
+        "seoAltText": "Street-art style automotive poster highlighting the front end of a glossy yellow BMW E30 M3 coupe; a tight front-right close-up captures the twin circular headlights, black slatted grille with chrome kidney centre, BMW hood roundel, amber bumper indicator, and vented front valance with palm tree shadows reflected across the bonnet and windscreen; oversized yellow graffiti-style BMW lettering spans the upper background with yellow spray-paint drips at the bottom-left corner; a white editorial text block on the left reads 'Built for DTM, bred for the streets — the E30 M3 isn't just iconic, it's foundational' and a white-and-yellow //M3 emblem sits at the bottom right."
     },
     {
         "id": "p1521",
-        "title": "Automotive A1-073",
+        "title": "Mazda RX-7 FD3S Silver JDM Rising Sun Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-073.jpg",
-        "description": "High-quality automotive poster – Automotive A1-073.",
-        "label": "a1-073.jpg"
+        "description": "Rotary icon in timeless JDM print style. This textured grey poster pairs a silver Mazda RX-7 FD with a bold red sun motif, Japanese katakana typography, and rotary heritage notes.",
+        "label": "a1-073.jpg",
+        "seoTitle": "Mazda RX-7 FD3S Silver JDM Rising Sun Wall Art",
+        "metaDescription": "Silver Mazda RX-7 FD3S with open pop-up headlights over a bold red Rising Sun circle — vintage JDM magazine-style poster with Japanese text.",
+        "seoAltText": "Retro textured light-grey JDM automotive poster featuring a silver Mazda RX-7 FD3S coupe in front three-quarter view with pop-up headlights raised, black multi-spoke wheels, custom front bumper, and a large rear wing, positioned in front of a bold red Rising Sun circle; top-left bold black typography reads RX-7 with Japanese katakana マツダ beneath it and an introductory paragraph; vertical Japanese kanji マツダ株式会社 runs down the right edge; two editorial columns titled Generations 世代 and コンペ Competition flank the red circle; bold black MAZDA RX-7 lettering spans the lower section above a Mazda Motor Corporation caption, Mazda emblem at bottom left, and jdm logo at bottom right."
     },
     {
         "id": "p1522",
-        "title": "Automotive A1-074",
+        "title": "Mercedes-AMG GT R Black Studio Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-074.jpg",
-        "description": "High-quality automotive poster – Automotive A1-074.",
-        "label": "a1-074.jpg"
+        "description": "Handcrafted V8 aggression. This sleek dark studio poster showcases the gloss black Mercedes-AMG GT R with Panamericana grille, cockpit and rear detail insets, and twin-turbo specs.",
+        "label": "a1-074.jpg",
+        "seoTitle": "Mercedes-AMG GT R Black V8 Biturbo Studio Poster",
+        "metaDescription": "Gloss black Mercedes-AMG GT R in dramatic dark studio lighting with Panamericana grille, three interior and rear detail insets, and 585 hp V8 specs.",
+        "seoAltText": "Dark studio automotive poster for the Mercedes-AMG GT R in gloss black; the primary front three-quarter shot displays the aggressive Panamericana vertical-slat grille, swept LED headlights, black multi-spoke alloy wheels, and fixed rear wing on a glossy dark floor; vertical translucent AMG GT R text rises behind the car with small GT R AMG text at top left; three stacked square detail frames on the right show the rear three-quarter with wing, the steering wheel and center console cockpit, and a front grille close-up; at the bottom left, bold white MERCEDES-AMG GT R lettering sits above a paragraph noting its handcrafted 4.0L V8 biturbo engine, 585 hp, 700 Nm, and 0-100 km/h in 3.6 seconds, alongside the AMG Driving Performance mark and a silver Mercedes-Benz star at bottom right."
     },
     {
         "id": "p1523",
-        "title": "Automotive A1-075",
+        "title": "Mercedes-Benz W124 Classic Black Sedan Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-075.jpg",
-        "description": "High-quality automotive poster – Automotive A1-075.",
-        "label": "a1-075.jpg"
+        "description": "Engineering ahead of its time. This moody front-on poster highlights a black Mercedes-Benz W124 glowing against oversized W124 typography with classic amber headlamps lit.",
+        "label": "a1-075.jpg",
+        "seoTitle": "Mercedes-Benz W124 Black Classic Sedan Wall Art",
+        "metaDescription": "Low front-on shot of a black Mercedes-Benz W124 classic sedan with glowing amber headlights in front of giant illuminated W124 lettering.",
+        "seoAltText": "Moody front-facing automotive poster featuring a black Mercedes-Benz W124 classic executive sedan parked straight-on in front of dark horizontal shutter doors; illuminated giant glowing white W124 numerals rise directly behind the roofline; the car's warm amber halogen headlights glow softly, a glint highlights the chrome slatted grille and upright Mercedes-Benz hood star, and a blank European plate with a blue PL band sits on the front bumper; at top center, the silver Mercedes-Benz three-pointed star sits above the serif wordmark; at the bottom, light grey text summarizes the W124's 1984 to 1997 production run and classic engineering reputation."
     },
     {
         "id": "p1524",
-        "title": "Automotive A1-076",
+        "title": "Volkswagen Golf Mk1 GTI Orange Hot Hatch Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-076.jpg",
-        "description": "High-quality automotive poster – Automotive A1-076.",
-        "label": "a1-076.jpg"
+        "description": "The hot hatch pioneer. This rain-soaked Volkswagen Golf Mk1 GTI poster captures the vibrant orange-red icon with hood close-up, Recaro seats, and 110HP classic specs.",
+        "label": "a1-076.jpg",
+        "seoTitle": "VW Golf Mk1 GTI Orange Rain-Soaked Classic Poster",
+        "metaDescription": "Rain-beaded orange-red Volkswagen Golf Mk1 GTI hot hatch poster with close-up vented hood, round headlight, and 110HP 140Nm classic specs.",
+        "seoAltText": "Dynamic automotive poster celebrating the Volkswagen Golf Mk1 GTI in bright orange-red against a textured dark grey backdrop; the upper background features an angled close-up of the raindrop-covered vented bonnet, black slatted GTI grille, VW emblem, and single round headlamp; the foreground shows the complete three-door Golf Mk1 GTI parked on wet reflective asphalt with Recaro seats visible inside, black fender flares, and deep-dish alloy wheels; bold white GOLF MK1 typography fills the top right, while 110HP, GTI, and 140NM appear along the bottom above a Spanish-language historical caption about the 1975 Mk1 GTI."
     },
     {
         "id": "p1525",
-        "title": "Automotive A1-077",
+        "title": "Toyota Supra Mk4 Black Crimson Red Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-077.jpg",
-        "description": "High-quality automotive poster – Automotive A1-077.",
-        "label": "a1-077.jpg"
+        "description": "JDM legend on bold crimson. This minimalist profile poster pairs a gloss black Mark IV Toyota Supra on silver mesh wheels with towering vertical SUPRA typography.",
+        "label": "a1-077.jpg",
+        "seoTitle": "Toyota Supra Mk4 Black Side Profile Crimson Poster",
+        "metaDescription": "Gloss black Toyota Supra Mk4 side profile with silver mesh wheels and rear wing set against towering white SUPRA lettering on a crimson backdrop.",
+        "seoAltText": "Bold crimson-red automotive poster featuring a gloss black Toyota Supra Mk4 A80 coupe in clean full side profile at the bottom; the car is fitted with its signature tall rear wing, roof scoop, silver multi-spoke mesh alloy wheels, and a small white 3DT decal on the side skirt; towering stretched white uppercase SUPRA letters fill almost the full height of the red background behind the car; a white script Supra badge sits in the top right and an ornate gothic monogram sits in the top left; at the bottom, white serif text reads 'The Toyota Supra is a high-performance sports car known for its sleek design powerful engine, and strong tuning potentialOriginally launched in the late 1970s, it gained legendary status with the Mark IV model in the 1990s'."
     },
     {
         "id": "p1526",
-        "title": "Automotive A1-078",
+        "title": "Bugatti Chiron Pearl White Cyan Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-078.jpg",
-        "description": "High-quality automotive poster – Automotive A1-078.",
-        "label": "a1-078.jpg"
+        "description": "W16 hypercar presence. This electric cyan and dark studio poster showcases a pearl white Bugatti Chiron on a wet reflective floor with bold BUGATTI typography and Chiron script.",
+        "label": "a1-078.jpg",
+        "seoTitle": "Bugatti Chiron White Hypercar Cyan Studio Poster",
+        "metaDescription": "Pearl white Bugatti Chiron hypercar on a wet reflective floor framed by glowing cyan BUGATTI lettering and white Chiron script.",
+        "seoAltText": "Dark studio hypercar poster showcasing a pearl white Bugatti Chiron with dark lower carbon accents and black multi-spoke wheels parked in a three-quarter front stance on a glossy wet floor; tall glowing cyan BUGATTI block letters rise behind the car against a deep blue-black background, overlaid with flowing white cursive Chiron script; quad LED headlights and the signature horseshoe grille frame the nose; at the bottom left sits a small rectangular front-end close-up inset beside a grey descriptive text block noting the Chiron's white-and-black finish, horseshoe grille, and aerodynamic curves."
     },
     {
         "id": "p1527",
-        "title": "Automotive A1-079",
+        "title": "1969 Ford Mustang Boss 302 Retro Muscle Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-079.jpg",
-        "description": "High-quality automotive poster – Automotive A1-079.",
-        "label": "a1-079.jpg"
+        "description": "Built wild, driven free. This distressed vintage poster celebrates the metallic blue 1969 Ford Mustang Boss 302 with classic racing stripes, Ford oval badge, and V8 engine heritage.",
+        "label": "a1-079.jpg",
+        "seoTitle": "1969 Ford Mustang Boss 302 Blue Vintage Poster",
+        "metaDescription": "Distressed retro poster of a metallic blue 1969 Ford Mustang Boss 302 with white-letter tires, twin racing stripes, and classic V8 engine list.",
+        "seoAltText": "Distressed vintage-style automotive poster on aged cream and black paper celebrating the 1969 Ford Mustang; at the top, weathered black numerals 1969 sit beside BUILT WILD. DRIVEN FREE. above huge slate-blue MUSTANG block lettering; the center features a metallic dark blue 1969 Ford Mustang Boss 302 fastback in front three-quarter stance with a black hood scoop, chrome bumper, BOSS 302 side decal, and chrome five-spoke wheels with BFGoodrich white-letter tires set over vertical blue racing stripes and the blue Ford oval emblem; bottom-left text titled MUSCLE BY FORD lists Engine Options 302, 351 Windsor, 428 Cobra Jet, 429 Boss above the running Mustang tri-bar pony emblem, while bottom right features the quote 'IT'S MORE THAN A CAR. IT'S A STATE OF MIND.'"
     },
     {
         "id": "p1528",
-        "title": "Automotive A1-080",
+        "title": "1986 BMW M3 E30 Black Vintage Motorsport Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a1-080.jpg",
-        "description": "High-quality automotive poster – Automotive A1-080.",
-        "label": "a1-080.jpg"
+        "description": "The ultimate driving machine. This retro distressed poster spotlights the 1986 black BMW M3 E30 over iconic M tricolour stripes with BBS mesh wheels and 2.3L inline-4 specs.",
+        "label": "a1-080.jpg",
+        "seoTitle": "1986 BMW M3 E30 Black Retro Motorsport Poster",
+        "metaDescription": "Vintage distressed poster of a black 1986 BMW M3 E30 on BBS mesh wheels over BMW M tricolour stripes with 195 HP 2.3L inline-4 specs.",
+        "seoAltText": "Distressed vintage motorsport poster on aged cream and black paper for the 1986 BMW M3 E30; weathered black 1986 numerals sit at top left beside BUILT WILD. DRIVEN FREE. above bold blue M3 and red E30 block headlines; a black 1986 BMW M3 E30 coupe in front three-quarter stance with M3 grille badge, amber bumper indicators, box-flared fenders, and silver BBS mesh wheels sits across vertical BMW M tricolour blue and red stripes below a classic BMW roundel; bottom-left text titled LEGENDS LIVE ON lists 2.3L INLINE-4, 195 HP, 240 NM, 5-SPEED MANUAL, REAR WHEEL DRIVE above the ///M stripe badge, while bottom right quotes 'THE ULTIMATE DRIVING MACHINE. THEN. NOW. ALWAYS.'"
     },
     {
         "id": "p1529",
