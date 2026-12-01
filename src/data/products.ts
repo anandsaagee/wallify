@@ -8799,93 +8799,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1719",
-        "title": "Automotive A3-005",
+        "title": "Bayside Blue Nissan Skyline GT-R R34 Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-005.jpg",
-        "description": "High-quality automotive poster – Automotive A3-005.",
-        "label": "a3-005.jpg"
+        "description": "Deep navy studio poster featuring a Bayside Blue Nissan Skyline GT-R R34 beneath bold serif SKYLINE typography.",
+        "label": "a3-005.jpg",
+        "seoTitle": "Bayside Blue Nissan Skyline GT-R R34 Poster",
+        "metaDescription": "Metallic Bayside Blue Nissan Skyline GT-R R34 coupe with gunmetal 6-spoke wheels on dark navy behind bold cream SKYLINE serif lettering.",
+        "seoAltText": "Deep navy reflective studio poster showcasing a front-three-quarter Bayside Blue Nissan Skyline GT-R R34 coupe with red GT-R grille emblem, satin-gunmetal six-spoke alloy wheels, gold calipers, front splitter, and blue rear wing. Large cream serif SKYLINE and NISSAN titles sit top-left opposite a silver Nissan emblem top-right, paired with a six-line R34 performance summary and bottom footer reading NISSAN SKYLINE GT-R — R34, 1999–2002."
     },
     {
         "id": "p1720",
-        "title": "Automotive A3-006",
+        "title": "Classic Porsche 911 Sage Mint Screenprint Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-006.jpg",
-        "description": "High-quality automotive poster – Automotive A3-006.",
-        "label": "a3-006.jpg"
+        "description": "Retro Bavarian screenprint illustration of a classic Porsche 911 with taped headlamps and sage brush typography.",
+        "label": "a3-006.jpg",
+        "seoTitle": "Classic Porsche 911 Mint Screenprint Wall Poster",
+        "metaDescription": "Minimalist Bavarian screenprint art of a classic Porsche 911 front view in warm yellow and forest green over a sage-mint block and brush script.",
+        "seoAltText": "Minimalist retro graphic screenprint poster on off-white textured paper depicting a straight-on front illustration of an air-cooled Porsche 911 rendered in pale yellow and dark forest green over a rounded sage-mint rectangle with cast shadow. Sage-green X-tape crosses each round headlamp in front of sweeping brush script reading finest ©, small left captions reading FROM BAVARIA, GERMANY WITH LOVE and MONDAY 15TH JUNE 2026, and tiny bottom globe and CE marks."
     },
     {
         "id": "p1721",
-        "title": "Automotive A3-007",
+        "title": "Plum Dodge Challenger SRT Hellcat Widebody Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-007.jpg",
-        "description": "High-quality automotive poster – Automotive A3-007.",
-        "label": "a3-007.jpg"
+        "description": "Deep purple Dodge Challenger SRT Hellcat Widebody studio poster with rear detail inset and V8 performance specs.",
+        "label": "a3-007.jpg",
+        "seoTitle": "Purple Dodge Challenger SRT Hellcat Widebody Poster",
+        "metaDescription": "Deep plum Dodge Challenger SRT Hellcat Widebody studio poster with red calipers, rear taillight inset, graffiti tag, and 717 HP spec strip.",
+        "seoAltText": "Deep purple studio poster spotlighting a plum Dodge Challenger SRT Hellcat Widebody coupe in front-three-quarter stance featuring dual hood snorkels, SRT grille emblem, black multi-spoke forged wheels, and red calipers beneath huge pale-grey CHALLENGER lettering flanked by DODGE, SRT HELLCAT, and a dark purple graffiti tag. Bottom section displays the Dodge logo, Hellcat head emblem, barcode, a HELLCAT rear taillight inset, narrative copy, and five spec readouts."
     },
     {
         "id": "p1722",
-        "title": "Automotive A3-008",
+        "title": "Max Verstappen Red Bull Racing Formula 1 Car Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-008.jpg",
-        "description": "High-quality automotive poster – Automotive A3-008.",
-        "label": "a3-008.jpg"
+        "description": "Clean studio Formula 1 tribute pairing Max Verstappen with the Red Bull Racing Honda race car and red typography.",
+        "label": "a3-008.jpg",
+        "seoTitle": "Max Verstappen Red Bull Racing F1 Studio Poster",
+        "metaDescription": "Off-white Formula 1 tribute poster showcasing Max Verstappen behind a Red Bull Racing Honda F1 car over bold crimson REDBULL typography.",
+        "seoAltText": "Minimalist off-white motorsport poster pairing Formula 1 driver Max Verstappen in dark Red Bull Racing race overalls behind a side-profile Red Bull Racing Honda F1 car wearing Oracle, Mobil 1, Telcel, Citrix, and yellow Pirelli P Zero tire markings. Massive vertical crimson REDBULL block letters rise behind the halo cockpit beneath bold black MAX VERSTAPPEN. lettering; lower area prints a four-line biography flanked by KISON, the twin-bull Red Bull logo, and POSTER."
     },
     {
         "id": "p1723",
-        "title": "Automotive A3-009",
+        "title": "Black 1969 Dodge Charger R/T Supercharged Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-009.jpg",
-        "description": "High-quality automotive poster – Automotive A3-009.",
-        "label": "a3-009.jpg"
+        "description": "Warm sand-toned studio showcase of a black 1969 Dodge Charger R/T sporting a towering chrome hood blower.",
+        "label": "a3-009.jpg",
+        "seoTitle": "Black 1969 Dodge Charger R/T Supercharged Poster",
+        "metaDescription": "Mirror-gloss black 1969 Dodge Charger R/T muscle car with chrome supercharger hood blower reflected on a warm sand studio background.",
+        "seoAltText": "Warm beige-sand studio poster featuring a glossy black 1969 Dodge Charger R/T muscle coupe equipped with a chrome supercharger blower and dual intake scoop rising from the hood, 1969 split grille with Charger R/T script, CHILLVIBESART front plate, and five-spoke chrome wheels with red calipers reflected below. Large translucent white vertical DODGE letters rise behind italic CHARGER R/T text and a classic red triangle Dodge crest near the top."
     },
     {
         "id": "p1724",
-        "title": "Automotive A3-010",
+        "title": "Matte Grey Porsche 911 GT3 RS Red Accent Ruin Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-010.jpg",
-        "description": "High-quality automotive poster – Automotive A3-010.",
-        "label": "a3-010.jpg"
+        "description": "Atmospheric rain-flecked matte grey Porsche 911 GT3 RS 992 with red trim outside an overgrown concrete ruin.",
+        "label": "a3-010.jpg",
+        "seoTitle": "Matte Grey Porsche 911 GT3 RS Red Accent Poster",
+        "metaDescription": "Rain-spotted matte grey Porsche 911 GT3 RS 992 with red mirror caps and bumper accent parked by autumn vines with macro detail insets.",
+        "seoAltText": "Moody crimson-tinted industrial ruin poster displaying a matte charcoal-grey Porsche 911 GT3 RS 992 speckled with raindrops and accented by red mirror caps, red front intake trim, red brake calipers, black center-lock wheels, and red wing endplates on autumn-leaf asphalt. Tall translucent white misspelled PORCHE block letters sit under faint red Performance script and a bold curved red arc above a Porsche heritage paragraph and two wheel and headlamp insets."
     },
     {
         "id": "p1725",
-        "title": "Automotive A3-011",
+        "title": "Red Mitsubishi Lancer Evolution IX Street Drift Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-011.jpg",
-        "description": "High-quality automotive poster – Automotive A3-011.",
-        "label": "a3-011.jpg"
+        "description": "Tokyo street-tuned red Mitsubishi Lancer Evolution IX collage poster with close-up grille banner and 280 HP stats.",
+        "label": "a3-011.jpg",
+        "seoTitle": "Red Mitsubishi Lancer Evolution IX Drift Poster",
+        "metaDescription": "Custom red Mitsubishi Lancer Evolution IX street-drift collage with silver side graphics, red underglow, portrait lettering, and 280 HP specs.",
+        "seoAltText": "Red-and-black street-racing collage poster highlighting a red Mitsubishi Lancer Evolution IX sedan with silver-black side graphics, Japanese 11-27 plate, RAYS and EXEDY decals, dark five-spoke wheels, carbon wing, and red underglow on brick pavement. Behind sits a wide front headlamp and grille strip below cutout IX EVO lettering showing a monochrome male driver portrait, light grey LANCER header, vertical MITSUBISHI text, bottom 280 HP / TURBO 2.0 L / 355 NM stats, and Spanish copy."
     },
     {
         "id": "p1726",
-        "title": "Automotive A3-012",
+        "title": "Porsche 911 GT3 RS Manthey Kit Blue Split Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-012.jpg",
-        "description": "High-quality automotive poster – Automotive A3-012.",
-        "label": "a3-012.jpg"
+        "description": "Diagonal split blue layout highlighting a Porsche 911 GT3 RS with Manthey aero wheel covers and carbon wing.",
+        "label": "a3-012.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Manthey Blue Split Poster",
+        "metaDescription": "Sky-blue Porsche 911 GT3 RS 992 equipped with Manthey aero disc rear wheels and carbon wing in a sharp white-framed diagonal split poster.",
+        "seoAltText": "Clean white-margined diagonal split poster featuring a bright blue Porsche 911 GT3 RS 992 fitted with Manthey Kit hardware, pairing an upper close-up of the rear Manthey carbon wing endplate, red tow loop, and aero-disc rear wheel cover over a lower full right-facing side profile. Towering steel-blue PORSCHE letters span behind the split panel; bottom left holds a Porsche founding paragraph on black while bottom right displays the Porsche crest and wordmark."
     },
     {
         "id": "p1727",
-        "title": "Automotive A3-013",
+        "title": "Red Ferrari LaFerrari Butterfly Doors Front Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-013.jpg",
-        "description": "High-quality automotive poster – Automotive A3-013.",
-        "label": "a3-013.jpg"
+        "description": "Warm terracotta architectural poster presenting a Rosso red Ferrari LaFerrari head-on with open butterfly doors.",
+        "label": "a3-013.jpg",
+        "seoTitle": "Red Ferrari LaFerrari Butterfly Doors Front Poster",
+        "metaDescription": "Symmetrical front view of a red Ferrari LaFerrari hypercar with open butterfly doors and tall white FERRARI lettering on a warm grain backdrop.",
+        "seoAltText": "Warm grain-textured crimson and terracotta architectural poster showing a symmetrical dead-on front portrait of a Rosso red Ferrari LaFerrari hypercar with both dihedral butterfly doors swung open upward, revealing yellow Ferrari fender shields, sculpted central hood vent, angular LED headlamps, and black splitter. Tall condensed white FERRARI typography fills the wall behind the cabin; tiny bottom paragraph details LaFerrari 6.3L V12 hybrid specs and 499-unit production."
     },
     {
         "id": "p1728",
-        "title": "Automotive A3-014",
+        "title": "Olive Green BMW M4 Competition Coupe Garage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-014.jpg",
-        "description": "High-quality automotive poster – Automotive A3-014.",
-        "label": "a3-014.jpg"
+        "description": "Gritty olive-green BMW M4 Competition G82 collage poster with Gothic M4 lettering and checkered garage floor.",
+        "label": "a3-014.jpg",
+        "seoTitle": "Olive Green BMW M4 Competition G82 Garage Poster",
+        "metaDescription": "Olive-green BMW M4 Competition G82 coupe on a checkered garage floor backed by giant white Gothic M4 lettering and dual front fascia insets.",
+        "seoAltText": "Gritty street-editorial poster starring an olive-green BMW M4 Competition G82 coupe with carbon splitter, gloss black multi-spoke wheels, and red brake calipers parked front-three-quarter on a grey checkered garage floor. Towering white Gothic M4 typography overlaps a dark zoomed close-up of the M4 kidney grille behind the car, accented by top-left chevron arrows, two bottom-left front insets, CE and globe badges, and M4 Competition technical copy."
     },
     {
         "id": "p1729",
