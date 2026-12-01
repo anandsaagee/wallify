@@ -9639,93 +9639,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1789",
-        "title": "Automotive A3-075",
+        "title": "Mercedes-Benz 190E 2.5-16 Evo II DTM Monochrome Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-075.jpg",
-        "description": "High-quality automotive poster – Automotive A3-075.",
-        "label": "a3-075.jpg"
+        "description": "Black-and-white DTM racing collage celebrating the Mercedes-Benz 190E 2.5-16 Evolution II with engine and cabin insets.",
+        "label": "a3-075.jpg",
+        "seoTitle": "Mercedes-Benz 190E Evo II DTM Monochrome Poster",
+        "metaDescription": "High-contrast monochrome DTM racing poster starring the #4 DEKRA Mercedes-Benz 190E 2.5-16 Evolution II with cockpit and engine detail frames.",
+        "seoAltText": "Black-and-white monochrome DTM motorsport poster anchored at top by a front-three-quarter #4 DEKRA SONAX Mercedes-Benz 190E 2.5-16 Evolution II touring race car wearing OZ Racing aero wheels and tall Evolution wing beneath bold MERCEDES BENZ typography. Below the 1990 DTM rivalry text sit a track action #4 race photo, rear wing view, and two white-bordered square insets of the four-cylinder engine bay and cabin."
     },
     {
         "id": "p1790",
-        "title": "Automotive A3-076",
+        "title": "Black Toyota Supra MK4 Hycade Cyber Taillight Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-076.jpg",
-        "description": "High-quality automotive poster – Automotive A3-076.",
-        "label": "a3-076.jpg"
+        "description": "Gritty monochrome Toyota Supra MK4 widebody poster glowing with PlayStation-symbol red taillights and crimson type.",
+        "label": "a3-076.jpg",
+        "seoTitle": "Toyota Supra MK4 Hycade Cyber Taillight Poster",
+        "metaDescription": "Distressed halftone poster of a black hycade widebody Toyota Supra MK4 glowing with PlayStation-symbol red LED taillights under red SUPRA MK4 text.",
+        "seoAltText": "Distressed streetwear-zine graphic poster showing the rear three-quarter of a stealth black widebody hycade Toyota Supra MK4 sporting a tall GT wing, diffuser exhaust, and glowing red taillights shaped as PlayStation symbols on the left and quad rings on the right. Crimson textured SUPRA MK4 letters rise behind the wing beneath a brutalist technical grid displaying TOYOTA, HYCADE BODY KIT, MOVEMENT, and CAUTION EXTREME HEAT."
     },
     {
         "id": "p1791",
-        "title": "Automotive A3-077",
+        "title": "Red Ford Mustang Shelby GT500 & Akaza Anime Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-077.jpg",
-        "description": "High-quality automotive poster – Automotive A3-077.",
-        "label": "a3-077.jpg"
+        "description": "Crimson Ford Mustang Shelby GT500 Super Snake paired with Demon Slayer Akaza crossover art and red MUSTANG type.",
+        "label": "a3-077.jpg",
+        "seoTitle": "Ford Mustang Shelby GT500 & Akaza Anime Poster",
+        "metaDescription": "Candy-red Ford Mustang Shelby GT500 Super Snake with white racing stripes paired with Akaza anime artwork and two detail insets under MUSTANG text.",
+        "seoAltText": "Dark bronze-tinted anime crossover poster starring a glossy crimson Ford Mustang Shelby GT500 Super Snake with twin white hood stripes, side GT 500 stripes, Super Snake plate, and polished wheels beside Demon Slayer character Akaza waving from behind the fender. Bold gradient red MUSTANG and AKAZA lettering sits beneath CAR X ANIME, designtropy, and 30 DAYS CHALLENGE header above bottom summary copy and dual insets."
     },
     {
         "id": "p1792",
-        "title": "Automotive A3-078",
+        "title": "1989 Red Mazda MX-5 Miata Rising Sun Vintage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-078.jpg",
-        "description": "High-quality automotive poster – Automotive A3-078.",
-        "label": "a3-078.jpg"
+        "description": "Minimalist retro print of a red 1989 Mazda MX-5 Miata NA roadster with pop-up lamps before a crimson circle.",
+        "label": "a3-078.jpg",
+        "seoTitle": "1989 Red Mazda MX-5 Miata Rising Sun Poster",
+        "metaDescription": "Retro off-white poster featuring a classic red 1989 Mazda MX-5 Miata NA convertible with raised pop-up headlights against a crimson Japanese sun disc.",
+        "seoAltText": "Minimalist warm-cream retro automotive print depicting a red first-generation 1989 Mazda MX-5 Miata NA convertible with black soft-top folded down, raised pop-up round headlights, and silver multi-spoke factory wheels centered over a bold crimson Rising Sun semicircle. Top corners print Miata pill text and mazda MX-5; bottom features giant condensed black 1989 numerals, three color dots, and a Hiroshima debut note."
     },
     {
         "id": "p1793",
-        "title": "Automotive A3-079",
+        "title": "White Liberty Walk Lamborghini Miura #58 JDM Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-079.jpg",
-        "description": "High-quality automotive poster – Automotive A3-079.",
-        "label": "a3-079.jpg"
+        "description": "Pearl-white #58 Liberty Walk widebody Lamborghini Miura parked before Japanese architecture and red sun typography.",
+        "label": "a3-079.jpg",
+        "seoTitle": "White Liberty Walk Lamborghini Miura #58 Poster",
+        "metaDescription": "White #58 Liberty Walk widebody Lamborghini Miura with black deep-dish wheels and GT wing before Japanese timber buildings and red sun MIURA text.",
+        "seoAltText": "Japanese street-culture collage spotlighting a pearl-white #58 Liberty Walk custom widebody Lamborghini Miura adorned with COLLET, LIBERTY WALK, MINI GT, Yokohama, Advan, and Sparco decals, black red-lip deep-dish wheels, and tall GT wing outside wooden machiya townhouses. Towering white MIURA typography bisected by a vibrant red Rising Sun disc overlaps a faded rear profile under Lamborghini shield and LBWK text."
     },
     {
         "id": "p1794",
-        "title": "Automotive A3-080",
+        "title": "Charles Leclerc Scuderia Ferrari Formula 1 Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-080.jpg",
-        "description": "High-quality automotive poster – Automotive A3-080.",
-        "label": "a3-080.jpg"
+        "description": "Terracotta-red Ferrari Formula 1 tribute starring Charles Leclerc in helmet and race suit with French biography.",
+        "label": "a3-080.jpg",
+        "seoTitle": "Charles Leclerc Ferrari Formula 1 Tribute Poster",
+        "metaDescription": "Crimson editorial Formula 1 poster starring Scuderia Ferrari driver Charles Leclerc in helmet and race suit alongside monochrome F1 collage frames.",
+        "seoAltText": "Rich terracotta-and-crimson Formula 1 editorial tribute centering Ferrari driver Charles Leclerc in his red-and-white UniCredit Ferrari helmet and matching race suit bringing gloved hands to his visor. Behind him appear three red monochrome halftone panels—an unhelmeted smiling Leclerc portrait, Ferrari cockpit close-up, and Pirelli track shot—beneath CHARLES LECLERC typography and French-language biography columns."
     },
     {
         "id": "p1795",
-        "title": "Automotive A3-081",
+        "title": "Guards Red Porsche 911 GT3 RS Scarlet Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-081.jpg",
-        "description": "High-quality automotive poster – Automotive A3-081.",
-        "label": "a3-081.jpg"
+        "description": "Vibrant scarlet studio poster showcasing a Guards Red Porsche 911 GT3 RS 992 beneath towering white lettering.",
+        "label": "a3-081.jpg",
+        "seoTitle": "Red Porsche 911 GT3 RS Scarlet Studio Poster",
+        "metaDescription": "Vibrant Guards Red Porsche 911 GT3 RS 992 with silver center-lock wheels, carbon vents, and rear wing on a fiery scarlet-red studio backdrop.",
+        "seoAltText": "Vivid monochrome crimson-red studio poster starring a Guards Red Porsche 911 GT3 RS 992 coupe with silver multi-spoke center-lock wheels, black carbon hood extractors, black mirror caps, and swan-neck rear wing illuminated on a smoky scarlet floor. Giant tall condensed white PORSCHE lettering rises behind the roof between top-left PORSCHE MOTORSPORT text and the gold Stuttgart crest above three bottom tagline lines."
     },
     {
         "id": "p1796",
-        "title": "Automotive A3-082",
+        "title": "Chalk Porsche 911 GT3 RS Maroon & Yellow Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-082.jpg",
-        "description": "High-quality automotive poster – Automotive A3-082.",
-        "label": "a3-082.jpg"
+        "description": "Chalk-grey Porsche 911 GT3 RS 992 profile with red forged wheels against rich maroon paper and yellow PORSCHE type.",
+        "label": "a3-082.jpg",
+        "seoTitle": "Chalk Porsche 911 GT3 RS Maroon & Yellow Poster",
+        "metaDescription": "Ice-grey Porsche 911 GT3 RS 992 side profile with red center-lock wheels and yellow calipers over deep maroon paper and bold yellow PORSCHE lettering.",
+        "seoAltText": "Subtle crumpled-paper textured deep maroon poster spotlighting a crisp right-facing side profile of a chalk-grey Porsche 911 GT3 RS 992 featuring red center-lock forged wheels, yellow calipers, red GT3RS lower door stripe, and swan-neck rear wing. Giant golden-yellow PORSCHE block letters rise behind the cabin under PORSCHE GT3RS text and the Stuttgart crest; lower section pairs Ryan signature with 4.0L flat-six copy."
     },
     {
         "id": "p1797",
-        "title": "Automotive A3-083",
+        "title": "Blue Thunder Ford Mustang GT Manchester City Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-083.jpg",
-        "description": "High-quality automotive poster – Automotive A3-083.",
-        "label": "a3-083.jpg"
+        "description": "Sky-blue widebody Ford Mustang GT Manchester City concept poster packed with club crests, stadium art, and specs.",
+        "label": "a3-083.jpg",
+        "seoTitle": "Blue Ford Mustang GT Manchester City Concept Poster",
+        "metaDescription": "Sky-blue widebody Ford Mustang GT concept with Manchester City 1894 graphics, Cityzens tires, rear wing, stadium collage, and V8 specs.",
+        "seoAltText": "Sky-blue and navy motorsport concept collage starring a custom sky-blue widebody Ford Mustang GT adorned with twin white stripes, Manchester City crests, 1894 fender graphics, CITYZENS windshield banner and tires, aero splitter with struts, and tall GT wing. Upper blueprint graphics read BLUE THUNDER MUSTANG GT MANCHESTER CITY EDITION beside an airplane and stadium cutout above a bottom 5.0L V8 480 HP spec card and MCFC barcode."
     },
     {
         "id": "p1798",
-        "title": "Automotive A3-084",
+        "title": "Metallic Orange McLaren Senna Minimalist Grid Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-084.jpg",
-        "description": "High-quality automotive poster – Automotive A3-084.",
-        "label": "a3-084.jpg"
+        "description": "Warm Swiss-editorial cream poster showcasing a burnt-orange McLaren Senna with gradient typography and 800 PS stats.",
+        "label": "a3-084.jpg",
+        "seoTitle": "Burnt Orange McLaren Senna Minimalist Grid Poster",
+        "metaDescription": "Clean Swiss-grid cream studio poster showcasing a metallic burnt-orange McLaren Senna hypercar with 800 PS specs and gradient SENNA typography.",
+        "seoAltText": "Refined cream minimalist studio poster featuring a metallic burnt-orange McLaren Senna hypercar photographed front-three-quarter with exposed carbon hood and door panels, black center-lock wheels, orange calipers, and S-badged rear wing below gradient black SENNA lettering, MCLAREN text, and swoosh crest. Bottom Swiss grid prints 800 PS, 340 KM/H, 2.8 SEC, 800 NM, 1198 KG stats, Woking GPS coordinates, and 07 barcode."
     },
     {
         "id": "p1799",
