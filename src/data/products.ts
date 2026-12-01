@@ -8199,93 +8199,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1669",
-        "title": "Automotive A2-100",
+        "title": "Mitsubishi Lancer Evo X White Crumpled Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-100.jpg",
-        "description": "High-quality automotive poster – Automotive A2-100.",
-        "label": "a2-100.jpg"
+        "description": "AWD rally-bred aggression. Set on crumpled white paper beneath colossal LANCER typography, this pearl-white Mitsubishi Lancer Evo X pairs front aero canards with 291 hp 2.0L specs.",
+        "label": "a2-100.jpg",
+        "seoTitle": "Mitsubishi Lancer Evo X White Crumpled Spec Poster",
+        "metaDescription": "Pearl-white Mitsubishi Lancer Evo X with front canards and black wheels on crumpled white paper with bold LANCER lettering and 291 hp specs.",
+        "seoAltText": "Crumpled white-paper spec poster headed MITSUBISHI LANCER EVO X above colossal grey-gradient LANCER block lettering; a pearl-white Mitsubishi Lancer Evolution X sedan with black roof, carbon hood vents, aggressive front splitter and canards, Albatroz plate, six-spoke black wheels, and rear rally wing sits angled front-left above EVO X title, performance overview copy, and bottom specs listing 291 HP, 2.0 L Engine, 242 KM/H Top Speed, 4.5 SEC 0-100, and 366 NM Torque."
     },
     {
         "id": "p1670",
-        "title": "Automotive A2-101",
+        "title": "Porsche 911 Carmine Red Detail Collage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-101.jpg",
-        "description": "High-quality automotive poster – Automotive A2-101.",
-        "label": "a2-101.jpg"
+        "description": "Drive the legacy. Finished in glossy carmine red against warm coral-red studio tones, this Porsche 911 Turbo-style coupe poster features three sharp wheel, headlight, and wing insets.",
+        "label": "a2-101.jpg",
+        "seoTitle": "Porsche 911 Carmine Red Turbo Detail Trio Poster",
+        "metaDescription": "Carmine-red Porsche 911 coupe set against warm red gradient tones with three framed close-ups of the headlamp, split-spoke wheel, and wing.",
+        "seoAltText": "Warm coral-red studio collage poster topped by GTRS3 above three staggered vertical photo frames showing the front headlamp and hood, two-tone wheel and red brake caliper, and raised rear wing; in front sits a glossy carmine-red Porsche 911 Turbo-style coupe in front-right three-quarter stance with side air intakes and split-spoke alloys above bold black italic POESCHE 911 typography and legacy copy reading DRIVE THE LEGACY. DRIVE THE 911."
     },
     {
         "id": "p1671",
-        "title": "Automotive A2-102",
+        "title": "BMW M Competition Deep Purple Smoke Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-102.jpg",
-        "description": "High-quality automotive poster – Automotive A2-102.",
-        "label": "a2-102.jpg"
+        "description": "Purple menace in swirling tire smoke. Captured in moody overcast action, this deep violet BMW M Competition build glows with amber DRL headlights and silver-lipped mesh rims.",
+        "label": "a2-102.jpg",
+        "seoTitle": "BMW M Competition Deep Purple Smoke Drift Poster",
+        "metaDescription": "Metallic violet BMW M Competition with glowing amber DRL headlights amid swirling white tire smoke and spray-paint BMW street typography.",
+        "seoAltText": "Overcast dark-asphalt street poster marked DESIGN and BMW at top corners over spray-textured white BMW lettering, swirling red line graphics, and M4 COMPETITION; billowing white tire smoke wraps a deep metallic purple BMW M-series performance build shown both front-left with glowing amber DRLs and deep-dish silver-lip mesh wheels and rear three-quarter wearing an M3 HO plate and black ducktail spoiler above a white MU emblem."
     },
     {
         "id": "p1672",
-        "title": "Automotive A2-103",
+        "title": "Porsche 911 Pop-Up Headlight Anime Concept Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-103.jpg",
-        "description": "High-quality automotive poster – Automotive A2-103.",
-        "label": "a2-103.jpg"
+        "description": "90s pop-up headlights meet Cars x Anime flair. This custom crimson Porsche 911 concept pairs retractable headlamps with twin pink-haired anime characters beneath pink-white PORSCHE type.",
+        "label": "a2-103.jpg",
+        "seoTitle": "Porsche 911 Pop-Up Headlight Concept Anime Poster",
+        "metaDescription": "Crimson pop-up headlight Porsche 911 concept paired with pink-haired anime characters against dark red PORSCHE Cars x Anime typography.",
+        "seoAltText": "Dark crimson anime crossover poster headed Cars x Anime and zyy need partner above 911 New Concept and towering pink-to-white PORSCHE lettering; a custom crimson Porsche 911 Turbo-body concept fitted with raised retro rectangular pop-up headlights and grey multi-spoke wheels is flanked by a small crying pink-haired anime girl sitting on the hood and a full-height anime character in school uniform standing by the door above pop-up headlight history copy."
     },
     {
         "id": "p1673",
-        "title": "Automotive A2-104",
+        "title": "Nissan Skyline R34 Orange Stressed Graffiti Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-104.jpg",
-        "description": "High-quality automotive poster – Automotive A2-104.",
-        "label": "a2-104.jpg"
+        "description": "Warehouse rebellion in candy orange. Lit by cool purple underglow inside a concrete garage, this Nissan Skyline GT-R R34 stands beneath glowing white spray-painted STRESSED graffiti.",
+        "label": "a2-104.jpg",
+        "seoTitle": "Nissan Skyline R34 Orange Stressed Graffiti Art",
+        "metaDescription": "Candy-orange Nissan Skyline GT-R R34 with purple underglow parked in a dark warehouse beneath glowing spray-painted STRESSED graffiti.",
+        "seoAltText": "Moody dark concrete warehouse poster labeled NIGHTWOLF AI CONCEPT at top right; giant glowing white spray-painted graffiti reading STRESSED with a white halo hovers above a glossy candy-orange Nissan Skyline GT-R R34 coupe sporting black multi-spoke wheels, subtle BLADE side graphics, front intercooler, rear wing, and purple underglow; bottom left displays a cream GT-R emblem beside STRESSED NISSAN SKYLINE R34 and narrative campaign copy."
     },
     {
         "id": "p1674",
-        "title": "Automotive A2-105",
+        "title": "BMW M3 F80 Golden Yellow Roof Box Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-105.jpg",
-        "description": "High-quality automotive poster – Automotive A2-105.",
-        "label": "a2-105.jpg"
+        "description": "Touring stance in golden yellow. Fitted with a color-matched roof box and deep-dish forged wheels, this slammed BMW M3 F80 pops against engine-bay and headlight collage panels.",
+        "label": "a2-105.jpg",
+        "seoTitle": "BMW M3 F80 Golden Yellow Roof Box Stance Poster",
+        "metaDescription": "Austin-yellow BMW M3 F80 sedan with matching roof box and deep-dish forged wheels framed against engine bay and headlight collage shots.",
+        "seoAltText": "High-gloss street-stance collage poster marked with the BMW roundel at top left, DOPE graffiti tag at top right, and FLAME FRAMES below; a slammed golden-yellow BMW M3 F80 sedan carrying a color-matched aerodynamic roof box, carbon front lip, and cambered brushed-silver forged wheels sits angled front-right before three background close-ups of an AAP Forged wheel, open twin-turbo engine bay, and yellow-DRL headlight under bold italic BMW F80 lettering and 2014–2020 M3 summary."
     },
     {
         "id": "p1675",
-        "title": "Automotive A2-106",
+        "title": "2023 BMW M4 GT3 White Motorsport Pit Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-106.jpg",
-        "description": "High-quality automotive poster – Automotive A2-106.",
-        "label": "a2-106.jpg"
+        "description": "Built to win in GT racing. This crisp 2023 BMW M4 GT3 pit-studio poster pairs the M Motorsport liveried race car with three rear-wing, cockpit, and Michelin slick detail insets.",
+        "label": "a2-106.jpg",
+        "seoTitle": "2023 BMW M4 GT3 White Motorsport Pit Studio Print",
+        "metaDescription": "2023 BMW M4 GT3 race car in white, blue, and red Motorsport livery with rear wing, steering wheel, and Michelin slick detail insets.",
+        "seoAltText": "Sleek matte-grey pit-studio motorsport poster marked 2023 MODEL beside the BMW roundel and ///M BMW M Motorsport logo; giant grey BMW M4 GT3 background lettering frames a white #23 BMW M4 GT3 race car in blue, navy, and red M livery with carbon splitter, dive planes, and Michelin tires, flanked by three right-hand square insets showing the rear GT wing, race steering wheel cockpit, and black Michelin wheel; bottom icons list 3.0L TWIN-TURBO INLINE-6, 590 HP, 700 NM, and 1,250 KG."
     },
     {
         "id": "p1676",
-        "title": "Automotive A2-107",
+        "title": "BMW M4 GT3 #23 M Motorsport Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-107.jpg",
-        "description": "High-quality automotive poster – Automotive A2-107.",
-        "label": "a2-107.jpg"
+        "description": "590 HP GT endurance weapon. Captured on polished garage concrete in full BMW M Motorsport tricolour stripes, the #23 BMW M4 GT3 delivers pure track-bred aerodynamics.",
+        "label": "a2-107.jpg",
+        "seoTitle": "BMW M4 GT3 #23 M Motorsport Built to Win Poster",
+        "metaDescription": "Track-ready #23 BMW M4 GT3 coupe in classic BMW M Motorsport stripes with 590 hp 3.0L twin-turbo inline-6 specs and pit-studio lighting.",
+        "seoAltText": "Industrial studio racing poster for the 2023 MODEL BMW M4 GT3 featuring oversized grey BMW M4 GT3 typography behind the #23 white-blue-red BMW M Motorsport coupe on glossy dark concrete; three stacked detail frames highlight the rear diffuser and wing, cockpit steering controls, and Michelin-lettered race tire above white BMW M4 GT3 — BUILT TO WIN copy, 590 HP / 700 NM / 1,250 KG specs, track outline, and M Motorsport footer."
     },
     {
         "id": "p1677",
-        "title": "Automotive A2-108",
+        "title": "1993 Toyota MR2 SW20 Red Pop-Up Smoke Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-108.jpg",
-        "description": "High-quality automotive poster – Automotive A2-108.",
-        "label": "a2-108.jpg"
+        "description": "Classic 90s mid-engine JDM charm. Blasting through white tire smoke with pop-up headlights raised, this red 1993 Toyota MR2 SW20 pairs motion blur with 170 hp 2.0L heritage notes.",
+        "label": "a2-108.jpg",
+        "seoTitle": "1993 Toyota MR2 SW20 Red Pop-Up Headlight Poster",
+        "metaDescription": "Motion-blurred red 1993 Toyota MR2 SW20 kicking up tire smoke with open pop-up headlamps, bold white TOYOTA type, and 170 hp 2.0L specs.",
+        "seoAltText": "Motion-blurred night street drift poster topped by the white Toyota emblem, framed pop-up headlight close-up, spec list Toyota MR2 1993 SW20 170 hp 7.7 s 191 Nm, and vertical barcode; giant white condensed TOYOTA lettering rises behind a glossy red 1993 Toyota MR2 SW20 coupe with raised rectangular pop-up headlights, chin spoiler, and multi-spoke wheels kicking up white tire smoke above a spinning wheel inset and SW20 2.0L history copy."
     },
     {
         "id": "p1678",
-        "title": "Automotive A2-109",
+        "title": "McLaren P1 Black Carbon Studio Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-109.jpg",
-        "description": "High-quality automotive poster – Automotive A2-109.",
-        "label": "a2-109.jpg"
+        "description": "Engineered to perfection, driven by instinct. Resting on a mirror-like silver studio floor, this obsidian-black McLaren P1 poster showcases 903 PS hybrid hypercar engineering.",
+        "label": "a2-109.jpg",
+        "seoTitle": "McLaren P1 Black Carbon Fiber Studio Spec Poster",
+        "metaDescription": "Obsidian-black McLaren P1 hypercar with orange calipers on a reflective studio floor beneath towering charcoal MCLAREN type and 903 PS specs.",
+        "seoAltText": "Clean silver-white studio hypercar poster topped by an orange McLaren swoosh and MCLAREN P1 header over towering dark charcoal gradient MCLAREN typography; a gloss obsidian-black exposed-carbon McLaren P1 coupe with orange brake calipers, black forged wheels, and active P1 rear wing sits angled front-left on a reflective concrete floor above McLaren P1 logo, ENGINEERED TO PERFECTION tagline, and five icon specs: 903 PS, 900 NM, 2.8 SEC 0-100, 350 KM/H, and 1,395 KG."
     },
     {
         "id": "p1679",
