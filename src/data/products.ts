@@ -9039,93 +9039,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1739",
-        "title": "Automotive A3-025",
+        "title": "Purple 2016 Dodge Viper ACR Track Aero Wall Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-025.jpg",
-        "description": "High-quality automotive poster – Automotive A3-025.",
-        "label": "a3-025.jpg"
+        "description": "Metallic violet 2016 Dodge Viper ACR studio poster showcasing carbon wing, front splitter, and track details.",
+        "label": "a3-025.jpg",
+        "seoTitle": "Purple 2016 Dodge Viper ACR Track Aero Poster",
+        "metaDescription": "Metallic purple 2016 Dodge Viper ACR supercar with dual black racing stripes, carbon splitter, rear wing, and twin headlight insets on dark slate.",
+        "seoAltText": "Dark slate studio poster featuring a metallic violet-purple 2016 Dodge Viper ACR coupe in front-three-quarter angle with twin black racing stripes, vented carbon hood, front dive-plane canards, deep front splitter with support rods, black wheels, and towering ACR rear wing. Tall white DODGE typography sits below the Dodge ram emblem and 2016 Dodge Viper ACR header, backed by a faded headlamp closeup, two bottom-left insets, barcode, and spec box."
     },
     {
         "id": "p1740",
-        "title": "Automotive A3-026",
+        "title": "Pearl White Nissan Silvia S14 Midnight Garage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-026.jpg",
-        "description": "High-quality automotive poster – Automotive A3-026.",
-        "label": "a3-026.jpg"
+        "description": "Nighttime parking-deck poster of a clean pearl white Nissan Silvia S14 Zenki with bold typography and insets.",
+        "label": "a3-026.jpg",
+        "seoTitle": "Pearl White Nissan Silvia S14 Night Garage Poster",
+        "metaDescription": "Pearl-white JDM Nissan Silvia S14 coupe on deep-dish black wheels in a misty night parking deck framed by bold SILVIA lettering and detail insets.",
+        "seoAltText": "Nighttime Japanese parking-garage poster starring a pearl-white Nissan Silvia S14 Zenki coupe parked diagonally across white painted lines on deep-dish black five-spoke wheels with polished lips and Japanese front license plate. Large pale S14 SILVIA block letters rise behind the roofline beneath a white Nissan circle emblem; bottom left prints NISSAN SILVIA with Japanese text and 1993 history above two bottom-right tail and wheel insets."
     },
     {
         "id": "p1741",
-        "title": "Automotive A3-027",
+        "title": "Red Mitsubishi Lancer Evolution VIII Spec Collage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-027.jpg",
-        "description": "High-quality automotive poster – Automotive A3-027.",
-        "label": "a3-027.jpg"
+        "description": "Deep crimson Mitsubishi Lancer Evolution VIII CT9A studio poster with rear, cockpit, and wheel detail panels.",
+        "label": "a3-027.jpg",
+        "seoTitle": "Red Mitsubishi Lancer Evolution VIII Collage Poster",
+        "metaDescription": "Rally-red Mitsubishi Lancer Evolution VIII CT9A studio collage featuring rear, cockpit, and alloy wheel panels, French text, and 280 CH specs.",
+        "seoAltText": "Dark crimson studio spec poster showcasing a bright red Mitsubishi Lancer Evolution VIII CT9A sedan in front-three-quarter view with silver multi-spoke wheels, red brake calipers, and intercooler beneath huge dark red EVO VIII typography and CT9A 2003-2005 header. Three stacked detail frames on the right display the rear EVOLUTION VIII wing, steering wheel cockpit, and front fender wheel; footer features French copy and 2.0L / 280 CH / S-AWC icons."
     },
     {
         "id": "p1742",
-        "title": "Automotive A3-028",
+        "title": "Porsche 911 GT3 RS Red Forged Wheel Macro Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-028.jpg",
-        "description": "High-quality automotive poster – Automotive A3-028.",
-        "label": "a3-028.jpg"
+        "description": "Chalk Porsche 911 GT3 RS 992 track shot paired with an oversized red center-lock wheel and caliper close-up.",
+        "label": "a3-028.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Red Wheel Macro Track Poster",
+        "metaDescription": "Chalk-grey Porsche 911 GT3 RS 992 racing over track curbing below a dramatic macro close-up of its crimson center-lock wheel and yellow caliper.",
+        "seoAltText": "Layered motorsport poster pairing a lower track action shot of a chalk-grey Porsche 911 GT3 RS 992 (bearing plate S GT 525, red GT3RS door decals, metallic red center-lock wheels, and swan-neck wing) speeding over red-and-white curbing with a massive translucent macro upper backdrop of the crimson forged RS wheel, yellow Porsche brake caliper, perforated disc, and white rear decklid above skewed floor PORSCHE lettering."
     },
     {
         "id": "p1743",
-        "title": "Automotive A3-029",
+        "title": "Yellow Chevrolet Chevelle SS Amber Neon Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-029.jpg",
-        "description": "High-quality automotive poster – Automotive A3-029.",
-        "label": "a3-029.jpg"
+        "description": "Golden-yellow classic Chevrolet Chevelle SS glowing before three tall amber neon light frames in studio profile.",
+        "label": "a3-029.jpg",
+        "seoTitle": "Yellow Chevrolet Chevelle SS Amber Neon Poster",
+        "metaDescription": "Classic golden-yellow Chevrolet Chevelle SS muscle coupe posed on bronze-lip five-spoke wheels in front of three glowing amber light frames.",
+        "seoAltText": "Warm amber monochrome studio poster starring a classic bright-yellow 1969 Chevrolet Chevelle SS hardtop coupe facing left in front-three-quarter angle with quad round headlamps, black SS split grille, chrome bumpers, and five-spoke polished-lip wheels. Three tall minimalist glowing amber neon rectangle frames illuminate the gold wall behind the car above bold italicized white CHEVROLET and CHEVELLE SS lettering."
     },
     {
         "id": "p1744",
-        "title": "Automotive A3-030",
+        "title": "Black BMW 635 CSi E24 Mountain Roadside Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-030.jpg",
-        "description": "High-quality automotive poster – Automotive A3-030.",
-        "label": "a3-030.jpg"
+        "description": "Vintage-grain editorial poster of a slammed black BMW 635 CSi E24 coupe on BBS mesh wheels by green hills.",
+        "label": "a3-030.jpg",
+        "seoTitle": "Black BMW 635 CSi E24 Mountain Roadside Poster",
+        "metaDescription": "Glossy black classic BMW 635 CSi E24 coupe lowered on polished BBS mesh wheels along an open mountain road beneath bold translucent BMW letters.",
+        "seoAltText": "Film-grain roadside editorial poster showcasing a glossy black classic BMW 635 CSi E24 coupe lowered on deep-dish polished BBS RS cross-spoke wheels parked on rural asphalt beside green pastures and distant dark mountain ridges. Massive faded translucent BMW typography spans the cloudy sky behind the roofline; lower text presents a bold 635 CSi heading, two paragraphs on the E24 Big Six inline-six, and a bottom-right BMW roundel."
     },
     {
         "id": "p1745",
-        "title": "Automotive A3-031",
+        "title": "Orange Ford Mustang Shelby GT500 Stripes Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-031.jpg",
-        "description": "High-quality automotive poster – Automotive A3-031.",
-        "label": "a3-031.jpg"
+        "description": "Vibrant orange Ford Mustang Shelby GT500 rear-three-quarter poster with black racing stripes and front inset.",
+        "label": "a3-031.jpg",
+        "seoTitle": "Orange Ford Mustang Shelby GT500 Rear Poster",
+        "metaDescription": "Orange Ford Mustang Shelby GT500 with twin black stripes, quad exhausts, Cobra badge, and front grille inset beneath huge orange FORD lettering.",
+        "seoAltText": "Minimalist atmospheric poster featuring an orange Ford Mustang Shelby GT500 coupe seen from the rear three-quarter on open grey tarmac showing twin black racing stripes, silver Cobra decklid badge, black rear wing, black multi-spoke wheels, and quad exhaust tips. Towering vivid orange FORD block letters fill the misty sky above a bottom rectangular front-grille inset, Shelby GT500 description block, and twin bottom icons."
     },
     {
         "id": "p1746",
-        "title": "Automotive A3-032",
+        "title": "Gunmetal BMW M4 F82 Gold Wheels Stance Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-032.jpg",
-        "description": "High-quality automotive poster – Automotive A3-032.",
-        "label": "a3-032.jpg"
+        "description": "Satin gunmetal BMW M4 F82 stance build with gold wheels and tall rear wing layered beneath flowing M4 script.",
+        "label": "a3-032.jpg",
+        "seoTitle": "Gunmetal BMW M4 F82 Stance Wing Wall Poster",
+        "metaDescription": "Satin gunmetal-grey BMW M4 F82 coupe on gold-centered deep-dish wheels with rear GT wing framed by bold white BMW text and gold M4 script.",
+        "seoAltText": "Stance automotive collage centering a satin-gunmetal BMW M4 F82 coupe lowered on gold-centered deep-dish wheels with a front lip accent, black rear GT wing, and ODENIAUTOHAUS windshield banner over a zoomed background shot of the wing and bronze wheel. Bold white BMW block letters overlapped by cursive gold M4 script dominate the middle; bottom white caption reads BMW M4 / M PERFORMANCE DIVISION with a three-line summary."
     },
     {
         "id": "p1747",
-        "title": "Automotive A3-033",
+        "title": "Slate Grey Classic Porsche 911 G-Body Sage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-033.jpg",
-        "description": "High-quality automotive poster – Automotive A3-033.",
-        "label": "a3-033.jpg"
+        "description": "Muted sage-teal studio poster spotlighting a classic grey impact-bumper Porsche 911 with BBS mesh wheels.",
+        "label": "a3-033.jpg",
+        "seoTitle": "Slate Grey Classic Porsche 911 Sage Studio Poster",
+        "metaDescription": "Metallic slate-grey classic impact-bumper Porsche 911 coupe on BBS mesh wheels posed on a muted sage-teal studio backdrop with cream serif titles.",
+        "seoAltText": "Muted sage-teal editorial studio poster presenting a classic impact-bumper slate-grey Porsche 911 coupe in crisp front-three-quarter view with accordion rubber bumper trim, round headlights, amber fog/signal lenses, and black-centered BBS mesh wheels with polished lips. Upper half displays oversized cream serif 911 Porsche lettering, a monochrome top-right Porsche crest, and editorial left-side copy above a tiny footer tagline."
     },
     {
         "id": "p1748",
-        "title": "Automotive A3-034",
+        "title": "Red BMW E30 M3 Widebody Boxy Vector Illustration Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a3-034.jpg",
-        "description": "High-quality automotive poster – Automotive A3-034.",
-        "label": "a3-034.jpg"
+        "description": "Crisp cel-shaded vector illustration of a red widebody 1991 BMW E30 M3 set against bold scarlet BOXY typography.",
+        "label": "a3-034.jpg",
+        "seoTitle": "Red BMW E30 M3 Widebody Boxy Vector Poster",
+        "metaDescription": "Bold scarlet vector illustration poster of a slammed red widebody 1991 BMW E30 M3 on black deep-dish wheels under towering cream BOXY letters.",
+        "seoAltText": "Vibrant scarlet-red graphic illustration poster rendering a slammed bright red widebody BMW E30 M3 coupe in crisp cel-shaded vector style featuring black twin kidney grilles with M tricolor badge, round headlamps, amber signals, riveted flared fenders, deep front lip, and multi-spoke black deep-dish wheels. Giant cream condensed BOXY lettering fills the background beneath white The iconic script, 1991 E 30, and small bottom zizuo watermark."
     },
     {
         "id": "p1749",
