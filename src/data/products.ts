@@ -7479,93 +7479,123 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p1609",
-        "title": "Automotive A2-040",
+        "title": "Porsche 911 GT3 RS Lizard Green Collage Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-040.jpg",
-        "description": "High-quality automotive poster – Automotive A2-040.",
-        "label": "a2-040.jpg"
+        "description": "High-visibility track aggression. This vibrant acid-green poster pairs a crisp side profile of the Porsche 911 GT3 RS with three dark front-quarter studio panels.",
+        "label": "a2-040.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Lizard Green Collage Spec Art",
+        "metaDescription": "Acid green Porsche 911 GT3 RS side profile layered over three dark front-quarter panels against matching green studio art and 565 hp text.",
+        "seoAltText": "Bright lizard-green studio collage poster topped by the Porsche crest and black PORSCHE wordmark; three slanted dark vertical background panels reveal a lime-green Porsche 911 GT3 RS 991.2 in front-left three-quarter view behind a full right-facing side profile showing GT3 RS door decals, black multi-spoke wheels, red brake calipers, fender vents, and carbon-tipped rear wing; bottom black heading reads 911 GT3 R above an endurance racing and 565-hp flat-six text block."
     },
     {
         "id": "p1610",
-        "title": "Automotive A2-041",
+        "title": "Subaru Impreza WRX STI Blue Rainy Dusk Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-041.jpg",
-        "description": "High-quality automotive poster – Automotive A2-041.",
-        "label": "a2-041.jpg"
+        "description": "Not just a car — it's character. Framed in moody purple rain at dusk, this WR Blue 2004–2007 Subaru Impreza WRX STI GDB poster glows with crimson taillights on wet asphalt.",
+        "label": "a2-041.jpg",
+        "seoTitle": "Subaru Impreza WRX STI Blue Rainy Night Poster",
+        "metaDescription": "WR Blue 2004–2007 Subaru Impreza WRX STI GDB rear stance on rain-slicked dusk asphalt with glowing red taillights and Japanese katakana.",
+        "seoAltText": "Atmospheric purple-tinted dusk rain-road poster topped by the Subaru star emblem and white SUBARU IMPREZA WRX STI typography; Japanese katakana スバル インプレッサ WRX STI and Russian GDB 2004–2007 EJ207 2.0L 280 PS AWD specs sit above a dead-on rear shot of a WR Blue Subaru Impreza WRX STI sedan featuring its tall rear wing, glowing circular LED taillights reflected on wet asphalt, single cannon exhaust, and California STI OMG plate above a Russian character tagline."
     },
     {
         "id": "p1611",
-        "title": "Automotive A2-042",
+        "title": "BMW E30 M3 Off-White Sage Green Retro Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-042.jpg",
-        "description": "High-quality automotive poster – Automotive A2-042.",
-        "label": "a2-042.jpg"
+        "description": "1986 homologation perfection. Printed in grainy sage green, this vintage editorial poster spotlights an off-white BMW E30 M3 front quarter with classic S14 heritage notes.",
+        "label": "a2-042.jpg",
+        "seoTitle": "BMW E30 M3 Off-White Sage Green Vintage Poster",
+        "metaDescription": "Grainy sage-green retro poster showcasing an off-white BMW E30 M3 front quarter on black mesh wheels with cream serif E30 M3 heritage text.",
+        "seoAltText": "Film-grain textured sage-green vintage poster with white BMW roundel at top right and bold cream serif E30 BMW M3 headlines; an English historical paragraph details the 1986 E30 M3 2.3L S14 four-cylinder 235-hp homologation coupe above a crisp front-left crop of an off-white E30 M3 showing quad round headlights, kidney grille with M3 badge, deep front splitter, amber signal, and white-lipped black mesh wheels over a BMW M Series footer."
     },
     {
         "id": "p1612",
-        "title": "Automotive A2-043",
+        "title": "Toyota Supra Mk4 Orange Green Livery Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-043.jpg",
-        "description": "High-quality automotive poster – Automotive A2-043.",
-        "label": "a2-043.jpg"
+        "description": "Street cinema icon. Framed against clean white and towering SUPRA typography, this bright orange Toyota Supra Mk4 features the classic green side graphic, GReddy decals, and tall GT wing.",
+        "label": "a2-043.jpg",
+        "seoTitle": "Toyota Supra Mk4 Orange Fast & Furious Style Art",
+        "metaDescription": "Iconic orange Toyota Supra Mk4 with green side decal and black aluminum GT wing reflected cleanly under towering SUPRA gradient lettering.",
+        "seoAltText": "Clean white minimalist poster topped by a black Toyota emblem above colossal black-to-grey gradient SUPRA lettering; a bright orange Toyota Supra Mk4 coupe in rear-left three-quarter view features classic green-and-silver side graphics, GReddy, Sparco, and AutoMeter decals, five-spoke silver wheels, yellow JOEWON rear plate, and a tall black aluminum GT wing reflected softly onto the white floor above multi-line Uzbek Supra history text."
     },
     {
         "id": "p1613",
-        "title": "Automotive A2-044",
+        "title": "Honda City Sedan Olive Stance Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-044.jpg",
-        "description": "High-quality automotive poster – Automotive A2-044.",
-        "label": "a2-044.jpg"
+        "description": "Engineered to perform on clean stance. Finished in metallic olive-champagne on deep-dish mesh wheels, this lowered Honda City sedan poster pairs street attitude with rear-wing detail.",
+        "label": "a2-044.jpg",
+        "seoTitle": "Honda City Sedan Olive Stance Mesh Wheels Poster",
+        "metaDescription": "Lowered metallic olive Honda City sedan on deep-dish silver mesh wheels framed against an oversized rear wing close-up and bold HONDA City type.",
+        "seoAltText": "Street-stance sedan poster marked www.stonebanger.com at top and DESIGN BY NAMIIIIIITH at right; a lowered metallic olive-champagne Honda City sedan with black grille, lit headlights and fog lights, front lip splitter, and deep-dish silver mesh wheels sits on asphalt before an oversized close-up of its winged rear trunk with a GODSPLAN rear window decal and stacked white HONDA City typography; bottom insets and text highlight 1.5L i-VTEC 121 PS and 145 Nm specs."
     },
     {
         "id": "p1614",
-        "title": "Automotive A2-045",
+        "title": "Porsche 911 GT3 RS Blue Gold Livery Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-045.jpg",
-        "description": "High-quality automotive poster – Automotive A2-045.",
-        "label": "a2-045.jpg"
+        "description": "Corridor track spec. Wearing dark metallic blue paint with a gold racing stripe and #345 door number, this Porsche 911 GT3 RS glows with amber headlights beneath bold white 911 type.",
+        "label": "a2-045.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Blue & Gold Race Livery Poster",
+        "metaDescription": "Dark metallic blue Porsche 911 GT3 RS with gold racing stripe and glowing amber headlamps parked in a concrete corridor under giant 911 text.",
+        "seoAltText": "Industrial concrete-corridor racing poster topped by wide-spaced white P O R S C H E letters and giant white 911 numerals; a dark metallic blue Porsche 911 GT3 RS race-liveried coupe with PORSCHE windshield banner, central gold bonnet stripe, glowing amber headlights, #345 white door plate, gold mirrors, GT3 side decal, and rear GT wing sits angled in sunlit shadow above bold PORSCHE GT3 RS title, 502-hp naturally aspirated summary, and bottom-right Porsche crest."
     },
     {
         "id": "p1615",
-        "title": "Automotive A2-046",
+        "title": "Porsche 911 GT3 RS Champagne Bronze Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-046.jpg",
-        "description": "High-quality automotive poster – Automotive A2-046.",
-        "label": "a2-046.jpg"
+        "description": "Sculpted warmth and track focus. Shot straight-on in rich espresso studio light, this metallic champagne-bronze Porsche 911 GT3 RS highlights glowing quad-LED lights and terracotta seats.",
+        "label": "a2-046.jpg",
+        "seoTitle": "Porsche 911 GT3 RS Bronze Espresso Front Poster",
+        "metaDescription": "Metallic champagne-bronze Porsche 911 GT3 RS front-on studio poster with terracotta bucket seats and 4.0L flat-six copy on espresso brown.",
+        "seoAltText": "Rich espresso-brown monochrome studio poster dominated by tall dark terracotta PORSCHE background typography; dead-on front view of a metallic champagne-bronze Porsche 911 GT3 RS 992 showcases glowing quad-LED round headlamps, vented carbon bonnet nostrils, Porsche crest, wide front intake mesh, and terracotta-trimmed GTS bucket seats visible through the windshield; bottom left pairs two small front-angle thumbnails beside white 4.0L flat-six description."
     },
     {
         "id": "p1616",
-        "title": "Automotive A2-047",
+        "title": "BMW E36 Candy Red Widebody Autumn Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-047.jpg",
-        "description": "High-quality automotive poster – Automotive A2-047.",
-        "label": "a2-047.jpg"
+        "description": "Stance meets autumn gold. Parked beneath orange fall foliage, this slammed candy-red widebody BMW E36 coupe pops with angel-eye headlights, deep-dish rims, and bold Bimmer graffiti.",
+        "label": "a2-047.jpg",
+        "seoTitle": "BMW E36 Candy Red Widebody Autumn Woods Poster",
+        "metaDescription": "Slammed candy-red widebody BMW E36 coupe on deep-dish wheels parked in orange autumn woods with Bimmer graffiti tag and close-up insets.",
+        "seoAltText": "Vibrant autumn-forest street stance poster topped by an arched white BMW badge and huge white E36 lettering; a slammed candy-red widebody BMW E36 coupe with halo angel-eye headlamps, black kidney grilles, front splitter, vented side skirts, and cambered deep-dish multi-spoke wheels sits on dark road tarmac against golden-orange autumn trees; white dripping graffiti tag Bimmer spans bottom left beside twin framed insets of the headlight and wide rear wheel."
     },
     {
         "id": "p1617",
-        "title": "Automotive A2-048",
+        "title": "Mercedes-Benz 300 SL Gullwing Trio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-048.jpg",
-        "description": "High-quality automotive poster – Automotive A2-048.",
-        "label": "a2-048.jpg"
+        "description": "Wings of 1950s racing royalty. This clean light-grey collage celebrates the silver Mercedes-Benz 300 SL Gullwing from three angles with open doors, red leather interior, and 263 km/h notes.",
+        "label": "a2-048.jpg",
+        "seoTitle": "Mercedes-Benz 300 SL Gullwing Trio Classic Poster",
+        "metaDescription": "Classic grey editorial poster showcasing three silver Mercedes-Benz 300 SL Gullwings with open doors, red leather cabin, and 263 km/h history.",
+        "seoAltText": "Classic light-grey editorial collage poster marked BY SSLEPY, SL300, and the Mercedes three-pointed star; three layered views of a silver-grey 1950s Mercedes-Benz 300 SL Gullwing coupe display both gullwing doors lifted open and bright red leather upholstery above bold black MERCEDES-BENZ typography and MIHAEL MAJEROV signature; bottom panels feature the wood-rimmed steering wheel cockpit, inline-six engine bay, three-car lineup photo, barcode, and 263 km/h (163 mph) caption."
     },
     {
         "id": "p1618",
-        "title": "Automotive A2-049",
+        "title": "Porsche 911 GT3 White Orange Smoke Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/a2-049.jpg",
-        "description": "High-quality automotive poster – Automotive A2-049.",
-        "label": "a2-049.jpg"
+        "description": "Fiery concept energy on wet tarmac. A pearlescent white Porsche 911 GT3 with glowing orange-red wheels and drifting orange smoke pops against tilted orange 911 typography.",
+        "label": "a2-049.jpg",
+        "seoTitle": "Porsche 911 GT3 RS White & Orange Smoke Poster",
+        "metaDescription": "Pearlescent white Porsche 911 GT3 concept with glowing orange-red wheels, orange tire smoke, and tilted orange 911 typography on wet tarmac.",
+        "seoAltText": "Black-bordered dark wet-asphalt concept poster topped by a large rear-quarter white Porsche 911 wheel and illuminated taillight strip with Porsche crest; towering tilted bright orange 911 numerals rise behind a pearlescent white Porsche 911 GT3 coupe featuring glowing red-orange headlamps, red-orange alloy rims, rear GT wing, and billowing orange smoke behind the rear tire; bottom white PORSCHE lettering sits above concept text, color swatches, barcode, and DESIGN BY YUDHA FAZA."
     },
     {
         "id": "p1619",
