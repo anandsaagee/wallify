@@ -10878,93 +10878,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p503",
-        "title": "Football 041 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 041 – Eric Cantona King Of Old Trafford Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-041.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-041.webp"
+        "description": "Retro caricature-ink wall poster celebrating Eric Cantona in his iconic #7 red Manchester United shirt with career match and goal stats.",
+        "label": "football-041.webp",
+        "seoTitle": "Eric Cantona Manchester United Vintage Art Poster",
+        "metaDescription": "Retro ink-style poster of Eric Cantona leaping in his classic #7 red Manchester United shirt on cream textured paper.",
+        "seoAltText": "Caricature ink illustration on off-white paper depicting Eric Cantona leaping mid-air to volley a green-and-white patterned football while wearing a red #7 Sharp Manchester United jersey, white shorts, and black boots, surrounded by black typography reading king with a small crown, mufc 92-97, 185 games, 82 goals, no. 7, Eric Cantona, and manchester united."
     },
     {
         "id": "p504",
-        "title": "Football 042 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 042 – Johan Cruyff Barcelona #9 Legend Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-042.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-042.webp"
+        "description": "Tribute collage poster honoring Dutch football pioneer Johan Cruyff across his Netherlands and FC Barcelona eras with classic #9 imagery.",
+        "label": "football-042.webp",
+        "seoTitle": "Johan Cruyff FC Barcelona Netherlands Legend Poster",
+        "metaDescription": "Classic dark collage tribute featuring Johan Cruyff in his #9 jersey alongside Barcelona and Netherlands crests.",
+        "seoAltText": "Multi-exposure dark amber and charcoal collage poster showing Johan Cruyff from behind in a striped #9 shirt beneath bold uppercase BARSAMAN text, flanked by a young portrait on the right, JOHAN Cruyff typography above, the FC Barcelona crest at bottom right, and the Netherlands KNVB lion badge."
     },
     {
         "id": "p505",
-        "title": "Football 043 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 043 – Pele 1970 Brazil Celebration Art Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-043.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-043.webp"
+        "description": "Vibrant watercolor art print capturing Pelé's iconic fist-pumping 1970 World Cup celebration in yellow Brazil colors.",
+        "label": "football-043.webp",
+        "seoTitle": "Pele 1970 World Cup Brazil Watercolor Celebration Poster",
+        "metaDescription": "Expressive watercolor print capturing Pelé's joyous 1970 World Cup fist-pump celebration hugging #7 teammate Jairzinho.",
+        "seoAltText": "Watercolor splash art print on white paper depicting Pelé smiling broadly with eyes closed and right fist raised in celebration while jumping into the arms of Brazil #7 teammate Jairzinho, rendered in vibrant yellow jerseys, blue shorts, and loose paint splatters."
     },
     {
         "id": "p506",
-        "title": "Football 044 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 044 – Neymar Jr Brazil Newspaper Collage Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-044.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-044.webp"
+        "description": "Gritty street-art newspaper collage poster celebrating Brazilian forward Neymar Jr in his iconic #10 national team kit.",
+        "label": "football-044.webp",
+        "seoTitle": "Neymar Jr Brazil Torn Newspaper Collage Football Poster",
+        "metaDescription": "Torn-newsprint collage starring Neymar Jr in his Brazil #10 kit kissing trophies beneath Christ the Redeemer.",
+        "seoAltText": "Mixed-media torn-newspaper collage poster on off-white paper featuring Neymar Jr in Brazil yellow #10 jerseys—kissing a trophy at center, saluting at bottom left above NEYMAR JR 10 text, and kissing a football at bottom right—alongside vertical stenciled NEYMAR lettering, the CBF and Nike emblems, Christ the Redeemer, newsprint ¥502 cutouts, and a barcode."
     },
     {
         "id": "p507",
-        "title": "Football 045 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 045 – Lionel Messi 2011 Wembley Champions Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-045.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-045.webp"
+        "description": "Championship celebration poster featuring Lionel Messi lifting the 2011 UEFA Champions League trophy at Wembley in classic Barcelona stripes.",
+        "label": "football-045.webp",
+        "seoTitle": "Lionel Messi 2011 Wembley Champions League Poster",
+        "metaDescription": "Lionel Messi smiling in his Barcelona stripes with a 2011 Wembley scarf, gold medal, and Champions League trophy.",
+        "seoAltText": "Portrait poster showing a young Lionel Messi smiling in a blue-and-maroon striped Unicef FC Barcelona jersey with a red and blue FINAL 2011 WEMBLEY scarf and gold winner medal around his neck, cradling the UEFA Champions League trophy while holding up three fingers beside FINAL LONDON background text."
     },
     {
         "id": "p508",
-        "title": "Football 046 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 046 – Lionel Messi Barcelona Career Collage Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-046.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-046.webp"
+        "description": "Detailed split-color Barcelona career collage highlighting Lionel Messi's unforgettable goals, kits, and trophy celebrations.",
+        "label": "football-046.webp",
+        "seoTitle": "Lionel Messi FC Barcelona Greatest Career Collage Poster",
+        "metaDescription": "Blue-and-maroon split collage packed with iconic Lionel Messi Barcelona moments and champions celebrations.",
+        "seoAltText": "Split navy-blue and maroon collage poster densely packed with action and trophy celebration photos of Lionel Messi in multiple FC Barcelona kits, topped by white LIONEL MESSI and THE GREATEST, THE BEST, THE FIRST typography, a Nike swoosh, the FC Barcelona crest, and a RETRO SIGNATURE stamp."
     },
     {
         "id": "p509",
-        "title": "Football 047 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 047 – Lionel Messi Checkered Blaugrana Collage Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-047.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-047.webp"
+        "description": "High-energy Blaugrana collage showcasing Lionel Messi in the checkered Barcelona home kit alongside club honors.",
+        "label": "football-047.webp",
+        "seoTitle": "Lionel Messi FC Barcelona Checkered Kit Collage Poster",
+        "metaDescription": "Dynamic collage starring Lionel Messi in Barcelona's checkered blue-and-maroon kit surrounded by golden trophies.",
+        "seoAltText": "Dramatic collage poster in deep burgundy and dark navy featuring bearded Lionel Messi shouting passionately in Barcelona's checkered 2019–20 Rakuten home shirt at center, flanked by two side action cutouts, four small golden trophies at top left, the FC Barcelona crest, and tilted yellow LIONEL MESSI text."
     },
     {
         "id": "p510",
-        "title": "Football 048 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 048 – Lionel Messi Number 10 Tricolor Stripes Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-048.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-048.webp"
+        "description": "Retro graphic wall poster pairing iconic young Lionel Messi Barcelona action poses with Argentina flag details and Number 10 typography.",
+        "label": "football-048.webp",
+        "seoTitle": "Lionel Messi #10 Argentina Barcelona Tricolor Poster",
+        "metaDescription": "Red-and-purple striped tribute featuring classic Lionel Messi action poses, G.O.A.T badge, and Argentina flag.",
+        "seoAltText": "Graphic tribute poster on a cream-and-white vertical red-purple-red striped layout showing a young Lionel Messi pointing skyward behind a running action cutout dribbling past a blue-and-black Nike football, complete with POSITIONING STRIKER NUMBER 10 headers, G.O.A.T typography, the FC Barcelona crest, an Argentina flag, his autograph, and a LIONEL MESSI bio block."
     },
     {
         "id": "p511",
-        "title": "Football 049 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 049 – Erling Haaland Man City Matchday Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-049.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-049.webp"
+        "description": "Grainy matchday edition poster capturing Erling Haaland in Manchester City sky blue for European Champions League nights.",
+        "label": "football-049.webp",
+        "seoTitle": "Erling Haaland Manchester City Champions Matchday Poster",
+        "metaDescription": "Slate-blue profile print of Erling Haaland in sky blue featuring Manchester City vs Paris Saint-Germain match details.",
+        "seoAltText": "Textured slate-blue matchday graphic showing Erling Haaland in side profile wearing his blonde ponytail and sky-blue Puma Etihad Manchester City shirt, bordered by bold white MANCHESTER CITY and TODAY text, the Manchester City and Paris Saint-Germain crests, UEFA CHAMPIONS LEAGUE header, and SUPERBIA IN PROELIO motto footer."
     },
     {
         "id": "p512",
-        "title": "Football 050 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 050 – Lionel Messi #10 Red Gold GOAT Celebration Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-050.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-050.webp"
+        "description": "Deep crimson and gold tribute poster capturing Lionel Messi's iconic skyward celebration in the #10 FC Barcelona shirt.",
+        "label": "football-050.webp",
+        "seoTitle": "Lionel Messi #10 GOAT Back View Barcelona Art Poster",
+        "metaDescription": "Rich red-and-gold print of Lionel Messi's #10 Barcelona shirt back view pointing skyward in signature celebration.",
+        "seoAltText": "Crimson and champagne-gold tribute poster focusing on Lionel Messi from behind in his #10 FC Barcelona kit pointing both hands toward the sky, framed against subtle faded match scenes beneath large serif GOAT lettering and a golden autograph at bottom left."
     },
     {
         "id": "p513",
