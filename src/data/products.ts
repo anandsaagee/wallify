@@ -13143,93 +13143,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p768",
-        "title": "Mollywood 032 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Young Mohanlal – Teal Backdrop Close-Up Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-032.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-032.webp"
+        "description": "Intimate close-up headshot portrait of young Mohanlal in an unbuttoned white shirt.",
+        "label": "mollywood-032.webp",
+        "seoTitle": "Mohanlal Young Classic Close Up Portrait Poster",
+        "metaDescription": "Intimate close-up portrait print highlighting young Mohanlal's expressive dark eyes and moustache in crisp white attire.",
+        "seoAltText": "Close-up tight headshot photograph of young Malayalam star Mohanlal gazing directly ahead with warm expression, dark wavy hair, and thick moustache while wearing an unbuttoned white collarless shirt and subtle neck chain against a soft sea-green interior backdrop."
     },
     {
         "id": "p769",
-        "title": "Mollywood 033 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Mohanlal – Glowing Energy Eyes Orange Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-033.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-033.webp"
+        "description": "Electrifying amber-brown halftone portrait featuring Mohanlal with glowing laser eyes.",
+        "label": "mollywood-033.webp",
+        "seoTitle": "Mohanlal Glowing Eyes Orange Halftone Wall Poster",
+        "metaDescription": "Gritty retro orange and brown halftone artwork starring Mohanlal in a red polo shirt with blazing white energy-emitting eyes.",
+        "seoAltText": "Scratched amber-brown halftone pop-art illustration outlining Mohanlal in a bright yellow glow as he wears a red-orange collared polo shirt and heavy moustache. Swirling white energy smoke trails violently from his blazing luminous white eyes across the vintage dotted backdrop."
     },
     {
         "id": "p770",
-        "title": "Mollywood 034 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Classic Malayalam Drama – Monochrome Rafters Still",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-034.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-034.webp"
+        "description": "Dramatic vintage black-and-white film still beneath rustic rafters and mounted bull horns.",
+        "label": "mollywood-034.webp",
+        "seoTitle": "Classic Rural Malayalam Film Still Black White Poster",
+        "metaDescription": "Atmospheric vintage monochrome film still depicting an intense shirtless man beneath thatched wooden rafters and mounted bull horns.",
+        "seoAltText": "High-contrast monochrome archival still from classic rural Indian cinema showing a bare-chested man with close-cropped hair, thick moustache, ear stud, and thin neck chain gazing upward intently. Overhead wooden roof rafters carry mounted bull horns as an elder figure wearing horizontal forehead ash markings peeks from the far right."
     },
     {
         "id": "p771",
-        "title": "Mollywood 035 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Sathyan – Malayalam Cinema Pioneer Portrait",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-035.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-035.webp"
+        "description": "Warm suit-and-tie tribute celebrating pioneering actor Sathyanesan Nadar (1912–1971).",
+        "label": "mollywood-035.webp",
+        "seoTitle": "Sathyan Sathyanesan Nadar Malayalam Tribute Poster",
+        "metaDescription": "Tribute portrait honoring pioneering Malayalam film star Sathyan (1912-1971) wearing a crisp dark suit and patterned tie.",
+        "seoAltText": "Warm studio portrait tribute celebrating pioneering Malayalam film actor Sathyanesan Nadar, known as Sathyan, shown smiling warmly in a charcoal suit jacket, white collar, and dark textured necktie. Lower-left text reads Sathyanesan Nadar [Sathyan] 1912 - 1971 2 Kerala State Film Awards beneath top-right studio credit VIJAY.RAJ STUDIOS."
     },
     {
         "id": "p772",
-        "title": "Mollywood 036 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Young Mohanlal – Tall White Kurta Portrait",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-036.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-036.webp"
+        "description": "Warm candid vertical portrait of young Mohanlal in a simple white collarless kurta.",
+        "label": "mollywood-036.webp",
+        "seoTitle": "Young Mohanlal White Kurta Vertical Wall Poster",
+        "metaDescription": "Clean full-frame candid vertical portrait capturing young mustachioed Mohanlal dressed in a white kurta against a soft teal backdrop.",
+        "seoAltText": "Soft-focus candid vertical close portrait of young Mohanlal sporting his classic dark moustache, swept wavy hair, and a crisp white collarless kurta button-front top against a gentle teal-and-cream blurred interior background."
     },
     {
         "id": "p773",
-        "title": "Mollywood 037 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Prem Nazir – Vintage Evergreen Hero Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-037.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-037.webp"
+        "description": "Warm colorized close-up portrait honoring classic Malayalam cinema icon Prem Nazir.",
+        "label": "mollywood-037.webp",
+        "seoTitle": "Prem Nazir Malayalam Evergreen Cinema Wall Poster",
+        "metaDescription": "Classic colorized vintage portrait poster celebrating Malayalam cinema icon Prem Nazir wearing a dark blazer and white shirt collar.",
+        "seoAltText": "Warm softly colorized retro close-up portrait of legendary Malayalam actor Prem Nazir. Sporting his neat pencil moustache, dark combed hair, dark jacket, and a wide vintage white shirt collar, he offers a calm, gentle expression against a soft room backdrop."
     },
     {
         "id": "p774",
-        "title": "Mollywood 038 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Sreenivasan – Rest in Cinema Tribute Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-038.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-038.webp"
+        "description": "Heartfelt forest-green chalkboard tribute honoring beloved actor and writer Sreenivasan.",
+        "label": "mollywood-038.webp",
+        "seoTitle": "Sreenivasan Malayalam Legend Green Tribute Poster",
+        "metaDescription": "Heartfelt green chalkboard portrait honoring veteran Malayalam actor and screenwriter Sreenivasan with floating paper sheets and quote.",
+        "seoAltText": "Scuffed dark-green blackboard-textured tribute poster headed by pale green Malayalam script reading Sreenivasan alongside white serif text REST IN CINEMA YOUR ART WILL BE CELEBRATED. Smiling warmly, veteran Malayalam actor and writer Sreenivasan in a striped white shirt rests his cheek lightly against his right hand surrounded by drifting script pages."
     },
     {
         "id": "p775",
-        "title": "Mollywood 039 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Dulquer Salmaan – Four-Frame DQ Collage Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-039.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-039.webp"
+        "description": "Folded paper collage uniting four monochrome portraits celebrating Malayalam star Dulquer Salmaan.",
+        "label": "mollywood-039.webp",
+        "seoTitle": "Dulquer Salmaan DQ Four Panel Collage Wall Poster",
+        "metaDescription": "Crumpled ivory collage poster showcasing four crisp monochrome and blue-toned portraits of Dulquer Salmaan over bold DQ typography.",
+        "seoAltText": "Distressed crumpled cream paper collage stamped ANTO CUTZ at top center and anchored at the bottom by textured slate-blue letters DQ overlaid with black text DULQUER SALMAAN. Four angled square frames display contrasting black-and-white portraits of Dulquer Salmaan: smoking in a beard, lounging in a crisp white suit, smiling in a leather jacket, and a retro mustachioed profile."
     },
     {
         "id": "p776",
-        "title": "Mollywood 040 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "OK Kanmani – Sunset Motion Blur Portrait Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-040.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-040.webp"
+        "description": "Rich sunset-orange motion-blur tribute featuring Dulquer Salmaan in Mani Ratnam's romance.",
+        "label": "mollywood-040.webp",
+        "seoTitle": "Oh Kadhal Kanmani Dulquer Sunset Blur Poster",
+        "metaDescription": "Dreamy amber motion-blurred graphic poster for Mani Ratnam's Oh Kadhal Kanmani starring Dulquer Salmaan leaning by his motorbike.",
+        "seoAltText": "Dreamy saturated amber and crimson motion-blurred cinema print for Mani Ratnam's romantic drama Oh Kadhal Kanmani. Left shows Adi played by Dulquer Salmaan leaning against handlebars overlooking an urban harbor backdrop bathed in golden evening glare beneath condensed brownish-tan typography reading OH KADHAL KANMANI A MANIRATNAM FILM."
     },
     {
         "id": "p777",
-        "title": "Mollywood 041 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Neelakasham Pachakadal Chuvanna Bhoomi Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-041.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-041.webp"
+        "description": "Atmospheric motorcycle road-trip theatrical poster starring Dulquer Salmaan and Sunny Wayne.",
+        "label": "mollywood-041.webp",
+        "seoTitle": "Neelakasham Pachakadal Chuvanna Bhoomi Poster",
+        "metaDescription": "Misty highway road-trip poster for Sameer Thahir's Malayalam film featuring Dulquer Salmaan and Sunny Wayne on motorcycles.",
+        "seoAltText": "Clean sky-gradient road-trip theatrical poster for Sameer Thahir's 2013 Malayalam film Neelakasham Pachakadal Chuvanna Bhoomi. In the foreground, Dulquer Salmaan rides a black Royal Enfield Bullet bearing plate KL 11 K 4112 in dark jacket, sunglasses, and open-face helmet ahead of Sunny Wayne riding behind, topped by circular bird-and-brush Malayalam title calligraphy."
     },
     {
         "id": "p779",
