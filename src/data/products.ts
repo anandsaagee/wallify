@@ -10518,93 +10518,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p473",
-        "title": "Football 011 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 011 – Cristiano Ronaldo Juventus 7 Black Gold Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-011.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-011.webp"
+        "description": "High-contrast black and pale-gold collage showcasing Cristiano Ronaldo in his Juventus and Real Madrid club eras.",
+        "label": "football-011.webp",
+        "seoTitle": "Cristiano Ronaldo Juventus Real Madrid Black Poster",
+        "metaDescription": "Stark black graphic layout featuring high-contrast cream halftone panels of a striker wearing number 7 in back and side celebration.",
+        "seoAltText": "Stark black graphic sports collage bordered in thin cream lines and topped by bold white sans-serif lettering reading RONALDO. Main panel presents a high-contrast cream-tinted back view of Cristiano Ronaldo wearing the striped Juventus number 7 Cygames jersey, paired left with two smaller halftone frames showing his Real Madrid shout and a volley strike above graphic badge 04 and barcode."
     },
     {
         "id": "p474",
-        "title": "Football 012 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 012 – Pedri Barcelona Spain Collage Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-012.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-012.webp"
+        "description": "Vibrant crimson and gold graphic poster celebrating midfielder Pedri in FC Barcelona and Spain colors.",
+        "label": "football-012.webp",
+        "seoTitle": "Pedri Gonzalez FC Barcelona Spain Football Poster",
+        "metaDescription": "Vibrant magenta backdrop showcasing a midfield star looking left in his red-and-blue number 8 kit alongside an overhead action kick.",
+        "seoAltText": "Textured crimson graphic poster framed with golden Adidas and Spotify icons top corners and bold golden typography spelling PEDRI GONZALEZ. Center depicts Pedro Gonzalez from behind wearing the red-and-blue FC Barcelona number 8 shirt looking left over a smaller cutout of him in red Spain number 20 volleying a football mid-air."
     },
     {
         "id": "p475",
-        "title": "Football 013 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 013 – Lionel Messi Barcelona G.O.A.T Collage Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-013.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-013.webp"
+        "description": "Diagonal white-bordered career tribute capturing Lionel Messi's unforgettable FC Barcelona triumphs.",
+        "label": "football-013.webp",
+        "seoTitle": "Lionel Messi FC Barcelona G.O.A.T Collage Poster",
+        "metaDescription": "Crisp diagonal-sliced montage chronicling a beloved playmaker kissing a boot, raising his number 10 shirt, and lifting silver cups.",
+        "seoAltText": "White-bordered diagonal four-panel career collage of Lionel Messi in FC Barcelona kits: holding up his blue cleat after scoring, pointing while displaying his burgundy-and-blue number 10 jersey, calling a play in Unicef colors, and hoisting the Champions League trophy. Bottom caption reads Leo Messi The G.O.A.T above a list of Spanish honor counts."
     },
     {
         "id": "p476",
-        "title": "Football 014 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 014 – Neymar Brazil Bicycle Kick Vertical Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-014.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-014.webp"
+        "description": "Striking vector-art illustration showing Neymar Jr connecting cleanly mid-air against bold golden block letters.",
+        "label": "football-014.webp",
+        "seoTitle": "Neymar Jr Brazil Gold Typography Vector Poster",
+        "metaDescription": "Minimalist jet-black art print highlighting a yellow-shirted Brazilian forward executing an acrobatic kick across gold lettering.",
+        "seoAltText": "Pitch-black vector football poster centered around vertical golden-yellow block letters spelling NEYMAR behind stylized cutouts of Neymar Jr in a bright yellow Brazil jersey and dark green shorts executing a mid-air volley kick toward a golden patterned ball, layered with shouting side portraits inside the letters."
     },
     {
         "id": "p477",
-        "title": "Football 015 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 015 – Cristiano Ronaldo Discipline Black Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-015.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-015.webp"
+        "description": "Minimalist black portrait of young Cristiano Ronaldo smiling in Manchester United training apparel.",
+        "label": "football-015.webp",
+        "seoTitle": "Cristiano Ronaldo Discipline Man Utd Dark Poster",
+        "metaDescription": "Minimalist pitch-black sports photograph depicting a smiling young player jogging in a dark club training top under bold white text.",
+        "seoAltText": "Minimalist dark-background photograph capturing smiling young Cristiano Ronaldo jogging forward in a black Nike Manchester United training pullover with red shoulder piping. Stacked condensed white text directly above his head reads DISCIPLINE over a crisp white Nike swoosh mark."
     },
     {
         "id": "p478",
-        "title": "Football 016 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 016 – Real Madrid The Galacticos Vintage Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-016.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-016.webp"
+        "description": "Editorial newspaper tribute honoring Real Madrid's star-studded Galacticos era and iconic crest.",
+        "label": "football-016.webp",
+        "seoTitle": "Real Madrid The Galacticos Vintage Football Poster",
+        "metaDescription": "Crumpled white paper tribute uniting monochrome squad embraces alongside a crowned crest and early-2000s historical summary.",
+        "seoAltText": "Crumpled white editorial poster framed by a thick black border, thirteen European Cup silhouettes, and /1902 in the top right beside a large color Real Madrid crest. Beneath heavy black lettering reading The Galacticos, three black-and-white photos show David Beckham, Luis Figo, Ronaldo Nazario, Zinedine Zidane, and teammates in white Siemens Mobile kits above a descriptive essay and initials DB 23 LF 10 R9 ZZ 5 RC 3."
     },
     {
         "id": "p479",
-        "title": "Football 017 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 017 – Zinedine Zidane Red & Arabic Retro Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-017.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-017.webp"
+        "description": "Multilingual vintage red tribute celebrating Zinedine Zidane's Real Madrid mastery with Arabic and Japanese typography.",
+        "label": "football-017.webp",
+        "seoTitle": "Zinedine Zidane Real Madrid Retro Red Poster",
+        "metaDescription": "Weathered scarlet retro print matching crisp white club kit action shots with bold cyan Arabic calligraphy and Japanese lettering.",
+        "seoAltText": "Weathered terracotta-red football poster combining large cyan Arabic script reading Zinedine Zidane with white Japanese katakana typography. Right shows an intense monochrome Zidane striding in his white Siemens Mobile Real Madrid shirt while left shows him controlling the ball ahead of a bright yellow starburst above Arabic match and goal totals for 2001-2006."
     },
     {
         "id": "p480",
-        "title": "Football 018 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 018 – Neymar Santos O Principe Gold Crown Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-018.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-018.webp"
+        "description": "Sleek black-and-gold portrait honoring a young Neymar Jr cupping his ear in his white Santos kit.",
+        "label": "football-018.webp",
+        "seoTitle": "Neymar Jr Santos Gold Crown Football Poster",
+        "metaDescription": "Sophisticated dark portrait showcasing a young mohawked forward cupping his ear in white club colors beneath metallic gold lettering.",
+        "seoAltText": "Matte black tribute poster topped by a minimalist gold crown line drawing and sharp gold serif typography reading NEYMAR. Center monochrome cutout displays young Neymar Jr with a mohawk cupping his right hand behind his ear in a white Santos BMG jersey flanked by Portuguese quote O PRINCIPE QUE ESCOLHEU SER LIVRE, 10 BRASIL, and his signature above NJ monogram."
     },
     {
         "id": "p481",
-        "title": "Football 019 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 019 – Cristiano Ronaldo Vodafone Stadium Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-019.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-019.webp"
+        "description": "Black-and-white matchday photograph spotlighting Cristiano Ronaldo cupping both ears at Old Trafford.",
+        "label": "football-019.webp",
+        "seoTitle": "Cristiano Ronaldo Vodafone Old Trafford Poster",
+        "metaDescription": "Monochrome stadium celebration portrait catching a young winger shouting while cupping his ears beside bold scarlet surname text.",
+        "seoAltText": "Monochrome stadium photograph against blurred floodlit stands depicting young Cristiano Ronaldo in a dark Vodafone Manchester United shirt cupping both ears with mouth wide open. Bright red uppercase RONALDO letters under smaller white The Goat caption sit over a four-line inspirational dedication across the lower edge."
     },
     {
         "id": "p482",
-        "title": "Football 020 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 020 – Fernando Torres Liverpool The Reds Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-020.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-020.webp"
+        "description": "Crisp white Liverpool FC collage featuring Fernando Torres dribbling in red #9 kit before bold red lettering.",
+        "label": "football-020.webp",
+        "seoTitle": "Fernando Torres Liverpool FC Red 9 Wall Poster",
+        "metaDescription": "Textured white athletic tribute uniting a back-view jersey tug and front dribbling action in scarlet kit alongside club emblem.",
+        "seoAltText": "Textured off-white sports poster stamped with a red Liverbird L.F.C. crest top-right and red Adidas emblem bottom-left. Behind red vertical letters FERNANDO TORRES, top photo reveals Torres tugging his number 9 red shirt from behind while lower cutout shows him dribbling a ball forward in a Carlsberg Liverpool kit near THE REDS, signature, and quote."
     },
     {
         "id": "p483",
