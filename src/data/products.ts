@@ -12873,93 +12873,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p738",
-        "title": "Mollywood 002 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Ennu Ninte Moideen – Monsoon Rainbow Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-002.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-002.webp"
+        "description": "Iconic rain-soaked theatrical poster featuring Prithviraj Sukumaran from Ennu Ninte Moideen.",
+        "label": "mollywood-002.webp",
+        "seoTitle": "Ennu Ninte Moideen Prithviraj Rain Wall Poster",
+        "metaDescription": "Emerald rain-soaked romantic drama poster for Ennu Ninte Moideen depicting Prithviraj Sukumaran gazing up under a faint rainbow arc.",
+        "seoAltText": "Lush rain-drenched green theatrical poster for R.S. Vimal's Malayalam period romance Ennu Ninte Moideen produced by Newton Movies under a soft arched rainbow. Clad in a wet black pinstripe shirt, mustachioed Prithviraj Sukumaran clutches his collar and gazes joyfully skyward beneath flowing white Malayalam title calligraphy and crew credits."
     },
     {
         "id": "p739",
-        "title": "Mollywood 003 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Thoovanathumbikal – Clara & Jayakrishnan Art Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-003.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-003.webp"
+        "description": "Painted sepia tribute capturing Mohanlal, Sumalatha, and Parvathy in Thoovanathumbikal.",
+        "label": "mollywood-003.webp",
+        "seoTitle": "Thoovanathumbikal Padmarajan Clara Illustrated Poster",
+        "metaDescription": "Warm painted tribute poster for Padmarajan's classic Thoovanathumbikal depicting Sumalatha as Clara, Mohanlal, and Parvathy Jayaram.",
+        "seoAltText": "Richly painted sepia-brown classic Malayalam romance tribute poster for Padmarajan's Thoovanathumbikal adorned with delicate corner filigree. Foreground portraits depict Sumalatha as Clara in red blouse and black saree beside Mohanlal as Jayakrishnan and Parvathy Jayaram behind, crowned by a tiny village water-pot scene and Malayalam script."
     },
     {
         "id": "p740",
-        "title": "Mollywood 004 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Chithram – Paadam Pootha Kaalam Yellow Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-004.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-004.webp"
+        "description": "Playful sunny-yellow two-panel lyric print featuring Mohanlal and Ranjini in Chithram.",
+        "label": "mollywood-004.webp",
+        "seoTitle": "Chithram Paadam Pootha Kaalam Song Wall Poster",
+        "metaDescription": "Sunny yellow two-panel song print inspired by Chithram pairing Ranjini and camera-holding Mohanlal above Paadam Pootha Kaalam lyrics.",
+        "seoAltText": "Clean off-white two-frame pop poster featuring vivid golden-yellow circular halos behind monochrome cutouts from Priyadarshan's Chithram. Upper rounded panel shows smiling Ranjini with small bindi; lower panel shows Mohanlal aiming a vintage film SLR camera above bold Malayalam lyrics Paadam pootha kaalam paadanvannu neeyum."
     },
     {
         "id": "p741",
-        "title": "Mollywood 005 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Njan Gandharvan – Padmarajan Vintage 1991 Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-005.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-005.webp"
+        "description": "Dreamy 1991 mythological romance theatrical poster by legendary auteur P. Padmarajan.",
+        "label": "mollywood-005.webp",
+        "seoTitle": "Njan Gandharvan Padmarajan Vintage Romance Poster",
+        "metaDescription": "Authentic 1991 vintage Malayalam fantasy-romance poster for P. Padmarajan's Njan Gandharvan starring Suparna Anand and Nitish Bharadwaj.",
+        "seoAltText": "Vintage warm-cream and sepia 1991 theatrical poster for P. Padmarajan's fantasy romance Njan Gandharvan under Goodknight Films. Suparna Anand as Bhama sits in a flowing white nightdress atop a four-poster bed adjusting her earring as celestial Nitish Bharadwaj as Devan stands glowing beside yellow Malayalam title lettering."
     },
     {
         "id": "p742",
-        "title": "Mollywood 006 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Aaraam Thamburan – Mohanlal & Manju Gold Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-006.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-006.webp"
+        "description": "Tender romantic portrait of Mohanlal and Manju Warrier from Aaraam Thamburan.",
+        "label": "mollywood-006.webp",
+        "seoTitle": "Aaraam Thamburan Mohanlal Manju Warrier Poster",
+        "metaDescription": "Warm golden-title portrait poster for Aaraam Thamburan capturing Mohanlal with eyes closed beside Manju Warrier in Kerala saree.",
+        "seoAltText": "Soft-focus romantic cinema still for Malayalam blockbuster Aaraam Thamburan topped by ornate gold-and-maroon Malayalam title typography and golden medallion. With sandalwood forehead tilak and eyes peacefully closed, Mohanlal in grey kurta cradles Manju Warrier leaning tenderly against his shoulder in a cream-and-green kasavu saree."
     },
     {
         "id": "p743",
-        "title": "Mollywood 007 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Sarvam Maya – Nivin Pauly & Friends Comeback Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-007.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-007.webp"
+        "description": "Playful comeback theatrical poster starring Nivin Pauly, Aju Varghese, and Riya Shibu.",
+        "label": "mollywood-007.webp",
+        "seoTitle": "Sarvam Maya Nivin Pauly Akhil Sathyan Poster",
+        "metaDescription": "Delightful Malayalam dramedy poster for Akhil Sathyan's Sarvam Maya starring Nivin Pauly, Riya Shibu, and Aju Varghese before COMEBACK text.",
+        "seoAltText": "Atmospheric misty-blue poster for Akhil Sathyan's Malayalam film Sarvam Maya presented by Firefly Films. Perched on weathered stone steps ahead of giant yellow COMEBACK lettering sit Nivin Pauly in striped shirt and mundu, smiling Riya Shibu making finger hearts, and Aju Varghese barefoot in orange mundu above miniature strolling figures."
     },
     {
         "id": "p744",
-        "title": "Mollywood 008 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Njandukalude Nattil Oridavela – Sofa Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-008.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-008.webp"
+        "description": "Gentle comedy-drama poster starring Nivin Pauly and Aishwarya Lekshmi on a couch.",
+        "label": "mollywood-008.webp",
+        "seoTitle": "Njandukalude Nattil Oridavela Nivin Pauly Poster",
+        "metaDescription": "Warm minimalist theatrical poster for Althaf Salim's Njandukalude Nattil Oridavela starring Nivin Pauly and Aishwarya Lekshmi on a sofa.",
+        "seoAltText": "Clean cream-green theatrical poster for Althaf Salim's Malayalam family dramedy Njandukalude Nattil Oridavela presented by Pauly Jr. Pictures. Beneath whimsical teal flower-sprouting Malayalam calligraphy and crew credits, bearded Nivin Pauly in plaid shirt and chinos gestures across a leather couch toward serious Aishwarya Lekshmi."
     },
     {
         "id": "p745",
-        "title": "Mollywood 009 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Dulquer Salmaan – Scarlet Starboy Grunge Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-009.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-009.webp"
+        "description": "Bold distressed red graphic portrait featuring Dulquer Salmaan over yellow Starboy text.",
+        "label": "mollywood-009.webp",
+        "seoTitle": "Dulquer Salmaan Scarlet Starboy Grunge Poster",
+        "metaDescription": "Scratched crimson-red grunge wall poster featuring bearded Dulquer Salmaan hands on hips over bold yellow STARBOY lettering.",
+        "seoAltText": "Folded and weathered scarlet-red grunge print marked avin 4sh at top center. Long-haired bearded Dulquer Salmaan in an unbuttoned dark black shirt stands with hands on his waist staring confidently forward behind chunky bright yellow uppercase lettering reading STARBOY."
     },
     {
         "id": "p746",
-        "title": "Mollywood 010 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Manjummel Boys – Behind Guna Gate Cast Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-010.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-010.webp"
+        "description": "Iconic mountain gate reunion poster for Chidambaram's survival drama Manjummel Boys.",
+        "label": "mollywood-010.webp",
+        "seoTitle": "Manjummel Boys Survival Thriller Reunion Poster",
+        "metaDescription": "Official theatrical survival drama poster for Chidambaram's Manjummel Boys showing the ten Kerala friends behind the iron forest gate.",
+        "seoAltText": "Authentic theatrical cast poster for Chidambaram's 2024 Malayalam survival thriller Manjummel Boys from Parava Films and Sree Gokulam Movies. Ten jubilant friends grip the tall rusted metal bars of a wooded hillside gate above hand-drawn golden yellow Malayalam-English title lettering and February 2024 release text."
     },
     {
         "id": "p747",
-        "title": "Mollywood 011 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Oru Vadakkan Selfie – Umesh Common Man Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-011.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-011.webp"
+        "description": "Retro mustard-toned fan poster starring Nivin Pauly as Umesh from Oru Vadakkan Selfie.",
+        "label": "mollywood-011.webp",
+        "seoTitle": "Oru Vadakkan Selfie Umesh Nivin Pauly Poster",
+        "metaDescription": "Warm yellow-and-teal collage poster featuring Nivin Pauly as backpacker Umesh from Oru Vadakkan Selfie under UMESH THE COMMON MAN.",
+        "seoAltText": "Crumpled mustard-yellow paper graphic print marked Stories of @aesthetic.kwid framing Nivin Pauly as Umesh from Oru Vadakkan Selfie inside a rounded dusty-teal rectangle. Wearing a dark maroon button-down shirt, beige backpack straps, and wristwatch, he walks thoughtfully forward beside stacked blue-and-red block text reading UMESH THE COMMON MAN."
     },
     {
         "id": "p748",
