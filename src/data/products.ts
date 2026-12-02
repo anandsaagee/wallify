@@ -20838,183 +20838,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p1334",
-        "title": "Quotes 172 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 172 – Il Traditore Marco Bellocchio Red Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-172.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-172.webp"
+        "description": "High-impact Italian crime cinema art inspired by Marco Bellocchio's award-winning biographical drama Il Traditore.",
+        "label": "quotes-172.webp",
+        "seoTitle": "Il Traditore Marco Bellocchio Crimson Movie Poster",
+        "metaDescription": "Brutalist crimson-and-black cinema poster for Marco Bellocchio's Il Traditore featuring Pierfrancesco Favino framed inside towering title letters.",
+        "seoAltText": "Graphic scarlet-and-black brutalist film print showing Marco Bellocchio credit beside huge vertical IL TRADITORE lettering housing a stippled monochrome portrait of Pierfrancesco Favino crossing his arms."
     },
     {
         "id": "p1335",
-        "title": "Quotes 173 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 173 – McLaren No 3 Top-Down Orange F1 Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-173.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-173.webp"
+        "description": "Sleek overhead Formula 1 engineering study showcasing #3 papaya orange McLaren speed and symmetry.",
+        "label": "quotes-173.webp",
+        "seoTitle": "McLaren #3 Daniel Ricciardo Top-Down Orange Poster",
+        "metaDescription": "Vivid papaya-orange overhead Formula 1 poster showcasing Daniel Ricciardo's #3 McLaren chassis above clean white MCLAREN typography and specs.",
+        "seoAltText": "Bold burnt-orange overhead Formula 1 studio print displaying Daniel Ricciardo's #3 papaya-and-black McLaren car vertically aligned across oversized white MCLAREN typography, kiwi badge, and lower left telemetry notes."
     },
     {
         "id": "p1336",
-        "title": "Quotes 174 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 174 – Kadalaass Buddha Malayalam Destiny Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-174.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-174.webp"
+        "description": "Peaceful Kadalaass Malayalam proverb art pairing saffron warmth with gentle spiritual reassurance.",
+        "label": "quotes-174.webp",
+        "seoTitle": "Kadalaass Buddha Malayalam Destiny Quote Poster",
+        "metaDescription": "Warm saffron yellow Malayalam spiritual print by Kadalaass pairing a serene Buddha illustration with a reassuring quote on destined blessings.",
+        "seoAltText": "Saffron mustard-yellow Malayalam quote poster by Kadalaass Official showcasing a warm vector Buddha portrait at bottom right beside black script reading Ninakkuvendi srishtichathonnum ninakku nashtamaavilla athu vannucherum signed Buddhan."
     },
     {
         "id": "p1337",
-        "title": "Quotes 175 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 175 – Rafeeq Ahammed Malayalam Poem Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-175.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-175.webp"
+        "description": "Poignant Malayalam poetry wall art by lyricist Rafeeq Ahammed curated on soft textured archival grey.",
+        "label": "quotes-175.webp",
+        "seoTitle": "Rafeeq Ahammed Niravu Malayalam Poem Print Poster",
+        "metaDescription": "Distressed grey Malayalam literary wall art from Nammalidam showcasing poet Rafeeq Ahammed alongside his romantic Niravu poem on memory.",
+        "seoAltText": "Soft wrinkled grey Malayalam literary poster from Nammalidam depicting poet Rafeeq Ahammed smiling in spectacles and striped shirt beside verses reading Ariyunnathilla nee, nee nirayathoru nimishavum neravumillen dinangalil."
     },
     {
         "id": "p1338",
-        "title": "Quotes 176 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 176 – Sakura Cherry Blossom Floral Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-176.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-176.webp"
+        "description": "Gentle Japanese botanical calm blending painterly cherry blossom petals with reflective spring prose.",
+        "label": "quotes-176.webp",
+        "seoTitle": "Sakura Cherry Blossom Pink Floral Quote Poster",
+        "metaDescription": "Pastel rose botanical quote poster showcasing delicate pink Sakura cherry blossoms, katakana script, and a gentle reflection on fleeting life.",
+        "seoAltText": "Soft blush-pink floral quote poster headed SAKURA over painterly pastel cherry blossoms, katakana text, a reflection on Japanese renewal symbolism, and bottom text reading life is short and sweet, and every moment is precious."
     },
     {
         "id": "p1339",
-        "title": "Quotes 177 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 177 – Tamil Paddy Road Resilience Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-177.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-177.webp"
+        "description": "Lush South Indian rural drone photography paired with evocative Tamil perseverance calligraphy.",
+        "label": "quotes-177.webp",
+        "seoTitle": "Tamil Valaiyamal Nadhigal Illai Aerial Quote Poster",
+        "metaDescription": "Drone-view emerald rice field quote poster from Tamiltypism featuring a winding village road and Tamil typography on resilience through pain.",
+        "seoAltText": "Top-down aerial landscape quote print showing a tiny yellow car driving down an earthen road between vivid green paddy fields alongside crisp white Tamil typography reading Valaiyamal nadhigal illai valikkamal vazhkai illai."
     },
     {
         "id": "p1340",
-        "title": "Quotes 178 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 178 – Are You OK Skeleton Crimson Mental Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-178.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-178.webp"
+        "description": "Visceral street-journal typography exploring emotional honesty in stark grey, black, and red.",
+        "label": "quotes-178.webp",
+        "seoTitle": "Are You OK Crimson Skeleton Mental Health Poster",
+        "metaDescription": "Raw expressive red-and-grey typographic collage sketching a translucent skeleton behind bold painted 'ARE YOU OK?' mental health reflection.",
+        "seoAltText": "Wrinkled cool-grey backdrop framing a vivid red box with scrawled black-and-red skeletal ribs under thick brushed black letters asking ARE YOU OK? beside notes on having bad days and asking what does being okay even mean."
     },
     {
         "id": "p1341",
-        "title": "Quotes 179 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 179 – Cristiano Ronaldo Portugal Record Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-179.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-179.webp"
+        "description": "Dynamic Portugal national team tribute immortalizing Cristiano Ronaldo's historic international caps.",
+        "label": "quotes-179.webp",
+        "seoTitle": "Cristiano Ronaldo Portugal #7 Record Tribute Poster",
+        "metaDescription": "Crinkled off-white Portugal football tribute celebrating Cristiano Ronaldo's World Cup scoring and 197-cap record alongside his autograph.",
+        "seoAltText": "Textured cream football collage pairing a red-and-green Portugal panel of Cristiano Ronaldo #7 shouting in celebration with green RONALDO and script LA JOYA headers, Portugal crest, autograph over red 7, and milestone stats."
     },
     {
         "id": "p1342",
-        "title": "Quotes 180 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 180 – Platform 9 3/4 Burgundy Crest Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-180.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-180.webp"
+        "description": "Magical wizarding railway nostalgia crafted in distressed antique burgundy and vintage ivory tones.",
+        "label": "quotes-180.webp",
+        "seoTitle": "Platform 9 3/4 Hogwarts Vintage Burgundy Poster",
+        "metaDescription": "Vintage weathered crimson Platform 9 3/4 wall print framed in gothic line filigree around the iconic white-and-black wizarding station badge.",
+        "seoAltText": "Aged deep-burgundy vintage wall art framed by delicate black corner filigree surrounding the central white and charcoal circular crest labeled PLATFORM 9 3/4."
     },
     {
         "id": "p1343",
-        "title": "Quotes 181 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 181 – Ferrari SF-25 Double Number Maroon Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-181.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-181.webp"
+        "description": "Sleek overhead Scuderia Ferrari SF-25 composition balancing crisp aerodynamic curves with bold type.",
+        "label": "quotes-181.webp",
+        "seoTitle": "Ferrari SF-25 #16 #44 Overhead Maroon Wall Poster",
+        "metaDescription": "Deep burgundy studio print presenting an overhead Ferrari SF-25 race car carrying numbers 16 and 44 flanked by bold vertical SF-25 type.",
+        "seoAltText": "Rich dark-crimson Formula 1 print framing an overhead top-down Scuderia Ferrari SF-25 car displaying #16 nose and #16/#44 engine cover alongside vertical hollow FERRARI lettering and solid white SF-25 title."
     },
     {
         "id": "p1344",
-        "title": "Quotes 182 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 182 – Dhanush At The End of The Day Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-182.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-182.webp"
+        "description": "Heartfelt everyday warmth pairing actor Dhanush's gentle smile with reassuring friendship words.",
+        "label": "quotes-182.webp",
+        "seoTitle": "Dhanush At The End Of The Day Comfort Quote Poster",
+        "metaDescription": "Soft pastel-cloud comfort quote print illustrating actor Dhanush checking his phone beside reflective prose on quiet care and peace.",
+        "seoAltText": "Cream sky-and-cloud pop-art illustration featuring halftone artwork of Tamil actor Dhanush in a pale blue shirt checking his mobile phone beside coral script At the End of The day and prose on peace and silent remembrance."
     },
     {
         "id": "p1345",
-        "title": "Quotes 183 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 183 – Blue Whale Ocean Scrapbook Collage Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-183.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-183.webp"
+        "description": "Tranquil coastal collage weaving maritime wildlife, moons, blooms, and expressive typography.",
+        "label": "quotes-183.webp",
+        "seoTitle": "BLUE Humpback Whale Coastal Scrapbook Art Poster",
+        "metaDescription": "Speckled cream coastal scrapbook poster featuring 'BLUE' typography, a breaching humpback whale, full moon, hibiscus flowers, and crashing waves.",
+        "seoAltText": "Oatmeal speckled paper scrapbook collage headed with bold slate-blue BLUE above descriptive text on tranquility, accompanied by cutouts of a pale full moon, cloud, blue blossoms, seashell, starfish, humpback whale, and curling ocean waves."
     },
     {
         "id": "p1346",
-        "title": "Quotes 184 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 184 – Che Guevara Die Standing Black Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-184.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-184.webp"
+        "description": "Classic monochrome rebel conviction statement printed in stark ivory serif against jet black.",
+        "label": "quotes-184.webp",
+        "seoTitle": "Che Guevara Better To Die Standing Quote Poster",
+        "metaDescription": "Stark black wall print pairing Che Guevara's monochrome beret portrait with classic serif quote 'Better to die standing than live on knees.'",
+        "seoAltText": "Matte black typographic portrait print showcasing Che Guevara in his iconic starred beret below gold attribution and stacked white serif capitals reading BETTER TO DIE STANDING THAN TO LIVE ON YOUR KNEES."
     },
     {
         "id": "p1347",
-        "title": "Quotes 185 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 185 – Pop Culture Poster Wall Setup Grid Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-185.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-185.webp"
+        "description": "Vibrant geek-room wall gallery print celebrating iconic rock albums, cinema legends, and gaming art.",
+        "label": "quotes-185.webp",
+        "seoTitle": "Pop Culture Gaming & Cinema Wall Collage Setup Poster",
+        "metaDescription": "Eclectic bedroom inspiration collage showcasing retro rock, Marvel, John Wick, Porsche, and Rockstar game posters above a white desk.",
+        "seoAltText": "Rotated room photography print showcasing an eclectic bedroom gallery wall packed with Red Dead Redemption II, GTA V, John Wick, The Weeknd, Breaking Bad, Thor, Porsche, Loki, Iron Man, Friends, and rock band prints above a white gaming desk."
     },
     {
         "id": "p1348",
-        "title": "Quotes 186 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 186 – Neymar Jr No 10 The Magician White Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-186.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-186.webp"
+        "description": "Clean studio tribute highlighting #10 Neymar Jr's Brazilian flair, joy, and matchday grace.",
+        "label": "quotes-186.webp",
+        "seoTitle": "Neymar Jr #10 The Magician Brazil White Tribute Poster",
+        "metaDescription": "Crisp white minimalist Selecao football poster displaying Neymar Jr #10 pointing skyward over vertical golden name type and CBF Brasil crest.",
+        "seoAltText": "Clean off-white football tribute showcasing Neymar Jr #10 in yellow Brazil jersey pointing one finger skyward above a front full-body arms-wide stance over golden vertical NEYMAR typography, CBF Brasil crest, Nike Mercurial logo, and THE MAGICIAN edge text."
     },
     {
         "id": "p1349",
-        "title": "Quotes 187 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 187 – You Think You Have Time Clock Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-187.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-187.webp"
+        "description": "Stark minimalist mortality reminder crafted in bold typography and silent clock hands.",
+        "label": "quotes-187.webp",
+        "seoTitle": "You Think You Have Time Minimalist Clock Quote Poster",
+        "metaDescription": "Ultra-clean matte black productivity wall art spelling 'The problem is, You think you have time.' with stark ticking clock hands as the letter t.",
+        "seoAltText": "Pitch-black minimalist quote poster reading The problem is, You think you have time. in bold white sans-serif letters where ticking white hour-minute arms and a thin crimson second hand replace the letter t."
     },
     {
         "id": "p1350",
-        "title": "Quotes 188 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 188 – Lamp Hatachi No Koi Red Poppy Vinyl Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-188.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-188.webp"
+        "description": "Dreamy Shibuya-kei nostalgia honoring Japanese band Lamp's beloved 2008 classic Hatachi No Koi.",
+        "label": "quotes-188.webp",
+        "seoTitle": "Lamp Hatachi No Koi Genson Crimson Poppy Vinyl Poster",
+        "metaDescription": "Distressed cream Japanese indie lyric poster for Lamp's 'Hatachi No Koi' from 2008's Lamp Genson featuring a vibrant crimson poppy and barcode art.",
+        "seoAltText": "Crumpled vintage paper Japanese music poster in red ink celebrating Hatachi No Koi by Lamp with a bold crimson poppy bloom beside barcode numbers, kanji headers, 2008 release stamp, Lamp Genson footer, and romaji lyrics."
     },
     {
         "id": "p1351",
-        "title": "Quotes 189 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 189 – Thiruvalluvar Effort Thirukkural Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-189.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-189.webp"
+        "description": "Ancient Tamil poetic grit pairing Thiruvalluvar's timeless couplet with minimalist figure art.",
+        "label": "quotes-189.webp",
+        "seoTitle": "Thiruvalluvar Sage Tamil Thirukkural Quote Poster",
+        "metaDescription": "Cream minimalist Tamil literature poster pairing a striding ancient sage holding palm-leaf manuscripts with the Thirukkural verse on hard effort.",
+        "seoAltText": "Warm neutral cream organic-shape minimalist quote print showing an ancient bearded Tamil sage poet carrying palm-leaf scrolls in white dhoti beneath Tamil Thirukkural typography reading Deivathan aagaatheninum muyarchithan meivarutha kooli tharum."
     },
     {
         "id": "p1352",
-        "title": "Quotes 190 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 190 – Scuderia Ferrari Gold Helmet Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-190.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-190.webp"
+        "description": "Unshakeable championship focus captured in metallic gold visor reflections and scarlet racing wool.",
+        "label": "quotes-190.webp",
+        "seoTitle": "Ferrari Gold Helmet Not Affected By Opinions Poster",
+        "metaDescription": "High-contrast crimson-and-gold motorsport mindset poster featuring a Ferrari F1 driver in chrome gold helmet with 'not affected by opinions.'",
+        "seoAltText": "Motion-blurred red and black motorsport mindset poster depicting a Scuderia Ferrari driver wearing an HP UniCredit red suit and gleaming chrome gold helmet below crisp white typography reading not affected by anyone's opinions."
     },
     {
         "id": "p1353",
-        "title": "Quotes 191 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 191 – Hope Blossoms Pink Sakura Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-191.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-191.webp"
+        "description": "Uplifting pastel lilac aesthetic blossoming with gentle hope, optimism, and spring renewal.",
+        "label": "quotes-191.webp",
+        "seoTitle": "Hope Blossoms Pink Cherry Flower Optimism Quote Poster",
+        "metaDescription": "Pastel lilac botanical typography print blending dreamy white-pink cherry blossoms with uplifting spring and optimism quotes.",
+        "seoAltText": "Pastel lavender aesthetic quote print featuring soft white-and-pink cherry blossom flowers layered across giant pink retro HOPE BLOSSOME letters alongside short inspirational quotes on light, optimism, and spring."
     },
     {
         "id": "p1354",
