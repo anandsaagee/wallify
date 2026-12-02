@@ -12198,183 +12198,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p613",
-        "title": "Hollywood 064 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 064 – Shutter Island Burning Match Minimalist Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-064.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-064.webp"
+        "description": "Eerie dark-teal psychological thriller poster centering a single lit matchstick inside Leonardo DiCaprio's concentric head silhouette.",
+        "label": "hollywood-064.webp",
+        "seoTitle": "Shutter Island Martin Scorsese Matchstick Face Film Poster",
+        "metaDescription": "Surreal dark teal mystery poster hollowing Leonardo DiCaprio's face around a single lit matchstick for Shutter Island.",
+        "seoAltText": "Surreal dark-teal minimalist movie poster for Martin Scorsese's Shutter Island centering a single burning wooden matchstick inside concentric cutout ripples replacing Leonardo DiCaprio's face, topped by bold cream SHUTTER ISLAND lettering with cast credits and plot summary."
     },
     {
         "id": "p614",
-        "title": "Hollywood 065 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 065 – Scarface 1983 The World Is Yours Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-065.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-065.webp"
+        "description": "High-contrast crimson-and-noir editorial poster capturing Tony Montana's iconic 1983 rise beneath bold vertical Scarface lettering.",
+        "label": "hollywood-065.webp",
+        "seoTitle": "Scarface 1983 Al Pacino Cast Frames Vertical Red Poster",
+        "metaDescription": "Stark black-and-red 1983 mafia editorial pairing a crimson eye close-up of Tony Montana with cast thumbnails and R stamp.",
+        "seoAltText": "Stark matte-charcoal editorial poster for 1983's Scarface juxtaposing a giant crimson-lit close-up of Al Pacino's eye on the left against oversized vertical red SCARFACE typography on the right, THE WORLD IS YOURS header, 1983 badge, four monochrome cast eye strips, and an R rating seal."
     },
     {
         "id": "p615",
-        "title": "Hollywood 066 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 066 – The Dark Knight Joker And Batman Quote Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-066.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-066.webp"
+        "description": "Editorial dossier print pairing Heath Ledger's Joker and Christian Bale's Batman alongside Two-Face's scarred coin and memorable quotes.",
+        "label": "hollywood-066.webp",
+        "seoTitle": "The Dark Knight Heath Ledger Christian Bale Quote Poster",
+        "metaDescription": "Editorial black, red, and cream dossier pairing Heath Ledger's Joker and Christian Bale's Batman with Two-Face's scarred coin.",
+        "seoAltText": "Modern cream, crimson, and charcoal movie dossier for The Dark Knight showing monochrome Heath Ledger as the Joker standing beside Christian Bale as Batman above bold red THE DARK KNIGHT typography, two top action stills, Harvey Dent's scarred silver dollar, and the world-burn quote."
     },
     {
         "id": "p616",
-        "title": "Hollywood 067 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 067 – Scarface The Eyes Chico Never Lie Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-067.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-067.webp"
+        "description": "Commanding crimson-and-black wall print highlighting Tony Montana's piercing stare paired with Scarface's classic trio stills.",
+        "label": "hollywood-067.webp",
+        "seoTitle": "Scarface The Eyes Chico They Never Lie Red Gaze Poster",
+        "metaDescription": "Commanding crimson-and-black Scarface close-up of Tony Montana's intense eyes paired with his iconic quote and three cast stills.",
+        "seoAltText": "Stark red-and-black cinema poster for Brian De Palma's Scarface focusing closely on Al Pacino's narrowed eyes beneath textured black-and-white outlined SCARFACE lettering and above the white quote THE EYES, CHICO. THEY NEVER LIE., three monochrome cast film frames, and cast billing."
     },
     {
         "id": "p617",
-        "title": "Hollywood 068 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 068 – Se7en 1995 Whats In The Box Grunge Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-068.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-068.webp"
+        "description": "Moody distressed thriller montage pairing Brad Pitt and Morgan Freeman with John Doe and the ominous Fragile box from 1995's Se7en.",
+        "label": "hollywood-068.webp",
+        "seoTitle": "Se7en 1995 Brad Pitt Morgan Freeman Fragile Box Poster",
+        "metaDescription": "Gritty dark thriller montage pairing Brad Pitt and Morgan Freeman over John Doe, deadly sins notes, and the Fragile box.",
+        "seoAltText": "Gritty charcoal-gray montage poster for 1995's Se7en featuring upper portraits of Brad Pitt and Morgan Freeman above shadowy figures, handwritten Seven Deadly Sins clues, the Fragile cardboard package labeled WHAT'S IN THE BOX?, and bold weathered white SE7EN lettering."
     },
     {
         "id": "p618",
-        "title": "Hollywood 069 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 069 – The Hateful Eight John Ruth Daisy Red Sun Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-069.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-069.webp"
+        "description": "Illustrated winter-western screenprint uniting Kurt Russell and Jennifer Jason Leigh inside iron chains above a snowy cabin.",
+        "label": "hollywood-069.webp",
+        "seoTitle": "The Hateful Eight Quentin Tarantino Kurt Russell Poster",
+        "metaDescription": "Chained winter western illustration starring Kurt Russell and Jennifer Jason Leigh above a snowbound cabin under a crimson sun.",
+        "seoAltText": "Ornate snowy western illustration for Quentin Tarantino's eighth film bordered by heavy iron shackles where Kurt Russell in fur cap holds his rifle behind chained Jennifer Jason Leigh before a vivid red sunburst, flanked by monochrome ensemble portraits and bold rust-red THE HATEFUL title."
     },
     {
         "id": "p619",
-        "title": "Hollywood 070 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 070 – Top Gun Maverick Golden Sunset Cast Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-070.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-070.webp"
+        "description": "Golden-hour aviation poster uniting Tom Cruise, Miles Teller, and Top Gun pilots alongside soaring naval fighter jets.",
+        "label": "hollywood-070.webp",
+        "seoTitle": "Top Gun Maverick Tom Cruise Miles Teller Aviation Poster",
+        "metaDescription": "Sun-drenched aviation poster uniting Tom Cruise, Miles Teller, Glen Powell, and soaring fighter jets for Top Gun: Maverick.",
+        "seoAltText": "Warm sunset-amber aviation movie poster for Top Gun: Maverick framing Tom Cruise in aviator sunglasses beside Miles Teller, Glen Powell, Monica Barbaro, Jon Hamm, and Jennifer Connelly above a glowing horizon sun silhouetting a jet ahead of bold winged TOP GUN MAVERICK typography."
     },
     {
         "id": "p620",
-        "title": "Hollywood 071 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 071 – The Prestige Illustrated Illusionists Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-071.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-071.webp"
+        "description": "Atmospheric vintage illustration pairing rival magicians Hugh Jackman and Christian Bale amid birds, imps, and Tesla lightbulbs.",
+        "label": "hollywood-071.webp",
+        "seoTitle": "The Prestige Christopher Nolan Hugh Jackman Christian Bale",
+        "metaDescription": "Vintage illustrated mystery poster placing Hugh Jackman and Christian Bale amid doves, birdcages, imps, and Tesla lightbulbs.",
+        "seoAltText": "Dark theatrical magic illustration for Christopher Nolan's The Prestige featuring Hugh Jackman with cane and Christian Bale in vest flanked by a crimson horned conjurer, white doves, caged birds, linking metal rings, smoking pistol, tiny red stage imps holding bulbs, and slanted cream title type."
     },
     {
         "id": "p621",
-        "title": "Hollywood 072 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 072 – The Prestige Watching Closely Purple Art Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-072.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-072.webp"
+        "description": "Stipple-ink electric screenprint uniting rival illusionists Hugh Jackman and Christian Bale under Are You Watching Closely.",
+        "label": "hollywood-072.webp",
+        "seoTitle": "The Prestige Are You Watching Closely Electric Art Poster",
+        "metaDescription": "Electric-violet stipple screenprint pairing Hugh Jackman and Christian Bale above David Bowie's Tesla and glowing stage illusions.",
+        "seoAltText": "Charcoal and electric-violet stipple poster for The Prestige uniting giant close-ups of Hugh Jackman and Christian Bale above a glowing backlit stage illusionist, smaller blue-and-pink supporting portraits including Michael Caine, Scarlett Johansson, and David Bowie, wide THE PRESTIGE text, and three bottom panels."
     },
     {
         "id": "p622",
-        "title": "Hollywood 073 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 073 – Project Hail Mary Ryan Gosling IMAX Space Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-073.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-073.webp"
+        "description": "Retro pink-nebula sci-fi wall print showcasing Ryan Gosling adrift aboard the Hail Mary beneath Lord and Miller credits.",
+        "label": "hollywood-073.webp",
+        "seoTitle": "Project Hail Mary Ryan Gosling Lord Miller IMAX Film Poster",
+        "metaDescription": "Retro pink-nebula sci-fi poster profiling Ryan Gosling resting inside his spacecraft alongside orbital mission insets.",
+        "seoAltText": "Vintage pastel-framed sci-fi print for Phil Lord and Chris Miller's Project Hail Mary displaying Ryan Gosling seated silhouetted inside an observation dome gazing upward into a pink-and-white starry nebula beside orbital craft thumbnails, bold cream title text, and IMAX footer billing."
     },
     {
         "id": "p623",
-        "title": "Hollywood 074 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 074 – Pulp Fiction Jules Vincent Mia Trio Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-074.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-074.webp"
+        "description": "Graphic red illustrated wall art uniting gun-toting Jules, Vincent, and Mia Wallace beneath bold mustard Pulp Fiction type.",
+        "label": "hollywood-074.webp",
+        "seoTitle": "Pulp Fiction Jules Vincent Mia Illustrated Red Trio Poster",
+        "metaDescription": "Bold vermilion graphic print depicting Samuel L. Jackson, John Travolta, and Uma Thurman aiming pistols under yellow PULP FICTION.",
+        "seoAltText": "Bold orange-red comic-ink graphic poster for Quentin Tarantino's Pulp Fiction bordered in dark olive showing Samuel L. Jackson, John Travolta, and Uma Thurman in crisp suits and white button-down aiming handguns under bold yellow PULP FICTION typography and bottom Miramax credits."
     },
     {
         "id": "p624",
-        "title": "Hollywood 075 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 075 – Pulp Fiction 1994 Uma Thurman 10c Cover Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-075.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-075.webp"
+        "description": "Iconic weathered 1994 dime-novel theatrical print starring Uma Thurman as Mia Wallace for Quentin Tarantino's Pulp Fiction.",
+        "label": "hollywood-075.webp",
+        "seoTitle": "Pulp Fiction 1994 Cannes Mia Wallace 10 Cent Cover Poster",
+        "metaDescription": "Classic distressed 10-cent pulp magazine theatrical poster featuring Uma Thurman as Mia Wallace lounging with cigarette and book.",
+        "seoAltText": "Distressed 1994 paperback-style theatrical poster for Pulp Fiction featuring Uma Thurman as black-bobbed Mia Wallace lying on a bed holding a cigarette beside a pistol and yellow-and-black pulp novel beneath WINNER BEST PICTURE 1994 CANNES FILM FESTIVAL, an orange 10¢ stamp, and cast billing."
     },
     {
         "id": "p625",
-        "title": "Hollywood 076 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 076 – Reservoir Dogs Japanese 30th Anniversary Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-076.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-076.webp"
+        "description": "Minimalist Japanese theatrical remaster print contrasting towering crimson typography with Quentin Tarantino's suited crew.",
+        "label": "hollywood-076.webp",
+        "seoTitle": "Reservoir Dogs Japanese 30th Remaster Red White Film Poster",
+        "metaDescription": "Minimalist crimson-and-white Japanese remaster poster contrasting giant skewed RESERVOIR DOGS text with the suited crew walk.",
+        "seoAltText": "Bold red-and-white Japanese 30th-anniversary remaster poster for Reservoir Dogs showing huge skewed white RESERVOIR DOGS block lettering towering behind the black-suited robbers in dark sunglasses striding across a clean white bottom panel with Japanese katakana credits."
     },
     {
         "id": "p626",
-        "title": "Hollywood 077 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 077 – Dark Netflix Time Travel Circular Art Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-077.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-077.webp"
+        "description": "Concentric triquetra kaleidoscope poster weaving yellow-coated Jonas Kahnwald, clocks, and Winden mysteries from Netflix's Dark.",
+        "label": "hollywood-077.webp",
+        "seoTitle": "Dark Netflix Series Jonas Time Loop Triquetra Circle Poster",
+        "metaDescription": "Concentric teal-and-ochre circular screenprint framing yellow-coat Jonas Kahnwald, upside-down clocks, and Winden symbols from Dark.",
+        "seoAltText": "Concentric circular woodcut-style poster for the Netflix series Dark pairing an upside-down yellow-raincoat Jonas Kahnwald over pocket-watch dials, a falling crimson songbird at center, Winden forest branches, outer character gazes, spaced white D A R K letters, and a small white triquetra knot."
     },
     {
         "id": "p627",
-        "title": "Hollywood 078 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 078 – Scarface Say Hello To My Little Friend Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-078.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-078.webp"
+        "description": "Crisp crimson vector illustration capturing Al Pacino's snarling Tony Montana beside bold Say Hello To My Little Friend type.",
+        "label": "hollywood-078.webp",
+        "seoTitle": "Scarface Say Hello To My Little Friend Vector Red Poster",
+        "metaDescription": "Stark crimson vector portrait capturing Al Pacino's snarling Tony Montana wielding his M16 beneath bold cream dialogue typography.",
+        "seoAltText": "Clean multi-tone grayscale vector illustration on a deep burgundy-red background portraying Al Pacino as Tony Montana baring his teeth while gripping a grenade-launcher M16 rifle beneath stacked cream lettering reading SAY HELLO TO MY LITTLE FRIEND! SCARFACE."
     },
     {
         "id": "p628",
-        "title": "Hollywood 079 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 079 – Scarface 1983 Editorial Noir Monograph Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-079.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-079.webp"
+        "description": "Noir monograph wall poster profiling Tony Montana's brutal Miami rise with sharp black-and-red editorial panels.",
+        "label": "hollywood-079.webp",
+        "seoTitle": "Scarface 1983 Tony Montana American Dream Editorial Poster",
+        "metaDescription": "Dark cream-and-crimson monograph combining monochrome Al Pacino as Tony Montana with Elvira panels and crime rise notes.",
+        "seoAltText": "Matte-black cream-bordered 1983 editorial poster topped by tall red SCARFACE typography, R rating stamp, and 1983 numeral framing monochrome Al Pacino in bow tie flanked by an action inset, held cigarette, red Elvira close-up, and THE EYES CHICO, THEY NEVER LIE text."
     },
     {
         "id": "p629",
-        "title": "Hollywood 080 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 080 – The Shawshank Redemption Andy And Red Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-080.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-080.webp"
+        "description": "Warm minimalist crimson-and-cream prison drama print uniting Andy Dufresne and Red alongside Shawshank's rain scene.",
+        "label": "hollywood-080.webp",
+        "seoTitle": "The Shawshank Redemption Tim Robbins Morgan Freeman Poster",
+        "metaDescription": "Minimalist crimson-and-cream poster uniting Tim Robbins and Morgan Freeman alongside Andy Dufresne's iconic rain-freedom silhouette.",
+        "seoAltText": "Retro cream-bordered crimson poster for The Shawshank Redemption placing seated Tim Robbins as Andy Dufresne and standing Morgan Freeman as Red in prison denim shirts over slate blue before horizontal cream strips showing Andy raising his arms in rain and a close-up of Red."
     },
     {
         "id": "p630",
-        "title": "Hollywood 081 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 081 – Sound Of Metal Darius Marder Acoustic Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-081.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-081.webp"
+        "description": "Stark deep-indigo acoustic graphic print echoing Darius Marder's Sound of Metal through radiating sound-wave ripples.",
+        "label": "hollywood-081.webp",
+        "seoTitle": "Sound of Metal Riz Ahmed Acoustic Ripple Minimalist Poster",
+        "metaDescription": "Deep indigo acoustic-wave minimalist print radiating concentric woodcut sound rings behind Sound of Metal typography.",
+        "seoAltText": "Minimalist indigo-blue and off-white acoustic-ring poster for Sound of Metal featuring radiating halftone sound-wave arcs sweeping across solid navy ground behind bold rough white SOUND OF METAL lettering, Riz Ahmed and Olivia Cooke credits, and Un film de Darius Marder billing."
     },
     {
         "id": "p631",
-        "title": "Hollywood 082 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 082 – Spider-Man Miles Morales Red Hoodie Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-082.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-082.webp"
+        "description": "Vibrant comic illustration showcasing Miles Morales crouching in his red hoodie, black mask, and red high-tops.",
+        "label": "hollywood-082.webp",
+        "seoTitle": "Spider-Man Miles Morales Crouching Hoodie Comic Poster",
+        "metaDescription": "Dynamic black-and-scarlet illustration framing Miles Morales crouching in his red hoodie, high-top sneakers, and web mask.",
+        "seoAltText": "Dynamic black-and-crimson comic poster topped by bold red SPIDER-MAN lettering depicting Miles Morales crouching in his black web-patterned suit layered with an open red hoodie, dark jacket, and red lace-up sneakers alongside Ultimates lore notes, spider emblems, and NOVEMBER 12 2020 footer."
     },
     {
         "id": "p632",
-        "title": "Hollywood 083 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 083 – Spider-Man Peter Parker Upgraded Suit Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-083.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-083.webp"
+        "description": "Modern slate-gray superhero dossier featuring Spider-Man in his red-and-black Upgraded Suit above monochrome Manhattan.",
+        "label": "hollywood-083.webp",
+        "seoTitle": "Spider-Man Peter Parker Red Black Suit Manhattan Film Poster",
+        "metaDescription": "Crisp slate-gray dossier picturing Spider-Man in his red-and-black suit adjusting his glove before monochrome New York towers.",
+        "seoAltText": "Sleek matte-gray graphic dossier topped by dark crimson SPIDERMAN lettering framing Peter Parker in his sleek red-and-black Upgraded Suit securing his web-shooter wrist before grayscale Manhattan skyscrapers, accompanied by WITH GREAT POWER COMES GREAT RESPONSIBILITY and NO.01 markings."
     },
     {
         "id": "p633",
