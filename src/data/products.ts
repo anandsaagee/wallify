@@ -14583,93 +14583,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p929",
-        "title": "Mollywood 194 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Alexander Dulquer Salmaan Vintage Car Fan Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-194.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-194.webp"
+        "description": "Rugged concept fan poster by Anto Cutz titled Alexander, featuring salt-and-pepper bearded Dulquer Salmaan stepping from a classic convertible.",
+        "label": "mollywood-194.webp",
+        "seoTitle": "Alexander Dulquer Salmaan Vintage Car Art Poster",
+        "metaDescription": "Gritty Alexander fan poster depicting bearded Dulquer Salmaan smoking a cigar while stepping out of a vintage brown convertible car.",
+        "seoAltText": "Gritty concept fan poster titled Alexander in giant brown serif lettering across the top, signed Anto Cutz. Dulquer Salmaan styled with gray-streaked hair and a thick salt-and-pepper beard wears a dark hooded jacket, silver chains, and black trousers while smoking a cigar and stepping out of an open-door brown-and-cream classic car."
     },
     {
         "id": "p930",
-        "title": "Mollywood 195 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Thattathin Marayathu Nivin Pauly & Isha Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-195.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-195.webp"
+        "description": "Romantic monochrome fan poster for Vineeth Sreenivasan's beloved Malayalam romance Thattathin Marayathu, featuring Nivin Pauly and Isha Talwar.",
+        "label": "mollywood-195.webp",
+        "seoTitle": "Thattathin Marayathu Nivin Pauly & Isha Poster",
+        "metaDescription": "Romantic monochrome Thattathin Marayathu poster featuring Nivin Pauly and Isha Talwar in white attire over bold purple title typography.",
+        "seoAltText": "Clean off-white and slate-purple Malayalam movie fan poster for Thattathin Marayathu. Black-and-white portraits show Isha Talwar smiling shyly in a white headscarf on the left and Nivin Pauly in a white t-shirt gazing tenderly at her on the right, backed by stacked slate-violet THATTATHIN MARAYATHU block typography."
     },
     {
         "id": "p931",
-        "title": "Mollywood 196 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Me and Bro Core Kinetic Honda Retro Mint Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-196.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-196.webp"
+        "description": "Cool mint-green Malayalam brotherhood poster pairing monochrome friends with a classic Kinetic Honda scooter and oversized CORE lettering.",
+        "label": "mollywood-196.webp",
+        "seoTitle": "Me and Bro Core Kinetic Honda Retro Mint Poster",
+        "metaDescription": "Cool mint-green Malayalam brotherhood poster titled Me and Bro Core featuring monochrome friends posed with a vintage Kinetic Honda scooter.",
+        "seoAltText": "Mint-green graphic Malayalam brotherhood poster by Aravnd Dzns reading ME AND BRO above giant cream condensed CORE typography. Two bearded men in monochrome pose beside a vintage Kinetic Honda scooter—one in a white shirt seated astride the scooter resting his chin thoughtfully and the other standing to the right in a dark shirt and beige trousers."
     },
     {
         "id": "p932",
-        "title": "Mollywood 197 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "You Bring the Jokes Malayalam Friendship Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-197.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-197.webp"
+        "description": "Warm burnt-orange halftone illustration celebrating late-night Malayalam camaraderie and laughs over drinks, topped with a playful quote.",
+        "label": "mollywood-197.webp",
+        "seoTitle": "You Bring the Jokes Malayalam Friendship Poster",
+        "metaDescription": "Warm orange halftone Malayalam friendship poster reading You Bring the Jokes, I'll Bring the Laughter above two friends seated on the floor.",
+        "seoAltText": "Warm burnt-orange halftone Malayalam friendship illustration featuring two young men in casual shirts and mundus sitting cross-legged on the floor facing each other around a bottle and two small glasses in front of a textured cream circle, topped by tall cream serif text reading YOU BRING THE JOKES, I'LL BRING THE LAUGHTER."
     },
     {
         "id": "p933",
-        "title": "Mollywood 198 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Valliettan Mammootty Shaji Kailas Action Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-198.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-198.webp"
+        "description": "Classic mass action tribute poster for Shaji Kailas and Ranjith's 2000 Malayalam hit Valliettan, featuring Mammootty in white mundu.",
+        "label": "mollywood-198.webp",
+        "seoTitle": "Valliettan Mammootty Shaji Kailas Action Poster",
+        "metaDescription": "High-energy Valliettan Malayalam mass action poster directed by Shaji Kailas starring Mammootty in white mundu between a jeep and car.",
+        "seoAltText": "Film-strip bordered Malayalam action movie poster for Valliettan directed by Shaji Kailas and written by Ranjith. Mammootty stands center in a crisp white short-sleeve kurta while tucking up a white kasavu mundu between a dark jeep and white car, beneath giant crimson VALLIETTAN lettering and full cast credits listing Mammootty, Shobana, Sai Kumar, N.F. Varghese, Siddique, Manoj K. Jayan, Sudheesh, and Vijayakumar."
     },
     {
         "id": "p934",
-        "title": "Mollywood 199 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vaazha Biopic of a Billion Boys Riverbank Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-199.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-199.webp"
+        "description": "Laid-back theatrical poster for the hit Malayalam youth comedy-drama Vaazha: Biopic of a Billion Boys, depicting the friends fishing by Kerala backwaters.",
+        "label": "mollywood-199.webp",
+        "seoTitle": "Vaazha Biopic of a Billion Boys Riverbank Poster",
+        "metaDescription": "Calm riverside Vaazha Malayalam comedy poster showing friends fishing by bamboo rods beneath bold coral Vaazha Biopic of a Billion Boys art.",
+        "seoAltText": "Original Malayalam youth comedy poster for Vaazha: Biopic of a Billion Boys set on a calm grassy riverbank beneath overcast teal-blue skies. Eight young men in casual shirts, shorts, and saffron-and-patterned mundus fish with long bamboo poles, sit in a wooden canoe, and lounge on the bank, reflected in still water below bold coral-red Vaazha typography."
     },
     {
         "id": "p935",
-        "title": "Mollywood 200 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vinayakan Yellow Pop-Art Malayalam Actor Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-200.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-200.webp"
+        "description": "Vibrant yellow-and-red pop-art stencil poster celebrating acclaimed Malayalam actor Vinayakan and his famous quote against judging by complexion.",
+        "label": "mollywood-200.webp",
+        "seoTitle": "Vinayakan Yellow Pop-Art Malayalam Actor Poster",
+        "metaDescription": "Bold yellow pop-art tribute poster of Malayalam actor Vinayakan in dark shades with radiant red waves and Malayalam quote typography.",
+        "seoAltText": "Bright yellow pop-art stencil portrait poster titled Vinayakan Malayalam actor at top left. A high-contrast black-and-white graphic portrait of bearded Vinayakan in black sunglasses and black shirt sits amidst pulsing red wavy lines, handwritten red Malayalam script Vinayakan arching overhead, and red Malayalam quote text on the right reading Enne niram kondu alakkutharuthu."
     },
     {
         "id": "p936",
-        "title": "Mollywood 201 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Retro Malayalam Cinema Vogue Magazine Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-201.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-201.webp"
+        "description": "Playful vintage Vogue-inspired fan poster remixing an iconic 1980s Malayalam studio photograph with classic cameras and oversized yellow typography.",
+        "label": "mollywood-201.webp",
+        "seoTitle": "Retro Malayalam Cinema Vogue Magazine Cover Poster",
+        "metaDescription": "Vintage 1980s Malayalam film magazine parody poster featuring oversized yellow VOGUE lettering, classic cameras, tripod, and armchair pose.",
+        "seoAltText": "Retro magazine-parody Malayalam cinema fan poster signed Anto Cutz featuring giant bold yellow VOGUE typography over an ornate patterned backdrop. A vintage studio photograph shows a mustachioed actor in a grey suit lounging across a patterned armchair with a camera around his neck, surrounded by three actresses holding a tripod camera and twin-lens camera."
     },
     {
         "id": "p937",
-        "title": "Mollywood 202 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Shobana 90s Crush Retro Pink Pop-Art Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-202.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-202.webp"
+        "description": "Vibrant 1990s-inspired pop-art tribute poster celebrating classic Malayalam actress Shobana with pastel flowers, butterflies, and halftone waves.",
+        "label": "mollywood-202.webp",
+        "seoTitle": "Shobana 90s Crush Retro Pink Pop-Art Poster",
+        "metaDescription": "Dreamy 90s retro Shobana pop-art tribute poster with blue flower, fluttering butterflies, floral corners, and wavy pink halftone stripes.",
+        "seoAltText": "Retro pink and maroon psychedelic halftone Malayalam actress tribute poster titled SHOBANA 90s CRUSH at top left. A black-and-white portrait of Shobana resting her cheek against folded hands in a dark knit top is accented with a bright blue flower behind her ear, three tiny blue butterflies, and pink roses and tulips in the lower corners."
     },
     {
         "id": "p938",
-        "title": "Mollywood 203 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Lokah Chapter 1 Chandra Kalyani Illustrated Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-203.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-203.webp"
+        "description": "Atmospheric comic-art poster for Lokah Chapter 1: Chandra, portraying Kalyani Priyadarshan standing beneath stormy skies and purple lightning.",
+        "label": "mollywood-203.webp",
+        "seoTitle": "Lokah Chapter 1 Chandra Kalyani Storm Art Poster",
+        "metaDescription": "Comic-illustrated Lokah Chapter 1 Chandra poster depicting Kalyani Priyadarshan in a red jacket beneath stormy clouds and purple lightning.",
+        "seoAltText": "Comic-illustrated Malayalam fantasy-action fan poster for Lokah Chapter 1: Chandra by artist shyam_sv. Kalyani Priyadarshan stands looking down from a low angle wearing a red-and-blue varsity jacket, dark top, and blue cargo pants as rain streaks and glowing purple-white lightning bolts cut across dark storm clouds behind pastel blue Malayalam Lokah and Chapter 1 Chandra lettering."
     },
     {
         "id": "p939",
