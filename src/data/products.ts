@@ -19518,183 +19518,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p1224",
-        "title": "Quotes 062 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 062 – Dhanush Sanda Seiyanum Crimson Grit Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-062.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-062.webp"
+        "description": "Fierce crimson-and-yellow Kollywood resilience tribute featuring bearded Dhanush beside bold Tamil dialogue urging fearless effort.",
+        "label": "quotes-062.webp",
+        "seoTitle": "Dhanush Jeikromo Illayo Sanda Seiyanum Red Yellow Poster",
+        "metaDescription": "Bold crimson-and-mustard wall art showcasing bearded Dhanush in plaid shirt over fierce yellow Jeikromo Illayo Sanda Seiyanum text.",
+        "seoAltText": "Crimson distressed typographic portrait highlighting monochrome white-outlined bearded actor Dhanush in plaid shirt beside giant yellow uppercase Tamil-Romanized lettering reading JEIKROMO ILLAYO MOTHA SANDA SEIYANUM."
     },
     {
         "id": "p1225",
-        "title": "Quotes 063 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 063 – Spider Man Great Power Red Mask Art Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-063.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-063.webp"
+        "description": "Iconic scarlet minimalist mask artwork pairing Spider-Man's black-trimmed eyes against clean Spiderweb geometry and Uncle Ben's maxim.",
+        "label": "quotes-063.webp",
+        "seoTitle": "Spider Man With Great Power Red Mask Minimalist Wall Poster",
+        "metaDescription": "Clean textured crimson Spider-Man mask graphic highlighting white-lenses geometry and With Great Power Comes Great Responsibility.",
+        "seoAltText": "Rich scarlet-and-black minimalist superhero print centered on Spider-Man's expressive angular eye lenses and inked web lines above distressed ivory uppercase text reading WITH GREAT POWER COMES GREAT RESPONSIBILITY."
     },
     {
         "id": "p1226",
-        "title": "Quotes 064 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 064 – Ferrari SF 25 #16 and #44 Overhead F1 Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-064.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-064.webp"
+        "description": "Sleek overhead Formula 1 livery sheet celebrating the 2025 Scuderia Ferrari SF-25 racing machine bearing both #16 and #44.",
+        "label": "quotes-064.webp",
+        "seoTitle": "Ferrari SF 25 #16 Leclerc #44 Hamilton Top View F1 Poster",
+        "metaDescription": "Top-down ivory motorsport print celebrating the 2025 Scuderia Ferrari SF-25 F1 car carrying dual race numbers 16 and 44.",
+        "seoAltText": "Overhead white Scuderia Ferrari motorsport poster centering the crimson-and-white SF-25 Formula 1 car stamped with numbers 16 and 44 over bold red FERRARI lettering, sweeping black SF 25 script, and Formula 1 crest."
     },
     {
         "id": "p1227",
-        "title": "Quotes 065 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 065 – Land Rover Defender Lime Roronoa Zoro Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-065.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-065.webp"
+        "description": "Vibrant street-mashup uniting emerald-haired One Piece swordsman Roronoa Zoro with a lime-green Kerala Defender SUV.",
+        "label": "quotes-065.webp",
+        "seoTitle": "Land Rover Defender Lime Green Roronoa Zoro Nike Art Poster",
+        "metaDescription": "Neon-lime automotive anime mashup placing Roronoa Zoro in green puffer jacket before a Kerala-plated Land Rover Defender SUV.",
+        "seoAltText": "Vibrant acid-green remix collage featuring green-haired One Piece swordsman Roronoa Zoro in a Nike jacket standing before a lime Land Rover Defender wearing license plate KL 01 DD 111 under stacked neon DEFENDER type."
     },
     {
         "id": "p1228",
-        "title": "Quotes 066 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 066 – Batman Remember Who You Are Cowl Print Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-066.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-066.webp"
+        "description": "Introspective backlit superhero still showing Bruce Wayne contemplating the matte Batman cowl beside identity-anchoring words.",
+        "label": "quotes-066.webp",
+        "seoTitle": "Batman Holding Cowl Remember Who You Are Quote Art Poster",
+        "metaDescription": "Atmospheric sunlit Batman study framing Bruce Wayne raising his dark bat cowl beneath crisp white Remember Who You Are lettering.",
+        "seoAltText": "Dramatic over-the-shoulder still illuminated by angular window shafts showing Bruce Wayne holding up his matte-black horned Batman mask beneath bold centered white typography reading REMEMBER 'WHO YOU ARE'."
     },
     {
         "id": "p1229",
-        "title": "Quotes 067 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 067 – Spider Man Starry Suit If You Never Try Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-067.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-067.webp"
+        "description": "Moody midnight-cosmos silhouette showcasing the textured red-and-navy Spider-Man emblem beneath motivating If you never try typography.",
+        "label": "quotes-067.webp",
+        "seoTitle": "Spider Man Starry Night You Will Never Know Try Wall Poster",
+        "metaDescription": "Sleek midnight cosmos print framing Spider-Man's back spider emblem beneath bold white motivational text you'll never know, if you never try.",
+        "seoAltText": "Deep star-filled night sky backdrop framing the textured back and scarlet spider emblem of Spider-Man looking upward below bold white lowercase typography reading you'll never know, if you never try."
     },
     {
         "id": "p1230",
-        "title": "Quotes 068 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 068 – Hydrangea Japanese Watercolor Floral Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-068.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-068.webp"
+        "description": "Peaceful blue-and-ivory watercolor botanical plate honoring blooming rain-kissed hydrangeas before a garden gate with Japanese verses.",
+        "label": "quotes-068.webp",
+        "seoTitle": "Hydrangea Blue Japanese Floral Botanical Watercolor Poster",
+        "metaDescription": "Tranquil vintage Japanese watercolor print celebrating blue hydrangea blooms beside garden gates and Whispers of Rain poetry.",
+        "seoAltText": "Pastel porcelain-and-indigo watercolor poster portraying lush azure and white hydrangea blossoms against a hazy wrought-iron garden gate framed with tall HYDRANGEA title letters, Japanese kanji poetry, and botanical specs."
     },
     {
         "id": "p1231",
-        "title": "Quotes 069 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 069 – Blue Humpback Whale Retro Print Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-069.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-069.webp"
+        "description": "Clean vintage Japanese marine illustration capturing an ink-blue humpback whale splashing skyward across cream paper framing.",
+        "label": "quotes-069.webp",
+        "seoTitle": "Humpback Whale Cobalt Retro Japanese Marine Art Wall Poster",
+        "metaDescription": "Crisp retro navy-and-cream marine biology illustration showing a leaping humpback whale framed by sea foam and Japanese prose.",
+        "seoAltText": "Retro cream poster centered on a cobalt-blue woodcut print of a leaping humpback whale splashing through white sea droplets amidst tiny stylized waves, twin fish motifs, bold navy WHALE header, and Japanese caption blocks."
     },
     {
         "id": "p1232",
-        "title": "Quotes 070 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 070 – Snowy Peak Mountain You vs You Climb Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-070.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-070.webp"
+        "description": "Awe-inspiring alpine expedition shot silhouetting a lone mountaineer and dog against a towering ice peak under You vs You type.",
+        "label": "quotes-070.webp",
+        "seoTitle": "Snowy Mountain Solo Hiker Dog Always You vs You Poster",
+        "metaDescription": "Minimalist high-altitude mountaineering photo framing a solo climber and dog beneath a sunlit glacial summit and You vs You motto.",
+        "seoAltText": "Dramatic slate-blue alpine photograph silhouetting a tiny climber and dog ascending a steep dark ridge in front of a colossal sunlit snow peak stamped with clean charcoal text reading it always been YOU vs YOU."
     },
     {
         "id": "p1233",
-        "title": "Quotes 071 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 071 – Malayalam Twilight Birds Roof Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-071.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-071.webp"
+        "description": "Warm amber dusk silhouette of twin long-tailed drongos perched on telephone wires above tiled roofs with gentle Malayalam verse.",
+        "label": "quotes-071.webp",
+        "seoTitle": "Malayalam Quote Twilight Birds Roof Tiles Sunset Art Poster",
+        "metaDescription": "Golden twilight Kerala rooftop silhouette pairing two drongo birds on wires with warm Malayalam reflection Manoharamayathokkeyum.",
+        "seoAltText": "Golden-apricot twilight sky stretching behind two silhouetted racket-tailed drongo birds facing each other on electric wires above slanted clay roof tiles, captioned with crisp black Malayalam verse."
     },
     {
         "id": "p1234",
-        "title": "Quotes 072 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 072 – A Ayyappan Malayalam Rain Poem Portrait Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-072.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-072.webp"
+        "description": "Atmospheric moss-green literary homage profiling poet A. Ayyappan below his unforgettable Malayalam verse about rain and mourning.",
+        "label": "quotes-072.webp",
+        "seoTitle": "A Ayyappan Malayalam Rain Poem Portrait Dark Green Poster",
+        "metaDescription": "Deep olive-green literary wall art framing sunlit poet A. Ayyappan beside his haunting Malayalam rain tribute verse.",
+        "seoAltText": "Moody dark moss-green portrait profiling late Malayalam poet A. Ayyappan wearing spectacles and looking skyward below crisp white and pale-green Malayalam poem stanzas on rain."
     },
     {
         "id": "p1235",
-        "title": "Quotes 073 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 073 – Ferrari F1 #16 Top View Racing Stripe Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-073.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-073.webp"
+        "description": "Sharp overhead white motorsport print spotlighting Charles Leclerc's crimson #16 Ferrari F1 car roaring down a red center band.",
+        "label": "quotes-073.webp",
+        "seoTitle": "Ferrari F1 #16 Top View Red Strip Shield Racing Art Poster",
+        "metaDescription": "Minimalist top-down Scuderia Ferrari F1 poster centering #16 Leclerc's red racer down a crimson centerline below the Prancing Horse shield.",
+        "seoAltText": "Overhead flat-lay motorsport print set on crisp white with a centered red stripe showcasing the crimson #16 Ferrari Formula 1 racer sporting Santander, Shell, and AWS livery below the yellow Scuderia shield."
     },
     {
         "id": "p1236",
-        "title": "Quotes 074 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 074 – Sukuna Jujutsu Kaisen Flames Story Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-074.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-074.webp"
+        "description": "Smoldering dark anime artwork picturing grinning Ryomen Sukuna amid glowing embers beneath sharp perspective typography.",
+        "label": "quotes-074.webp",
+        "seoTitle": "Sukuna Jujutsu Kaisen Fire Evil in Someone Story Poster",
+        "metaDescription": "Glowing flame-lit Jujutsu Kaisen art framing smirking Ryomen Sukuna beneath clean white quote text about perception and morality.",
+        "seoAltText": "Dark fiery Jujutsu Kaisen anime scene illuminating smirking pink-haired Sukuna amidst swirling embers and red cloak folds beneath centered white text reading No matter how good of a person you are, you're evil in someone's story."
     },
     {
         "id": "p1237",
-        "title": "Quotes 075 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 075 – Stop Thinking Start Doing Mustard Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-075.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-075.webp"
+        "description": "High-impact speckled mustard-and-ivory motivational sheet framed by giant quotation marks urging immediate action.",
+        "label": "quotes-075.webp",
+        "seoTitle": "Stop Thinking Start Doing Mustard Grunge Quote Print Poster",
+        "metaDescription": "Splatter-textured mustard-and-cream typography poster commanding attention with oversized quotation marks and Stop Thinking Start Doing.",
+        "seoAltText": "Speckled ink-splattered mustard gold and cream frame holding huge graphic quotation marks around condensed bold black uppercase type reading STOP THINKING START DOING."
     },
     {
         "id": "p1238",
-        "title": "Quotes 076 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 076 – Neymar Jr Brazil #10 Diagonal Yellow Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-076.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-076.webp"
+        "description": "Vibrant Brazilian yellow-and-cobalt football tribute pairing Neymar Jr's shushing celebration with his spirited #10 sprint.",
+        "label": "quotes-076.webp",
+        "seoTitle": "Neymar Jr Brazil #10 Selecao Yellow Blue Diagonal Poster",
+        "metaDescription": "Electric yellow-and-royal-blue Brazil football print honoring Selecao #10 star Neymar Jr with dual portrait and full-pitch action cutouts.",
+        "seoAltText": "Diagonal Brazil yellow-and-cobalt sports poster pairing close-up tattooed Neymar Jr raising a quiet finger to his lips with a smaller running action shot in his green-trimmed yellow #10 jersey and Selecao CBF crests."
     },
     {
         "id": "p1239",
-        "title": "Quotes 077 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 077 – Lionel Messi Argentina Sky Marbled Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-077.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-077.webp"
+        "description": "Dynamic celeste-and-ivory swirled Argentina football tribute assembling Lionel Messi's international #10 milestones.",
+        "label": "quotes-077.webp",
+        "seoTitle": "Lionel Messi Argentina #10 Sky Blue Marble Swirl Art Poster",
+        "metaDescription": "Cool sky-blue marbled Argentina collector montage highlighting multi-era Lionel Messi #10 celebration poses beside cursive signature.",
+        "seoAltText": "Sky-blue and gold marbled collector artwork layering multi-era cutouts of Lionel Messi wearing sky-and-white striped #10 Argentina kits alongside cyan handwritten Lionel Messi lettering, gold ARGENTINA text, and AFA crest."
     },
     {
         "id": "p1240",
-        "title": "Quotes 078 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 078 – Madhavikkutty Solitude Midnight Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-078.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-078.webp"
+        "description": "Poetic deep-slate portrait illustrating writer Madhavikkutty clutching yellow blooms and manuscript pages under fierce self-reliance lines.",
+        "label": "quotes-078.webp",
+        "seoTitle": "Madhavikkutty Vellavarakal Malayalam Solitude Quote Poster",
+        "metaDescription": "Atmospheric midnight-slate literary illustration profiling Madhavikkutty holding manuscript notes beneath her empowering Malayalam solitude quote.",
+        "seoAltText": "Deep charcoal-violet illustrated portrait showing Madhavikkutty clutching a yellow flower and handwritten manuscript above silhouetted lit cottages beneath clean white Malayalam self-reliance prose from Vellavarakal."
     },
     {
         "id": "p1241",
-        "title": "Quotes 079 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 079 – Better Call Saul Goodman Legal Ad Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-079.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-079.webp"
+        "description": "Retro Albuquerque street-lawyer graphic capturing crimson-lit Saul Goodman amid playful legal icons, phone number, and Catchphrase.",
+        "label": "quotes-079.webp",
+        "seoTitle": "Better Call Saul Goodman Attorney At Law Grunge Art Poster",
+        "metaDescription": "Vintage black-and-crimson Better Call Saul flyer art spotlighting Saul Goodman with Statue of Liberty badge, justice scales, and 505 hotline.",
+        "seoAltText": "Distressed charcoal vintage flyer showcasing crimson-lit Bob Odenkirk as Saul Goodman in suit and tie above BETTER CALL Saul typography, yellow legal emblems, Speedy justice for you script, and Albuquerque hotline (505)-503-4455."
     },
     {
         "id": "p1242",
-        "title": "Quotes 080 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 080 – Lightning McQueen #95 Crimson Retro Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-080.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-080.webp"
+        "description": "Bold cream-bordered Pixar Cars close-up focusing cleanly on Lightning McQueen's scarlet flank, racing tires, and #95 bolt decal.",
+        "label": "quotes-080.webp",
+        "seoTitle": "Lightning McQueen #95 Pixar Cars Retro Crimson Split Poster",
+        "metaDescription": "Distressed cream-and-crimson Pixar Cars pop art zooming onto Lightning McQueen's race-worn #95 bolt decal and curved bodywork.",
+        "seoAltText": "Vintage splatter-cream framed crimson close-up vector art centering Lightning McQueen's race-scarred side flank emblazoned with the cream-outlined #95 racing number, yellow lightning streak, and wheel fender lettering."
     },
     {
         "id": "p1243",
-        "title": "Quotes 081 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 081 – Malayalam Beautiful Future Home Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-081.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-081.webp"
+        "description": "Nostalgic warm-cream morning shot framing a traditional Kerala tiled cottage roof under gentle Malayalam optimism words.",
+        "label": "quotes-081.webp",
+        "seoTitle": "Malayalam Hopeful Future Tile House Serenity Quote Poster",
+        "metaDescription": "Soft nostalgic ivory sky photograph above a traditional terracotta Kerala home topped with uplifting Malayalam words on beauty ahead.",
+        "seoAltText": "Calm pale-ivory sky stretching over a lushly treed Kerala whitewashed cottage with terracotta tiled roof adorned with centered charcoal Malayalam calligraphy celebrating brighter chapters ahead."
     },
     {
         "id": "p1244",
