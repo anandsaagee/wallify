@@ -13683,93 +13683,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p829",
-        "title": "Mollywood 093 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Thattathin Marayathu – Monochrome Floral Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-093.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-093.webp"
+        "description": "Romantic monochrome and burgundy collage celebrating Nivin Pauly and Isha Talwar's chemistry.",
+        "label": "mollywood-093.webp",
+        "seoTitle": "Thattathin Marayathu Nivin Isha Talwar Wall Poster",
+        "metaDescription": "Black-and-white graphic poster with dark red orchids and lyric typography featuring Nivin Pauly and Isha Talwar in Thattathin Marayathu.",
+        "seoAltText": "Halftone dot-textured monochrome romance print adorned with deep crimson orchids in the corners and towering dark red condensed lettering opening with NEE MARANNU behind the couple. Clean-shaven Nivin Pauly in a white T-shirt gazes fondly at smiling Isha Talwar draped in a white headscarf and traditional attire from Thattathin Marayathu."
     },
     {
         "id": "p830",
-        "title": "Mollywood 094 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Life of Pi – Ocean Lifeboat & Tiger Wall Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-094.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-094.webp"
+        "description": "Serene ocean adventure poster showing Pi Patel and Bengal tiger Richard Parker adrift at sea.",
+        "label": "mollywood-094.webp",
+        "seoTitle": "Life of Pi Ocean Boat Tiger Adventure Wall Poster",
+        "metaDescription": "Peaceful ocean horizon poster for Life of Pi depicting Pi Patel and roaring Bengal tiger Richard Parker aboard a white lifeboat.",
+        "seoAltText": "Crisp cinematic adventure poster set under pastel ocean clouds with tall dusty-blue sans-serif title LIFE OF PI across the sky. A bare-chested young Pi Patel in rolled white cotton trousers and headwrap stands steadily on a white lifeboat bow beside a snarling Bengal tiger emerging from the open cabin against gentle sea ripples."
     },
     {
         "id": "p831",
-        "title": "Mollywood 095 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Charlie – Dulquer & Parvathy Whimsical Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-095.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-095.webp"
+        "description": "Vibrant official theatrical poster starring Dulquer Salmaan and Parvathy in Martin Prakkat's Charlie.",
+        "label": "mollywood-095.webp",
+        "seoTitle": "Charlie Dulquer Parvathy Martin Prakkat Poster",
+        "metaDescription": "Colorful theatrical poster for Martin Prakkat's Malayalam hit Charlie starring Dulquer Salmaan, Parvathy Thiruvothu, macaw, and white horse.",
+        "seoAltText": "Bright whimsical theatrical poster for Martin Prakkat's 2015 Malayalam drama Charlie featuring beaming bearded Dulquer Salmaan in a multi-striped kurta alongside Parvathy Thiruvothu wearing glasses and a floral dress. In front, a soaring blue-and-gold macaw parrot, miniature motorcycle ride, white horse, hibiscus blooms, and cyan block title typography Charlie complete the composition."
     },
     {
         "id": "p832",
-        "title": "Mollywood 096 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "King of Kotha – Dulquer Salmaan Gangster Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-096.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-096.webp"
+        "description": "Dark action portrait of Dulquer Salmaan in black shirt from Malayalam gangster film King of Kotha.",
+        "label": "mollywood-096.webp",
+        "seoTitle": "King of Kotha Dulquer Salmaan Action Poster",
+        "metaDescription": "Gritty dark poster for King of Kotha featuring bearded Dulquer Salmaan in a black shirt clasping hands before crimson title text.",
+        "seoAltText": "Moody gangster drama portrait for Malayalam action film King of Kotha featuring bearded Dulquer Salmaan with swept dark hair wearing an unbuttoned black shirt, clasping his hands calmly before an out-of-focus crowd. Slanted distress-textured bright red uppercase lettering across his chest spells KING OF KOTHA."
     },
     {
         "id": "p833",
-        "title": "Mollywood 097 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kamaladalam – 101 Days Monochrome Heritage Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-097.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-097.webp"
+        "description": "Archival 1992 newspaper-style 101st-day run poster for Sibi Malayil's classic Kamaladalam.",
+        "label": "mollywood-097.webp",
+        "seoTitle": "Kamaladalam 101 Days Mohanlal Vintage Wall Poster",
+        "metaDescription": "Monochrome 101st-day theatrical celebration poster for Sibi Malayil's Kamaladalam featuring Mohanlal, Monisha Unni, and theatre listings.",
+        "seoAltText": "Black-and-white archival theatre-run poster celebrating 101 days of Sibi Malayil and Lohithadas's 1992 Malayalam musical drama Kamaladalam. Top banner carries poetic Malayalam praise and a two-column Kerala theatre schedule from July 3, 1992, above large bold 101 numbers framing Mohanlal in kurta with shoulder bag and Monisha Unni in classical dance headdress above bold Malayalam title lettering."
     },
     {
         "id": "p834",
-        "title": "Mollywood 098 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Chakravalam Chuvannappol – Vintage 1983 Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-098.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-098.webp"
+        "description": "Retro sky-blue Malayalam theatrical poster uniting Prem Nazir, Mammootty, and Mohanlal.",
+        "label": "mollywood-098.webp",
+        "seoTitle": "Chakravalam Chuvannappol Mammootty Vintage Poster",
+        "metaDescription": "Sky-blue 1983 vintage Malayalam film poster for Sasikumar's Chakravalam Chuvannappol starring Mammootty, Mohanlal, and Prem Nazir.",
+        "seoAltText": "Classic sky-blue creased Malayalam theatrical poster topped by bold yellow-and-magenta Malayalam title script reading Chakravalam Chuvannappol alongside credits for director Sasikumar and producer Somanath. Center depicts Mammootty standing in a patterned shirt holding a yellow walking stick, surrounded below and right by Prem Nazir in thick glasses, Mohanlal, Sumalatha, and Vanitha Krishnachandran."
     },
     {
         "id": "p835",
-        "title": "Mollywood 099 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "For Paul – Paul Walker Memorial Portrait Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-099.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-099.webp"
+        "description": "Minimalist black-background tribute poster remembering late actor Paul Walker (1973–∞).",
+        "label": "mollywood-099.webp",
+        "seoTitle": "Paul Walker Memorial Tribute Minimalist Wall Poster",
+        "metaDescription": "Dark minimalist tribute poster remembering actor Paul Walker in a black T-shirt beneath glowing white FOR PAUL (1973-infinity) text.",
+        "seoAltText": "Simple dark memorial portrait poster set against pure black dedicated to actor Paul Walker. Soft white sans-serif typography at the top reads FOR PAUL (1973-infinity symbol) over a clean bust photograph of blond, blue-eyed Paul Walker looking slightly right in a plain black T-shirt."
     },
     {
         "id": "p836",
-        "title": "Mollywood 100 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Se7en – Minimalist Wrath Crime Thriller Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-100.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-100.webp"
+        "description": "Gritty monochrome and blood-red graphic poster for David Fincher's neo-noir thriller Se7en.",
+        "label": "mollywood-100.webp",
+        "seoTitle": "Se7en David Fincher Minimalist Wrath Movie Poster",
+        "metaDescription": "Distressed off-white thriller poster for David Fincher's Se7en with smeared crimson se7en title, deadly sins scrawls, and silhouette.",
+        "seoAltText": "Minimalist crime thriller poster for David Fincher's Se7en printed on weathered gray paper with smeared red brush lettering spelling se7en at center. Below a centered cast block, a high-contrast figure in a blood-spattered striped shirt extends both blackened hands under dripping red WRATH lettering flanked by scrawled deadly sins GLUTTONY GREED SLOTH ENVY LUST PRIDE."
     },
     {
         "id": "p837",
-        "title": "Mollywood 101 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Tiyaan – Prithviraj Sukumaran Eid Portrait Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-101.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-101.webp"
+        "description": "Sun-drenched close-up poster of Prithviraj Sukumaran from Murali Gopy's Tiyaan.",
+        "label": "mollywood-101.webp",
+        "seoTitle": "Tiyaan Prithviraj Sukumaran Malayalam Movie Poster",
+        "metaDescription": "Dramatic golden portrait poster for Jiyen Krishnakumar's Tiyaan starring Prithviraj Sukumaran wearing a 786 pendant and khaki shirt.",
+        "seoAltText": "Warm backlit close-up poster for the 2017 Malayalam action drama Tiyaan directed by Jiyen Krishnakumar and written by Murali Gopy. Bearded Prithviraj Sukumaran in an olive khaki shirt and black-cord 786 locket gazes intensely upward ahead of raised crowd arms above Malayalam Tiyaan lettering, tagline WHEN MIRACLE MEETS MAN, EPICS ARE BORN, and EID 2017."
     },
     {
         "id": "p838",
-        "title": "Mollywood 102 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Eko – Psychedelic Purple Spiral Art Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-102.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-102.webp"
+        "description": "Surreal painted poster for Dinjith Ayyathan's Eko blending violet spirals with wildlife solitude.",
+        "label": "mollywood-102.webp",
+        "seoTitle": "Eko Dinjith Ayyathan Psychedelic Malayalam Poster",
+        "metaDescription": "Psychedelic purple and golden spiral poster for Dinjith Ayyathan's Malayalam film Eko showing a man in mundu beside his dog.",
+        "seoAltText": "Painted fantasy-mystery poster for the Malayalam film Eko presented by Aaradyaa Studios under Dinjith Ayyathan and Bahul Ramesh. A shirtless man with wild curly dark hair in a white mundu sits looking upward beside a resting hound on rocky ground against a swirling violet, magenta, and warm golden vortex beneath white title typography reading eko."
     },
     {
         "id": "p839",
