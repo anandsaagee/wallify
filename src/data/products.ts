@@ -11718,183 +11718,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p573",
-        "title": "Hollywood 024 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 024 – Lost Dharma Initiative Octagon Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-024.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-024.webp"
+        "description": "Clean minimalist wall print for fans of Lost spotlighting the Dharma Initiative octagon emblem and fateful 4 8 15 16 23 42 numbers.",
+        "label": "hollywood-024.webp",
+        "seoTitle": "Lost TV Series Dharma Initiative Logo Numbers Poster",
+        "metaDescription": "Minimalist charcoal print featuring the white Dharma Initiative octagon emblem and Lost's iconic 4 8 15 16 23 42 sequence.",
+        "seoAltText": "Minimalist matte-charcoal television poster for Lost featuring outline LOST title lettering above a textured off-white octagonal Dharma Initiative emblem and the white numeric sequence 4 8 15 16 23 42 centered along the bottom."
     },
     {
         "id": "p574",
-        "title": "Hollywood 025 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 025 – 12 Angry Men Henry Fonda Jury Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-025.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-025.webp"
+        "description": "Classic courtroom drama wall poster showcasing bold crimson typography above Henry Fonda and the twelve jurors of Sidney Lumet's 12 Angry Men.",
+        "label": "hollywood-025.webp",
+        "seoTitle": "12 Angry Men Henry Fonda Sidney Lumet Classic Movie Poster",
+        "metaDescription": "Distressed folded-paper cinema print pairing towering crimson 12 ANGRY MEN type with the monochrome twelve-man jury.",
+        "seoAltText": "Vintage folded gray-paper poster for 12 Angry Men topped by HENRY FONDA above massive stacked crimson 12 ANGRY MEN block letters, Reginald Rose and Sidney Lumet credits, and the black-and-white ensemble of twelve suited jurors gathered below."
     },
     {
         "id": "p575",
-        "title": "Hollywood 026 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 026 – Ford Mustang Shelby GT Crimson Forest Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-026.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-026.webp"
+        "description": "Striking automotive wall print presenting a black-and-crimson Ford Mustang Shelby GT glowing beneath scarlet autumn trees.",
+        "label": "hollywood-026.webp",
+        "seoTitle": "Ford Mustang Shelby GT Crimson Autumn Muscle Car Poster",
+        "metaDescription": "Bold crimson maple-forest poster showcasing a black Shelby Mustang GT with dual red racing stripes and detailed car insets.",
+        "seoAltText": "Automotive feature poster dominated by fiery red autumn foliage framing a gloss-black Ford Mustang Shelby GT with dual red racing stripes beneath large white FORD MUSTANG SHELBY text, tri-bar Mustang and Cobra badges at top, specification paragraph, barcode, and three bottom detail frames."
     },
     {
         "id": "p576",
-        "title": "Hollywood 027 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 027 – Brian OConner 1994 Toyota Supra Fast Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-027.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-027.webp"
+        "description": "Vibrant Fast & Furious tribute pairing Paul Walker as Brian O'Conner with his unforgettable orange 1994 Toyota Supra MK4.",
+        "label": "hollywood-027.webp",
+        "seoTitle": "Brian OConner 1994 Toyota Supra Fast And Furious Poster",
+        "metaDescription": "Bright orange and neon-green poster pairing Paul Walker as Brian O'Conner with the iconic 1994 Toyota Supra street racer.",
+        "seoAltText": "High-contrast orange poster accented by twin bright-green vertical stripes starring Paul Walker as Brian O'Conner above the customized orange 1994 Toyota Supra from The Fast and the Furious, complete with white vertical BRIAN text, handwritten O'Conner signature, and TOYOTA SUPRA 1994 logo."
     },
     {
         "id": "p577",
-        "title": "Hollywood 028 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 028 – Inception Crimson Vertigo Spiral Movie Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-028.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-028.webp"
+        "description": "Hypnotic mid-century crimson spiral print capturing Inception's dream-within-a-dream labyrinth and timeless Christopher Nolan suspense.",
+        "label": "hollywood-028.webp",
+        "seoTitle": "Inception Crimson Black Vertigo Optical Spiral Art Poster",
+        "metaDescription": "Geometric crimson-and-black optical spiral print with a fleeing silhouette toward a spinning totem in Inception.",
+        "seoAltText": "Mid-century Vertigo-inspired red, black, and tan minimalist poster for Inception featuring nested twisting rectangular frames funneling toward a floating spinning totem above a running pale silhouette, perspective INCEPTION lettering, and Christopher Nolan credit."
     },
     {
         "id": "p578",
-        "title": "Hollywood 029 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 029 – Al Pacino Filmpodium Zurich Retrospective Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-029.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-029.webp"
+        "description": "Sleek Swiss retrospective wall print pairing young Al Pacino's tense monochrome gaze with bold red stencil lettering.",
+        "label": "hollywood-029.webp",
+        "seoTitle": "Al Pacino Dog Day Afternoon Zurich Filmpodium Film Poster",
+        "metaDescription": "Monochrome Zurich Filmpodium archival poster starring a wide-eyed young Al Pacino accented by red stencil typography.",
+        "seoAltText": "Black-and-white Swiss Filmpodium retrospective cinema poster depicting wide-eyed young Al Pacino in an unbuttoned white shirt holding a tension-filled expression next to bold stacked white AL and red stencil PACINO lettering with Stadt Zürich Kultur footer credits."
     },
     {
         "id": "p579",
-        "title": "Hollywood 030 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 030 – Pulp Fiction Gold Border Cast Montage Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-030.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-030.webp"
+        "description": "Collector ensemble artwork uniting the full cast of Quentin Tarantino's Pulp Fiction in rich gold-framed crimson oil-paint texture.",
+        "label": "hollywood-030.webp",
+        "seoTitle": "Pulp Fiction Tarantino Cast Painterly Montage Movie Poster",
+        "metaDescription": "Gold-bordered painterly crimson collage uniting Jules, Vincent, Mia Wallace, Butch, Pumpkin, and The Wolf in Pulp Fiction.",
+        "seoAltText": "Painterly gold-framed dark crimson ensemble poster for Quentin Tarantino's Pulp Fiction uniting Samuel L. Jackson, John Travolta, Uma Thurman, Tim Roth pointing a pistol, Harvey Keitel in a tuxedo with coffee mug, and Bruce Willis with his weapon above bold golden yellow PULP FICTION typography."
     },
     {
         "id": "p580",
-        "title": "Hollywood 031 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 031 – The Truman Show Puppet Strings Sky Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-031.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-031.webp"
+        "description": "Thought-provoking surreal poster depicting Jim Carrey climbing toward the painted sky exit beneath puppet strings in The Truman Show.",
+        "label": "hollywood-031.webp",
+        "seoTitle": "The Truman Show Jim Carrey Marionette Strings Sky Poster",
+        "metaDescription": "Clever sky-blue poster contrasting a giant puppeteer hand holding strings above Jim Carrey ascending the cloud-wall stairs.",
+        "seoAltText": "Minimalist sky-blue poster for Peter Weir's The Truman Show featuring a huge copper-toned hand dangling white marionette threads across puffy clouds toward Jim Carrey as Truman Burbank walking up blue exit stairs alongside his shadow and his iconic farewell quote."
     },
     {
         "id": "p581",
-        "title": "Hollywood 032 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 032 – Inception Upside-Down Spinning Top Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-032.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-032.webp"
+        "description": "Minimalist crimson poster centering Dom Cobb's inverted spinning totem alongside memorable dialogue from Christopher Nolan's Inception.",
+        "label": "hollywood-032.webp",
+        "seoTitle": "Inception Upside Down Spinning Totem Crimson Art Poster",
+        "metaDescription": "Deep burgundy cinema print showcasing Dom Cobb's inverted metal spinning totem beneath towering cream INCEPTION lettering.",
+        "seoAltText": "Matte crimson minimalist cinema poster for Inception centered on an enlarged inverted dark metallic spinning top balancing at the bottom beneath tall distressed off-white INCEPTION block typography, quote text, and Christopher Nolan credit block."
     },
     {
         "id": "p582",
-        "title": "Hollywood 033 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 033 – Loki Lamentis Retro Comic Issue #3 Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-033.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-033.webp"
+        "description": "Vintage Bronze-Age comic-cover tribute depicting Loki and Sylvie racing beneath meteors across the doomed moon Lamentis-1.",
+        "label": "hollywood-033.webp",
+        "seoTitle": "Loki Lamentis Retro 12 Cent Marvel Comic Cover Art Poster",
+        "metaDescription": "Silver-Age comic cover homage illustrating Loki and Sylvie dodging purple meteor showers on the doomed moon Lamentis-1.",
+        "seoAltText": "Weathered vintage 12-cent comic-book cover poster for Loki titled ADVENTURES OUT OF TIME! LOKI showing Tom Hiddleston in brown TVA jacket and Sophia Di Martino as Sylvie scrambling over jagged violet rocks beneath falling purple meteors and text reading THIS IS LAMENTIS-1!"
     },
     {
         "id": "p583",
-        "title": "Hollywood 034 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 034 – Brian OConner Nissan Skyline GT-R R34 Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-034.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-034.webp"
+        "description": "Moody street-racing wall print pairing Paul Walker's Brian O'Conner portrait with the iconic silver-and-blue Skyline GT-R R34.",
+        "label": "hollywood-034.webp",
+        "seoTitle": "Brian OConner 2 Fast 2 Furious Skyline GT-R R34 Poster",
+        "metaDescription": "Dark halftone tribute uniting Paul Walker as Brian O'Conner with the silver-and-blue Nissan Skyline GT-R R34 coupe.",
+        "seoAltText": "Distressed black tribute poster combining a portrait of Paul Walker and halftone blue-striped silver Nissan Skyline GT-R R34 sports car alongside silver BRIAN O'CONNER typography, diagonal purple SKYLINE text, Portuguese character notes, and Fast & Furious logo."
     },
     {
         "id": "p584",
-        "title": "Hollywood 035 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 035 – Kill Bill Japanese Tyler Stout Screenprint Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-035.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-035.webp"
+        "description": "Museum-grade Japanese screenprint edition packing Beatrix Kiddo and the Deadly Viper Assassination Squad into intricate crimson linework.",
+        "label": "hollywood-035.webp",
+        "seoTitle": "Kill Bill Vol 1 Japanese Katana Ensemble Screenprint Poster",
+        "metaDescription": "Intricate Japanese crimson-and-gold screenprint packing Beatrix Kiddo, Bill, O-Ren Ishii, Elle Driver, and the Crazy 88.",
+        "seoAltText": "Detailed Japanese cream, red, and black woodblock screenprint poster for Kill Bill Vol. 1 uniting Uma Thurman swinging a katana beneath David Carradine as Bill alongside Lucy Liu, Daryl Hannah, Vivica A. Fox, Michael Madsen, Gogo Yubari, Hattori Hanzo, Pussy Wagon, and bold red Japanese katakana title lettering."
     },
     {
         "id": "p585",
-        "title": "Hollywood 036 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 036 – Joker 2019 Joaquin Phoenix Monograph Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-036.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-036.webp"
+        "description": "Moody monochrome stipple-ink print profiling Joaquin Phoenix's Oscar-winning turn as Arthur Fleck in 2019's Joker.",
+        "label": "hollywood-036.webp",
+        "seoTitle": "Joker 2019 Joaquin Phoenix Stipple Ink Editorial Poster",
+        "metaDescription": "Stark black-and-cream engraved editorial portrait pairing Arthur Fleck's painted Joker face with memorable film quotes.",
+        "seoAltText": "Cream-and-black stipple engraving poster topped by 2019 JOKER centering Joaquin Phoenix in full clown makeup and three-piece suit flanked by staircase dance and talk-show insets plus Arthur Fleck quotes printed on the dark charcoal base."
     },
     {
         "id": "p586",
-        "title": "Hollywood 037 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 037 – Scarface Tony Montana World Is Yours Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-037.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-037.webp"
+        "description": "Raw comic-ink tribute uniting Al Pacino's Tony Montana, Michelle Pfeiffer, and Steven Bauer under scarlet Scarface typography.",
+        "label": "hollywood-037.webp",
+        "seoTitle": "Scarface Al Pacino Brian De Palma Retro Collage Poster",
+        "metaDescription": "Gritty pop-comic collage framing Tony Montana in his white pinstripe suit beside Elvira, Manny, Gina, and World Is Yours.",
+        "seoAltText": "Distressed comic-ink black-and-red poster for Brian De Palma's Scarface topped by crimson SCARFACE title featuring Al Pacino as Tony Montana in pale suit, yellow WORLD IS YOURS blimp globe, cast portraits of Mary Elizabeth Mastrantonio, Steven Bauer, and Michelle Pfeiffer, and mansion gunfight silhouette."
     },
     {
         "id": "p587",
-        "title": "Hollywood 038 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 038 – Breaking Bad Pink Gas Mask Editorial Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-038.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-038.webp"
+        "description": "Bold hot-pink pop-art print pairing Bryan Cranston and Aaron Paul in respirator masks and yellow Breaking Bad hazmat suits.",
+        "label": "hollywood-038.webp",
+        "seoTitle": "Breaking Bad Walter Jesse Hot Pink Lab Mask Collage Poster",
+        "metaDescription": "Vibrant hot-pink pop collage uniting Walter White and Jesse Pinkman in lab respirators above yellow hazmat lounge scenes.",
+        "seoAltText": "Vibrant magenta pop-art TV collage for Breaking Bad pairing close-ups of Bryan Cranston as Walter White and Aaron Paul as Jesse Pinkman in pink-cartridge respirators above both characters seated in yellow hazmat suits, bold cream Breaking Bad title, and show notes."
     },
     {
         "id": "p588",
-        "title": "Hollywood 039 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 039 – Serpico 1973 Al Pacino Honest Cop Retro Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-039.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-039.webp"
+        "description": "Mid-century steel-blue illustrated poster honoring Al Pacino's gritty anti-corruption turn in Sidney Lumet's 1973 classic Serpico.",
+        "label": "hollywood-039.webp",
+        "seoTitle": "Serpico 1973 Al Pacino Sidney Lumet Steel Blue Screenprint",
+        "metaDescription": "Steel-blue illustrated 1973 poster profiling bearded Al Pacino as Frank Serpico beside city towers, badge, whistle, and gun.",
+        "seoAltText": "Vintage slate-blue and mustard screenprint for Sidney Lumet's Serpico portraying bearded Al Pacino wearing a headband of flashing patrol lights amid handcuffs, NYPD shield, money bills, police whistle, revolver, and tagline NO ONE LIKES AN HONEST COP. dated 1973."
     },
     {
         "id": "p589",
-        "title": "Hollywood 040 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 040 – Se7en Detective Mills Silhouette Screenprint Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-040.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-040.webp"
+        "description": "Haunting collector screenprint weaving the Seven Deadly Sins mystery and finale of David Fincher's Se7en into one dark silhouette.",
+        "label": "hollywood-040.webp",
+        "seoTitle": "Se7en David Fincher Seven Deadly Sins Silhouette Film Poster",
+        "metaDescription": "Chilling screenprint filling Detective Mills's fedora-style silhouette with seven-deadly-sins scenes above the fragile box.",
+        "seoAltText": "Detailed beige-and-crimson screenprint for David Fincher's Se7en shaping evidence scenes of Sloth, Gluttony, Pride, and Lust inside a detective profile framing Brad Pitt aiming his revolver, bloodstained John Doe surrendering beneath red power pylons, and the desert FRAGILE box."
     },
     {
         "id": "p590",
-        "title": "Hollywood 041 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 041 – Monkey D Luffy Mugiwara Straw Hat Pirate Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-041.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-041.webp"
+        "description": "Intense red-shadow graphic print spotlighting Straw Hat pirate Monkey D. Luffy with bold LUFFY typography and One Piece lore.",
+        "label": "hollywood-041.webp",
+        "seoTitle": "Monkey D Luffy Straw Hat Pirate Red Shadow Anime Art Poster",
+        "metaDescription": "Dramatic crimson-and-white One Piece poster depicting shadowed Monkey D. Luffy tipping his straw hat beneath bold LUFFY type.",
+        "seoAltText": "Dramatic red-gradient graphic poster depicting One Piece captain Monkey D. Luffy holding his iconic straw hat over shadowed eyes below tall red LUFFY block type, white kanji reading Pirate King, red Skull-and-Devil-Fruit icons, character bio text, and scrawled dream quote below."
     },
     {
         "id": "p591",
-        "title": "Hollywood 042 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 042 – Loki Glorious Purpose Miss Minutes Comic Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-042.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-042.webp"
+        "description": "Playful Bronze-Age comic-cover tribute featuring Loki holding the glowing Tesseract alongside Miss Minutes and Infinity Stones.",
+        "label": "hollywood-042.webp",
+        "seoTitle": "Loki Glorious Purpose Miss Minutes Comic Art Poster",
+        "metaDescription": "Retro comic cover print pairing Tom Hiddleston's Loki holding the glowing Tesseract with animated TVA clock Miss Minutes.",
+        "seoAltText": "Vintage comic premiere cover art for Loki portraying Tom Hiddleston in his green-collar TVA shirt and collar holding the glowing cyan Tesseract cube beside Miss Minutes on his shoulder, canned drink and Infinity Stones on the desk, and yellow GLORIOUS PURPOSE title."
     },
     {
         "id": "p592",
-        "title": "Hollywood 043 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 043 – Paul Walker Twin Orange Supras Furiously Good Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-043.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-043.webp"
+        "description": "Retro blue-and-orange stipple illustration uniting smiling Paul Walker with twin customized Bomex Toyota Supra legends.",
+        "label": "hollywood-043.webp",
+        "seoTitle": "Paul Walker Twin Orange Toyota Supras Stipple Art Poster",
+        "metaDescription": "Retro blue-sky stipple graphic starring smiling Paul Walker over two stacked orange-and-green Bomex Toyota Supra drift builds.",
+        "seoAltText": "Stipple-ink pop illustration framed in cobalt blue sky and textured white clouds uniting a smiling Paul Walker portrait above twin layered orange Toyota Supra MK4 race cars with neon-green side graphics, MoTeC badge top/bottom, and bold orange FSG Furiously Good lettering."
     },
     {
         "id": "p593",
