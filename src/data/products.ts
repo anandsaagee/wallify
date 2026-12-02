@@ -14763,93 +14763,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p949",
-        "title": "Mollywood 214 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Ambili Minimalist Movie Card Poster | Johnpaul George",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-214.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-214.webp"
+        "description": "Minimalist editorial movie card poster for Johnpaul George's Malayalam comedy-drama Ambili, featuring Naveen Nazim and Tanvi Ram in wedding attire.",
+        "label": "mollywood-214.webp",
+        "seoTitle": "Ambili Minimalist Wedding Scene Movie Poster",
+        "metaDescription": "Minimalist Ambili comedy-drama card poster directed by Johnpaul George starring Naveen Nazim and Tanvi Ram in wedding attire on stone steps.",
+        "seoAltText": "Minimalist beige-grey movie card poster for Ambili directed by Johnpaul George. Framed by green leaves on mossy dark stone steps, Naveen Nazim in a royal blue suit and matching turban-beanie smiles while bride Tanvi Ram in a ruffled white wedding gown and veil leans her head on his shoulder, above bold condensed AMBILI title text and credits starring Soubin Shahir, Naveen Nazim, and Tanvi Ram."
     },
     {
         "id": "p950",
-        "title": "Mollywood 215 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Thoovanathumbikal Mohanlal & Padmarajan Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-215.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-215.webp"
+        "description": "Minimalist collector's card poster for P. Padmarajan's timeless 1987 Malayalam romantic classic Thoovanathumbikal, starring Mohanlal and Sumalatha.",
+        "label": "mollywood-215.webp",
+        "seoTitle": "Thoovanathumbikal Mohanlal & Sumalatha Poster",
+        "metaDescription": "Minimalist Thoovanathumbikal Malayalam classic card poster written and directed by P. Padmarajan starring Mohanlal and Sumalatha.",
+        "seoAltText": "Minimalist light-grey-bordered Malayalam movie card poster for Thoovanathumbikal written and directed by P. Padmarajan. Against soft blurred green foliage, Mohanlal in a black collared shirt glances back toward Sumalatha in a dark saree and red blouse beneath pale serif Thoovanathumbikal title lettering, with a short plot synopsis and cast credits for Mohanlal, Sumalatha, and Parvathi at the bottom."
     },
     {
         "id": "p951",
-        "title": "Mollywood 216 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Omane Parayoo Nee Malayalam Romantic Quote Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-216.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-216.webp"
+        "description": "Warm golden-amber Malayalam romantic cinema poster pairing split-frame stills of a police officer and saree-clad woman with nostalgic Malayalam song lyrics.",
+        "label": "mollywood-216.webp",
+        "seoTitle": "Omane Parayoo Nee Malayalam Romantic Quote Poster",
+        "metaDescription": "Warm golden-amber Malayalam romantic cinema poster with dual stills of a police officer and woman in saree above Omane Parayoo Nee lyrics.",
+        "seoAltText": "Two-panel warm golden-amber Malayalam cinema poster framed on textured light grey paper. The upper rounded panel shows a woman in a dark saree and bindi gazing thoughtfully at a police officer facing away; the lower panel shows the officer in khaki uniform and peaked cap lying down while catching her by the waist. Dark maroon Malayalam lyric text at the bottom reads Omane parayoo nee vinnil ninnum paari vanna laavanyame."
     },
     {
         "id": "p952",
-        "title": "Mollywood 217 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Uyare Parvathy Thiruvothu Blue Sky Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-217.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-217.webp"
+        "description": "Uplifting theatrical poster for Manu Ashokan's acclaimed Malayalam drama Uyare, starring Parvathy Thiruvothu against an expansive blue sky.",
+        "label": "mollywood-217.webp",
+        "seoTitle": "Uyare Parvathy Thiruvothu Blue Sky Movie Poster",
+        "metaDescription": "Inspiring Uyare Malayalam drama poster directed by Manu Ashokan starring Parvathy Thiruvothu in a floral headscarf against clear blue skies.",
+        "seoAltText": "Original Malayalam drama movie poster for Uyare directed by Manu Ashokan and written by Bobby and Sanjay. Against a bright blue sky streaked with wispy white clouds, Parvathy Thiruvothu in a striped white shirt and blue-and-cream floral headscarf covers half of her face, revealing acid-burn scarring on her left cheek below large crisp white Malayalam title lettering reading Uyare and crew credits."
     },
     {
         "id": "p953",
-        "title": "Mollywood 218 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Minnal Murali Issue 03 Masked Hero Comic Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-218.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-218.webp"
+        "description": "Action-packed comic cover poster for Minnal Murali Issue 03, depicting the masked vigilante sprinting barefoot in blue shirt and mundu at dusk.",
+        "label": "mollywood-218.webp",
+        "seoTitle": "Minnal Murali Issue 03 Masked Runner Comic Poster",
+        "metaDescription": "Vintage comic cover poster for Minnal Murali Issue 03 showing the masked local hero sprinting barefoot in blue shirt and mundu at sunset.",
+        "seoAltText": "Retro comic-book cover art for Minnal Murali labeled Issue 03, 24 Dec, and Netflix. Against a glowing orange-yellow sunset silhouette, an illustrated hero wearing a flowing red cloth mask, blue short-sleeve shirt, and tucked lungi sprints barefoot across rooftops while clutching a small parcel, accompanied by speech captions Will the real Minnal Murali please stand up? and Minnal Murali vs Minnal Murali."
     },
     {
         "id": "p954",
-        "title": "Mollywood 219 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Oru Vadakkan Veeragatha Mammootty Archive Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-219.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-219.webp"
+        "description": "Classic 1989 National Film Archive of India poster for Hariharan and M.T. Vasudevan Nair's epic Malayalam historical drama Oru Vadakkan Veeragatha, starring Mammootty.",
+        "label": "mollywood-219.webp",
+        "seoTitle": "Oru Vadakkan Veeragatha Mammootty 1989 Poster",
+        "metaDescription": "Classic 1989 Oru Vadakkan Veeragatha NFAI archive poster by Hariharan and M.T. starring Mammootty as Chandu beside carved temple pillars.",
+        "seoAltText": "Authentic 1989 National Film Archive of India theatrical poster for Oru Vadakkan Veeragatha directed by Hariharan and written by M.T. Vasudevan Nair. Bearded Mammootty as Chandu Chekavar stands bare-chested in a white-and-gold bordered kachcha with a red waist sash leaning one hand on a carved dark temple pillar, below stylized cream Malayalam title lettering Oru Vadakkan Veeragatha and film credits."
     },
     {
         "id": "p955",
-        "title": "Mollywood 220 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Minnal Murali Issue 05 Superhero Comic Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-220.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-220.webp"
+        "description": "Retro comic-book Issue 05 cover poster for Netflix's Malayalam superhero hit Minnal Murali, starring Tovino Thomas in full superhero suit.",
+        "label": "mollywood-220.webp",
+        "seoTitle": "Minnal Murali Issue 05 Comic Cover Art Poster",
+        "metaDescription": "Retro comic-book cover poster for Minnal Murali Issue 05 showing Tovino Thomas in his red-and-blue superhero suit amidst crackling lightning.",
+        "seoAltText": "Vintage comic-book cover poster for Netflix's Minnal Murali labeled Issue 05, 24 Dec, and Pada Cassette Comics Group 2021. Centered against fiery golden-orange lightning bolts, Tovino Thomas stands heroically wearing his red mask, red-and-blue superhero costume with circular lightning crest, and tall red boots beneath arched yellow Minnal Murali Nammude Local Hero lettering and bottom text reading The Epic Finale."
     },
     {
         "id": "p956",
-        "title": "Mollywood 221 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Dulquer Salmaan DQ Retro Star Neon Glow Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-221.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-221.webp"
+        "description": "Bold dark halftone portrait poster celebrating Dulquer Salmaan with warm orange highlights and glowing white Retro Star calligraphy.",
+        "label": "mollywood-221.webp",
+        "seoTitle": "Dulquer Salmaan DQ Retro Star Neon Glow Poster",
+        "metaDescription": "Bold dark graphic poster of Dulquer Salmaan in vintage sunglasses and patterned blazer highlighted by glowing white Retro Star typography.",
+        "seoAltText": "Dark black-background Malayalam actor tribute poster featuring a warm red-and-orange halftone portrait of Dulquer Salmaan wearing vintage tinted glasses, a patterned blazer, and an open white shirt. Subtle dark grey DQ letters appear at the top while glowing white cursive script reading Retro Star sweeps across his torso."
     },
     {
         "id": "p957",
-        "title": "Mollywood 222 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Devasuram Mohanlal I.V. Sasi Minimalist Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-222.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-222.webp"
+        "description": "Minimalist cream collector's card poster for I.V. Sasi and Ranjith's iconic 1993 Malayalam drama Devasuram, featuring Mohanlal as Mangalassery Neelakandan.",
+        "label": "mollywood-222.webp",
+        "seoTitle": "Devasuram Mohanlal I.V. Sasi Minimalist Poster",
+        "metaDescription": "Minimalist cream Devasuram movie card poster directed by I.V. Sasi and written by Ranjith featuring Mohanlal seated with his companions.",
+        "seoAltText": "Minimalist off-white Malayalam cinema poster for Devasuram framed with clean margins. In the central still, Mohanlal in a dark brown button-down shirt and white kasavu mundu sits on porch steps flanked by four friends in traditional shirts and mundus under a bold serif Devasuram title, above a plot synopsis and credits for director I.V. Sasi, writer Ranjith, and stars Mohanlal, Napolean, and Revathi."
     },
     {
         "id": "p958",
-        "title": "Mollywood 223 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "The Godfather 400 Days N.N. Pillai Vintage Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-223.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-223.webp"
+        "description": "Distressed 400-day milestone tribute poster for Siddique-Lal's Malayalam cult classic Godfather, spotlighting N.N. Pillai on aged newsprint.",
+        "label": "mollywood-223.webp",
+        "seoTitle": "The Godfather 400 Days N.N. Pillai Vintage Poster",
+        "metaDescription": "Distressed 400-day tribute poster for The Godfather (Malayalam) featuring N.N. Pillai as Anjooran in thick glasses on aged newsprint.",
+        "seoAltText": "Weathered vintage newsprint-style Malayalam movie poster celebrating 400 days of The Godfather. An intense black-and-white halftone close-up portrait of N.N. Pillai wearing thick-framed spectacles dominates the frame beneath stacked 400 days lettering, The Godfather logo with puppet strings, Swargachithra header, and stained bottom cast credits listing Thilakan, Mukesh, Kanaka, Jagadesh, Innocent, Philomina, Siddique, KPAC Lalitha, and Shankaradi."
     },
     {
         "id": "p959",
