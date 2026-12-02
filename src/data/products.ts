@@ -1695,7 +1695,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p141",
-        "title": "Abstract 141 – Japanese Tsubaki Camellia Botanical Art",
+        "title": "Abstract 141 – Japanese Tsubaki Camellia Botanical Art Poster",
         "category": "Abstract",
         "basePrice": 49,
         "image": "/assets/abstract/abstract-141.webp",
@@ -1731,7 +1731,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p144",
-        "title": "Abstract 144 – Terracotta Citrus Slices Minimalist Print",
+        "title": "Abstract 144 – Terracotta Citrus Slices Minimalist Poster",
         "category": "Abstract",
         "basePrice": 49,
         "image": "/assets/abstract/abstract-144.webp",
@@ -1779,7 +1779,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p148",
-        "title": "Abstract 148 – FC Barcelona 2015 Treble Champions Football Art",
+        "title": "Abstract 148 – FC Barcelona 2015 Treble Champions Poster",
         "category": "Abstract",
         "basePrice": 49,
         "image": "/assets/abstract/abstract-148.webp",
@@ -1899,7 +1899,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p158",
-        "title": "Abstract 158 – Sakura Floral Typography Botanical Art Print",
+        "title": "Abstract 158 – Sakura Floral Typography Botanical Poster",
         "category": "Abstract",
         "basePrice": 49,
         "image": "/assets/abstract/abstract-158.webp",
@@ -1911,7 +1911,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p159",
-        "title": "Abstract 159 – Bauhaus Vinyl Record & Piano Music Art Print",
+        "title": "Abstract 159 – Bauhaus Vinyl Record & Piano Music Poster",
         "category": "Abstract",
         "basePrice": 49,
         "image": "/assets/abstract/abstract-159.webp",
@@ -1935,7 +1935,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p161",
-        "title": "Abstract 161 – Keep Your Self Weird Psychedelic Art",
+        "title": "Abstract 161 – Keep Your Self Weird Psychedelic Art Poster",
         "category": "Abstract",
         "basePrice": 49,
         "image": "/assets/abstract/abstract-161.webp",
@@ -1995,7 +1995,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p166",
-        "title": "Abstract 166 – You Must Create It Vintage Artist Studio Print",
+        "title": "Abstract 166 – You Must Create It Vintage Studio Poster",
         "category": "Abstract",
         "basePrice": 49,
         "image": "/assets/abstract/abstract-166.webp",
@@ -2007,7 +2007,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p167",
-        "title": "Abstract 167 – Hard Work Burnout Satirical Red Art Print",
+        "title": "Abstract 167 – Hard Work Burnout Satirical Red Art Poster",
         "category": "Abstract",
         "basePrice": 49,
         "image": "/assets/abstract/abstract-167.webp",
@@ -2043,7 +2043,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p170",
-        "title": "Abstract 170 – The Batman 2022 Robert Pattinson Halftone Art",
+        "title": "Abstract 170 – The Batman 2022 Robert Pattinson Halftone Poster",
         "category": "Abstract",
         "basePrice": 49,
         "image": "/assets/abstract/abstract-170.webp",
@@ -2091,7 +2091,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p174",
-        "title": "Abstract 174 – Mediterranean Sardines Mosaic Tile Art Print",
+        "title": "Abstract 174 – Mediterranean Sardines Mosaic Tile Poster",
         "category": "Abstract",
         "basePrice": 49,
         "image": "/assets/abstract/abstract-174.webp",
@@ -2103,7 +2103,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p175",
-        "title": "Abstract 175 – Rooh Afza Mohabbat Ka Sharbat Vintage Stamp",
+        "title": "Abstract 175 – Rooh Afza Mohabbat Ka Sharbat Vintage Stamp Poster",
         "category": "Abstract",
         "basePrice": 49,
         "image": "/assets/abstract/abstract-175.webp",
@@ -2127,7 +2127,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p177",
-        "title": "Choso – Blood Manipulation Jujutsu Kaisen Anime Poster",
+        "title": "Anime 001 – Choso Blood Manipulation Jujutsu Kaisen Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-001.webp",
@@ -2139,7 +2139,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p178",
-        "title": "Monkey D. Luffy – One Piece Bounty Dark Anime Poster",
+        "title": "Anime 002 – Monkey D. Luffy One Piece Bounty Dark Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-002.webp",
@@ -2151,7 +2151,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p179",
-        "title": "Attack on Titan – Colossal Titan vs Survey Corps Poster",
+        "title": "Anime 003 – Attack on Titan Colossal Titan vs Survey Corps Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-003.webp",
@@ -2163,7 +2163,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p180",
-        "title": "Death Note – Ryuk Shinigami Silhouette Watercolor Poster",
+        "title": "Anime 004 – Death Note Ryuk Shinigami Silhouette Watercolor Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-004.webp",
@@ -2175,7 +2175,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p181",
-        "title": "Chainsaw Man – Full Cast Key Visual Anime Poster",
+        "title": "Anime 005 – Chainsaw Man Full Cast Key Visual Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-005.webp",
@@ -2187,7 +2187,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p182",
-        "title": "Toji Fushiguro – Jujutsu Kaisen Arms Wide Graphic Poster",
+        "title": "Anime 006 – Toji Fushiguro Jujutsu Kaisen Arms Wide Graphic Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-006.webp",
@@ -2199,7 +2199,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p183",
-        "title": "Death Note – 'How to Use It I' Rules Typography Poster",
+        "title": "Anime 007 – Death Note 'How to Use It I' Rules Typography Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-007.webp",
@@ -2211,7 +2211,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p184",
-        "title": "Jujutsu Kaisen – Weekly Shonen Jump No.25 Cover Poster",
+        "title": "Anime 008 – Jujutsu Kaisen Weekly Shonen Jump No.25 Cover Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-008.webp",
@@ -2223,7 +2223,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p185",
-        "title": "Death Note – L, Light & Ryuk Vintage Manga Print Poster",
+        "title": "Anime 009 – Death Note L, Light & Ryuk Vintage Manga Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-009.webp",
@@ -2235,7 +2235,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p186",
-        "title": "Zenitsu Agatsuma – Demon Slayer Ink Art Anime Poster",
+        "title": "Anime 010 – Zenitsu Agatsuma Demon Slayer Ink Art Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-010.webp",
@@ -2247,7 +2247,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p187",
-        "title": "Itachi Uchiha – Sharingan Eye Dark Naruto Anime Poster",
+        "title": "Anime 011 – Itachi Uchiha Sharingan Eye Dark Naruto Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-011.webp",
@@ -2259,7 +2259,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p188",
-        "title": "Attack on Titan – The Rumbling Dark Graphic Anime Poster",
+        "title": "Anime 012 – Attack on Titan The Rumbling Dark Graphic Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-012.webp",
@@ -2271,7 +2271,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p189",
-        "title": "Zenitsu Agatsuma – Golden Sunset Demon Slayer Anime Poster",
+        "title": "Anime 013 – Zenitsu Agatsuma Golden Sunset Demon Slayer Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-013.webp",
@@ -2283,7 +2283,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p190",
-        "title": "Monkey D. Luffy – Sunny Sky One Piece Cheerful Anime Poster",
+        "title": "Anime 014 – Monkey D. Luffy Sunny Sky One Piece Cheerful Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-014.webp",
@@ -2295,7 +2295,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p191",
-        "title": "Saitama – One Punch Man Hero Manga Collage Anime Poster",
+        "title": "Anime 015 – Saitama One Punch Man Hero Manga Collage Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-015.webp",
@@ -2307,7 +2307,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p192",
-        "title": "Eren Yeager – Human & Attack Titan Split Duality Poster",
+        "title": "Anime 016 – Eren Yeager Human & Attack Titan Split Duality Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-016.webp",
@@ -2319,7 +2319,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p193",
-        "title": "Toji Fushiguro – Grey Graphic Art Jujutsu Kaisen Poster",
+        "title": "Anime 017 – Toji Fushiguro Grey Graphic Art Jujutsu Kaisen Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-017.webp",
@@ -2331,7 +2331,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p194",
-        "title": "Izuku Midoriya – Vigilante Dark Techwear MHA Anime Poster",
+        "title": "Anime 018 – Izuku Midoriya Vigilante Dark Techwear MHA Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-018.webp",
@@ -2343,7 +2343,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p195",
-        "title": "Satoru Gojo – Young Manga Collage Jujutsu Kaisen Poster",
+        "title": "Anime 019 – Satoru Gojo Young Manga Collage Jujutsu Kaisen Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-019.webp",
@@ -2355,7 +2355,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p196",
-        "title": "Super Saiyan – Tattoo Ink Art Dragon Ball Anime Poster",
+        "title": "Anime 020 – Super Saiyan Tattoo Ink Art Dragon Ball Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-020.webp",
@@ -2367,7 +2367,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p197",
-        "title": "Eren Yeager – Attack on Titan I Will Keep Moving Forward Poster",
+        "title": "Anime 021 – Eren Yeager Attack on Titan I Will Keep Moving Forward Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-021.webp",
@@ -2379,7 +2379,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p198",
-        "title": "Bleach – Thousand-Year Blood War Key Visual Anime Poster",
+        "title": "Anime 022 – Bleach Thousand-Year Blood War Key Visual Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-022.webp",
@@ -2391,7 +2391,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p199",
-        "title": "Itachi Uchiha – Tsukuyomi Vortex Akatsuki Naruto Anime Poster",
+        "title": "Anime 023 – Itachi Uchiha Tsukuyomi Vortex Akatsuki Naruto Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-023.webp",
@@ -2403,7 +2403,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p200",
-        "title": "Jujutsu Kaisen – Tokyo High Quartet & Cursed Flesh Poster",
+        "title": "Anime 024 – Jujutsu Kaisen Tokyo High Quartet & Cursed Flesh Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-024.webp",
@@ -2415,7 +2415,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p201",
-        "title": "Attack on Titan – Freedom Running to the Tree Anime Poster",
+        "title": "Anime 025 – Attack on Titan Freedom Running to the Tree Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-025.webp",
@@ -2427,7 +2427,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p202",
-        "title": "Monkey D. Luffy – 300 Million Bounty Wanted One Piece Poster",
+        "title": "Anime 026 – Monkey D. Luffy 300 Million Bounty Wanted One Piece Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-026.webp",
@@ -2439,7 +2439,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p203",
-        "title": "Tanjiro Kamado – Blue Newspaper Collage Demon Slayer Poster",
+        "title": "Anime 027 – Tanjiro Kamado Blue Newspaper Collage Demon Slayer Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-027.webp",
@@ -2451,7 +2451,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p204",
-        "title": "Attack on Titan – Born Free Ymir & Rumbling Manga Poster",
+        "title": "Anime 028 – Attack on Titan Born Free Ymir & Rumbling Manga Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-028.webp",
@@ -2463,7 +2463,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p205",
-        "title": "Satoru Gojo – The Honored One Six Eyes Jujutsu Kaisen Poster",
+        "title": "Anime 029 – Satoru Gojo The Honored One Six Eyes Jujutsu Kaisen Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-029.webp",
@@ -2475,7 +2475,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p206",
-        "title": "Goku Ultra Instinct – Silver Hair Crimson Dragon Ball Poster",
+        "title": "Anime 030 – Goku Ultra Instinct Silver Hair Crimson Dragon Ball Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-030.webp",
@@ -2487,7 +2487,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p207",
-        "title": "Choso – Jujutsu Kaisen Crying Death Painting Manga Poster",
+        "title": "Anime 031 – Choso Jujutsu Kaisen Crying Death Painting Manga Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-031.webp",
@@ -2499,7 +2499,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p208",
-        "title": "Madara Uchiha – Six Paths Sage Mode Naruto Anime Poster",
+        "title": "Anime 032 – Madara Uchiha Six Paths Sage Mode Naruto Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-032.webp",
@@ -2511,7 +2511,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p209",
-        "title": "Satoru Gojo – Blue Editorial Honored One JJK Poster",
+        "title": "Anime 033 – Satoru Gojo Blue Editorial Honored One JJK Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-033.webp",
@@ -2523,7 +2523,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p210",
-        "title": "Makima – Chainsaw Man Golden Ringed Eyes Editorial Poster",
+        "title": "Anime 034 – Makima Chainsaw Man Golden Ringed Eyes Editorial Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-034.webp",
@@ -2535,7 +2535,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p211",
-        "title": "Zenitsu Agatsuma – Praying Nichirin Sword Demon Slayer Poster",
+        "title": "Anime 035 – Zenitsu Agatsuma Praying Nichirin Sword Demon Slayer Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-035.webp",
@@ -2547,7 +2547,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p212",
-        "title": "Zenitsu Agatsuma – Thunder Breathing Lightning Anime Poster",
+        "title": "Anime 036 – Zenitsu Agatsuma Thunder Breathing Lightning Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-036.webp",
@@ -2559,7 +2559,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p213",
-        "title": "Zenitsu Agatsuma – Thunderclap and Flash Multi-Panel Poster",
+        "title": "Anime 037 – Zenitsu Agatsuma Thunderclap and Flash Multi-Panel Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-037.webp",
@@ -2571,7 +2571,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p214",
-        "title": "Zenitsu Agatsuma – Cyber Streetwear Yellow Demon Slayer Poster",
+        "title": "Anime 038 – Zenitsu Agatsuma Cyber Streetwear Yellow Demon Slayer Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-038.webp",
@@ -2583,7 +2583,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p215",
-        "title": "Nezuko Kamado – Cyber Neon Pink Streetwear Anime Poster",
+        "title": "Anime 039 – Nezuko Kamado Cyber Neon Pink Streetwear Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-039.webp",
@@ -2595,7 +2595,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p216",
-        "title": "Inosuke Hashibira – Dual Swords Cyber Blue Anime Poster",
+        "title": "Anime 040 – Inosuke Hashibira Dual Swords Cyber Blue Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-040.webp",
@@ -2607,7 +2607,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p217",
-        "title": "Zenitsu Agatsuma – Seventh Form Thunder God Anime Poster",
+        "title": "Anime 041 – Zenitsu Agatsuma Seventh Form Thunder God Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-041.webp",
@@ -2619,7 +2619,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p218",
-        "title": "Tanjiro Kamado – Cyber Streetwear Red Demon Slayer Poster",
+        "title": "Anime 042 – Tanjiro Kamado Cyber Streetwear Red Demon Slayer Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-042.webp",
@@ -2631,7 +2631,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p219",
-        "title": "Toji Fushiguro – Dark Zenin Cursed Spirit JJK Anime Poster",
+        "title": "Anime 043 – Toji Fushiguro Dark Zenin Cursed Spirit JJK Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-043.webp",
@@ -2643,7 +2643,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p220",
-        "title": "Trafalgar Law – 3 Billion Bounty Wanted One Piece Poster",
+        "title": "Anime 044 – Trafalgar Law 3 Billion Bounty Wanted One Piece Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-044.webp",
@@ -2655,7 +2655,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p221",
-        "title": "Roronoa Zoro – 320 Million Bounty Wanted One Piece Poster",
+        "title": "Anime 045 – Roronoa Zoro 320 Million Bounty Wanted One Piece Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-045.webp",
@@ -2667,7 +2667,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p222",
-        "title": "Monkey D. Luffy – Gear 5 Nika 3 Billion Bounty Poster",
+        "title": "Anime 046 – Monkey D. Luffy Gear 5 Nika 3 Billion Bounty Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-046.webp",
@@ -2679,7 +2679,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p223",
-        "title": "Vinsmoke Sanji – 1.2 Billion Bounty Wanted One Piece Poster",
+        "title": "Anime 047 – Vinsmoke Sanji 1.2 Billion Bounty Wanted One Piece Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-047.webp",
@@ -2691,7 +2691,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p224",
-        "title": "Portgas D. Ace – 500 Million Bounty Wanted One Piece Poster",
+        "title": "Anime 048 – Portgas D. Ace 500 Million Bounty Wanted One Piece Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-048.webp",
@@ -2703,7 +2703,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p225",
-        "title": "Satoru Gojo – The Honored One Awakening JJK Poster",
+        "title": "Anime 049 – Satoru Gojo The Honored One Awakening JJK Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-049.webp",
@@ -2715,7 +2715,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p226",
-        "title": "Choso – A Pintura Da Morte Red Graphic JJK Anime Poster",
+        "title": "Anime 050 – Choso A Pintura Da Morte Red Graphic JJK Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-050.webp",
@@ -2727,7 +2727,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p227",
-        "title": "Mikasa Ackerman – Survey Corps Dual Blades AoT Anime Poster",
+        "title": "Anime 051 – Mikasa Ackerman Survey Corps Dual Blades AoT Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-051.webp",
@@ -2739,7 +2739,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p228",
-        "title": "Eren Yeager – Founding Titan Duality Red AoT Anime Poster",
+        "title": "Anime 052 – Eren Yeager Founding Titan Duality Red AoT Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-052.webp",
@@ -2751,7 +2751,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p229",
-        "title": "Solo Leveling – Sung Jinwoo & Shadow Army Season 2 Poster",
+        "title": "Anime 053 – Solo Leveling Sung Jinwoo & Shadow Army Season 2 Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-053.webp",
@@ -2763,7 +2763,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p230",
-        "title": "Demon Slayer – Hashira & Main Cast Wheel Anime Poster",
+        "title": "Anime 054 – Demon Slayer Hashira & Main Cast Wheel Anime Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-054.webp",
@@ -2775,7 +2775,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p231",
-        "title": "Mahoraga – Divine General Shikigami Jujutsu Kaisen Poster",
+        "title": "Anime 055 – Mahoraga Divine General Shikigami Jujutsu Kaisen Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-055.webp",
@@ -2787,7 +2787,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p232",
-        "title": "Ryomen Sukuna – Malevolent Shrine Domain Handsign JJK Poster",
+        "title": "Anime 056 – Ryomen Sukuna Malevolent Shrine Domain Handsign JJK Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-056.webp",
@@ -2799,7 +2799,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p233",
-        "title": "Manjiro Sano – Invincible Mikey Tokyo Revengers Poster",
+        "title": "Anime 057 – Manjiro Sano Invincible Mikey Tokyo Revengers Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-057.webp",
@@ -2811,7 +2811,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p234",
-        "title": "Shigeo Kageyama – Mob Psycho 100 Psychedelic Retro Poster",
+        "title": "Anime 058 – Shigeo Kageyama Mob Psycho 100 Psychedelic Retro Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-058.webp",
@@ -2823,7 +2823,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p235",
-        "title": "Taro Sakamoto – Halftone Assassin Sakamoto Days Poster",
+        "title": "Anime 059 – Taro Sakamoto Halftone Assassin Sakamoto Days Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-059.webp",
@@ -2835,7 +2835,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p236",
-        "title": "Itachi Uchiha – Shadows of Sacrifice Anbu Naruto Poster",
+        "title": "Anime 060 – Itachi Uchiha Shadows of Sacrifice Anbu Naruto Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-060.webp",
@@ -2847,7 +2847,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p237",
-        "title": "Itachi Uchiha – Tsukuyomi & Clan Tragedy Naruto Poster",
+        "title": "Anime 061 – Itachi Uchiha Tsukuyomi & Clan Tragedy Naruto Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-061.webp",
@@ -2859,7 +2859,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p238",
-        "title": "Attack on Titan – The Rumbling Coordinate Path Art Poster",
+        "title": "Anime 062 – Attack on Titan The Rumbling Coordinate Path Art Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-062.webp",
@@ -2871,7 +2871,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p239",
-        "title": "Tokyo Revengers – Mikey vs Izana Tenjiku Showdown Poster",
+        "title": "Anime 063 – Tokyo Revengers Mikey vs Izana Tenjiku Showdown Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-063.webp",
@@ -2883,7 +2883,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p240",
-        "title": "Satoru Gojo – Domain Expansion Void Immeasurable Poster",
+        "title": "Anime 064 – Satoru Gojo Domain Expansion Void Immeasurable Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-064.webp",
@@ -2895,7 +2895,7 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p241",
-        "title": "Naruto Uzumaki – Sage Mode & Seventh Hokage Orange Poster",
+        "title": "Anime 065 – Naruto Uzumaki Sage Mode & Seventh Hokage Orange Poster",
         "category": "Anime",
         "basePrice": 49,
         "image": "/assets/anime/anime-065.webp",
