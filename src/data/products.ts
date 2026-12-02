@@ -19998,273 +19998,363 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p1264",
-        "title": "Quotes 102 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 102 – Red Bull Racing RB21 Max Verstappen #33 Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-102.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-102.webp"
+        "description": "Sharp matte-navy overhead telemetry print highlighting #33 Max Verstappen's Red Bull Racing Honda chassis and downforce specs.",
+        "label": "quotes-102.webp",
+        "seoTitle": "Red Bull Racing RB21 Max Verstappen #33 Top View F1 Poster",
+        "metaDescription": "Midnight-blue overhead Formula 1 engineering sheet profiling Max Verstappen #33 Red Bull Racing RB21 chassis and ground-effect specs.",
+        "seoAltText": "Overhead flat-lay motorsport print on deep slate navy framing Max Verstappen's #33 Red Bull Racing RB21 Formula 1 car bearing Honda and TAG Heuer sponsors above cream ground-effect race copy."
     },
     {
         "id": "p1265",
-        "title": "Quotes 103 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 103 – Cristiano Ronaldo One Bad Chapter Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-103.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-103.webp"
+        "description": "Dust-speckled noir monochrome reflection centering Cristiano Ronaldo gazing skyward beneath hopeful perseverance typography.",
+        "label": "quotes-103.webp",
+        "seoTitle": "Cristiano Ronaldo One Bad Chapter Noir Sky Quote Art Poster",
+        "metaDescription": "Moody vintage monochrome football wall art capturing Cristiano Ronaldo with closed eyes beneath One bad chapter doesn't mean your story is over.",
+        "seoAltText": "Scratch-textured matte-black portrait framing closed-eye Cristiano Ronaldo tilting his head skyward in a zipped track jacket beneath white serif text reading One bad chapter doesn't mean your story is over."
     },
     {
         "id": "p1266",
-        "title": "Quotes 104 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 104 – Apollo Creed No Tomorrow Rocky Boxing Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-104.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-104.webp"
+        "description": "Iconic star-spangled ring triumph featuring Apollo Creed raising a taped thumb beneath Rocky's legendary No Tomorrow battle cry.",
+        "label": "quotes-104.webp",
+        "seoTitle": "Apollo Creed Carl Weathers Rocky No Tomorrow Boxing Poster",
+        "metaDescription": "Vintage grainy ring portrait spotlighting Carl Weathers as Apollo Creed in Stars-and-Stripes trunks under There Is No Tomorrow.",
+        "seoAltText": "Textured retro boxing artwork profiling shirtless champion Apollo Creed in stars-and-stripes shorts holding up a taped fist thumbs-up beneath serif lettering reading THERE IS NO TOMORROW Apollo Creed."
     },
     {
         "id": "p1267",
-        "title": "Quotes 105 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 105 – Do Not Take Life So Seriously Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-105.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-105.webp"
+        "description": "Deadpan minimalist stone-gray wall art delivering the darkly witty reminder Do Not Take Life So Seriously You'll Never Make It Out Alive.",
+        "label": "quotes-105.webp",
+        "seoTitle": "Do Not Take Life So Seriously Humorous Type Quote Poster",
+        "metaDescription": "Clean modern warm-gray minimalist poster delivering bold charcoal humorous wisdom: Do not take life so seriously you'll never make it out alive.",
+        "seoAltText": "Minimalist light putty-gray typographic print filled cleanly with heavy black uppercase condensed type reading DO NOT TAKE LIFE SO SERIOUSLY YOU'LL NEVER MAKE IT OUT ALIVE."
     },
     {
         "id": "p1268",
-        "title": "Quotes 106 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 106 – Ferrari SF 26 Leclerc and Hamilton Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-106.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-106.webp"
+        "description": "Crisp cool-silver and scarlet 2026 Formula 1 graphic pairing Charles Leclerc #16 and Lewis Hamilton #44 alongside SF-26 livery views.",
+        "label": "quotes-106.webp",
+        "seoTitle": "Ferrari SF 26 Leclerc CL16 Hamilton LH44 Grey Red F1 Poster",
+        "metaDescription": "Modern silver-and-crimson Formula 1 print uniting Charles Leclerc #16 and Lewis Hamilton #44 around overhead and side SF-26 chassis art.",
+        "seoAltText": "Sleek silver-gray and crimson motorsport showcase featuring Scuderia Prancing Horse banner, SF-26 LH44 CL16 numerals, monochrome #16 overhead car inside a scarlet circle, #44 side car profile, and driver helmets inside FERRARI letters."
     },
     {
         "id": "p1269",
-        "title": "Quotes 107 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 107 – Madhavikkutty Dark Shawl Malayalam Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-107.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-107.webp"
+        "description": "Solemn charcoal portrait showing veiled writer Madhavikkutty smiling gently above poignant Malayalam lines on love outlasting memory.",
+        "label": "quotes-107.webp",
+        "seoTitle": "Madhavikkutty Pulchaadi Black Shawl Malayalam Prose Poster",
+        "metaDescription": "Moving black-and-ash literary tribute depicting Madhavikkutty in dark veil beside heartfelt Malayalam words on eternal heartfelt love.",
+        "seoAltText": "Somber charcoal watercolor portrait presenting veiled Madhavikkutty looking tenderly downward above deep shadow containing white Malayalam prose on unforgettable love credited to Madhavikkutty Pulchaadi."
     },
     {
         "id": "p1270",
-        "title": "Quotes 108 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 108 – Brad Pitt Not Over Until We Win Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-108.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-108.webp"
+        "description": "Sunlit minimalist portrait of Brad Pitt against a pale horizon beneath bold black optimism reading It's not over until we win.",
+        "label": "quotes-108.webp",
+        "seoTitle": "Brad Pitt White Tee Not Over Until We Win Motivation Poster",
+        "metaDescription": "Clean off-white motivational portrait capturing Brad Pitt glancing into coastal sunlight beneath bold Until We Win typography.",
+        "seoAltText": "Minimalist overcast cream portrait capturing white-T-shirt clad Brad Pitt gazing calmly toward the right horizon beneath clean heavy black typography reading it's not over until we win."
     },
     {
         "id": "p1271",
-        "title": "Quotes 109 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 109 – Cliff Booth Brad Pitt No Porsche Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-109.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-109.webp"
+        "description": "Golden Hollywood hills still capturing Cliff Booth in aviators and cigarette beneath irreverent risk-taking motivation No Risk No Porsche.",
+        "label": "quotes-109.webp",
+        "seoTitle": "Cliff Booth Brad Pitt No Risk No Porsche Hollywood Poster",
+        "metaDescription": "Warm sunlit retro cinema poster featuring Brad Pitt as Cliff Booth in aviators above sunny greenery under witty no risk no porsche text.",
+        "seoAltText": "Sun-drenched Once Upon a Time in Hollywood style outdoor still capturing shirtless Brad Pitt in tinted aviator sunglasses holding a cigarette in his lips beneath clean cream text no risk no porsche."
     },
     {
         "id": "p1272",
-        "title": "Quotes 110 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 110 – Loki TVA Dagger Moral Ambiguity Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-110.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-110.webp"
+        "description": "Moody TVA hallway shot capturing dagger-wielding Tom Hiddleston as Loki beside his thoughtful quote on good and bad.",
+        "label": "quotes-110.webp",
+        "seoTitle": "Loki Tom Hiddleston TVA Coat Moral Ambiguity Quote Poster",
+        "metaDescription": "Desaturated Time Variance Authority print framing dagger-holding Loki beside bold white reflection quote on good and evil.",
+        "seoAltText": "Desaturated TVA interior scene capturing dark-haired Tom Hiddleston as Loki striding in tan Variant jacket and necktie clutching a dagger beside tall cream typography quoting Loki on moral ambiguity."
     },
     {
         "id": "p1273",
-        "title": "Quotes 111 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 111 – Charles Leclerc Monza 7th Win Scrapbook Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-111.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-111.webp"
+        "description": "Vibrant grid-paper Formula 1 celebration uniting Charles Leclerc's Monaco and Monza victories with yellow cutout highlights and crown.",
+        "label": "quotes-111.webp",
+        "seoTitle": "Charles Leclerc Ferrari 7th Win Monza Monaco F1 Art Poster",
+        "metaDescription": "Energetic F1 grid-paper scrapbook celebrating Charles Leclerc's 7th Grand Prix win in Monza following Monaco in Scuderia Ferrari red.",
+        "seoAltText": "Vintage beige graph-paper Formula 1 collage framing smiling Charles Leclerc crowned with a sketched red diadem amid yellow-haloed podium celebrations, Ferrari flag wave, scarlet F1 car, and HE WINS IN MONZA headlines."
     },
     {
         "id": "p1274",
-        "title": "Quotes 112 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 112 – Sukuna I Will Evolve Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-112.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-112.webp"
+        "description": "Channel relentless anime determination with this high-contrast Jujutsu Kaisen Sukuna quote poster printed on crisp archival paper.",
+        "label": "quotes-112.webp",
+        "seoTitle": "Sukuna Jujutsu Kaisen Evolve Quote Poster",
+        "metaDescription": "Monochrome Jujutsu Kaisen Ryomen Sukuna poster with 'I will evolve until I die' motivational quote. Bold anime wall art for bedrooms and desks.",
+        "seoAltText": "Monochrome off-white Jujutsu Kaisen poster featuring four-armed Heian Ryomen Sukuna manga ink art above black lowercase quote text reading i have no prime i will evolve until i die and bottom-left KMKL stamp."
     },
     {
         "id": "p1275",
-        "title": "Quotes 113 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 113 – Varsha Ravi Jinninte Paper Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-113.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-113.webp"
+        "description": "Poignant Malayalam romance verse and vintage photo-strip artwork from Varsha Ravi's Jinninte Paper on deep midnight navy.",
+        "label": "quotes-113.webp",
+        "seoTitle": "Varsha Ravi Jinninte Paper Malayalam Poster",
+        "metaDescription": "Deep navy Malayalam typography poster from Jinninte Paper by Varsha Ravi with spiral photo strip snapshots and timeless romance verse.",
+        "seoAltText": "Midnight navy Malayalam quote poster titled Jinninte Paper by Varsha Ravi featuring monochrome spiral-bound photo snapshots of a bearded man and smiling woman above white Malayalam script reading Kaalam pinneyum theliyikkunnundu ninakku pakaram mattonnillennu."
     },
     {
         "id": "p1276",
-        "title": "Quotes 114 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 114 – Spider Lily Botanical Art Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-114.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-114.webp"
+        "description": "Bring serene Japanese seasonal elegance to your walls with this crimson Spider Lily Lycoris radiata botanical print.",
+        "label": "quotes-114.webp",
+        "seoTitle": "Red Spider Lily Botanical Japanese Poster",
+        "metaDescription": "Minimalist Japanese botanical poster showcasing crimson Lycoris radiata spider lilies in a dusty rose panel with autumn bloom typography.",
+        "seoAltText": "Cream minimalist Japanese botanical wall art poster displaying blooming red Lycoris radiata spider lilies inside a muted mauve panel labeled SPIDER LILY beside kanji text, katakana, and AUTUMN BLOOM."
     },
     {
         "id": "p1277",
-        "title": "Quotes 115 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 115 – Ippo Fall Seven Times Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-115.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-115.webp"
+        "description": "Unbreakable boxing resilience captured in a bold Hajime no Ippo inspirational poster for gyms and study corners.",
+        "label": "quotes-115.webp",
+        "seoTitle": "Hajime no Ippo Fall Seven Times Rise Eight Poster",
+        "metaDescription": "Dark boxing motivation poster featuring Ippo Makunouchi in red gloves alongside bold 'Fall Seven Times Rise Eight' inspirational typography.",
+        "seoAltText": "Matte black anime boxing poster depicting Ippo Makunouchi kneeling in red boxing gloves and white shorts next to warm beige stacked uppercase typography reading FALL SEVEN TIMES RISE EIGHT."
     },
     {
         "id": "p1278",
-        "title": "Quotes 116 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 116 – Malayalam Solitude Laughter Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-116.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-116.webp"
+        "description": "Reflective Malayalam typographic poster pairing moody portrait photography with poignant literary contemplation.",
+        "label": "quotes-116.webp",
+        "seoTitle": "Malayalam Solitude Laughter Quote Portrait Poster",
+        "metaDescription": "Evocative Malayalam poetry poster pairing a moody close-up monochrome portrait with a contemplative verse on laughter and solitude.",
+        "seoAltText": "Atmospheric dark Malayalam quote poster featuring a close-up portrait of a Malayali woman gazing sideways above delicate white Malayalam typography contrasting youthful dreams of laughter with quiet solitude."
     },
     {
         "id": "p1279",
-        "title": "Quotes 117 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 117 – Moneyball Watch Me Become Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-117.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-117.webp"
+        "description": "Underdog ambition on full display in this atmospheric Moneyball quote poster built for driven workspaces.",
+        "label": "quotes-117.webp",
+        "seoTitle": "Moneyball Watch Me Become Quote Stadium Poster",
+        "metaDescription": "Motivational Moneyball wall print featuring Brad Pitt as Billy Beane against blurred stadium greens with neon yellow 'watch me become' typography.",
+        "seoAltText": "Inspirational movie quote poster showing Brad Pitt as Billy Beane in a dark track jacket looking over his shoulder against dark emerald baseball stadium bokeh beneath bright chartreuse typography reading watch me become everything i said i would."
     },
     {
         "id": "p1280",
-        "title": "Quotes 118 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 118 – Red Bull RB20 Max Verstappen Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-118.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-118.webp"
+        "description": "Clean motorsports engineering print celebrating #1 Red Bull Racing precision and championship heritage.",
+        "label": "quotes-118.webp",
+        "seoTitle": "Max Verstappen Red Bull Racing #1 Spec Poster",
+        "metaDescription": "Crisp off-white Formula 1 side-profile poster showcasing Max Verstappen's #1 Oracle Red Bull Racing car with signature and constructor crests.",
+        "seoAltText": "Minimalist cream Formula 1 side-profile poster featuring bold navy rotated RED BULL lettering above Max Verstappen's #1 Oracle Red Bull Racing car illustration, driver autograph, Red Bull crest, and TAG Heuer badge."
     },
     {
         "id": "p1281",
-        "title": "Quotes 119 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 119 – Land Rover Defender 90 Matte V8 Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-119.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-119.webp"
+        "description": "Rugged V8 utility meets architectural stone texture in this matte graphite Land Rover Defender 90 spec poster.",
+        "label": "quotes-119.webp",
+        "seoTitle": "Land Rover Defender 90 Matte Graphite Frame Poster",
+        "metaDescription": "Textured slate-stone Land Rover Defender 90 V8 poster highlighting matte graphite bodywork, spare-wheel vignette, and 386 kW spec text.",
+        "seoAltText": "Vertical automotive poster set on a dark charcoal slate stone wall featuring a matte grey Land Rover Defender 90 plate 769 KAS angled beside a white-bordered rear spare-wheel detail vignette, DEFENDER 90 title, and white V8 performance specifications."
     },
     {
         "id": "p1282",
-        "title": "Quotes 120 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 120 – Vettam Mazhathullikal Umbrella Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-120.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-120.webp"
+        "description": "Beloved 2004 Malayalam comedy-drama nostalgia captured with Vettam lyric typography and timeless monsoon visuals.",
+        "label": "quotes-120.webp",
+        "seoTitle": "Vettam Dileep Bhavana Malayalam Lyric Poster",
+        "metaDescription": "Nostalgic Malayalam movie poster from Priyadarshan's Vettam pairing Dileep and Bhavana umbrella scenes with iconic lyric calligraphy.",
+        "seoAltText": "Monochrome and warm-toned Malayalam cinema collage poster for Vettam showing Dileep and Bhavana walking together beneath a black umbrella alongside the Malayalam title, Mazhathullikal Pozhinjeedumee lyric excerpt, and music credits."
     },
     {
         "id": "p1283",
-        "title": "Quotes 121 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 121 – K R Meera Love Quote Sketch Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-121.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-121.webp"
+        "description": "Thought-provoking Malayalam literary wall art uniting K. R. Meera's portrait sketch with notebook calligraphy.",
+        "label": "quotes-121.webp",
+        "seoTitle": "K R Meera Malayalam Notebook Quote Art Poster",
+        "metaDescription": "Ruled-notebook literary art poster featuring K. R. Meera's ink sketch portrait and Malayalam quote on unhealed wounds and love.",
+        "seoAltText": "Beige lined notebook sheet Malayalam quote poster showcasing a hand-drawn ink portrait of author K. R. Meera framed next to crisp Malayalam script reading Murivunangathavarkku snehathil aahladam anubhavappedukayilla and K R Meera attribution."
     },
     {
         "id": "p1284",
-        "title": "Quotes 122 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 122 – Don't Stress Skeleton Earth Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-122.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-122.webp"
+        "description": "Lighthearted cosmic perspective meets vintage botanical charm in this playful Don't Stress skeleton print.",
+        "label": "quotes-122.webp",
+        "seoTitle": "Don't Stress Skeleton Earth Retro Blush Poster",
+        "metaDescription": "Blush-pink retro quote poster pairing a dancing skeleton atop the globe with 'Don't Stress about the Dumb Shit' playful typography.",
+        "seoAltText": "Pastel dusty-rose framed humor quote poster showing a balancing skeleton with outstretched arms standing atop a rose-tinted globe amid four-point stars between maroon serif lettering reading Don't Stress above and about the Dumb Shit below."
     },
     {
         "id": "p1285",
-        "title": "Quotes 123 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 123 – McLaren Formula 1 No 4 Papaya Car Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-123.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-123.webp"
+        "description": "Crisp studio motorsports art featuring Lando Norris's #4 McLaren Formula 1 race car in signature papaya livery.",
+        "label": "quotes-123.webp",
+        "seoTitle": "McLaren Formula 1 #4 Papaya Side Profile Poster",
+        "metaDescription": "Minimalist white motorsport wall print showcasing Lando Norris's #4 McLaren Formula 1 car in iconic papaya livery with Chrome wheel covers.",
+        "seoAltText": "Rotated vertical studio white Formula 1 poster depicting Lando Norris's #4 McLaren papaya orange and carbon race car in full side profile with rainbow Chrome wheel covers and rotated MCLAREN F1 TEAM / FORMULA 1 TEAM branding."
     },
     {
         "id": "p1286",
-        "title": "Quotes 124 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 124 – Ayrton Senna Made in Brazil Tribute Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-124.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-124.webp"
+        "description": "High-impact crimson tribute celebrating three-time Formula 1 world champion Ayrton Senna and Brazilian racing pride.",
+        "label": "quotes-124.webp",
+        "seoTitle": "Ayrton Senna Made in Brazil McLaren F1 Poster",
+        "metaDescription": "Crimson Formula 1 tribute poster celebrating Ayrton Senna with portrait art, classic #27 McLaren racer, Brazilian flag, and signature.",
+        "seoAltText": "Deep crimson Formula 1 tribute collage featuring giant gold SENNA lettering, an illustrated portrait of Ayrton Senna, three black-and-white racing snapshots, classic #27 white-and-red McLaren waving the Brazil flag, Senna autograph, and MADE IN BRAZIL footer."
     },
     {
         "id": "p1287",
-        "title": "Quotes 125 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 125 – Life Is Better In Pink Cherries Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-125.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-125.webp"
+        "description": "Playful monochrome pink cherry art print designed for bright bedrooms, dressing spaces, and preppy gallery walls.",
+        "label": "quotes-125.webp",
+        "seoTitle": "Life Is Better In Pink Cherry Bow Aesthetic Poster",
+        "metaDescription": "Monochrome pastel pink aesthetic wall print featuring glossy twin cherries tied in a satin ribbon behind bold 'Life is better in pink' type.",
+        "seoAltText": "Pastel pink framed coquette aesthetic quote poster showcasing two shiny pink cherries suspended from a soft satin ribbon bow layered behind semi-transparent pale pink bold typography reading Life is better in pink."
     },
     {
         "id": "p1288",
-        "title": "Quotes 126 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 126 – American Psycho Malayalam Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-126.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-126.webp"
+        "description": "Gritty cinema grit meets Malayalam motivational wisdom in this atmospheric Patrick Bateman quote poster.",
+        "label": "quotes-126.webp",
+        "seoTitle": "American Psycho Patrick Bateman Malayalam Quote Poster",
+        "metaDescription": "Moody American Psycho quote poster pairing Christian Bale as Patrick Bateman with Malayalam resilience typography about starting again.",
+        "seoAltText": "Grey-toned cinematic quote poster depicting blood-streaked Christian Bale as Patrick Bateman in American Psycho wearing a white shirt and dark patterned tie beneath white Malayalam script reading Kashtappettu nediyathu nashtappedumbol manassil oru vingal aayirikkum BUT onnum avasaanathethu aayirikkilla."
     },
     {
         "id": "p1289",
-        "title": "Quotes 127 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 127 – Scuderia Ferrari No 16 F1 Side Profile Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-127.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-127.webp"
+        "description": "Architectural minimalism for Tifosi featuring Charles Leclerc's #16 Scuderia Ferrari racer in crisp studio profile.",
+        "label": "quotes-127.webp",
+        "seoTitle": "Scuderia Ferrari #16 Charles Leclerc White Spec Poster",
+        "metaDescription": "Clean off-white Formula 1 print of Charles Leclerc's #16 Scuderia Ferrari car in HP and UniCredit livery with Prancing Horse crest.",
+        "seoAltText": "Rotated vertical clean light-grey Formula 1 poster showcasing Charles Leclerc's #16 red Scuderia Ferrari race car in crisp side profile sporting HP, Shell, IBM, AWS, and UniCredit decals alongside the Scuderia shield and Chris Paul Design monogram."
     },
     {
         "id": "p1290",
-        "title": "Quotes 128 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 128 – Land Rover Defender 130 Obsidian Spec Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-128.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-128.webp"
+        "description": "Commanding presence meets clean technical typography in this matte obsidian Land Rover Defender 130 poster.",
+        "label": "quotes-128.webp",
+        "seoTitle": "Land Rover Defender 130 3.0L MHEV Black Spec Poster",
+        "metaDescription": "Monochrome grey automotive spec poster for the Land Rover Defender 130 featuring close-up wheel and grille triptych and 300 HP telemetry.",
+        "seoAltText": "Light grey bordered off-road SUV poster displaying a gloss black Land Rover Defender 130 parked before mountain silhouettes under three detail panels of the hood badge, matte black alloy wheel, and LED headlight above Defender 130 and 3.0L I6 MHEV 300 HP specs."
     },
     {
         "id": "p1291",
-        "title": "Quotes 129 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 129 – Brook One Piece It's My Soul Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-129.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-129.webp"
+        "description": "High-voltage Straw Hat attitude in a cyan-and-gold comic print celebrating One Piece Soul King Brook.",
+        "label": "quotes-129.webp",
+        "seoTitle": "Brook One Piece It's My Soul Comic Quote Poster",
+        "metaDescription": "Bold pop-art One Piece poster featuring Soul King Brook in cyan and purple with his iconic 'It's my soul!' quote in bright yellow lettering.",
+        "seoAltText": "Vibrant comic-book anime poster of One Piece musician Brook rendered in cyan ink wearing yellow heart-framed purple sunglasses on deep indigo behind bold gold text reading WHAT KEEPS ME ALIVE IN THE WORLD IS NEITHER BODILY ORGANS NOR MUSCLES - IT'S MY SOUL! - BROOK."
     },
     {
         "id": "p1292",
-        "title": "Quotes 130 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 130 – Drink Coca-Cola Vintage 1886 Retro Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-130.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-130.webp"
+        "description": "Timeless Americana soda fountain nostalgia in a distressed red-and-cream vintage Coca-Cola print.",
+        "label": "quotes-130.webp",
+        "seoTitle": "Drink Coca-Cola Vintage 1886 Retro Ad Wall Poster",
+        "metaDescription": "Classic red-and-cream retro Coca-Cola poster showcasing an illustrated glass contour bottle, 6 for 25c starburst badge, and 1886 origin story.",
+        "seoAltText": "Retro cream-and-crimson Coca-Cola advertisement print framed by red-and-white checkerboards around a centered glass bottle, script Drink Coca-Cola headline, The Pause That Refreshes slogan, -17% 6 for 25 cents starburst, and 1886 Atlanta history footer."
     },
     {
         "id": "p1293",
-        "title": "Quotes 131 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 131 – The Butterfly Effect Chaos Theory Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-131.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-131.webp"
+        "description": "Striking cobalt motion artwork pairing a streaking swallowtail butterfly with Chaos Theory definition typography.",
+        "label": "quotes-131.webp",
+        "seoTitle": "The Butterfly Effect Cobalt Chaos Theory Art Poster",
+        "metaDescription": "Minimalist white art print of a cobalt-blue swallowtail butterfly streaking across paper alongside echoed typography and Chaos Theory definition.",
+        "seoAltText": "Minimalist off-white art poster featuring stenciled cobalt-blue headline THE BUTTERFLY EFFECT with fading echoed fourth line above a detailed blue swallowtail butterfly dragging diagonal painted speed streaks beside a compact Chaos Theory definition."
     },
     {
         "id": "p1294",
