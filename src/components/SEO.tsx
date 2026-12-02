@@ -3,16 +3,18 @@ import React, { useEffect } from 'react';
 interface SEOProps {
   title: string;
   description: string;
+  keywords?: string;
   canonicalUrl?: string;
   image?: string;
   type?: 'website' | 'article' | 'product';
-  jsonLd?: Record<string, any>;
+  jsonLd?: Record<string, unknown>;
   noindex?: boolean;
 }
 
 export const SEO: React.FC<SEOProps> = ({
   title,
   description,
+  keywords,
   canonicalUrl = 'https://wallifystore.in',
   image = 'https://wallifystore.in/wallify-logo.jpg',
   type = 'website',
@@ -31,6 +33,17 @@ export const SEO: React.FC<SEOProps> = ({
       document.head.appendChild(metaDesc);
     }
     metaDesc.setAttribute('content', description);
+
+    // 2b. Meta keywords (when provided)
+    if (keywords) {
+      let metaKeywords = document.querySelector('meta[name="keywords"]');
+      if (!metaKeywords) {
+        metaKeywords = document.createElement('meta');
+        metaKeywords.setAttribute('name', 'keywords');
+        document.head.appendChild(metaKeywords);
+      }
+      metaKeywords.setAttribute('content', keywords);
+    }
 
     // 3. Robots meta
     let metaRobots = document.querySelector('meta[name="robots"]');
@@ -118,7 +131,7 @@ export const SEO: React.FC<SEOProps> = ({
     } else if (scriptTag) {
       scriptTag.remove();
     }
-  }, [title, description, canonicalUrl, image, type, jsonLd, noindex]);
+  }, [title, description, keywords, canonicalUrl, image, type, jsonLd, noindex]);
 
   return null;
 };

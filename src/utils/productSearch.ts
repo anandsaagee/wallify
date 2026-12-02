@@ -2,8 +2,8 @@ import { products, ProductItem } from '../data/products';
 
 const CATEGORY_ALIASES: Record<string, readonly string[]> = {
   Automotive: ['car', 'cars', 'auto', 'automobile', 'automobiles', 'supercar', 'supercars', 'vehicle', 'motorsport', 'jdm'],
-  Mollywood: ['malayalam', 'kerala'],
-  Tamil: ['kollywood', 'tamil'],
+  Mollywood: ['malayalam', 'kerala', 'movie', 'movies', 'film', 'films', 'cinema'],
+  Tamil: ['kollywood', 'tamil', 'movie', 'movies', 'film', 'films', 'cinema'],
   Hollywood: ['movie', 'movies', 'film', 'films', 'cinema'],
   Football: ['soccer', 'football'],
   Quotes: ['quote', 'quotes', 'motivation', 'motivational', 'mindset'],
@@ -23,7 +23,27 @@ const TOKEN_SYNONYMS: Record<string, readonly string[]> = {
   mammukka: ['mammootty'],
   ikkaka: ['mammootty'],
   fafa: ['fahadh'],
+  malayalm: ['malayalam'],
+  molywood: ['mollywood'],
+  mohanlaal: ['mohanlal'],
+  mammoty: ['mammootty'],
+  mamootty: ['mammootty'],
+  wallposter: ['wall', 'poster'],
+  wallposters: ['wall', 'poster'],
 };
+
+const STOP_WORDS = new Set(['for', 'the', 'a', 'an', 'of', 'in', 'on', 'to', 'and', 'with']);
+const STORE_CONTEXT_TERMS = new Set([
+  'wall',
+  'walls',
+  'wallposter',
+  'wallposters',
+  'room',
+  'makeover',
+  'decor',
+  'poster',
+  'posters',
+]);
 
 interface IndexedField {
   padded: string;
@@ -160,10 +180,14 @@ function parseQuery(rawQuery: string): {
   }
 
   if (tokens.length === 0) return null;
+
+  const contentTokens = tokens.filter((t) => !STOP_WORDS.has(t.compact));
+  const activeTokens = contentTokens.length > 0 ? contentTokens : tokens;
+
   return {
-    tokens,
-    phraseSpaced: tokens.map((t) => t.spaced).join(' '),
-    phraseCompact: tokens.map((t) => t.compact).join(''),
+    tokens: activeTokens,
+    phraseSpaced: activeTokens.map((t) => t.spaced).join(' '),
+    phraseCompact: activeTokens.map((t) => t.compact).join(''),
   };
 }
 
@@ -275,7 +299,15 @@ function scoreEntry(
     );
 
     const best = Math.max(scCode, scPrimary, scSeo, scCat, scDetail);
-    if (best === 0) return 0;
+    if (best === 0) {
+      if (STORE_CONTEXT_TERMS.has(token.compact)) {
+        allPrimary = false;
+        allPrimaryOrCategory = false;
+        total += 8;
+        continue;
+      }
+      return 0;
+    }
 
     if (scCode === 0 && scPrimary === 0 && scSeo === 0) {
       allPrimary = false;

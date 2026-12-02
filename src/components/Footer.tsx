@@ -25,9 +25,10 @@ export const Footer: React.FC = () => {
         {/* SEO Content Block */}
         <div className="max-w-2xl text-center px-2">
           <p className="font-body text-xs text-muted leading-relaxed">
-            Looking for premium aesthetic wall posters to elevate your bedroom or hostel setup?
-            At Wallify Store, we deliver museum-quality, HD wall posters across Kerala and all of India.
-            Anime, JDM, movie, and custom posters on fade-resistant thick paper with vibrant colours and fast delivery.
+            Planning a room makeover with aesthetic movie posters for wall decor in your bedroom or hostel?
+            At Wallify Store, we deliver museum-quality HD wall posters across Kerala and India — from iconic
+            Malayalam movie posters and Mollywood prints starring Mohanlal and Mammootty to Anime, JDM cars,
+            and custom posters on fade-resistant 300 GSM paper.
           </p>
         </div>
 
@@ -39,11 +40,11 @@ export const Footer: React.FC = () => {
           <span className="text-gray-300">Explore:</span>
           <a href="/category/anime" className="hover:text-primary transition-colors hover:underline">Anime Posters</a>
           <span className="text-gray-300">•</span>
-          <a href="/category/hollywood" className="hover:text-primary transition-colors hover:underline">Cinema &amp; Hollywood</a>
+          <a href="/category/hollywood" className="hover:text-primary transition-colors hover:underline">Movie Posters for Wall</a>
           <span className="text-gray-300">•</span>
           <a href="/category/automotive" className="hover:text-primary transition-colors hover:underline">JDM &amp; Supercars</a>
           <span className="text-gray-300">•</span>
-          <a href="/category/mollywood" className="hover:text-primary transition-colors hover:underline">Malayalam Posters</a>
+          <a href="/category/mollywood" className="hover:text-primary transition-colors hover:underline">Malayalam Movie &amp; Mollywood Posters</a>
           <span className="text-gray-300">•</span>
           <a href="/category/football" className="hover:text-primary transition-colors hover:underline">Football Art</a>
           <span className="text-gray-300">•</span>

@@ -313,6 +313,7 @@ const AppContent: React.FC = () => {
       <SEO 
         title={activeCategorySeo.metaTitle}
         description={activeCategorySeo.metaDescription}
+        keywords={activeCategorySeo.metaKeywords}
         canonicalUrl={categoryCanonicalUrl}
         type="website"
         jsonLd={seoJsonLd}

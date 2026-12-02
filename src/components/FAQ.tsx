@@ -18,9 +18,9 @@ export const FAQS: FAQItem[] = [
       'You have complete flexibility! You can order posters unframed or with our sleek, lightweight matte black frames featuring shatterproof crystal-clear acrylic glass. Framing add-ons are available for A5 (+₹299) and A4 (+₹399) sizes and come ready to hang.',
   },
   {
-    question: 'What sizes are available?',
+    question: 'What sizes are available for room makeover wall posters?',
     answer:
-      'We offer 4 popular sizes: A6 (10.5 × 14.8 cm, ₹29) for phone cases and desk shelves; A5 (14.8 × 21 cm, ₹49) for compact collages; A4 (21 × 29.7 cm, ₹79) – our most popular room decor size; and A3 (29.7 × 42 cm, ₹149) for bold statement walls.',
+      'We offer 4 popular sizes for bedroom and hostel room makeovers: A6 (10.5 × 14.8 cm, ₹29) for phone cases and desk shelves; A5 (14.8 × 21 cm, ₹49) for compact collages; A4 (21 × 29.7 cm, ₹79) – our most popular size for movie posters for wall grids; and A3 (29.7 × 42 cm, ₹149) for statement Malayalam movie posters, Mohanlal, Mammootty, anime, and car prints.',
   },
   {
     question: 'How do bulk offers and free posters work?',

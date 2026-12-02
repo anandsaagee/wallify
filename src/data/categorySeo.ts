@@ -4,6 +4,7 @@ export interface CategorySeoData {
   h1: string;
   metaTitle: string;
   metaDescription: string;
+  metaKeywords?: string;
   snippet: string;
 }
 
@@ -12,11 +13,13 @@ export const CATEGORY_SEO: Record<string, CategorySeoData> = {
     name: 'All',
     slug: '',
     h1: 'Premium Wall Posters',
-    metaTitle: 'WallifyStore – Premium Anime, Film & Car Wall Posters Online India',
+    metaTitle: 'WallifyStore – Malayalam Movie, Anime & Car Wall Posters Online India',
     metaDescription:
-      'Shop premium HD wall posters in India. High quality 300 GSM fade-resistant matte prints across Anime, Cars, Movies, Sports & Quotes. Fast Kerala delivery & bulk discounts!',
+      'Shop Malayalam movie posters, Mohanlal & Mammootty Mollywood prints, anime & car movie posters for wall and room makeover. 300 GSM matte finish, fast Kerala delivery!',
+    metaKeywords:
+      'malayalam movie posters, movie posters for wall, malayalam movie wallposters, wall posters malayalam movie, malayalam posters room, room makeover wall posters malayalam movie, mollywood posters, mohanlal, mammootty, anime posters, car posters',
     snippet:
-      "Transform your space with India's highest quality HD posters. Printed on thick, glare-free 300 GSM paper with vibrant archival inks.",
+      "Transform your room makeover with India's sharpest HD movie posters for wall decor — spanning Malayalam movie posters, Mohanlal & Mammootty Mollywood classics, anime, and supercars.",
   },
   Anime: {
     name: 'Anime',
@@ -41,22 +44,26 @@ export const CATEGORY_SEO: Record<string, CategorySeoData> = {
   Mollywood: {
     name: 'Mollywood',
     slug: 'mollywood',
-    h1: 'Premium Malayalam Movie Wall Posters',
-    metaTitle: 'Malayalam Movie Posters Online – Classic & New Mollywood Wall Art | WallifyStore',
+    h1: 'Malayalam Movie & Mollywood Wall Posters',
+    metaTitle: 'Malayalam Movie Posters – Mohanlal & Mammootty Wall Posters | WallifyStore',
     metaDescription:
-      'Celebrate Kerala cinema with premium Malayalam movie posters. Featuring Mohanlal, Mammootty, classic cult hits, and modern Mollywood masterpieces in HD quality.',
+      'Shop Malayalam movie posters, Mollywood posters featuring Mohanlal & Mammootty, and movie posters for wall & room makeover in 300 GSM HD matte finish.',
+    metaKeywords:
+      'malayalam movie posters, malayalam movie wallposters, wall posters malayalam movie, malayalam posters room, room makeover wall posters malayalam movie, mollywood posters, mohanlal posters, mammootty posters, movie posters for wall',
     snippet:
-      'Tribute to god’s own cinema. Timeless Mohanlal, Mammootty, and modern Mollywood cult classics crafted with nostalgic artistic precision.',
+      'Shop iconic Malayalam movie posters for wall decor and room makeovers. Featuring Mohanlal, Mammootty, Fahadh Faasil, Dulquer Salmaan, and timeless Mollywood cult classics on 300 GSM matte paper.',
   },
   Hollywood: {
     name: 'Hollywood',
     slug: 'hollywood',
     h1: 'Premium Hollywood & Cinema Posters',
-    metaTitle: 'Hollywood Movie Posters Online – Classic Film & Blockbuster Wall Art | WallifyStore',
+    metaTitle: 'Movie Posters for Wall – Classic & Modern Hollywood Wall Art | WallifyStore',
     metaDescription:
-      'Discover vintage and modern Hollywood movie posters. From Godfather, Pulp Fiction, Christopher Nolan, and Fight Club to Marvel and DC superheroes in premium print.',
+      'Discover vintage and modern movie posters for wall & room makeover. From Godfather, Pulp Fiction, Christopher Nolan, and Fight Club to Marvel and DC prints.',
+    metaKeywords:
+      'movie posters for wall, hollywood movie posters, room makeover wall posters, cinema wall art india',
     snippet:
-      'Iconic cinema for true cinephiles. Relive greatest films, cinematic masterpieces, and cult favorites framed for your home theater or room.',
+      'Iconic cinema for true cinephiles. Relive greatest films, movie posters for wall makeovers, and cult favorites framed for your home theater or room.',
   },
   Football: {
     name: 'Football',
