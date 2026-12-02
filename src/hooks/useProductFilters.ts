@@ -1,6 +1,12 @@
 import { useState, useMemo, useCallback, useEffect } from 'react';
-import { products } from '../data/products';
+import { products, ProductItem } from '../data/products';
 import { CATEGORIES } from '../data/config';
+import { searchProducts } from '../utils/productSearch';
+
+function getInitialSearchQuery(): string {
+  if (typeof window === 'undefined') return '';
+  return new URLSearchParams(window.location.search).get('search') || '';
+}
 
 // Detect category from URL on initial load or popstate
 function getInitialCategory(): string {
@@ -37,7 +43,13 @@ function shuffleArray<T>(array: T[]): T[] {
 export function useProductFilters() {
   const [selectedCategory, setSelectedCategory] = useState<string>(getInitialCategory);
   const [selectedSize, setSelectedSize] = useState('All');
-  const [searchQuery, setSearchQuery] = useState('');
+  const [searchQuery, setSearchQueryState] = useState<string>(getInitialSearchQuery);
+  const [pinnedProductId, setPinnedProductId] = useState<string | null>(null);
+
+  const setSearchQuery = useCallback((nextQuery: string) => {
+    setSearchQueryState(nextQuery);
+    setPinnedProductId(null);
+  }, []);
 
   // Sync category on browser back / forward navigation
   useEffect(() => {
@@ -49,26 +61,27 @@ export function useProductFilters() {
   }, []);
 
   const filteredProducts = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
-    const filtered = products.filter((p) => {
-      const matchesCategory = selectedCategory === 'All' || p.category === selectedCategory;
-      const matchesSearch =
-        !q ||
-        p.title.toLowerCase().includes(q) ||
-        p.category.toLowerCase().includes(q) ||
-        (p.seoTitle && p.seoTitle.toLowerCase().includes(q)) ||
-        (p.description && p.description.toLowerCase().includes(q)) ||
-        (p.seoAltText && p.seoAltText.toLowerCase().includes(q));
+    const q = searchQuery.trim();
+    if (q.length > 0) {
+      return searchProducts(q, {
+        categoryFilter: selectedCategory,
+        activeCategory: selectedCategory,
+        pinnedProductId,
+      });
+    }
 
-      return matchesCategory && matchesSearch;
-    });
+    const filtered =
+      selectedCategory === 'All'
+        ? products
+        : products.filter((p) => p.category === selectedCategory);
 
-    // Randomize the order every time filters change
+    // Randomize browsing order when no search query is active
     return shuffleArray(filtered);
-  }, [selectedCategory, searchQuery]);
+  }, [selectedCategory, searchQuery, pinnedProductId]);
 
   const handleClearFilters = useCallback(() => {
-    setSearchQuery('');
+    setSearchQueryState('');
+    setPinnedProductId(null);
     setSelectedCategory('All');
     setSelectedSize('All');
     if (window.location.pathname !== '/') {
@@ -85,6 +98,17 @@ export function useProductFilters() {
     }
   }, []);
 
+  const applySearchSuggestion = useCallback(
+    (product: ProductItem, nextQuery: string) => {
+      setSearchQueryState(nextQuery);
+      setPinnedProductId(product.id);
+      if (selectedCategory !== 'All' && product.category !== selectedCategory) {
+        handleSetSelectedCategory('All');
+      }
+    },
+    [selectedCategory, handleSetSelectedCategory]
+  );
+
   return {
     selectedCategory,
     setSelectedCategory: handleSetSelectedCategory,
@@ -92,6 +116,7 @@ export function useProductFilters() {
     setSelectedSize,
     searchQuery,
     setSearchQuery,
+    applySearchSuggestion,
     filteredProducts,
     handleClearFilters
   };

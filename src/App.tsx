@@ -23,6 +23,8 @@ import { Search, X, Gift, ShoppingBag } from 'lucide-react';
 import { trackProductClick } from './utils/bestSellerTracker';
 import { getCleanPosterName, getProductSlug } from './utils/seoHelpers';
 import { getImageUrl } from './utils/imageUrl';
+import { FALLBACK_IMAGE } from './data/config';
+import { getSearchSuggestions, SearchSuggestion } from './utils/productSearch';
 
 type View = 'store' | 'checkout' | 'content-policy';
 
@@ -76,6 +78,31 @@ function getInitialProduct(): ProductData | null {
   return null;
 }
 
+const SuggestionThumbnail: React.FC<{ src: string; alt?: string }> = ({ src, alt = '' }) => {
+  const [imgSrc, setImgSrc] = useState(() => getImageUrl(src, { width: 120 }));
+  const [loaded, setLoaded] = useState(false);
+
+  return (
+    <div className="w-10 shrink-0 aspect-[3/4] rounded-lg overflow-hidden bg-black/5 border border-black/[0.06] relative">
+      {!loaded && <div className="absolute inset-0 bg-black/[0.06] animate-pulse" aria-hidden="true" />}
+      <img
+        src={imgSrc}
+        alt={alt}
+        loading="eager"
+        decoding="async"
+        onLoad={() => setLoaded(true)}
+        onError={() => {
+          if (imgSrc !== FALLBACK_IMAGE) {
+            setImgSrc(FALLBACK_IMAGE);
+          }
+          setLoaded(true);
+        }}
+        className={`w-full h-full object-cover transition-opacity duration-150 ${loaded ? 'opacity-100' : 'opacity-0'}`}
+      />
+    </div>
+  );
+};
+
 const AppContent: React.FC = () => {
   const [view, setView] = useState<View>(getInitialView);
   const { totals } = useCart();
@@ -83,10 +110,9 @@ const AppContent: React.FC = () => {
   const {
     selectedCategory,
     setSelectedCategory,
-    selectedSize,
-    setSelectedSize,
     searchQuery,
     setSearchQuery,
+    applySearchSuggestion,
     filteredProducts,
     handleClearFilters
   } = useProductFilters();
@@ -100,42 +126,33 @@ const AppContent: React.FC = () => {
   const [showSuggestions, setShowSuggestions] = useState(false);
   const [activeSuggestion, setActiveSuggestion] = useState(-1);
   const searchContainerRef = useRef<HTMLDivElement>(null);
+  const searchInputRef = useRef<HTMLInputElement>(null);
 
-  // Build suggestions from the full product list (not filtered) so users can discover
-  const suggestions = useMemo(() => {
-    const q = searchQuery.trim().toLowerCase();
-    if (!q || q.length < 2) return [];
-    const seen = new Set<string>();
-    const results: Array<{ label: string; product: typeof products[0] }> = [];
-    for (const p of products) {
-      if (results.length >= 8) break;
-      // Prefer seoTitle as the display label (more descriptive than raw title)
-      const label = (p.seoTitle || p.title).replace(/\s+–\s+.*$/, '').trim();
-      if (seen.has(label)) continue;
-      const haystack = [
-        p.title,
-        p.seoTitle || '',
-        p.description || '',
-        p.seoAltText || '',
-        p.category,
-      ].join(' ').toLowerCase();
-      if (haystack.includes(q)) {
-        seen.add(label);
-        results.push({ label, product: p });
-      }
-    }
-    return results;
-  }, [searchQuery]);
+  // Build ranked suggestions from the full product catalog
+  const suggestions = useMemo(
+    () => getSearchSuggestions(searchQuery, selectedCategory, 8),
+    [searchQuery, selectedCategory]
+  );
 
-  // Close suggestions when clicking outside
+  const handleSelectSuggestion = useCallback(
+    (suggestion: SearchSuggestion) => {
+      applySearchSuggestion(suggestion.product, suggestion.displayTitle);
+      setShowSuggestions(false);
+      setActiveSuggestion(-1);
+      searchInputRef.current?.blur();
+    },
+    [applySearchSuggestion]
+  );
+
+  // Close suggestions when tapping or clicking outside
   useEffect(() => {
-    const handleClickOutside = (e: MouseEvent) => {
+    const handleClickOutside = (e: PointerEvent) => {
       if (searchContainerRef.current && !searchContainerRef.current.contains(e.target as Node)) {
         setShowSuggestions(false);
       }
     };
-    document.addEventListener('mousedown', handleClickOutside);
-    return () => document.removeEventListener('mousedown', handleClickOutside);
+    document.addEventListener('pointerdown', handleClickOutside);
+    return () => document.removeEventListener('pointerdown', handleClickOutside);
   }, []);
 
   const handleAddedToCart = useCallback((product: ProductData, sizeLabel: string) => {
@@ -388,6 +405,7 @@ const AppContent: React.FC = () => {
                   <div className="relative">
                     <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-black/50 pointer-events-none" />
                     <input
+                      ref={searchInputRef}
                       id="poster-search"
                       type="search"
                       placeholder="Search posters by name, style, or theme..."
@@ -400,6 +418,22 @@ const AppContent: React.FC = () => {
                       }}
                       onFocus={() => searchQuery.trim().length >= 2 && setShowSuggestions(true)}
                       onKeyDown={(e) => {
+                        if (e.key === 'Escape') {
+                          setShowSuggestions(false);
+                          setActiveSuggestion(-1);
+                          return;
+                        }
+                        if (e.key === 'Enter') {
+                          if (showSuggestions && activeSuggestion >= 0 && suggestions[activeSuggestion]) {
+                            e.preventDefault();
+                            handleSelectSuggestion(suggestions[activeSuggestion]);
+                          } else {
+                            setShowSuggestions(false);
+                            setActiveSuggestion(-1);
+                            searchInputRef.current?.blur();
+                          }
+                          return;
+                        }
                         if (!showSuggestions || suggestions.length === 0) return;
                         if (e.key === 'ArrowDown') {
                           e.preventDefault();
@@ -407,21 +441,19 @@ const AppContent: React.FC = () => {
                         } else if (e.key === 'ArrowUp') {
                           e.preventDefault();
                           setActiveSuggestion((prev) => Math.max(prev - 1, -1));
-                        } else if (e.key === 'Enter' && activeSuggestion >= 0) {
-                          e.preventDefault();
-                          setSearchQuery(suggestions[activeSuggestion].label);
-                          setShowSuggestions(false);
-                          setActiveSuggestion(-1);
-                        } else if (e.key === 'Escape') {
-                          setShowSuggestions(false);
-                          setActiveSuggestion(-1);
                         }
                       }}
                       className="w-full pl-10 pr-10 py-3 text-sm rounded-2xl bg-black/[0.04] border border-black/10 text-black placeholder:text-black/40 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors"
                     />
                     {searchQuery && (
                       <button
-                        onClick={() => { setSearchQuery(''); setShowSuggestions(false); }}
+                        type="button"
+                        onClick={() => {
+                          setSearchQuery('');
+                          setShowSuggestions(false);
+                          setActiveSuggestion(-1);
+                          searchInputRef.current?.focus();
+                        }}
                         className="absolute right-3 top-1/2 -translate-y-1/2"
                         aria-label="Clear search"
                       >
@@ -434,39 +466,34 @@ const AppContent: React.FC = () => {
                       <div
                         role="listbox"
                         aria-label="Search suggestions"
-                        className="absolute left-0 right-0 top-full mt-1.5 z-50 bg-white border border-black/10 rounded-2xl shadow-[0_8px_32px_rgba(0,0,0,0.12)] overflow-hidden"
+                        className="absolute left-0 right-0 top-full mt-1.5 z-50 bg-white border border-black/10 rounded-2xl shadow-[0_8px_32px_rgba(0,0,0,0.12)] overflow-y-auto max-h-[60vh] overscroll-contain"
                       >
                         <p className="px-3.5 pt-2.5 pb-1 text-[10px] font-bold uppercase tracking-widest text-black/40">
                           Matching Posters
                         </p>
                         {suggestions.map((s, i) => (
                           <button
-                            key={i}
+                            key={s.product.id}
+                            type="button"
                             role="option"
                             aria-selected={i === activeSuggestion}
-                            onMouseDown={(e) => {
-                              e.preventDefault();
-                              setSearchQuery(s.label);
-                              setShowSuggestions(false);
-                              setActiveSuggestion(-1);
-                            }}
+                            onMouseDown={(e) => e.preventDefault()}
+                            onClick={() => handleSelectSuggestion(s)}
                             className={`w-full flex items-center gap-3 px-3.5 py-2 text-left transition-colors ${
                               i === activeSuggestion
                                 ? 'bg-primary/10 text-black'
                                 : 'hover:bg-black/[0.04] text-black/80'
                             }`}
                           >
-                            <div className="w-10 h-12 rounded-lg overflow-hidden shrink-0 bg-black/5 border border-black/[0.06]">
-                              <img
-                                src={getImageUrl(s.product.image, { width: 80 })}
-                                alt=""
-                                className="w-full h-full object-cover"
-                                loading="lazy"
-                              />
-                            </div>
+                            <SuggestionThumbnail
+                              key={s.product.id}
+                              src={s.product.image}
+                            />
                             <div className="min-w-0 flex-1">
-                              <p className="text-sm font-semibold truncate leading-tight">{s.label}</p>
-                              <p className="text-[11px] text-black/40 font-medium">{s.product.category}</p>
+                              <p className="text-sm font-semibold truncate leading-tight">{s.displayTitle}</p>
+                              <p className="text-[11px] text-black/45 font-medium truncate">
+                                {s.product.category} · {s.idCode}
+                              </p>
                             </div>
                             <Search className="w-3.5 h-3.5 text-black/20 shrink-0" />
                           </button>
@@ -516,7 +543,7 @@ const AppContent: React.FC = () => {
           className="fixed top-20 left-1/2 z-[90] flex items-center gap-3 px-4 py-3 bg-white border-2 border-primary rounded-2xl shadow-[0_12px_40px_rgba(0,0,0,0.18)] backdrop-blur-xl animate-toastIn max-w-[92vw]"
         >
           <div className="w-8 h-10 rounded-lg overflow-hidden bg-surface border border-black/10 shrink-0">
-            <img src={cartToast.image} alt={cartToast.title} className="w-full h-full object-cover" />
+            <img src={getImageUrl(cartToast.image, { width: 120 })} alt={cartToast.title} className="w-full h-full object-cover" />
           </div>
           <div className="text-left min-w-0 pr-1">
             <p className="text-xs font-black text-black flex items-center gap-1.5">
