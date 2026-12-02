@@ -11238,183 +11238,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p533",
-        "title": "Football 071 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 071 – Trent Alexander-Arnold Liverpool Star Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-071.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-071.webp"
+        "description": "Street-art wall poster showcasing Liverpool defender Trent Alexander-Arnold celebrating in red-and-yellow textured colors.",
+        "label": "football-071.webp",
+        "seoTitle": "Trent Alexander-Arnold Liverpool FC Graffiti Art Poster",
+        "metaDescription": "High-energy yellow, red, and black collage of Liverpool right-back Trent Alexander-Arnold celebrating in LFC home red.",
+        "seoAltText": "Gritty textured red, yellow, and charcoal poster featuring Trent Alexander-Arnold pointing toward the viewer with his tongue out in a red Liverpool Standard Chartered jersey with No Room For Racism sleeve badge, paired with TRENT ARNOLD yellow lettering, giant red STAR background text, the Liverpool crest, and a short biography."
     },
     {
         "id": "p534",
-        "title": "Football 072 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 072 – Lamine Yamal Spain #19 Euro Rising Star Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-072.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-072.webp"
+        "description": "Modern graphic poster celebrating Spanish prodigy Lamine Yamal in the #19 red-and-gold Spain national team kit.",
+        "label": "football-072.webp",
+        "seoTitle": "Lamine Yamal Spain #19 Red Grey Graphic Football Poster",
+        "metaDescription": "Sleek gray and red poster pairing Lamine Yamal's #19 Spain portrait with a dynamic match dribbling cutout.",
+        "seoAltText": "Clean cool-gray graphic poster with a bold vertical red band framing Lamine Yamal in his red-and-gold Adidas Spain #19 jersey in close upper-body profile above a dynamic full-length action shot dribbling a football in blue shorts, with the Spanish crest top right and vertical red LAMINE YAMAL text."
     },
     {
         "id": "p535",
-        "title": "Football 073 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 073 – Ronaldo Nazario Brazil #9 Phenomenon Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-073.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-073.webp"
+        "description": "Torn-paper retro tribute celebrating Brazilian icon Ronaldo Nazário in his iconic France 98 yellow #9 shirt.",
+        "label": "football-073.webp",
+        "seoTitle": "Ronaldo Nazario Brazil #9 France 98 Phenomenon Poster",
+        "metaDescription": "Ripped-paper tribute featuring Brazil legend Ronaldo Nazário in his 1998 #9 jersey beneath THE PHENOMENON lettering.",
+        "seoAltText": "Torn-paper graphic poster topped by bright yellow condensed THE PHENOMENON and A DAZN ORIGINAL typography showing Brazilian striker Ronaldo smiling joyfully with one finger raised in his yellow FIFA World Cup France 98 Brazil #9 jersey with blue-and-silver boots slung over his left shoulder."
     },
     {
         "id": "p536",
-        "title": "Football 074 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 074 – Diego Maradona Argentina #10 Tribute Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-074.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-074.webp"
+        "description": "Heritage Argentina tribute poster honoring Diego Maradona's legendary #10 legacy with vintage AFA and Albiceleste details.",
+        "label": "football-074.webp",
+        "seoTitle": "Diego Maradona Argentina #10 Classic Vintage Print Poster",
+        "metaDescription": "Light-blue striped Argentina tribute honoring Diego Maradona with his #10 shirt, AFA crest, and iconic signature.",
+        "seoAltText": "Off-white and sky-blue striped archival poster depicting Diego Maradona from behind in his sky-blue #10 captain's jersey beside outlined 10 numerals, giant MARADONA bottom lettering, an Argentina map silhouette, the AFA crest, a leaping silhouette, gold Puma badge, Diego signature, and a Spanish bio paragraph."
     },
     {
         "id": "p537",
-        "title": "Football 075 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 075 – Lionel Messi La Masia Clapping #10 Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-075.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-075.webp"
+        "description": "Triptych biographical print showcasing young Lionel Messi clapping in his early FC Barcelona stripes alongside career milestones.",
+        "label": "football-075.webp",
+        "seoTitle": "Lionel Messi Early Barcelona Clapping #10 Profile Poster",
+        "metaDescription": "Warm cream editorial print framing young clapping Lionel Messi in three Blaugrana panels with career stats and autograph.",
+        "seoAltText": "Minimalist off-white biographical poster topped by LIONEL MESSI framing three thin vertical burgundy-and-violet panels of young long-haired Lionel Messi clapping overhead in an early FC Barcelona Nike kit, accompanied by a black autograph at left and ABOUT and CAREER facts above #10."
     },
     {
         "id": "p538",
-        "title": "Football 076 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 076 – David Beckham Manchester United #7 Legend Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-076.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-076.webp"
+        "description": "Editorial career tribute spotlighting David Beckham's memorable #7 goals, assists, and celebrations at Manchester United.",
+        "label": "football-076.webp",
+        "seoTitle": "David Beckham Man United #7 The Spice Boy Career Poster",
+        "metaDescription": "Crisp white and crimson career graphic highlighting David Beckham in iconic #7 Manchester United Sharp and Vodafone eras.",
+        "seoAltText": "White-and-red editorial tribute topped by distressed black david Beckham text showing David Beckham celebrating arms aloft in his long-sleeve Manchester United Sharp kit over his signature, BECKHAM 7 square, the spice boy subhead, match stats (394 matches, 95 goals, 120 assists), and three bottom action frames."
     },
     {
         "id": "p539",
-        "title": "Football 077 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 077 – Lionel Messi Spider-Man Comic Collage Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-077.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-077.webp"
+        "description": "Creative pop-culture collage blending halftone comic panels with memorable Lionel Messi Barcelona and World Cup moments.",
+        "label": "football-077.webp",
+        "seoTitle": "Lionel Messi Spider-Man Comic Strip FC Barcelona Poster",
+        "metaDescription": "Playful monochrome comic-panel collage layering smiling Barcelona sweatshirt Messi over trophy and match celebrations.",
+        "seoAltText": "Vertical collage combining sepia-monochrome Spider-Man comic panels in the background with a foreground composition of laughing Lionel Messi in a gray FCB crewneck surrounded by full-color cutouts kissing the World Cup trophy, celebrating in Unicef, Qatar Airways, Beko, and Rakuten shirts, and holding the Ballon d'Or."
     },
     {
         "id": "p540",
-        "title": "Football 078 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 078 – Cole Palmer Chelsea #20 NXT Gen Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-078.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-078.webp"
+        "description": "Royal-blue and gold wall art spotlighting Chelsea playmaker Cole Palmer's fierce goal celebration in #20 Blues colors.",
+        "label": "football-078.webp",
+        "seoTitle": "Cole Palmer Chelsea FC #20 Blue Gold Match Poster",
+        "metaDescription": "Royal-blue and gold poster starring Chelsea midfielder Cole Palmer roaring in celebration beside #20 graphic accents.",
+        "seoAltText": "Deep royal-blue athletic poster featuring a close shouting portrait of Cole Palmer in his blue Nike Chelsea shirt trimmed by white Palmer COLE lettering, a gold 20 badge, NXT GEN top-left stamp, 2002 gold text, blue Chelsea lion crest, Nike swoosh, and a concise player bio paragraph."
     },
     {
         "id": "p541",
-        "title": "Football 079 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 079 – Lionel Messi Crown Torn Street Collage Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-079.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-079.webp"
+        "description": "Gritty urban collage crowning Lionel Messi above torn street posters, vintage newsprint textures, and red signature accents.",
+        "label": "football-079.webp",
+        "seoTitle": "Lionel Messi Crowned King Torn Street Collage Art Poster",
+        "metaDescription": "Urban torn-paper monochrome poster crowning bearded Lionel Messi over vintage street typography and young Barca cutouts.",
+        "seoAltText": "Street-wall torn-paper collage in grayscale with red accents centering a bearded red-outlined side profile of Lionel Messi in a knit sweater beneath a hovering ornate crown and cursive red Lionel script, topped left by young Argentina #10 and Barcelona #10 cutouts against layered vintage newsprint."
     },
     {
         "id": "p542",
-        "title": "Football 080 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 080 – Neymar Jr Monochrome Cyan Prince Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-080.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-080.webp"
+        "description": "Lo-fi monochrome and cyan square-grid poster capturing Neymar Jr across iconic club and international chapters.",
+        "label": "football-080.webp",
+        "seoTitle": "Neymar Jr Monochrome Teal Square Grid Football Poster",
+        "metaDescription": "Gritty black-and-cyan folded poster pairing #10 back-view Neymar Jr with four retro match action squares.",
+        "seoAltText": "Distressed charcoal folded-paper poster with white NEYMAR JR header and Portuguese tagline centering a monochrome grainy #10 Neymar Jr looking upward, surrounded by four cyan-tinted square panels showing action shots for Brazil, Santos, Barcelona, and PSG plus editorial barcode details."
     },
     {
         "id": "p543",
-        "title": "Football 081 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 081 – Cristiano Ronaldo Manchester United Red Grid Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-081.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-081.webp"
+        "description": "Intense black-and-crimson poster capturing young Cristiano Ronaldo's unmistakable Manchester United aura over bold stacked type.",
+        "label": "football-081.webp",
+        "seoTitle": "Cristiano Ronaldo Man United AIG Red Black Typography Poster",
+        "metaDescription": "Cracked black-and-crimson poster pairing monochrome AIG-era Cristiano Ronaldo with bold stacked block typography.",
+        "seoAltText": "Distressed black poster crisscrossed by crack lines where monochrome Cristiano Ronaldo in a long-sleeve AIG Manchester United kit extends his arms over giant red repeating CRISTIANO lettering stacked above bold white RONALDO block type."
     },
     {
         "id": "p544",
-        "title": "Football 082 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 082 – Kylian Mbappe Ici Cest Paris PSG Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-082.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-082.webp"
+        "description": "Parisian match-night graphic pairing Kylian Mbappé's #7 PSG celebration with iconic landmarks and ICI C'EST PARIS lettering.",
+        "label": "football-082.webp",
+        "seoTitle": "Kylian Mbappe Ici Cest Paris Eiffel Tower PSG Poster",
+        "metaDescription": "Cobalt-blue Paris tribute uniting Kylian Mbappé's Jordan PSG celebration with the Eiffel Tower and Arc de Triomphe.",
+        "seoAltText": "Cobalt-blue and crisp white Paris Saint-Germain graphic uniting a close smiling bust and full-body arms-wide celebration of Kylian Mbappé in dark navy Jordan All Accor Live Limitless #7 kits alongside the Eiffel Tower, Arc de Triomphe, vertical outline MBAPPE type, cursive Kylian, and ICI C'EST PARIS."
     },
     {
         "id": "p545",
-        "title": "Football 083 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 083 – Lionel Messi Crimson Stencil GOAT Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-083.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-083.webp"
+        "description": "Raw distressed crimson wall print pairing halftone stencil art of young Lionel Messi celebrating with towering GOAT typography.",
+        "label": "football-083.webp",
+        "seoTitle": "Lionel Messi Stencil Halftone Crimson GOAT Barcelona Poster",
+        "metaDescription": "Fiery crimson stencil print starring young Unicef Barcelona Lionel Messi raising both fingers over charcoal GOAT letters.",
+        "seoAltText": "Weathered scarlet poster featuring a halftone black-and-color stencil of young Lionel Messi in his yellow-trimmed Unicef FC Barcelona shirt raising both index fingers skyward before giant black GOAT lettering, flanked by typewriter biography notes and the Messi crest bottom right."
     },
     {
         "id": "p546",
-        "title": "Football 084 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 084 – Lionel Messi 10 GOAT Trophies Collage Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-084.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-084.webp"
+        "description": "Celebratory blue-and-cream poster uniting Lionel Messi's #10 salute, Roma boot kiss, and decorated career trophy count.",
+        "label": "football-084.webp",
+        "seoTitle": "Lionel Messi 10 GOAT Champions Trophies Blue Collage Poster",
+        "metaDescription": "Royal-blue and cream collage combining Messi's #10 back salute, Champions League trophy, and boot-kiss celebration.",
+        "seoAltText": "Cream-bordered royal-blue collage combining a back-view #10 Lionel Messi pointing skyward with foreground cutouts holding the European Champions League trophy and kissing his boot from Roma 2009 alongside vertical blue MESSI 10 GOAT typography, the FCB crest, and trophy totals below."
     },
     {
         "id": "p547",
-        "title": "Football 085 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 085 – Cristiano Ronaldo Red #7 Vodafone Scream Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-085.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-085.webp"
+        "description": "Vintage-grunge red wall print framing early Manchester United Cristiano Ronaldo inside an iconic white #7 numeral.",
+        "label": "football-085.webp",
+        "seoTitle": "Cristiano Ronaldo Vodafone #7 Manchester United Red Poster",
+        "metaDescription": "Distressed crimson tribute capturing young Cristiano Ronaldo shouting inside an oversized white #7 silhouette.",
+        "seoAltText": "Scratched crimson-red poster dominated by a huge solid white numeral 7 framing young Cristiano Ronaldo in a red long-sleeve Vodafone Manchester United shirt roaring with both hands cupping his head beneath crisp white CRISTIANO RONALDO typography."
     },
     {
         "id": "p548",
-        "title": "Football 086 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 086 – Lionel Messi LM10 Holding Football Night Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-086.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-086.webp"
+        "description": "Moody match-night wall portrait capturing young Lionel Messi in cold-weather gloves under stadium darkness beneath bold LM10 type.",
+        "label": "football-086.webp",
+        "seoTitle": "Lionel Messi LM10 Dark Stadium Night Photography Poster",
+        "metaDescription": "Atmospheric night portrait of young Messi wearing black gloves with a yellow football beneath subtle LM10 lettering.",
+        "seoAltText": "Moody dark-bokeh stadium photograph showing a youthful Lionel Messi looking alert in a yellow-collared Unicef FC Barcelona shirt and black gloves while tucking a bright yellow LFP football under his left arm directly below color-matched LM10 block typography."
     },
     {
         "id": "p549",
-        "title": "Football 087 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 087 – Paolo Maldini Il Capitano Legend Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-087.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-087.webp"
+        "description": "Classy Italian editorial print honoring AC Milan captain Paolo Maldini's #3 jersey, leadership, and five-star defensive mastery.",
+        "label": "football-087.webp",
+        "seoTitle": "Paolo Maldini Il Capitano AC Milan #3 Editorial Poster",
+        "metaDescription": "Vintage cream-and-burgundy editorial print celebrating AC Milan captain Paolo Maldini's #3 legacy and 5-star traits.",
+        "seoAltText": "Warm cream and burgundy magazine-style poster starring AC Milan captain Paolo Maldini adjusting his headband in a bwin Rossoneri jersey above his bold MALDINI footer, giant #3 numeral, Paolo script, five-star trait ratings for defending, tackling, passion, and loyalty, repeating CAPITANO headers, and AC Milan and Italia badges."
     },
     {
         "id": "p550",
-        "title": "Football 088 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 088 – Neymar Jr The Prince Nike Monochrome Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-088.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-088.webp"
+        "description": "High-contrast monochrome print honoring Neymar Jr's Brazilian flair and skyward #11 Barcelona celebration.",
+        "label": "football-088.webp",
+        "seoTitle": "Neymar Jr The Prince #11 Monochrome Nike Collage Poster",
+        "metaDescription": "Black-and-white multi-band eye collage featuring #11 Barcelona Neymar Jr pointing skyward beneath a bold white Nike swoosh.",
+        "seoAltText": "Dramatic monochrome poster composed of stacked horizontal eye close-up strips overlaid with a large white Nike swoosh, black serif THE PRINCE. typography, #10 outline number graphic, and back-view Neymar Jr raising both index fingers in his #11 Unicef FC Barcelona kit."
     },
     {
         "id": "p551",
-        "title": "Hollywood 001 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 001 – Dog Day Afternoon Al Pacino Pop Art Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-001.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-001.webp"
+        "description": "Bold mustard-gold halftone cinema poster honoring Al Pacino's unforgettable performance in Sidney Lumet's Dog Day Afternoon.",
+        "label": "hollywood-001.webp",
+        "seoTitle": "Dog Day Afternoon Al Pacino Ochre Pop Art Movie Poster",
+        "metaDescription": "Bold mustard-yellow halftone print depicting Al Pacino clutching his hair and a pistol in Sidney Lumet's 1975 classic.",
+        "seoAltText": "Retro mustard-ochre and black halftone screenprint poster for Dog Day Afternoon depicting Al Pacino as Sonny Wortzik in dark blazer, open-collar shirt, and patterned tie running his left hand through tousled hair while gripping a handgun in his right above bold red AL PACINO and black DOG DAY AFTERNOON lettering."
     },
     {
         "id": "p552",
-        "title": "Hollywood 002 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 002 – Pulp Fiction Trunk Shot Jules Vincent Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-002.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-002.webp"
+        "description": "Iconic low-angle trunk-shot movie poster celebrating Samuel L. Jackson and John Travolta in Quentin Tarantino's Pulp Fiction.",
+        "label": "hollywood-002.webp",
+        "seoTitle": "Pulp Fiction Trunk Shot Blue Retro Tarantino Movie Poster",
+        "metaDescription": "Low-angle blue trunk-shot cinema print featuring Samuel L. Jackson and John Travolta beneath retro 3D orange title type.",
+        "seoAltText": "Iconic low-angle trunk-perspective poster framed against clear sky blue showing Samuel L. Jackson as Jules Winnfield with mutton-chop sideburns pointing a pistol in black suit and tie alongside John Travolta looking down in dark blazer and diagonal extruded orange-and-red PULP FICTION block lettering."
     },
     {
         "id": "p553",
