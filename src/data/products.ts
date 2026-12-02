@@ -13053,93 +13053,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p758",
-        "title": "Mollywood 022 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Guru – Mohanlal & Golden Fruit Classic Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-022.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-022.webp"
+        "description": "Minimalist warm grey film card honoring Rajiv Anchal's 1997 fantasy classic Guru starring Mohanlal.",
+        "label": "mollywood-022.webp",
+        "seoTitle": "Guru 1997 Mohanlal Rajiv Anchal Malayalam Poster",
+        "metaDescription": "Warm neutral editorial poster for Rajiv Anchal's Guru depicting Mohanlal in earth-toned robes holding the luminous ilampazham fruit.",
+        "seoAltText": "Clean warm grey archival film card for Rajiv Anchal's 1997 Malayalam fantasy drama Guru with cast and crew typography at bottom including Mohanlal, Madhupal, Sithara, and Kaveri. Square still captures bearded Mohanlal in earth-toned robes and wide conical headdress cradling a glowing yellow fruit in both hands."
     },
     {
         "id": "p759",
-        "title": "Mollywood 023 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "C.I.D. Moosa – Red Shadow Silhouette Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-023.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-023.webp"
+        "description": "Minimalist crimson and black silhouette poster celebrating Dileep's comedy hit C.I.D. Moosa.",
+        "label": "mollywood-023.webp",
+        "seoTitle": "C.I.D. Moosa Red Silhouette Dileep Wall Poster",
+        "metaDescription": "Stark red and black graphic poster for Johny Antony's C.I.D. Moosa showcasing Dileep in his trademark fedora alongside police dog Arjun.",
+        "seoAltText": "Bold vermilion-red minimalist film poster crowned by heavy charcoal serif typography C.I.D. MOOSA, a film by Johny Antony, plot summary, and a small framed trio wearing matching hats and dark glasses. Foreground high-contrast silhouettes feature Dileep as C.I.D. Moosa in black fedora and zebra scarf next to loyal German Shepherd Arjun."
     },
     {
         "id": "p760",
-        "title": "Mollywood 024 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Mohanlal Vector Smoke – Black & Red Art Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-024.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-024.webp"
+        "description": "Bold horizontal vector illustration of Mohanlal smoking against swirling crimson smoke.",
+        "label": "mollywood-024.webp",
+        "seoTitle": "Mohanlal Vector Cigarette Black Red Wall Poster",
+        "metaDescription": "Crisp black-and-red vector art poster depicting mustachioed Mohanlal holding a lit cigarette amidst bold crimson swirls.",
+        "seoAltText": "High-contrast black, dark-brown, and scarlet digital vector portrait oriented along the frame depicting a serious, thick-mustachioed Mohanlal in a dark brown buttoned shirt holding a lit cigarette in his ringed left hand, framed by dynamic white outlines and bold red swirling clouds on black."
     },
     {
         "id": "p761",
-        "title": "Mollywood 025 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Ayyappanum Koshiyum – Prithviraj SUV Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-025.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-025.webp"
+        "description": "Confident character poster starring Prithviraj Sukumaran as Koshi beside his black SUV.",
+        "label": "mollywood-025.webp",
+        "seoTitle": "Ayyappanum Koshiyum Prithviraj SUV Poster",
+        "metaDescription": "Sunlit character poster for Malayalam hit Ayyappanum Koshiyum showing Prithviraj Sukumaran in white mundu leaning against a black SUV.",
+        "seoAltText": "Dusk-toned action-drama character poster for Malayalam hit Ayyappanum Koshiyum topped by stamped circular emblem ak and bold dark serif title AYYAPPANUM KOSHIYUM. Bearded Prithviraj Sukumaran in a grey printed half-sleeve shirt, white kara mundu, gold watch, and chain leans confidently on a dark brown SUV."
     },
     {
         "id": "p762",
-        "title": "Mollywood 026 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Never Seen Before – Crimson Mammootty Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-026.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-026.webp"
+        "description": "Bold scarlet graphic poster featuring a fierce monochrome Mammootty biting a cigarette.",
+        "label": "mollywood-026.webp",
+        "seoTitle": "Mammootty Never Seen Before Crimson Wall Poster",
+        "metaDescription": "High-impact red graphic poster pairing Mammootty in a plaid shirt biting a cigarette with bold white NEVER SEEN BEFORE typography.",
+        "seoAltText": "Stark crimson distressed background poster headed by white sans-serif text reading WAIT FOR ANOTHER and three-line uppercase lettering NEVER SEEN BEFORE. Below in crisp monochrome, Mammootty in a black-and-white checkered shirt narrows his eyes and clenches a cigarette between his teeth."
     },
     {
         "id": "p763",
-        "title": "Mollywood 027 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Thilakan – Orange Silk Kurta Portrait Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-027.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-027.webp"
+        "description": "Commanding natural-light close-up honoring veteran Malayalam acting legend Thilakan.",
+        "label": "mollywood-027.webp",
+        "seoTitle": "Thilakan Veteran Malayalam Actor Portrait Poster",
+        "metaDescription": "Sharp natural-light close-up portrait poster of Malayalam acting giant Thilakan wearing rimless glasses, tilak, and orange silk kurta.",
+        "seoAltText": "Crisp outdoor close-up portrait against lush blurred green foliage featuring legendary Malayalam actor Thilakan looking seriously straight ahead. He wears rimless silver spectacles, a neat moustache, traditional sandalwood-and-vermilion forehead tilak, and an orange-ochre textured silk kurta."
     },
     {
         "id": "p764",
-        "title": "Mollywood 028 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Dulquer Salmaan – Cherry Blossom Collage Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-028.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-028.webp"
+        "description": "Vintage newspaper collage blending cherry blossoms, butterflies, and Dulquer Salmaan portraits.",
+        "label": "mollywood-028.webp",
+        "seoTitle": "Dulquer Salmaan Blossom Newspaper Collage Poster",
+        "metaDescription": "Artistic cream newspaper collage poster showcasing multiple monochrome portraits of Dulquer Salmaan framed by red cherry blossoms.",
+        "seoAltText": "Textured newsprint and ink-wash graphic collage centered on a smiling bearded portrait of Dulquer Salmaan before a stark red circle. Surrounding monochrome frames show him in glasses, blazers, and patterned shirts woven among vibrant red cherry blossoms, butterflies, and geometric crimson squares."
     },
     {
         "id": "p765",
-        "title": "Mollywood 029 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Mohanlal Plaid Shirt – Tearful Smile Portrait",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-029.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-029.webp"
+        "description": "Emotional studio close-up of Mohanlal smiling through tears in a classic beige plaid shirt.",
+        "label": "mollywood-029.webp",
+        "seoTitle": "Mohanlal Beige Plaid Shirt Emotional Portrait Poster",
+        "metaDescription": "Expressive close-up portrait capturing Mohanlal smiling tenderly with glistening tear-filled eyes in a classic tan checkered shirt.",
+        "seoAltText": "Intimate warm studio close-up portrait against a dark taupe backdrop featuring Mohanlal with wavy dark curls, thick moustache, and a small gold stud in his left ear. Wearing an open beige-and-tan plaid collared shirt, he smiles gently even as glistening tears well beneath his eyes."
     },
     {
         "id": "p766",
-        "title": "Mollywood 030 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kireedam – Sibi Malayil Editorial Movie Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-030.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-030.webp"
+        "description": "Dramatic cream-bordered film card honoring Mohanlal and Thilakan's tragic classic Kireedam.",
+        "label": "mollywood-030.webp",
+        "seoTitle": "Kireedam Sibi Malayil Mohanlal Malayalam Poster",
+        "metaDescription": "Minimalist cream-bordered poster for Sibi Malayil's classic Kireedam depicting Mohanlal clutching a blade with story synopsis and credits.",
+        "seoAltText": "Minimalist gray-cream bordered editorial poster for Sibi Malayil and A.K. Lohithadas's 1989 Malayalam drama Kireedam starring Mohanlal, Thilakan, and Kaviyoor Ponnamma. Under white serif Kireedam lettering, bruised Sethumadhavan played by Mohanlal glares forward while raising an iron knife beside a brief synopsis at the base."
     },
     {
         "id": "p767",
-        "title": "Mollywood 031 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kalabhavan Mani – Laughing White Shirt Portrait",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-031.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-031.webp"
+        "description": "Heartwarming sunlit portrait capturing late Malayalam actor and singer Kalabhavan Mani smiling.",
+        "label": "mollywood-031.webp",
+        "seoTitle": "Kalabhavan Mani Smiling White Shirt Portrait Poster",
+        "metaDescription": "Warm sunlit outdoor close-up portrait poster celebrating beloved Malayalam actor Kalabhavan Mani in a crisp white pleated shirt.",
+        "seoAltText": "Bright outdoor close-up portrait honoring beloved Malayalam actor and folk singer Kalabhavan Mani against a soft green hill and sky backdrop. Dressed in a crisp white pleated collared shirt, he bursts into his signature dimpled open-mouthed laugh with crinkled eyes."
     },
     {
         "id": "p768",
