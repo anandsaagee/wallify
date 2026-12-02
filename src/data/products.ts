@@ -15213,93 +15213,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p999",
-        "title": "Mollywood 264 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Premalu Sachin & Amal Davis Dialogue Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-264.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-264.webp"
+        "description": "Minimalist monochrome-and-teal fan art poster from the Malayalam blockbuster Premalu, featuring Naslen and Sangeeth Prathap on the hostel couch.",
+        "label": "mollywood-264.webp",
+        "seoTitle": "Premalu Sachin & Amal Davis Dialogue Art Poster",
+        "metaDescription": "Stylized monochrome and teal Premalu fan art poster featuring Naslen and Sangeeth Prathap with bold To Life Ill Samaadhanam Venam quote.",
+        "seoAltText": "Stylized Malayalam movie fan poster from Premalu on a textured dark teal background. Black-and-white illustrated figures of shirtless Sangeeth Prathap in a mundu on the left and Naslen in a black Boston t-shirt and shorts on the right sit side by side on a red sofa. Giant light teal block lettering behind them reads TO ; LIFE ILL SAMAADHANAM VENAM, with a small Aesthetic Kwid signature at the bottom."
     },
     {
         "id": "p1000",
-        "title": "Mollywood 265 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Lokah Sunny & Neeli Fan Art Movie Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-265.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-265.webp"
+        "description": "Bold yellow-and-red fan art poster from Lokah Chapter 1: Chandra, featuring Naslen as Sunny and Kalyani Priyadarshan as Neeli.",
+        "label": "mollywood-265.webp",
+        "seoTitle": "Lokah Sunny & Neeli Poster | Naslen & Kalyani",
+        "metaDescription": "Vibrant yellow and red Lokah fan poster featuring Naslen as Sunny and Kalyani Priyadarshan as Neeli under bold LOVE vinyl record typography.",
+        "seoAltText": "Bright yellow and red Malayalam movie fan poster depicting Naslen in a lilac jacket and Kalyani Priyadarshan in a red varsity jacket and red sneakers sitting happily together on a dark rooftop ledge and looking upward. Handwritten red Malayalam labels with arrows identify them as Sunny and Neeli, beneath giant red typography spelling LOVE with all we need is in white cursive and a black vinyl record peeking from a red sleeve."
     },
     {
         "id": "p1001",
-        "title": "Mollywood 266 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vettam Train Doorway Vertical Portrait Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-266.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-266.webp"
+        "description": "Tall vertical portrait poster showcasing the unforgettable train scene from Priyadarshan's Malayalam comedy Vettam, starring Dileep and Bhavana.",
+        "label": "mollywood-266.webp",
+        "seoTitle": "Vettam Train Scene Vertical Malayalam Movie Poster",
+        "metaDescription": "Tall vertical Vettam Malayalam movie poster capturing Dileep on the train doorway and Bhavana reaching up with yellow Priyadarshan title art.",
+        "seoAltText": "Tall vertical Malayalam movie poster for Vettam featuring Dileep in a blue denim jacket leaning from a train carriage doorway above Bhavana in a red saree and orange blouse holding up a plastic water bottle with an emotional expression. Bright yellow tilted Malayalam title text reading Vettam overlays the center beside Malayalam credits for director Priyadarshan, scriptwriters Udayakrishna and Sibi K Thomas, and music by Berny Ignatius."
     },
     {
         "id": "p1002",
-        "title": "Mollywood 267 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Mookkilla Rajyathu 50th Day Retro Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-267.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-267.webp"
+        "description": "Classic 50th-day theatrical celebration poster for Ashokan and Thaha's beloved Malayalam comedy Mookkilla Rajyathu, starring Mukesh, Siddique, Jagathy Sreekumar, and Thilakan.",
+        "label": "mollywood-267.webp",
+        "seoTitle": "Mookkilla Rajyathu 50th Day Retro Malayalam Poster",
+        "metaDescription": "Vintage 50th-day Mookkilla Rajyathu Malayalam comedy poster starring Mukesh, Siddique, Jagathy Sreekumar, and Thilakan in retro style.",
+        "seoAltText": "Vintage Malayalam movie celebration poster for Mookkilla Rajyathu directed by Ashokan and Thaha. Four lead actors stand together on the right—Mukesh in a dark patterned shirt and blue sneakers, Siddique in a striped polo, Jagathy Sreekumar in a checkered shirt, and Thilakan in a pale blue shirt and dark sunglasses—beside giant yellow numbers 50 marking its 50th theatrical day, with yellow Malayalam title lettering at top right and faint kkvin watermark text."
     },
     {
         "id": "p1003",
-        "title": "Mollywood 268 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vikramadithyan Dulquer & Unni Mukundan Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-268.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-268.webp"
+        "description": "Festive yellow-and-magenta theatrical poster for Lal Jose's Malayalam comedy-drama Vikramadithyan, starring Dulquer Salmaan, Unni Mukundan, and Namitha Pramod.",
+        "label": "mollywood-268.webp",
+        "seoTitle": "Vikramadithyan Malayalam Poster | Dulquer & Unni",
+        "metaDescription": "Vibrant yellow and crimson Vikramadithyan poster directed by Lal Jose starring Dulquer Salmaan, Unni Mukundan, and Namitha Pramod.",
+        "seoAltText": "Colorful Malayalam movie poster for Vikramadithyan directed by Lal Jose framed by a green dotted border. At top right, Unni Mukundan laughs in a light blue t-shirt; at bottom center, Namitha Pramod in a dark kurta with red dupatta laughs opposite Dulquer Salmaan in a plaid shirt. A central magenta medallion trimmed with peacock feathers displays yellow Malayalam title lettering Vikramadithyan, LJ Films logo, and four small badges showing an iron, mask, motorbike, and scooter."
     },
     {
         "id": "p1004",
-        "title": "Mollywood 269 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Athiran Fahadh Faasil & Sai Pallavi Movie Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-269.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-269.webp"
+        "description": "Serene theatrical poster for Vivek's Malayalam psychological thriller Athiran, featuring Fahadh Faasil and Sai Pallavi in a dandelion field.",
+        "label": "mollywood-269.webp",
+        "seoTitle": "Athiran Malayalam Movie Poster | Fahadh & Sai Pallavi",
+        "metaDescription": "Dreamy Athiran Malayalam thriller poster featuring Fahadh Faasil and Sai Pallavi resting in a dandelion meadow under teal skies.",
+        "seoAltText": "Theatrical Malayalam movie poster for Athiran directed by Vivek. Against a smooth teal-to-olive gradient sky, bearded Fahadh Faasil in a light beige shirt rests his head affectionately atop smiling Sai Pallavi in a red-and-blue floral dress as both lie on green grass dotted with white dandelion puffballs. Bold textured yellow Malayalam title lettering reading Athiran and cast credits sit above APRIL 2019 at the bottom."
     },
     {
         "id": "p1005",
-        "title": "Mollywood 270 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vidheyan Mammootty Classic Malayalam Movie Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-270.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-270.webp"
+        "description": "Striking crimson-and-parchment tribute poster for Adoor Gopalakrishnan's acclaimed 1994 Malayalam drama Vidheyan, starring Mammootty.",
+        "label": "mollywood-270.webp",
+        "seoTitle": "Vidheyan Mammootty Malayalam Classic Movie Poster",
+        "metaDescription": "Dramatic crimson and parchment Vidheyan poster honoring Adoor Gopalakrishnan's classic with dual Mammootty portraits and Malayalam synopsis.",
+        "seoAltText": "Deep crimson Malayalam cinema poster for Vidheyan featuring bold cream Malayalam title lettering at the top over a red background with close-up eyes along the edges. A torn cream parchment card in the center holds two black-and-white portraits of Mammootty in red frames—one looking intensely with a mustache and one grinning broadly in an unbuttoned white shirt—above a Malayalam paragraph detailing Adoor Gopalakrishnan's 1994 film based on Paul Zacharia's novella."
     },
     {
         "id": "p1006",
-        "title": "Mollywood 271 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Anugraheethan Antony Sunny Wayne Rain Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-271.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-271.webp"
+        "description": "Romantic rain-drenched theatrical poster for Prince Joy's Malayalam fantasy drama Anugraheethan Antony, starring Sunny Wayne and Gouri G. Kishan.",
+        "label": "mollywood-271.webp",
+        "seoTitle": "Anugraheethan Antony Malayalam Rain Poster | Sunny Wayne",
+        "metaDescription": "Romantic rain-soaked Anugraheethan Antony poster starring Sunny Wayne and Gouri G. Kishan beneath an umbrella on a misty blue backdrop.",
+        "seoAltText": "Original Malayalam movie poster for Anugraheethan Antony directed by Prince Joy, filled with dense falling white rain streaks against a cool blue-grey backdrop. Sunny Wayne in a dark spotted shirt tilts his head back laughing in the rain while Gouri G. Kishan in a red printed kurta smiles while holding a black umbrella overhead, topped by ornate white Malayalam title lettering reading Anugraheethan Antony and full credits below."
     },
     {
         "id": "p1007",
-        "title": "Mollywood 272 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vettam Dileep & Bhavana Train Scene Movie Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-272.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-272.webp"
+        "description": "Beloved train doorway scene poster from Priyadarshan's Malayalam comedy classic Vettam, featuring Dileep and Bhavana.",
+        "label": "mollywood-272.webp",
+        "seoTitle": "Vettam Malayalam Movie Poster | Dileep & Bhavana",
+        "metaDescription": "Nostalgic Vettam Malayalam comedy poster directed by Priyadarshan showing Dileep leaning from a train door and Bhavana holding a water bottle.",
+        "seoAltText": "Malayalam movie poster for Vettam directed by Priyadarshan. At the top, Dileep in a blue denim jacket and red collar leans out of a moving train doorway holding yellow grab bars; below, Bhavana in a red saree and orange blouse with a backpack looks up tearfully while holding up a clear water bottle. Bold tilted yellow Malayalam lettering reads Vettam across the middle above Malayalam crew credits, with Infografix and Adhi Parayil in the bottom corners."
     },
     {
         "id": "p1008",
-        "title": "Mollywood 273 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kammatipaadam Dulquer Salmaan Crime Drama Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-273.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-273.webp"
+        "description": "Atmospheric theatrical poster for Rajeev Ravi's Malayalam crime drama Kammatipaadam, showcasing Dulquer Salmaan and a raw street confrontation.",
+        "label": "mollywood-273.webp",
+        "seoTitle": "Kammatipaadam Malayalam Movie Poster | Dulquer Salmaan",
+        "metaDescription": "Gritty Kammatipaadam Malayalam crime drama poster directed by Rajeev Ravi featuring Dulquer Salmaan and vintage Kochi street action.",
+        "seoAltText": "Malayalam crime drama poster for Kammatipaadam directed by Rajeev Ravi. A large close-up portrait of mustachioed Dulquer Salmaan in a teal-green shirt sits at top left against a halftone cream sky with inked Malayalam title text Kammatipaadam and full credits. Below, a chaotic dusty street scene depicts youths running around a fallen bicycle, a man standing arms outstretched atop a car, and construction cranes in the background."
     },
     {
         "id": "p1009",
