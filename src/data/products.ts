@@ -14673,93 +14673,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p939",
-        "title": "Mollywood 204 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Yoddha Mohanlal & Siddharth Lama Movie Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-204.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-204.webp"
+        "description": "Minimalist collector's card poster for Sangeeth Sivan's 1992 Malayalam action-comedy Yoddha, starring Mohanlal, Siddharth Lama, and Madhoo.",
+        "label": "mollywood-204.webp",
+        "seoTitle": "Yoddha Mohanlal & Siddharth Lama Movie Poster",
+        "metaDescription": "Nostalgic Yoddha Malayalam action-comedy card poster directed by Sangeeth Sivan starring Mohanlal, Siddharth Lama & Madhoo in Nepal.",
+        "seoAltText": "Minimalist light-grey movie card poster for Yoddha directed by Sangeeth Sivan. In a sunlit Nepal mountain forest clearing, laughing Mohanlal in a white martial arts robe stands beside smiling young Siddharth Lama in monk robes and Madhoo wearing a striped tunic and silver necklace, beneath crisp white serif Yoddha lettering and a bottom synopsis crediting Mohanlal, Siddharth Lama, and Madhoo."
     },
     {
         "id": "p940",
-        "title": "Mollywood 205 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Second Show Dulquer Salmaan & Sunny Wayne Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-205.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-205.webp"
+        "description": "Raw crime-thriller collage poster for Sreenath Rajendran's Malayalam hit Second Show, starring Dulquer Salmaan and Sunny Wayne.",
+        "label": "mollywood-205.webp",
+        "seoTitle": "Second Show Dulquer Salmaan & Sunny Wayne Poster",
+        "metaDescription": "Gritty Second Show Malayalam crime thriller poster directed by Sreenath Rajendran starring Dulquer Salmaan on a bike with Sunny Wayne.",
+        "seoAltText": "Textured rain-streaked Malayalam crime poster for Second Show directed by Sreenath Rajendran and signed Anto Cutz. Against tall wild grass speckled with yellow sparks, Dulquer Salmaan rides a motorcycle forward in the foreground beneath layered portraits of Sunny Wayne and co-stars, crowned by bold yellow Malayalam title lettering and English cast credits."
     },
     {
         "id": "p941",
-        "title": "Mollywood 206 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Charlie Dulquer Salmaan & Parvathy Salt Flat Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-206.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-206.webp"
+        "description": "Iconic open-sky theatrical poster for Martin Prakkat's Malayalam adventure-drama Charlie, starring Dulquer Salmaan and Parvathy Thiruvothu.",
+        "label": "mollywood-206.webp",
+        "seoTitle": "Charlie Dulquer Salmaan & Parvathy Desert Poster",
+        "metaDescription": "Iconic Charlie Malayalam adventure poster by Martin Prakkat featuring Dulquer Salmaan in red harem pants and Parvathy dancing on salt flats.",
+        "seoAltText": "Original Malayalam movie poster for Charlie directed by Martin Prakkat set across sunlit sandy flats beneath a pale sky. Bearded Dulquer Salmaan stands barefoot in the foreground wearing a dark henley, red scarf, and flowing bright red harem pants while Parvathy Thiruvothu dances joyfully in a red-and-white patterned dress in the distance, beneath floral teal Malayalam Charlie calligraphy."
     },
     {
         "id": "p942",
-        "title": "Mollywood 207 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Chaakara Jayan Retro Red Action Movie Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-207.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-207.webp"
+        "description": "Bold crimson-and-monochrome folded vintage poster for P.G. Viswambharan's 1980 Malayalam action thriller Chaakara, starring Jayan, Seema, and T.G. Ravi.",
+        "label": "mollywood-207.webp",
+        "seoTitle": "Chaakara Jayan Retro Red Action Movie Poster",
+        "metaDescription": "Classic red-and-monochrome Chaakara Malayalam action poster directed by P.G. Viswambharan starring Jayan, Seema, Sreevidya & Sukumaran.",
+        "seoAltText": "Vibrant vermilion-red and monochrome folded vintage Malayalam movie poster for Chaakara directed by P.G. Viswambharan. Top billing reads Seema, Jayan, TG Ravi above a narrow eye close-up of Jayan and a central scene of Jayan reclining with an open book before a three-story coastal building, anchored by bold cream CHAAKARA lettering, cast credits, and a detailed plot synopsis."
     },
     {
         "id": "p943",
-        "title": "Mollywood 208 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Chithram 1988 Mohanlal & Ranjini Floral Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-208.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-208.webp"
+        "description": "Elegant double-panel poster for Priyadarshan's 1988 Malayalam classic Chithram, pairing black-and-white portraits of Mohanlal and Ranjini with blooming dahlias.",
+        "label": "mollywood-208.webp",
+        "seoTitle": "Chithram 1988 Mohanlal & Ranjini Floral Poster",
+        "metaDescription": "Elegant Chithram 1988 Malayalam movie poster directed by Priyadarshan featuring monochrome portraits of Mohanlal and Ranjini with dahlias.",
+        "seoAltText": "Minimalist cream-bordered Malayalam cinema poster for the 1988 film Chithram by Priyadarshan. Two monochrome panels framed with crimson and blush dahlia flowers show Mohanlal embracing smiling Ranjini on top and Mohanlal in spectacles beside Ranjini below, separated by CBFC: U, 1988 FILM, clean CHITHRAM typography, and an overview synopsis box at lower left."
     },
     {
         "id": "p944",
-        "title": "Mollywood 209 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Aanandam Malayalam Campus Friends Collage Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-209.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-209.webp"
+        "description": "Energetic doodle-framed collage poster for Ganesh Raj's Malayalam campus comedy-drama Aanandam, capturing the seven college friends on tour.",
+        "label": "mollywood-209.webp",
+        "seoTitle": "Aanandam Malayalam Campus Friends Collage Poster",
+        "metaDescription": "Playful doodle-styled Aanandam Malayalam campus comedy poster featuring Vishak Nair, Roshan Mathew, Thomas Mathew, Arun Kurian & friends.",
+        "seoAltText": "Playful scrapbook-grid Malayalam movie poster for Aanandam set against a light sketch-doodle background. Tilted colorful frames feature smiling portraits of Vishak Nair, Roshan Mathew, Thomas Mathew, Siddhi Mahajankatti, Arun Kurian, Annu Antony, and Anarkali Marikar paired with hand-drawn doodles of accounts books, sunglasses, musical notes, and paper birds flanking teal-backed Malayalam Aanandam lettering."
     },
     {
         "id": "p945",
-        "title": "Mollywood 210 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Joji Fahadh Faasil Dileesh Pothan Collage Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-210.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-210.webp"
+        "description": "Three-tier psychological drama collage poster for Dileesh Pothan's Malayalam crime thriller Joji, starring Fahadh Faasil.",
+        "label": "mollywood-210.webp",
+        "seoTitle": "Joji Fahadh Faasil Dileesh Pothan Collage Poster",
+        "metaDescription": "Dark psychological thriller collage poster for Dileesh Pothan's Joji starring Fahadh Faasil, Baburaj, Basil Joseph & Shammi Thilakan.",
+        "seoAltText": "Three-panel Malayalam thriller collage poster for Joji directed by Dileesh Pothan and written by Syam Pushkaran, signed Anto Cutz. The top frame shows Fahadh Faasil crouching intently on a floral sofa; the center band shows bold cream JOJI lettering beside a dramatic cropped chin close-up; the bottom frame shows the Panachel family gathered around Fahadh Faasil, Basil Joseph, Baburaj, Unnimaya Prasad, and Shammi Thilakan in a dark wooden room."
     },
     {
         "id": "p946",
-        "title": "Mollywood 211 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Thoovanathumbikal Sepia Malayalam Dialogue Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-211.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-211.webp"
+        "description": "Nostalgic sepia-gold poster for P. Padmarajan's Thoovanathumbikal, uniting Jayakrishnan and Clara with their beloved Malayalam dialogue.",
+        "label": "mollywood-211.webp",
+        "seoTitle": "Thoovanathumbikal Sepia Malayalam Quote Poster",
+        "metaDescription": "Nostalgic gold-sepia Thoovanathumbikal poster by Padmarajan featuring Mohanlal as Jayakrishnan, Sumalatha as Clara & famous dialogue.",
+        "seoAltText": "Warm sepia-gold tinted Malayalam movie poster for Thoovanathumbikal reading Oru Padmarajan Padam at top right. Mohanlal as Jayakrishnan and Sumalatha as Clara stand against sunlit blurred foliage beneath black Malayalam title lettering, with character names Jayakrishnan and Clara and famous Malayalam dialogue lines printed along the bottom border."
     },
     {
         "id": "p947",
-        "title": "Mollywood 212 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Thoovanathumbikal Floral & Butterflies Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-212.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-212.webp"
+        "description": "Romantic floral tribute poster for P. Padmarajan's 1987 Malayalam classic Thoovanathumbikal, framing Mohanlal and Sumalatha in blooming pink flowers.",
+        "label": "mollywood-212.webp",
+        "seoTitle": "Thoovanathumbikal Floral & Butterflies Poster",
+        "metaDescription": "Romantic Thoovanathumbikal Malayalam movie poster by Padmarajan featuring Mohanlal and Sumalatha framed with pink flowers and butterflies.",
+        "seoAltText": "Warm vintage-toned Malayalam movie poster for Thoovanathumbikal written and directed by Padmarajan and produced by P. Stanley. Sumalatha in a red blouse and dark saree and Mohanlal in a black shirt appear amidst fluttering sketched butterflies and pink floral blooms along the foreground, above embossed cream Malayalam title lettering Thoovanathumbikal."
     },
     {
         "id": "p948",
-        "title": "Mollywood 213 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Premam Nivin Pauly & Sai Pallavi Duotone Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-213.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-213.webp"
+        "description": "Stylized slate-blue fan poster for Alphonse Puthren's Malayalam blockbuster Premam, featuring George and Malar in striking yellow-green duotone.",
+        "label": "mollywood-213.webp",
+        "seoTitle": "Premam Nivin Pauly & Sai Pallavi Duotone Poster",
+        "metaDescription": "Minimalist slate-blue Premam Malayalam romance poster showing Nivin Pauly and Sai Pallavi in yellow-olive duotone with butterfly calligraphy.",
+        "seoAltText": "Slate-blue duotone Malayalam movie fan poster for Premam by artist Aravnd Dzns. Illustrated yellow-olive and charcoal portraits depict bearded Nivin Pauly glancing sideways on the left and Sai Pallavi smiling shyly with fingers near her lips on the right, crowned by white butterfly-shaped Malayalam Premam calligraphy."
     },
     {
         "id": "p949",
