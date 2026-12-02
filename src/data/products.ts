@@ -3207,27 +3207,27 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p267",
-        "title": "Automotive 026",
+        "title": "Automotive 026 – Ford Mustang Shelby GT350 Blue Highway Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-026.webp",
-        "description": "Add aesthetic flair to your room with this retro Ford Mustang GT-350 poster. Featuring a front-end view of the blue and white classic driving down a stylized road.",
+        "description": "Timeless 1960s American muscle symmetry in Brittany Blue gliding down clean studio highway stripes.",
         "label": "automotive-026.webp",
-        "seoTitle": "Ford Mustang GT-350 Classic Poster – Retro Automotive Decor",
-        "metaDescription": "Add aesthetic flair to your room with this retro Ford Mustang GT-350 poster. Featuring a front-end view of the blue and white classic driving down a stylized road.",
-        "seoAltText": "Front view of a blue classic Ford Mustang GT-350 with white racing stripes driving on a blue graphic road"
+        "seoTitle": "Ford Mustang Shelby GT350 Brittany Blue Highway Poster",
+        "metaDescription": "Clean light-grey highway perspective poster spotlighting a Brittany Blue 1967 Ford Mustang Shelby GT350 head-on with white Le Mans stripes.",
+        "seoAltText": "Off-white minimalist studio automotive poster centering a metallic Brittany Blue Ford Mustang Shelby GT350 facing front atop a tapering blue highway stripe with white racing stripes, Mustang pony emblem, and Cobra grille badge."
     },
     {
         "id": "p268",
-        "title": "Automotive 027",
+        "title": "Automotive 027 – Porsche 911 GT3 RS Silver Blueprint Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-027.webp",
-        "description": "Elevate your space with this sleek Porsche 911 GT3 RS poster. Showcasing the high-performance track weapon in silver with technical blueprint schematics.",
+        "description": "Track-tuned Stuttgart aerodynamics distilled into clean silver profile geometry and technical blueprints.",
         "label": "automotive-027.webp",
-        "seoTitle": "Porsche 911 GT3 RS Silver Poster – Track Supercar Wall Art",
-        "metaDescription": "Elevate your space with this sleek Porsche 911 GT3 RS poster. Showcasing the high-performance track weapon in silver with technical blueprint schematics.",
-        "seoAltText": "Silver Porsche 911 GT3 RS supercar side profile with technical blueprint diagrams located beneath it"
+        "seoTitle": "Porsche 911 GT3 RS Chalk Silver Orthogonal Spec Poster",
+        "metaDescription": "Minimalist silver-grey Porsche 911 GT3 RS studio profile paired with clean white background typography and orthogonal chassis schematics.",
+        "seoAltText": "Cool metallic silver Porsche 911 (992) GT3 RS studio print picturing the track coupe in clean side profile under oversized white GT3 RS letters above orthogonal chassis line schematics."
     },
     {
         "id": "p269",
@@ -3267,27 +3267,27 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p272",
-        "title": "Automotive 031",
+        "title": "Automotive 031 – Nissan GT-R Nismo R35 White Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-031.webp",
-        "description": "Bring the thrill of Nismo performance home with this Nissan GT-R Nismo poster. Featuring the crisp white track-ready supercar and bold design.",
+        "description": "Twin-turbo 3.8L V6 Godzilla track weapon rendered in crisp pearl white and red Nismo aero accents.",
         "label": "automotive-031.webp",
-        "seoTitle": "Nissan GT-R Nismo White Poster – High-Performance Supercar Decor",
-        "metaDescription": "Bring the thrill of Nismo performance home with this Nissan GT-R Nismo poster. Featuring the crisp white track-ready supercar and bold design.",
-        "seoAltText": "White Nissan GT-R Nismo supercar on a white background with tall NISSAN typography and performance statistics"
+        "seoTitle": "Nissan GT-R Nismo R35 Pearl White 592 HP Spec Poster",
+        "metaDescription": "Crisp monochrome white Nissan GT-R Nismo R35 supercar poster highlighting exposed carbon splitter, 592 HP 3.8L twin-turbo V6 specs, and aero.",
+        "seoAltText": "Clean off-white Japanese supercar spec sheet displaying a pearl-white Nissan GT-R Nismo R35 with black forged wheels and red aero trim under giant fading NISSAN type and 592 HP 315 km/h specs."
     },
     {
         "id": "p273",
-        "title": "Automotive 032",
+        "title": "Automotive 032 – Nissan Skyline GT-R R34 Silver Blue Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-032.webp",
-        "description": "Pay tribute to street racing culture with this legendary Nissan Skyline GTR 34 poster. Showcasing the iconic silver and blue striped movie car design.",
+        "description": "Midnight JDM street icon decked in silver bodywork, vibrant cobalt stripes, and twin-turbo heritage.",
         "label": "automotive-032.webp",
-        "seoTitle": "Nissan Skyline GTR 34 Silver & Blue Poster – Street Racing Art",
-        "metaDescription": "Pay tribute to street racing culture with this legendary Nissan Skyline GTR 34 poster. Showcasing the iconic silver and blue striped movie car design.",
-        "seoAltText": "Silver Nissan Skyline GTR 34 with blue racing stripes parked in a dark environment with blue Skyline text"
+        "seoTitle": "Nissan Skyline GT-R R34 Silver Livery NX Spec Poster",
+        "metaDescription": "Iconic silver-and-cobalt striped Nissan Skyline GT-R R34 poster with dark garage mood lighting, close-up detail panels, and 330 HP RB26 specs.",
+        "seoAltText": "Shadowy Japanese parking-garage poster showcasing a silver Nissan Skyline GT-R R34 striped in vibrant royal blue with SKYLINE intercooler stencil under bold cobalt NISSAN, white Skyline script, and corner inset crops."
     },
     {
         "id": "p274",
@@ -3303,15 +3303,15 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p275",
-        "title": "Automotive 034",
+        "title": "Automotive 034 – Nissan Skyline GT-R R34 Pearl White Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-034.webp",
-        "description": "Transform your room with this clean Nissan Skyline GT-R R34 poster. Showcasing the beloved white JDM icon in a striking high-contrast minimalist design.",
+        "description": "Revered RB26DETT Japanese performance icon honored in pure pearl white studio precision.",
         "label": "automotive-034.webp",
-        "seoTitle": "Nissan Skyline GT-R R34 White Poster – Clean Minimalist Car Art",
-        "metaDescription": "Transform your room with this clean Nissan Skyline GT-R R34 poster. Showcasing the beloved white JDM icon in a striking high-contrast minimalist design.",
-        "seoAltText": "White Nissan Skyline GT-R R34 sports car on a white background with tall black NISSAN typography and technical specifications"
+        "seoTitle": "Nissan Skyline GT-R R34 Pearl White Godzilla Spec Poster",
+        "metaDescription": "Minimalist off-white JDM legend poster spotlighting the Pearl White Nissan Skyline GT-R R34 Godzilla with twin-turbo 2.6L 280 HP specs.",
+        "seoAltText": "Textured light-grey JDM legend poster highlighting a pearl-white Nissan Skyline GT-R R34 coupe on dark wheels below fading black NISSAN header alongside Japanese flag badge and 280 HP 2.6L AWD telemetry."
     },
     {
         "id": "p276",
@@ -3327,39 +3327,39 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p277",
-        "title": "Automotive 036",
+        "title": "Automotive 036 – Pastel Pink Porsche 911 Desert Retro Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-036.webp",
-        "description": "Add a retro vibe to your space with this classic Porsche 911 poster. Featuring a bright pink vintage Porsche parked at an aesthetic desert gas station.",
+        "description": "Sun-washed Joshua Tree roadside nostalgia pairing an air-cooled pink 911 with vintage diner charm.",
         "label": "automotive-036.webp",
-        "seoTitle": "Retro Pink Porsche 911 Poster – Vintage Desert Gas Station Art",
-        "metaDescription": "Add a retro vibe to your space with this classic Porsche 911 poster. Featuring a bright pink vintage Porsche parked at an aesthetic desert gas station.",
-        "seoAltText": "Pink classic Porsche 911 parked at a vintage desert gas station under a retro style magazine cover design"
+        "seoTitle": "Retro Bubblegum Pink Porsche 911 Desert Gas Poster",
+        "metaDescription": "Sun-drenched Joshua Tree retro car print starring a pastel pink air-cooled Porsche 911 beside a vintage red gas pump under 'retro' type.",
+        "seoAltText": "Warm cream-bordered Mojave desert poster depicting a glossy bubblegum-pink classic Porsche 911 with pink Fuchs wheels parked outside an old gas station with Joshua trees under translucent blue retro header and barcode."
     },
     {
         "id": "p278",
-        "title": "Automotive 037",
+        "title": "Automotive 037 – Porsche 911 GT3 RS Ice White Black Studio Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-037.webp",
-        "description": "Show off German track dominance with this Porsche 911 GT poster. Featuring the aggressive white supercar set against a dark contrasting background.",
+        "description": "Minimalist dark-studio Stuttgart contrast spotlighting pure Arctic-white 992 GT3 RS lines.",
         "label": "automotive-037.webp",
-        "seoTitle": "Porsche 911 GT White Supercar Poster – Aggressive Track Car Art",
-        "metaDescription": "Show off German track dominance with this Porsche 911 GT poster. Featuring the aggressive white supercar set against a dark contrasting background.",
-        "seoAltText": "White Porsche 911 GT supercar shown on a black background with large white 911 GT typography behind it"
+        "seoTitle": "Porsche 911 GT3 RS Arctic White Charcoal Studio Poster",
+        "metaDescription": "Moody matte charcoal supercar wall print pairing an Arctic-white Porsche 911 GT3 RS three-quarter with frosted script lettering.",
+        "seoAltText": "Dark matte charcoal supercar print displaying a pristine Arctic-white Porsche 911 (992) GT3 RS with carbon swan-neck rear wing and black rims beneath monumental white PORSCHE 911 GT typography and stylized script badge."
     },
     {
         "id": "p279",
-        "title": "Automotive 038",
+        "title": "Automotive 038 – Porsche 911 GT3 RS Pastel Rose Triptych Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-038.webp",
-        "description": "Bring vibrant color to your walls with this Porsche 911 GT3 RS poster. Showcasing the track weapon in bright pink with a stylish multi-panel collage.",
+        "description": "Striking custom rose finish meets flat-six race track fury across vertical detail frames.",
         "label": "automotive-038.webp",
-        "seoTitle": "Porsche 911 GT3 RS Pink Poster – Vibrant Supercar Collage Decor",
-        "metaDescription": "Bring vibrant color to your walls with this Porsche 911 GT3 RS poster. Showcasing the track weapon in bright pink with a stylish multi-panel collage.",
-        "seoAltText": "Pink Porsche 911 GT3 RS shown in a three-panel collage showcasing different angles against a solid pink background"
+        "seoTitle": "Porsche 911 GT3 RS Rose Pink Triptych 525 HP Poster",
+        "metaDescription": "High-contrast black studio poster framing a pastel rose-pink Porsche 911 GT3 RS with matching wheel and light panels and 525 HP specs.",
+        "seoAltText": "Matte black Porsche Motorsport poster centering a gloss pastel rose-pink 911 GT3 RS coupe before three pastel triptych frames showing taillight, centerlock wheel, and headlight details above Portuguese flat-six specs and 525HP telemetry."
     },
     {
         "id": "p280",
@@ -3387,51 +3387,51 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p282",
-        "title": "Automotive 041",
+        "title": "Automotive 041 – BMW M4 Silver Speed Concrete Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-041.webp",
-        "description": "Bring pure driving pleasure to your space with this modern BMW M4 poster. Showcasing the aggressive silver front fascia and signature kidney grilles.",
+        "description": "Sharp Munich coupe aggression carved in metallic silver under concrete gallery shadows.",
         "label": "automotive-041.webp",
-        "seoTitle": "BMW M4 Silver Front Poster – Aggressive German Performance Art",
-        "metaDescription": "Bring pure driving pleasure to your space with this modern BMW M4 poster. Showcasing the aggressive silver front fascia and signature kidney grilles.",
-        "seoAltText": "Front view of a silver BMW M4 parked in a concrete garage with bold white BMW typography and an informational panel below"
+        "seoTitle": "BMW M4 Competition Silver Concrete Grille Spec Poster",
+        "metaDescription": "Minimalist industrial concrete print highlighting an aggressive silver BMW M4 front stance with dual headlight panels and Speed outlines.",
+        "seoAltText": "Minimalist grey concrete garage print showcasing a slammed metallic silver BMW M4 head-on beneath giant wireframe outline SPEED BMW type flanked by dual laser-headlight detail boxes and BMW M4 roundel."
     },
     {
         "id": "p283",
-        "title": "Automotive 042",
+        "title": "Automotive 042 – Porsche 911 Carrera 1986 Monochrome Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-042.webp",
-        "description": "Embrace vintage aesthetics with this 1986 Porsche 911 3.2 Carrera poster. Featuring a stylized black and white textured design perfect for classic car fans.",
+        "description": "Gritty vintage press tribute to 1980s flat-six air-cooled purity and classic Fuchs wheels.",
         "label": "automotive-042.webp",
-        "seoTitle": "1986 Porsche 911 3.2 Carrera Vintage Poster – Black & White Art",
-        "metaDescription": "Embrace vintage aesthetics with this 1986 Porsche 911 3.2 Carrera poster. Featuring a stylized black and white textured design perfect for classic car fans.",
-        "seoAltText": "Black and white grunge textured collage poster featuring a classic 1986 Porsche 911 3.2 Carrera and various engine components"
+        "seoTitle": "1986 Porsche 911 Carrera Fuchs Monochrome Press Poster",
+        "metaDescription": "Distressed cream halftone vintage press collage celebrating the air-cooled 1986 Porsche 911 Carrera with classic Fuchs wheel and engine panels.",
+        "seoAltText": "Cream stippled monochrome vintage print collage headed distressed PORSCHE over mechanical cooling fan, bumper, and Fuchs wheel insets above an air-cooled front Porsche 911 and 1986 side coupe vignette."
     },
     {
         "id": "p284",
-        "title": "Automotive 043",
+        "title": "Automotive 043 – Porsche 911 GT3 Rexy Green Livery Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-043.webp",
-        "description": "Inject motorsport energy into your room with this Porsche 911 GT3 'Rexy' poster. Featuring the iconic green race car with its famous shark mouth livery.",
+        "description": "Playful endurance racing legend starring AO Racing's bright dinosaur-fanged #56 Rexy GT3.",
         "label": "automotive-043.webp",
-        "seoTitle": "Porsche 911 GT3 Rexy Dinosaur Livery Poster – Motorsport Decor",
-        "metaDescription": "Inject motorsport energy into your room with this Porsche 911 GT3 'Rexy' poster. Featuring the iconic green race car with its famous shark mouth livery.",
-        "seoAltText": "Vibrant green Porsche 911 GT3 race car featuring the famous 'Rexy' dinosaur mouth livery on a dark background with tall white PORSCHE text"
+        "seoTitle": "Porsche 911 GT3 #56 Rexy Green Dinosaur Livery Poster",
+        "metaDescription": "Vibrant AO Racing track poster starring #56 Rexy the green toothy dinosaur Porsche 911 GT3 against moody alpine clouds with lime script.",
+        "seoAltText": "Light-grey bordered track art print spotlighting #56 lime-green AO Racing Rexy Porsche 911 GT3 wearing cartoon dinosaur teeth across the front bumper and claws on the doors before giant white PORSCHE lettering."
     },
     {
         "id": "p285",
-        "title": "Automotive 044",
+        "title": "Automotive 044 – Porsche 962 Rothmans Group C Le Mans Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-044.webp",
-        "description": "Relive the golden era of Group C racing with this Porsche 962 poster. Showcasing the legendary endurance prototype in its historic Rothmans livery.",
+        "description": "Iconic 1980s endurance domination honoring the twin-turbo flat-six Rothmans Porsche 962 Group C.",
         "label": "automotive-044.webp",
-        "seoTitle": "Porsche 962 Group C Endurance Race Car Poster – Motorsport Art",
-        "metaDescription": "Relive the golden era of Group C racing with this Porsche 962 poster. Showcasing the legendary endurance prototype in its historic Rothmans livery.",
-        "seoAltText": "Detailed illustration of the Porsche 962 Group C endurance race car in white and blue Rothmans livery presented on a blueprint style layout"
+        "seoTitle": "Porsche 962 Group C Rothmans 1984 Le Mans Blueprint Poster",
+        "metaDescription": "Detailed Swiss motorsport illustration showcasing the legendary Rothmans Porsche 962 Group C prototype on red, gold, and blue stripes.",
+        "seoAltText": "Clean crisp white motorsport vector poster depicting the iconic white, royal blue, gold, and red Rothmans Porsche 962 Group C endurance racer angled across sweeping stripes with 680 bhp telemetry and 1984-1991 plaque."
     },
     {
         "id": "p286",
@@ -3459,39 +3459,39 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p288",
-        "title": "Automotive 047",
+        "title": "Automotive 047 – Porsche 911 GT3 White Red Band Vector Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-047.webp",
-        "description": "Appreciate minimalist design with this unique Porsche 911 GT3 poster. Featuring a stylized top-down perspective of the white and red sports car.",
+        "description": "Sharp Porsche motorsport tricolor geometry framing an overhead 911 GT3 track stance.",
         "label": "automotive-047.webp",
-        "seoTitle": "Porsche 911 GT3 Minimalist Top View Poster – Modern Car Decor",
-        "metaDescription": "Appreciate minimalist design with this unique Porsche 911 GT3 poster. Featuring a stylized top-down perspective of the white and red sports car.",
-        "seoAltText": "Stylized top-down view of a white Porsche 911 GT3 with a red front bumper positioned on a graphic red and black background"
+        "seoTitle": "Porsche 911 GT3 White Red Charcoal Vector Front Poster",
+        "metaDescription": "Clean geometric Porsche 911 GT3 poster depicting a white-and-red overhead track nose across bold cream, crimson, and charcoal bands.",
+        "seoAltText": "Minimalist vector print split across cream, crimson, and charcoal horizontal bands illustrating a helmeted driver inside a white-and-red Porsche 911 GT3 facing down with glowing headlights below PORSCHE 911 GT3 crest."
     },
     {
         "id": "p289",
-        "title": "Automotive 048",
+        "title": "Automotive 048 – Porsche 911 GT3 RS Matte Black Red Rims Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-048.webp",
-        "description": "Celebrate extreme track performance with this Porsche GT3 RS poster. Showcasing the stealthy black supercar accented by striking red rims and decals.",
+        "description": "Menacing satin-black Stuttgart aero accented with fiery crimson wheels and 525 HP precision.",
         "label": "automotive-048.webp",
-        "seoTitle": "Porsche GT3 RS Black & Red Poster – Track Focused Supercar Art",
-        "metaDescription": "Celebrate extreme track performance with this Porsche GT3 RS poster. Showcasing the stealthy black supercar accented by striking red rims and decals.",
-        "seoAltText": "Aggressive black Porsche GT3 RS supercar featuring bright red rims and GT3 RS decals parked against a white studio background"
+        "seoTitle": "Porsche 911 GT3 RS Matte Black Red Wheel Spec Poster",
+        "metaDescription": "Sleek light-grey studio print starring a satin-black Porsche 911 GT3 RS equipped with bold red forged wheels, Porsche crest, and 525 HP specs.",
+        "seoAltText": "Crisp cool-grey studio print featuring a matte black Porsche 911 GT3 RS fitted with crimson forged wheels and red GT3RS side script below monumental black PORSCHE typography, Stuttgart crest, and 386 kW specs."
     },
     {
         "id": "p290",
-        "title": "Automotive 049",
+        "title": "Automotive 049 – Porsche 911 GT3 RS Silver Rear Spec Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-049.webp",
-        "description": "Admire track perfection with this Porsche GT3 RS poster. Showcasing the stunning silver and white supercar from a rear angle with aggressive red rims and decals.",
+        "description": "Sculpted rear swan-neck wing and full-width lightbar poise showcased in crisp Stuttgart silver.",
         "label": "automotive-049.webp",
-        "seoTitle": "Porsche GT3 RS Silver & Red Poster – Modern Supercar Wall Art",
-        "metaDescription": "Admire track perfection with this Porsche GT3 RS poster. Showcasing the stunning silver and white supercar from a rear angle with aggressive red rims and decals.",
-        "seoAltText": "Rear angle view of a silver Porsche GT3 RS with bright red rims and red GT3 RS decals parked under a massive PORSCHE typographic element"
+        "seoTitle": "Porsche 911 GT3 RS Ice Grey S GO 5017 Rear Spec Poster",
+        "metaDescription": "Minimalist silver-studio rear three-quarter Porsche 911 GT3 RS poster featuring swan-neck wing aero, red rims, and 296 km/h top speed.",
+        "seoAltText": "Clean pale-grey studio print spotlighting the rear three-quarter angle of an ice-silver Porsche 911 (992) GT3 RS bearing Stuttgart plate S GO 5017 and red centerlock wheels below tall black PORSCHE lettering."
     },
     {
         "id": "p291",
@@ -3519,15 +3519,15 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p293",
-        "title": "Automotive 052",
+        "title": "Automotive 052 – Toyota Supra MK4 White Eevee Sunset Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-052.webp",
-        "description": "Combine your love for JDM and pop culture with this unique Toyota Supra poster. Featuring a white MK4 Supra parked on a mountain road with a cute Eevee sitting on the hood.",
+        "description": "Whimsical JDM twilight cruise blending slammed white A80 Supra stance with anime charm.",
         "label": "automotive-052.webp",
-        "seoTitle": "Toyota Supra Eevee Sunset Poster – JDM Anime Mountain Art",
-        "metaDescription": "Combine your love for JDM and pop culture with this unique Toyota Supra poster. Featuring a white MK4 Supra parked on a mountain road with a cute Eevee sitting on the hood.",
-        "seoAltText": "White Toyota Supra MK4 parked on a mountain highway at sunset with an Eevee character sitting on the hood and tall SUPRA text behind"
+        "seoTitle": "Toyota Supra MK4 White Eevee Mountain Sunset Poster",
+        "metaDescription": "Playful sunset mountain-pass JDM print blending a slammed widebody white Toyota Supra MK4 with anime mascot Eevee perched on its hood.",
+        "seoAltText": "Twilight mountain highway JDM mashup poster portraying a lowered widebody pearl-white Toyota Supra MK4 with big aluminum wing and anime character Eevee sitting playfully on its front fender under peach SUPRA text."
     },
     {
         "id": "p294",
@@ -3543,27 +3543,27 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p295",
-        "title": "Automotive 054",
+        "title": "Automotive 054 – Porsche 911 Turbo Black Diagonal Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-054.webp",
-        "description": "Appreciate every angle of the legendary Porsche 911 Turbo with this multi-panel poster. Featuring the sleek black sports car in a modern split-view design.",
+        "description": "High-gloss obsidian German sports car montage framing iconic oval lights and sculpted louvers.",
         "label": "automotive-054.webp",
-        "seoTitle": "Porsche 911 Turbo Black Poster – Multi-Panel Supercar Decor",
-        "metaDescription": "Appreciate every angle of the legendary Porsche 911 Turbo with this multi-panel poster. Featuring the sleek black sports car in a modern split-view design.",
-        "seoAltText": "Multi-panel split view poster featuring different angles of a sleek black Porsche 911 Turbo"
+        "seoTitle": "Porsche 911 Turbo Black Diagonal Coupe Panel Poster",
+        "metaDescription": "Sleek dark monochrome Porsche montage pairing diagonal headlight, hood, and engine-grille panels with a gloss-black 911 coupe stance.",
+        "seoAltText": "Crisp monochrome montage featuring a jet-black mid-engine Porsche coupe before three diagonal panel slices of a Porsche headlight, TG 5252 front hood, and rear engine grille above PORSCHE 911 TURBO 2019 title."
     },
     {
         "id": "p296",
-        "title": "Automotive 055",
+        "title": "Automotive 055 – Porsche 911 GT3 RS Silver Crimson Wall Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-055.webp",
-        "description": "Make a bold statement with this Porsche GT3 RS poster. Showcasing the side profile of the white supercar with red accents against a striking red backdrop.",
+        "description": "Unfiltered crimson statement celebrating Weissach track aerodynamics in minimal studio form.",
         "label": "automotive-055.webp",
-        "seoTitle": "Porsche GT3 RS Side Profile Poster – Bold Red Background Art",
-        "metaDescription": "Make a bold statement with this Porsche GT3 RS poster. Showcasing the side profile of the white supercar with red accents against a striking red backdrop.",
-        "seoAltText": "Side profile view of a white Porsche GT3 RS with red rims and red GT3 RS decals set against a vibrant red background"
+        "seoTitle": "Porsche 911 GT3 RS Silver Vibrant Crimson Side Poster",
+        "metaDescription": "Electrifying vivid red Porsche 911 GT3 RS profile poster pairing ice-silver aero, red centerlock wheels, and yellow brake calipers.",
+        "seoAltText": "Solid bright scarlet-red minimalist supercar print presenting a silver Porsche 911 (992) GT3 RS in crisp side profile sporting red GT3RS decals, crimson wheels, and yellow brake calipers before bold white PORSCHE text."
     },
     {
         "id": "p297",
@@ -3579,27 +3579,27 @@ const productsPart1: ProductItem[] = [
     },
     {
         "id": "p298",
-        "title": "Automotive 057",
+        "title": "Automotive 057 – Lancia Stratos HF Alitalia Rally Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-057.webp",
-        "description": "Celebrate the wedge-shaped era of rallying with this Lancia Stratos poster. Featuring an illustration of the 1970s rally legend in its Alitalia livery.",
+        "description": "1974–1976 World Rally Championship legend immortalized in iconic green, red, and white livery.",
         "label": "automotive-057.webp",
-        "seoTitle": "Lancia Stratos 1970s Alitalia Rally Poster – Vintage WRC Decor",
-        "metaDescription": "Celebrate the wedge-shaped era of rallying with this Lancia Stratos poster. Featuring an illustration of the 1970s rally legend in its Alitalia livery.",
-        "seoAltText": "Illustration of the classic 1970s Lancia Stratos WRC rally car featuring its iconic white, green, and red Alitalia racing livery"
+        "seoTitle": "Lancia Stratos HF Alitalia #1 1970s WRC Rally Poster",
+        "metaDescription": "Classic 1970s Italian WRC championship art illustrating the iconic green-and-red #1 Alitalia Lancia Stratos HF rally car with gold rims.",
+        "seoAltText": "White clean vector rally tribute featuring the 1970s #1 Alitalia Lancia Stratos HF carrying four hood rally spotlights, gold wheels, and green-and-red tricolor livery above LANCIA STRATOS WRC and Bertone Ferrari V6 bio."
     },
     {
         "id": "p299",
-        "title": "Automotive 058",
+        "title": "Automotive 058 – Mazda 787B No 55 1991 Le Mans Rally Poster",
         "category": "Automotive",
         "basePrice": 49,
         "image": "/assets/automotive/automotive-058.webp",
-        "description": "Honor rotary power with this Mazda 787B Group C poster. Showcasing an illustration of the legendary Le Mans-winning race car in its famous Renown livery.",
+        "description": "Rotary endurance history celebrating Japan's screaming four-rotor Group C 1991 Le Mans champion.",
         "label": "automotive-058.webp",
-        "seoTitle": "Mazda 787B Group C Renown Poster – Rotary Le Mans Race Art",
-        "metaDescription": "Honor rotary power with this Mazda 787B Group C poster. Showcasing an illustration of the legendary Le Mans-winning race car in its famous Renown livery.",
-        "seoAltText": "Illustration of the legendary Mazda 787B Group C race car in its vibrant orange and green Renown livery"
+        "seoTitle": "Mazda 787B #55 Renown 1991 24H Le Mans Rotary Poster",
+        "metaDescription": "Motorsport heritage vector celebrating the #55 green-and-orange Renown Mazda 787B 4-rotor Wankel winner of the 1991 24 Hours of Le Mans.",
+        "seoAltText": "Clean white motorsport vector print depicting the iconic #55 orange-and-green Renown Charge Mazda 787B Group C prototype beneath MAZDA GROUP C header and above bold red 787B lettering and 1991 Le Mans victory bio."
     },
     {
         "id": "p300",
