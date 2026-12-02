@@ -11958,183 +11958,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p593",
-        "title": "Hollywood 044 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 044 – Better Call Saul Speedy Justice Legal Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-044.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-044.webp"
+        "description": "Retro legal-flyer wall print starring Bob Odenkirk as Saul Goodman flanked by scales of justice, handcuff icons, and Albuquerque phone lines.",
+        "label": "hollywood-044.webp",
+        "seoTitle": "Better Call Saul Goodman Speedy Justice Legal Flyer Poster",
+        "metaDescription": "Distressed crimson-and-black legal advertisement featuring Saul Goodman with scales of justice, Liberty icon, and 505 hotline.",
+        "seoAltText": "Gritty red-and-black printed legal advertisement for Better Call Saul showing Bob Odenkirk as Saul Goodman seated in dark suit and striped tie surrounded by scales of justice, crossed-out handcuffs, Lady Liberty emblem, Spanish tagline Se habla español, Sue 'Em Now! burst, and hotline (505)-503-4455."
     },
     {
         "id": "p594",
-        "title": "Hollywood 045 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 045 – Scarface Comic Panel M16 Action Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-045.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-045.webp"
+        "description": "Bold comic-panel cinema collage spotlighting Al Pacino's Tony Montana wielding his M16 rifle across Miami palms.",
+        "label": "hollywood-045.webp",
+        "seoTitle": "Scarface Tony Montana Comic Panel M16 Action Film Poster",
+        "metaDescription": "Comic-strip collage framing blood-splattered Tony Montana gripping his M16 rifle across Miami palms and penthouse panels.",
+        "seoAltText": "Dynamic multi-panel comic illustration for Scarface featuring blood-stained Al Pacino as Tony Montana firing an M16 rifle across palm-lined Miami skyscrapers surrounded by monochrome story panels and tilted crimson SCARFACE lettering under AL PACINO credit."
     },
     {
         "id": "p595",
-        "title": "Hollywood 046 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 046 – Whiplash Terence Fletcher Good Job Swirl Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-046.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-046.webp"
+        "description": "Hypnotic vinyl-swirl drama poster contrasting Terence Fletcher's chilling quote with intense close-ups from Damien Chazelle's Whiplash.",
+        "label": "hollywood-046.webp",
+        "seoTitle": "Whiplash Terence Fletcher Good Job Vinyl Swirl Film Poster",
+        "metaDescription": "Optical groove-swirl print pairing Fletcher's infamous Good Job quote with intense eye panels of Miles Teller and J.K. Simmons.",
+        "seoAltText": "Concentric black-and-white optical vinyl groove poster for Whiplash topped by amber J.K. Simmons as Terence Fletcher conducting beside the quote There are no two words in the English language more harmful than Good Job, large blurred orange WHIPLASH lettering, and eye close-up boxes of Miles Teller and J.K. Simmons."
     },
     {
         "id": "p596",
-        "title": "Hollywood 047 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 047 – Doctor Strange Pop Art Red Blue Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-047.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-047.webp"
+        "description": "Iconic tri-tone screenprint pop-art poster portraying Benedict Cumberbatch as Doctor Strange in his high red collar.",
+        "label": "hollywood-047.webp",
+        "seoTitle": "Doctor Strange Stephen Strange Red Blue Hope Art Poster",
+        "metaDescription": "Bold tri-tone crimson, cream, and slate-blue screenprint portrait of Doctor Strange casting mystical hand signs in his high collar.",
+        "seoAltText": "Tri-tone pop-art screenprint poster divided in dusty blue and bright crimson framing Benedict Cumberbatch as Doctor Strange holding his fingers in a spellcasting pose wearing his high-collared Cloak of Levitation above bold blue-gray STRANGE block typography."
     },
     {
         "id": "p597",
-        "title": "Hollywood 048 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 048 – The Godfather Michael Corleone Newspaper Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-048.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-048.webp"
+        "description": "Noir crimson-tinted poster uniting Michael Corleone's cold gaze with the vintage headline chronicling Vito Corleone's shooting.",
+        "label": "hollywood-048.webp",
+        "seoTitle": "The Godfather 1972 Michael Corleone Newsprint Noir Poster",
+        "metaDescription": "Moody crimson-noir portrait of Michael Corleone layered beside vintage newspaper headlines featuring Don Vito Corleone.",
+        "seoAltText": "Dark crimson double-exposure cinema poster for 1972's The Godfather overlaying a young Al Pacino as Michael Corleone in suit and tie against front-page newsprint reading Assassins Gun Down Underworld Chief with a photo of Marlon Brando, bold red The Godfather title, and An offer you can't refuse tagline."
     },
     {
         "id": "p598",
-        "title": "Hollywood 049 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 049 – Taxi Driver 1976 Travis Bickle Yellow Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-049.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-049.webp"
+        "description": "Electric taxi-cab yellow stipple print celebrating Robert De Niro's Travis Bickle and Martin Scorsese's 1976 New York noir.",
+        "label": "hollywood-049.webp",
+        "seoTitle": "Taxi Driver 1976 Travis Bickle Yellow Cab Retro Film Poster",
+        "metaDescription": "Bold taxi-yellow stipple print featuring mohawked Robert De Niro, the classic New York Checker cab, and loneliness quotes.",
+        "seoAltText": "Gritty mustard-yellow and distressed charcoal stipple poster for Martin Scorsese's 1976 Taxi Driver showcasing mohawked Robert De Niro as Travis Bickle alongside two close-up insets, a vintage Checker cab below, cursive monologue blocks, 1976 numeral, and LONELINESS HAS FOLLOWED ME MY WHOLE LIFE."
     },
     {
         "id": "p599",
-        "title": "Hollywood 050 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 050 – Interstellar Matthew McConaughey Helmet Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-050.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-050.webp"
+        "description": "Clean sci-fi diamond-halftone poster capturing Matthew McConaughey inside his spacesuit helmet for Christopher Nolan's Interstellar.",
+        "label": "hollywood-050.webp",
+        "seoTitle": "Interstellar Matthew McConaughey Helmet Halftone Film Poster",
+        "metaDescription": "Monochrome halftone close-up of Cooper inside his spacesuit helmet accompanied by Interstellar's quote on time.",
+        "seoAltText": "Starfield dark gray halftone profile poster for Interstellar focusing on Matthew McConaughey inside a reflective astronaut helmet visor opposite bold vertical white INTERSTELLAR typography, spaced text on relative time, and Christopher Nolan and Hans Zimmer credits."
     },
     {
         "id": "p600",
-        "title": "Hollywood 051 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 051 – Knives Out Murder Mystery Overhead Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-051.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-051.webp"
+        "description": "Clever overhead crimson mystery print showcasing the telltale bloodied knife, Go board, and white sneakers from Rian Johnson's Knives Out.",
+        "label": "hollywood-051.webp",
+        "seoTitle": "Knives Out Rian Johnson Crimson Mystery Murder Movie Poster",
+        "metaDescription": "Overhead crimson flat-lay uniting a bloodied knife, Go board, white sneakers, and witty whodunnit tagline for Knives Out.",
+        "seoAltText": "Deep crimson flat-lay cinema poster for Knives Out displaying the corner of a blood-spattered yellow Go game board, scattered black and white game stones, a bloodied theatrical dagger beside a baseball coin, and worn white sneakers pointing toward golden Knights-style Knives Out typography."
     },
     {
         "id": "p601",
-        "title": "Hollywood 052 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 052 – Inglourious Basterds Film Reel Montage Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-052.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-052.webp"
+        "description": "Explosive war-drama collage uniting Lt. Aldo Raine, Shosanna, and Hans Landa inside a flaming vintage film reel.",
+        "label": "hollywood-052.webp",
+        "seoTitle": "Inglourious Basterds Aldo Raine Film Reel Montage Poster",
+        "metaDescription": "Gritty monochrome-and-fire film-reel collage uniting Lt. Aldo Raine, Shosanna, Hans Landa, and the burning cinema finale.",
+        "seoAltText": "Off-white splatter collage for Quentin Tarantino's Inglourious Basterds centering a film reel filled with Brad Pitt as Lt. Aldo Raine holding his Bowie knife, Melanie Laurent, Christoph Waltz, Eli Roth with baseball bat, and the burning Le Gamaar cinema marquee under BRAD PITT IS A BASTERD."
     },
     {
         "id": "p602",
-        "title": "Hollywood 053 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 053 – The Truman Show 1998 Exit Door Collage Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-053.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-053.webp"
+        "description": "Clever surveillance-themed movie poster revealing Jim Carrey's defiant sky-wall exit through the silhouette of his own portrait.",
+        "label": "hollywood-053.webp",
+        "seoTitle": "The Truman Show 1998 Exit Doorway Jim Carrey Movie Poster",
+        "metaDescription": "Sky-blue surveillance collage framing Jim Carrey's Truman Burbank inside the painted exit doorway beneath CCTV cameras.",
+        "seoAltText": "Torn-paper collage poster on cloudy sky blue for 1998's The Truman Show cutting out Jim Carrey's textured halftone face to reveal Truman bowing arms wide in the open black exit doorway between white security camera icons and a bottom staircase panel beside his farewell quote."
     },
     {
         "id": "p603",
-        "title": "Hollywood 054 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 054 – Dead Poets Society 1989 O Captain Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-054.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-054.webp"
+        "description": "Minimalist canary-yellow wall print honoring Robin Williams's John Keating standing upon the classroom desk in Dead Poets Society.",
+        "label": "hollywood-054.webp",
+        "seoTitle": "Dead Poets Society 1989 O Captain Yellow Screenprint Poster",
+        "metaDescription": "Minimalist golden-yellow tribute depicting Professor Keating standing atop his desk beneath O Captain! My Captain! script.",
+        "seoAltText": "Minimalist warm yellow poster on light-gray framing for Peter Weir's 1989 Dead Poets Society showing Robin Williams's headless suited John Keating standing clasped-hands atop a desk before seated students, topped by hand-scrawled white O Captain! My Captain! script and burgundy boxed title."
     },
     {
         "id": "p604",
-        "title": "Hollywood 055 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 055 – Godzilla Rising Sun Kaiju Silhouette Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-055.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-055.webp"
+        "description": "Dramatic orange-and-scarlet rising-sun silhouette capturing Godzilla looming over shattered skyscrapers amid hovering helicopters.",
+        "label": "hollywood-055.webp",
+        "seoTitle": "Godzilla Rising Sun Orange Crimson Kaiju Minimalist Poster",
+        "metaDescription": "Bold crimson and amber rising-sun silhouette showcasing Godzilla towering over shattered skyscrapers amid military choppers.",
+        "seoAltText": "Fiery orange-and-crimson rising-sun propaganda-style monster poster showing Godzilla's jagged crimson-and-black silhouette rising between ruined city skyscrapers silhouetted against a glowing orange disc surrounded by helicopters beneath vertical black Japanese Gojira katakana lettering."
     },
     {
         "id": "p605",
-        "title": "Hollywood 056 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 056 – American Psycho Patrick Bateman Red Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-056.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-056.webp"
+        "description": "Sleek minimalist crimson character poster profiling Christian Bale as Patrick Bateman in Mary Harron's American Psycho.",
+        "label": "hollywood-056.webp",
+        "seoTitle": "American Psycho Christian Bale Killer Looks Red Film Poster",
+        "metaDescription": "Chilling crimson portrait framing Christian Bale as Patrick Bateman in suit, headphones, and half-shadow beside Killer Looks.",
+        "seoAltText": "Half-lit dramatic portrait on matte scarlet paper depicting Christian Bale as Patrick Bateman in dark Wall Street suit, patterned tie, and retro headphones staring coldly under stacked black AMERICAN PSYCHO typography beside right-hand caption KILLER LOOKS. and Mary Harron credits."
     },
     {
         "id": "p606",
-        "title": "Hollywood 057 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 057 – Oppenheimer Cillian Murphy Mushroom Pipe Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-057.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-057.webp"
+        "description": "Minimalist surreal print for Christopher Nolan's Oppenheimer where pipe smoke transforms into an atomic mushroom cloud.",
+        "label": "hollywood-057.webp",
+        "seoTitle": "Oppenheimer Cillian Murphy Mushroom Cloud Pipe Film Poster",
+        "metaDescription": "Surreal gray cinema collage pairing Cillian Murphy's pipe smoke erupting into an atomic mushroom cloud beside physics formulas.",
+        "seoAltText": "Monochrome silver-gray collage poster for Christopher Nolan's Oppenheimer portraying Cillian Murphy in fedora smoking a pipe whose smoke rises into a Trinity mushroom cloud while physics blackboard equations and Albert Einstein corner notes fill the top right above bold OPPENHEIMER text."
     },
     {
         "id": "p607",
-        "title": "Hollywood 058 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 058 – Dog Day Afternoon Vintage Press Quotes Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-058.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-058.webp"
+        "description": "Authentic archival monochrome poster pairing Al Pacino's intense bank-robbery expression with classic 1975 critical acclaim.",
+        "label": "hollywood-058.webp",
+        "seoTitle": "Dog Day Afternoon Vintage Critic Reviews Pacino Movie Poster",
+        "metaDescription": "Authentic 1975 monochrome review-quote theatrical poster contrasting Al Pacino's screaming bank-robbery face with rave press blurbs.",
+        "seoAltText": "Vintage monochrome theatrical broadsheet for Sidney Lumet's Dog Day Afternoon stacking high-contrast columns of 1975 critic praise beside an expressive screaming close-up of Al Pacino, a bottom line drawing of Sonny's eyes and hair, vertical PACINO lettering, and original Warner Bros credits."
     },
     {
         "id": "p608",
-        "title": "Hollywood 059 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 059 – American Psycho Chainsaw Skincare Routine Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-059.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-059.webp"
+        "description": "Graphic red-and-cream pop-art poster blending Patrick Bateman wielding a chainsaw with his chilling morning skincare monologue.",
+        "label": "hollywood-059.webp",
+        "seoTitle": "American Psycho Patrick Bateman Chainsaw Pop Art Film Poster",
+        "metaDescription": "Cream-and-crimson diagonal pop-art print showing Christian Bale swinging a chainsaw beside Patrick Bateman morning routine notes.",
+        "seoAltText": "Cream and vivid crimson graphic print for American Psycho displaying monochrome Christian Bale in suit hoisting a chainsaw over his shoulder across a diagonal red band paired with skewed black AMERICAN PSYCHO lettering, two noir frame insets, an R rating box, and Patrick Bateman's morning routine monologue."
     },
     {
         "id": "p609",
-        "title": "Hollywood 060 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 060 – Once Upon A Time In Hollywood Retro Trio Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-060.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-060.webp"
+        "description": "Warm mid-century terracotta collage showcasing Margot Robbie, Leonardo DiCaprio, and Brad Pitt in 1969 Los Angeles.",
+        "label": "hollywood-060.webp",
+        "seoTitle": "Once Upon a Time in Hollywood Tarantino Retro Sunset Poster",
+        "metaDescription": "Terracotta retro collage uniting Margot Robbie, Leonardo DiCaprio, and Brad Pitt between Cinerama Dome palms and cream Cadillac.",
+        "seoAltText": "Retro terracotta-orange and cream poster for Quentin Tarantino's Once Upon a Time in Hollywood centering giant striped-tee Margot Robbie looming behind sunglasses-wearing Leonardo DiCaprio and Brad Pitt above the Cinerama Dome cinema, palm silhouettes, Cielo Dr sign, and cream Cadillac."
     },
     {
         "id": "p610",
-        "title": "Hollywood 061 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 061 – Midsommar Florence Pugh Flower Crown Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-061.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-061.webp"
+        "description": "Iconic pastel A24 horror poster capturing Florence Pugh crowned in vivid yellow blossoms for Ari Aster's Midsommar.",
+        "label": "hollywood-061.webp",
+        "seoTitle": "Midsommar Florence Pugh May Queen Floral Crown Film Poster",
+        "metaDescription": "Theatrical Midsommar close-up capturing crying Florence Pugh in an ornate midsummer flower crown against bright sky blue.",
+        "seoAltText": "Intimate bright blue-sky theatrical poster for Ari Aster's A24 film Midsommar framing a tearful extreme close-up of Florence Pugh as Dani wearing an ornate crown of white and golden wildflowers alongside vertical text LET THE FESTIVITIES BEGIN JULY 3 and serif MIDSOMMAR lettering."
     },
     {
         "id": "p611",
-        "title": "Hollywood 062 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 062 – Paul Walker 1973-2013 Monochrome Escort Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-062.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-062.webp"
+        "description": "Monochrome Fast & Furious tribute pairing portraits of Paul Walker with his rally Ford Escort RS1600 MK1.",
+        "label": "hollywood-062.webp",
+        "seoTitle": "Paul Walker 1973 2013 Monochrome Escort Tribute Art Poster",
+        "metaDescription": "Grayscale Fast & Furious memorial pairing smiling Paul Walker portraits with his classic Ford Escort against city skylines.",
+        "seoAltText": "Monochrome-and-portrait memorial print dedicated to Paul Walker (1973–2013) uniting three busts behind him leaning against a two-door vintage Ford Escort MK1 rally car with skyline buildings, his cursive autograph, white PAUL WALKER 1973-2013 title, and Turkish tribute quote overhead."
     },
     {
         "id": "p612",
-        "title": "Hollywood 063 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 063 – Sita Ramam Dulquer Mrunal Van Gogh Sky Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-063.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-063.webp"
+        "description": "Painterly romantic wall print placing Dulquer Salmaan and Mrunal Thakur beneath swirling cerulean Van Gogh skies in Sita Ramam.",
+        "label": "hollywood-063.webp",
+        "seoTitle": "Sita Ramam Dulquer Salmaan Mrunal Thakur Painted Sky Poster",
+        "metaDescription": "Van Gogh-inspired cobalt brushstroke sky glowing behind monochrome portraits of Dulquer Salmaan and Mrunal Thakur in Sita Ramam.",
+        "seoAltText": "Impasto brushstroke romantic drama poster for Hanu Raghavapudi's Sita Ramam showing black-and-white portraits of Dulquer Salmaan in plaid shirt and Mrunal Thakur in classic saree before lush green mountain peaks and a swirling starry cobalt-blue sky framing ornate Sita Ramam title art."
     },
     {
         "id": "p613",
