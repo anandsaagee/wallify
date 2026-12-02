@@ -13863,93 +13863,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p849",
-        "title": "Mollywood 113 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Bramayugam – Monochrome Kodumon Potti Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-113.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-113.webp"
+        "description": "Grained black-and-white folk-horror poster of Mammootty and Arjun Ashokan in Bramayugam.",
+        "label": "mollywood-113.webp",
+        "seoTitle": "Bramayugam Mammootty Black and White Horror Poster",
+        "metaDescription": "Grained monochrome folk-horror poster for Bramayugam featuring Mammootty as Kodumon Potti and Arjun Ashokan in three dark panels.",
+        "seoAltText": "Heavily textured monochrome period horror poster topped by worn serif lettering reading BRAMAYUGAM. In the foreground, a shirtless Mammootty as Kodumon Potti wears rudraksha beads, mundu, and an off-white shawl, backed by three gloomy rectangular frames displaying Arjun Ashokan peering over his shoulder on the left and eerie shadows and portraits of Potti."
     },
     {
         "id": "p850",
-        "title": "Mollywood 114 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Chithram – Pink & Blue Pop-Art Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-114.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-114.webp"
+        "description": "Vivid dual-tone retro poster celebrating Priyadarshan's 1988 classic Chithram.",
+        "label": "mollywood-114.webp",
+        "seoTitle": "Chithram 1988 Mohanlal Priyadarshan Pop Art Poster",
+        "metaDescription": "Bright pink and cobalt blue split halftone poster for Priyadarshan's 1988 Malayalam classic Chithram starring Mohanlal.",
+        "seoAltText": "Creased retro pop-art split poster divided vertically into vibrant pink and cobalt blue halves with high-contrast monochrome cutouts from the 1988 Malayalam classic Chithram. Left shows heroine Ranjini in profile, while right shows Mohanlal in a warm blue shawl above white-and-pink Malayalam title script for Chithram and a descriptive English synopsis blurb below."
     },
     {
         "id": "p851",
-        "title": "Mollywood 115 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Ana Ellame Nijam – Golden Sun Couple Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-115.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-115.webp"
+        "description": "Dreamy amber and terracotta silhouette poster featuring a romantic dialogue beside a setting sun.",
+        "label": "mollywood-115.webp",
+        "seoTitle": "Ana Ellame Nijam Golden Sun Romantic Wall Poster",
+        "metaDescription": "Warm amber silhouette poster of a romantic couple in front of a glowing sun beneath bold Tamil dialogue ending Ana Ellame Nijam.",
+        "seoAltText": "Rounded terracotta-bordered romantic art print bathed in rich golden amber tones depicting a couple seated back-to-back in profile against a glowing halftone sun disc and flowing yellow drape. Deep red geometric lettering across the upper sky reads NAN PESUNADHU ORU MASAMA, ORU NIMISHAMANN'NU THERIYALA... ANA ELLAME NIJAM."
     },
     {
         "id": "p852",
-        "title": "Mollywood 116 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Samrajyam – Green Palm Trio Mammootty Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-116.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-116.webp"
+        "description": "Minimalist folded ivory poster showcasing Mammootty's Alexandar from Samrajyam.",
+        "label": "mollywood-116.webp",
+        "seoTitle": "Samrajyam Mammootty Green Palm Circle Wall Poster",
+        "metaDescription": "Creased ivory poster of Samrajyam starring Mammootty in white suits and aviators set against a green palm-leaf backdrop.",
+        "seoAltText": "Folded paper-textured Malayalam gangster tribute poster topped by tall geometric dark green Malayalam typography reading Samrajyam. A large emerald-green circular medallion embossed with flowing palm-leaf lines frames three monochrome portraits of Mammootty wearing white gangster suits, dark ties, and aviator sunglasses."
     },
     {
         "id": "p853",
-        "title": "Mollywood 117 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Varathan – Abin Character Portrait Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-117.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-117.webp"
+        "description": "Moody character poster of Fahadh Faasil as Abin from Amal Neerad's thriller Varathan.",
+        "label": "mollywood-117.webp",
+        "seoTitle": "Varathan Fahadh Faasil Abin Malayalam Poster",
+        "metaDescription": "Atmospheric character poster of Fahadh Faasil as Abin from Amal Neerad's Malayalam thriller Varathan presented by Nazriya Nazim.",
+        "seoAltText": "Warmly lit interior character poster for Amal Neerad's Malayalam thriller Varathan featuring Fahadh Faasil as Abin with a full beard and pensive gaze in a dark button-down shirt. Thin gold lettering at top spells ABIN, while rough cream brushstroke Malayalam script below reads Varathan above AN AMAL NEERAD FILM and NAZRIYA NAZIM PRESENTS."
     },
     {
         "id": "p854",
-        "title": "Mollywood 118 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Manjummel Boys – Guna Caves Cast Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-118.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-118.webp"
+        "description": "Official 2024 Malayalam survival thriller ensemble poster behind the rusted Guna Caves gate.",
+        "label": "mollywood-118.webp",
+        "seoTitle": "Manjummel Boys Guna Caves Malayalam Movie Poster",
+        "metaDescription": "Official theatrical poster for Chidambaram's survival thriller Manjummel Boys depicting the ten friends behind the Guna Caves gate.",
+        "seoAltText": "Official theatrical ensemble poster for the 2024 Malayalam survival thriller Manjummel Boys directed by Chidambaram and produced by Parava Films and Sree Gokulam Movies. Ten friends stand side by side gripping and cheering behind the tall rusted iron gate in misty mountain forest foliage above bold stylized yellow Malayalam-English title lettering reading Manjummel Boys and IN CINEMAS FEB.2024."
     },
     {
         "id": "p855",
-        "title": "Mollywood 119 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "P. Padmarajan – Auteur & Film Collage Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-119.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-119.webp"
+        "description": "Vintage monochrome tribute pairing filmmaker P. Padmarajan with his classic Malayalam posters.",
+        "label": "mollywood-119.webp",
+        "seoTitle": "P. Padmarajan Filmmaker Collage Malayalam Poster",
+        "metaDescription": "Tribute poster featuring monochrome portrait of auteur P. Padmarajan set over a collage of his classic Malayalam film posters.",
+        "seoAltText": "Mixed-media cinema tribute poster honoring Malayalam writer and director P. Padmarajan, whose monochrome portrait with tousled curls and thick beard dominates the right side. Behind him, a vintage collage displays original posters of his iconic films including Thingalazhcha Nalla Divasam, Arappatta Kettiya Gramathil, Kariyilakkattu Pole, and Moonnampakkam, labeled P. Padmarajan Indian film maker, screenwriter and author."
     },
     {
         "id": "p856",
-        "title": "Mollywood 120 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Mammootty Starboy – Pop-Art Sunflower Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-120.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-120.webp"
+        "description": "Vibrant red, yellow, and cobalt halftone pop-art poster featuring a smiling Mammootty.",
+        "label": "mollywood-120.webp",
+        "seoTitle": "Mammootty Starboy Sunflower Pop Art Wall Poster",
+        "metaDescription": "Bold pop-art wall poster with a cobalt halftone portrait of Mammootty in sunglasses between two yellow sunflowers and STARBOY text.",
+        "seoAltText": "Folded distressed pop-art poster with stacked bold yellow uppercase lettering reading STARBOY across a textured magenta-red background. In the foreground, a cobalt-blue halftone portrait captures a cheerful Mammootty wearing oval dark sunglasses and a collared shirt, framed on both sides by bright yellow sunflowers."
     },
     {
         "id": "p857",
-        "title": "Mollywood 121 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "C.I.D. Moosa – Thinkaviyal Comic Cover Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-121.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-121.webp"
+        "description": "Retro comic-book edition poster of Dileep's beloved comedy detective C.I.D. Moosa.",
+        "label": "mollywood-121.webp",
+        "seoTitle": "C.I.D. Moosa Dileep Retro Comic Book Wall Poster",
+        "metaDescription": "Retro comic-cover poster of C.I.D. Moosa starring Dileep in dark fedora and zebra scarf alongside Johny Antony film credits.",
+        "seoAltText": "Vintage comic-book style poster for the 2003 Malayalam comedy classic C.I.D. Moosa headed THINKAVIYAL COMICS 2024 with stacked blue panels and a red-and-yellow dotted masthead showing a fedora detective silhouette. Dileep stands forward in a sleeveless vest, zebra scarf, dark fedora, and sunglasses over supporting panels showing a smiling police officer, angry rival Ashish Vidyarthi, and detective dog Arjun, with yellow credit bars for director Johny Antony and writers Udaykrishna-Sibi K. Thomas."
     },
     {
         "id": "p858",
-        "title": "Mollywood 122 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Maestro Ilaiyaraaja – Red Vinyl Studio Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-122.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-122.webp"
+        "description": "Torn-edge crimson poster honoring legendary composer Maestro Ilaiyaraaja in studio headphones.",
+        "label": "mollywood-122.webp",
+        "seoTitle": "Maestro Ilaiyaraaja Red Vintage Music Wall Poster",
+        "metaDescription": "Crimson torn-edge poster of legendary music composer Ilaiyaraaja listening with studio headphones, complete with gold border and Tamil signature.",
+        "seoAltText": "Torn-edge crimson poster resting on dark wood panels celebrating legendary South Indian music composer Maestro Ilaiyaraaja. A warm sepia portrait shows him with eyes closed, headphones on, and cheek resting thoughtfully on his hand, wearing prayer beads and a cream shawl, flanked by bold cream serif lettering reading MAESTRO ILAIYARAAJA and his cursive Tamil signature at bottom right."
     },
     {
         "id": "p859",
