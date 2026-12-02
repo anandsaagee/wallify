@@ -18438,453 +18438,603 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p1134",
-        "title": "SPIRITUAL 040 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 040 – Krishna Govardhan Dharma Gita 2 47 Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-040.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-040.webp"
+        "description": "Atmospheric gold-dust vintage print depicting young Krishna lifting Mount Govardhan beside the timeless Bhagavad Gita verse on karma.",
+        "label": "SPIRITUAL-040.webp",
+        "seoTitle": "Krishna Govardhan Dharma Bhagavad Gita 2 47 Vintage Poster",
+        "metaDescription": "Antique gold-speckled Bhagavad Gita 2.47 print pairing Krishna lifting Mount Govardhan with Sanskrit Dharma shloka and English text.",
+        "seoAltText": "Textured charcoal-and-gold archival print showcasing youthful Lord Krishna balancing Mount Govardhan overhead before villagers under clean serif DHARMA lettering, accompanied by Devanagari Bhagavad Gita Chapter II Verse 47 shloka and English translation."
     },
     {
         "id": "p1135",
-        "title": "SPIRITUAL 041 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 041 – Dharmachakra Indigo Buddha Wheel Art Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-041.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-041.webp"
+        "description": "Striking deep cobalt-blue meditation graphic blending serene Buddha features with a glowing vermilion Dharma Wheel and Hindi script.",
+        "label": "SPIRITUAL-041.webp",
+        "seoTitle": "Buddha Dharmachakra Indigo Blue Vermilion Wheel Poster",
+        "metaDescription": "Minimalist deep-cobalt portrait of serene Gautam Buddha paired with a crimson eight-spoked Dharma Wheel and Devanagari calligraphy.",
+        "seoAltText": "Minimalist deep cobalt-blue poster revealing an embossed close-up of tranquil closed-eye Buddha framed with a vermilion eight-spoked Dharmachakra wheel emblem and bold saffron Devanagari Dharma Chakra lettering."
     },
     {
         "id": "p1136",
-        "title": "SPIRITUAL 042 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 042 – Lord Ganesha Cosmic Blueprint Solar Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-042.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-042.webp"
+        "description": "Dynamic comic-book schematic artwork uniting four-armed Lord Ganesha in flowing navy robes before a golden solar eclipse dial.",
+        "label": "SPIRITUAL-042.webp",
+        "seoTitle": "Lord Ganesha Four Armed Cosmic Solar Blueprint Art Poster",
+        "metaDescription": "Crisp comic-style blueprint graphic depicting four-armed Lord Ganesha with Om emblem and golden orb against a split navy sky.",
+        "seoAltText": "Sharp modern comic artwork over split indigo-and-white blueprint schematics presenting standing blue-grey Lord Ganesha in flowing navy dhoti bearing a chest Om symbol, crowned before a radiant golden solar disc while holding a modak sweet and broken tusk."
     },
     {
         "id": "p1137",
-        "title": "SPIRITUAL 043 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 043 – God Is a Designer Flute Krishna Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-043.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-043.webp"
+        "description": "Sleek electric-yellow typographic print framing monochrome Lord Krishna playing his silver flute behind bold cutout GOD block letters.",
+        "label": "SPIRITUAL-043.webp",
+        "seoTitle": "God Is a Designer Krishna Flute Neon Yellow Block Poster",
+        "metaDescription": "Bold modern black-and-neon-yellow typography print intertwining flute-playing monochrome Lord Krishna across cutout GOD IS A DESIGNER text.",
+        "seoAltText": "Distressed matte-black studio poster highlighting bright electric-yellow cutout typography reading GOD IS A DESIGNER intertwined with a crisp monochrome illustration of curly-haired Lord Krishna playing a long silver flute among tiny wispy clouds."
     },
     {
         "id": "p1138",
-        "title": "SPIRITUAL 044 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 044 – Parashurama Halftone Battle Axe Print Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-044.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-044.webp"
+        "description": "Fierce black-and-white halftone warrior print showcasing bearded sage Parashurama gripping his Parashu axe with Sanskrit verses.",
+        "label": "SPIRITUAL-044.webp",
+        "seoTitle": "Parashurama Halftone Monochrome Battle Axe Warrior Poster",
+        "metaDescription": "High-contrast black-and-white warrior sage print portraying Tripundra-marked Parashurama holding his giant battle-axe and Sanskrit text.",
+        "seoAltText": "High-contrast black-and-white halftone ink artwork featuring muscular long-bearded sage Parashurama sporting three Tripundra forehead lines and rudraksha malas gripping his crescent Parashu axe beneath distressed dotted PARSHURAM lettering and Sanskrit shlokas."
     },
     {
         "id": "p1139",
-        "title": "SPIRITUAL 045 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 045 – Lord Shankar Cyber Shiva and Nandi Bull Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-045.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-045.webp"
+        "description": "Futuristic neo-mythological artwork depicting biomechanically armored Lord Shankar striding before a monumental horned Nandi silhouette.",
+        "label": "SPIRITUAL-045.webp",
+        "seoTitle": "Lord Shankar Cyber Armor Shiva Giant Nandi Bull Art Poster",
+        "metaDescription": "Neo-mythic vector illustration featuring cyber-armored Lord Shiva holding a glowing trident ahead of a giant golden-horned Nandi bull.",
+        "seoAltText": "Clean off-white neo-mythological print portraying cybernetically armored blue Lord Shiva walking forward in saffron dhoti holding an icy trident before an enormous blue-and-gold-horned Nandi bull standing ahead of a crimson sun under LORD SHANKAR text."
     },
     {
         "id": "p1140",
-        "title": "SPIRITUAL 046 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 046 – Crucifixion Stained Glass Sunburst Halo Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-046.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-046.webp"
+        "description": "Radiant stained-glass cathedral mosaic capturing crucified Jesus reaching outward across glowing gold, amber, and seafoam glass panes.",
+        "label": "SPIRITUAL-046.webp",
+        "seoTitle": "Jesus Christ Stained Glass Sunburst Crucifixion Art Poster",
+        "metaDescription": "Glowing stained-glass artwork uniting outstretched arms of Jesus in flowing white cloth against concentric amber, crimson, and seafoam glass.",
+        "seoAltText": "Cathedral stained-glass mosaic composition picturing muscular Christ draped in ivory cloth extending both pierced hands outward against a brilliant geometric circle of amber yellow, deep crimson, and pale coastal-blue glass shards."
     },
     {
         "id": "p1141",
-        "title": "SPIRITUAL 047 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 047 – Ernesto Che Guevara Homeland or Death Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-047.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-047.webp"
+        "description": "Bold olive-and-scarlet vector tribute profiling revolutionary Che Guevara smoking a cigar beside Homeland or Death typography.",
+        "label": "SPIRITUAL-047.webp",
+        "seoTitle": "Ernesto Che Guevara Cigar Homeland or Death Vector Poster",
+        "metaDescription": "Muted olive-tan graphic print framing bearded Ernesto Che Guevara with cigar smoke and bold Homeland or Death red lettering.",
+        "seoAltText": "Warm olive-beige cel-shaded vector portrait profiling bearded Ernesto Che Guevara clamping a smoking Cuban cigar below tall olive condensed ERNESTO GUEVARA headers, brushed scarlet Che script, and slanted HOMELAND OR DEATH text."
     },
     {
         "id": "p1142",
-        "title": "SPIRITUAL 048 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 048 – Sri Krishna Scarlet Hibiscus Peacock Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-048.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-048.webp"
+        "description": "Lush crimson collage framing tilak-adorned eyes of Sri Krishna surrounded by red hibiscus blossoms, bamboo flute, peacock, and white doves.",
+        "label": "SPIRITUAL-048.webp",
+        "seoTitle": "Sri Krishna Tilak Eyes Red Hibiscus Devanagari Art Poster",
+        "metaDescription": "Vibrant scarlet collage uniting close-up tilak eyes of Lord Krishna with fresh red hibiscus blooms, white doves, and Devanagari script.",
+        "seoAltText": "Rich scarlet devotional collage centering a stippled close-up of Lord Krishna's luminous eyes and creamy U-shaped tilak flanked by red hibiscus flowers, flying white doves, a peacock-plumed flute, perching peacock, and bold Devanagari Sri Krishna text."
     },
     {
         "id": "p1143",
-        "title": "SPIRITUAL 049 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 049 – Bal Krishna Peeking Behind Green Curtain Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-049.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-049.webp"
+        "description": "Joyful traditional oil-style painting picturing smiling toddler Krishna parting a gold-brocaded emerald curtain beside an oil lamp.",
+        "label": "SPIRITUAL-049.webp",
+        "seoTitle": "Bal Krishna Peeking Gold Embroidered Emerald Curtain Poster",
+        "metaDescription": "Heartwarming textured oil painting of smiling toddler Lord Krishna peeking from behind a green-and-gold silk temple curtain beside a diya lamp.",
+        "seoAltText": "Warm hand-painted canvas texture depicting joyful blue baby Krishna adorned with pearl headband, peacock feather, and golden earrings cheerfully pulling back an emerald damask temple curtain beside a glowing tiered brass Nilavilakku lamp."
     },
     {
         "id": "p1144",
-        "title": "SPIRITUAL 050 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 050 – Lord Hanuman Ram Mantra Lotus Sky Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-050.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-050.webp"
+        "description": "Radiant heaven-lit devotional painting picturing dancing golden Lord Hanuman haloed by swirling Devanagari Ram mantra circles and scarlet lotus petals.",
+        "label": "SPIRITUAL-050.webp",
+        "seoTitle": "Lord Hanuman Ram Mantra Crimson Lotus Sky Art Poster",
+        "metaDescription": "Luminous sunlit devotional print portraying joyful dancing Lord Hanuman haloed by red lotus petals and concentric Ram mantra rings.",
+        "seoAltText": "Sunlight-burst sky painting portraying garlanded orange Lord Hanuman in gold crown and violet-trimmed white dhoti dancing joyfully before a large twelve-petal crimson lotus overlaid with concentric Devanagari Ram mantra script rings."
     },
     {
         "id": "p1145",
-        "title": "SPIRITUAL 051 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 051 – Dancing Flute Krishna Golden Chakra Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-051.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-051.webp"
+        "description": "Verdant floral teal garden illustration depicting serene Lord Krishna playing his golden flute before an embossed golden mandala wheel.",
+        "label": "SPIRITUAL-051.webp",
+        "seoTitle": "Lord Krishna Dancing Flute Teal Flowers Gold Halo Poster",
+        "metaDescription": "Dreamy teal floral artwork portraying barefoot Lord Krishna playing his golden flute before an ornate carved gold mandala halo.",
+        "seoAltText": "Vibrant emerald-and-teal botanical print framing eyes-closed Lord Krishna in flowing navy shawl and cream dhoti standing gracefully on one foot while playing a golden flute surrounded by white and orange blossoms before an engraved gold halo."
     },
     {
         "id": "p1146",
-        "title": "SPIRITUAL 052 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 052 – Gautam Buddha Red Headphones Mustard Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-052.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-052.webp"
+        "description": "Witty pop-art crosshatch illustration uniting serene closed-eye Buddha with wired crimson studio headphones on mustard gold.",
+        "label": "SPIRITUAL-052.webp",
+        "seoTitle": "Buddha Wearing Red Studio Headphones Mustard Art Poster",
+        "metaDescription": "Modern zen pop-art illustration depicting tranquil inked Buddha listening peacefully through vintage red wired studio headphones.",
+        "seoAltText": "Sharp black-ink crosshatch portrait on olive-mustard background framing tranquil closed-eye Buddha framed by a teal circle wearing glossy crimson-and-cream studio headphones with a hanging cord."
     },
     {
         "id": "p1147",
-        "title": "SPIRITUAL 053 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 053 – Jesus Christ The Redeemer King Mosaic Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-053.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-053.webp"
+        "description": "Contemporary museum-parchment Christian artwork blending an impasto thorn-crowned Redeemer portrait with Revelation 22:13 script.",
+        "label": "SPIRITUAL-053.webp",
+        "seoTitle": "The King Redeemer Jesus Christ Revelation 22 13 Poster",
+        "metaDescription": "Editorial museum-beige Christian print uniting an impasto thorn-crowned Redeemer painting with Omega symbol and Revelation 22:13 scripture.",
+        "seoAltText": "Textured museum-parchment Christian graphic pairing bold black THE KING display headers and cursive The Redeemer typography above an oil painting of thorn-crowned Jesus with mosaic-pixelated face beside an Omega box citing Revelation 22:13."
     },
     {
         "id": "p1148",
-        "title": "SPIRITUAL 054 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 054 – Lord Krishna The Observer Galaxy Art Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-054.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-054.webp"
+        "description": "Cosmic editorial poster blending jeweled Lord Krishna's serene blue profile with a swirling golden spiral galaxy and philosophical prose.",
+        "label": "SPIRITUAL-054.webp",
+        "seoTitle": "Lord Krishna The Observer Cosmic Spiral Galaxy Poster",
+        "metaDescription": "Epic cosmic devotional portrait merging peacock-crowned Lord Krishna's blue profile into a swirling amber spiral galaxy.",
+        "seoAltText": "Editorial cosmic art portrait showcasing calm slate-blue Lord Krishna wearing an emerald-and-gold peacock crown and yellow tilak melting downward into a blazing amber spiral nebula beside bold vertical orange THE OBSERVER letters."
     },
     {
         "id": "p1149",
-        "title": "SPIRITUAL 055 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 055 – Little Bal Krishna Hugging Calves Forest Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-055.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-055.webp"
+        "description": "Gentle woodland watercolor illustrating cheerful toddler Krishna wearing a peacock feather while hugging two white calves on green meadows.",
+        "label": "SPIRITUAL-055.webp",
+        "seoTitle": "Baby Bal Krishna Hugging White Calves Woodland Art Poster",
+        "metaDescription": "Heartwarming pastoral storybook illustration portraying smiling Bal Krishna hugging two gentle bell-collared white calves in Brindavan.",
+        "seoAltText": "Soft sunlit forest watercolor depicting smiling toddler blue Lord Krishna in yellow dhoti, pink stole, flower wreath, and peacock plume playfully embracing two resting white calves wearing golden neck bells under mossy trees and birds."
     },
     {
         "id": "p1150",
-        "title": "SPIRITUAL 056 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 056 – Gautama Buddha Amber Watercolor Wash Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-056.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-056.webp"
+        "description": "Minimalist ochre-and-indigo ink watercolor portrait capturing Gautama Buddha's peaceful bowed gaze on warm textured cream paper.",
+        "label": "SPIRITUAL-056.webp",
+        "seoTitle": "Buddha Amber Indigo Ink Watercolor Minimalist Wall Poster",
+        "metaDescription": "Restful cream paper ink-and-watercolor study capturing meditative Gautama Buddha's serene downward gaze with warm amber shading.",
+        "seoAltText": "Delicate ink-and-watercolor line portrait on textured ivory paper shading serenely closed-eye Gautama Buddha with fine snail-shell curls, elongated ears, amber cheekbone warmth, striped monastic robe, and soft slate-blue mist."
     },
     {
         "id": "p1151",
-        "title": "SPIRITUAL 057 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 057 – Krishna Dharmo Rakshati Manga Blast Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-057.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-057.webp"
+        "description": "Explosive monochrome anime-style street art silhouetting Lord Krishna inside a yellow solar orb beneath 3D red typography and gold motto.",
+        "label": "SPIRITUAL-057.webp",
+        "seoTitle": "Lord Krishna Manga Explosion Dharmo Rakshati Art Poster",
+        "metaDescription": "High-impact manga ink-explosion artwork centering backlit Lord Krishna in yellow solar glow beneath red 3D Krishna and Sanskrit type.",
+        "seoAltText": "Action-manga ink explosion backdrop bursting into billowing monochrome dust clouds behind a backlit dark silhouette of yellow-dhoti Krishna glowing before a gold sun halo, towering crimson 3D KRISHNA block letters, and gold Devanagari dharma text."
     },
     {
         "id": "p1152",
-        "title": "SPIRITUAL 058 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 058 – Lord Vishnu Mace Lotus and Conch Art Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-058.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-058.webp"
+        "description": "Reverent gold-and-azure Hindu mythology painting picturing crowned Lord Vishnu holding his golden mace, pink sacred lotus, and conch shell.",
+        "label": "SPIRITUAL-058.webp",
+        "seoTitle": "Lord Vishnu Kaumodaki Mace Padma Lotus Conch Art Poster",
+        "metaDescription": "Ornate watercolor-and-ink devotional illustration presenting crowned Lord Vishnu holding his golden mace, blooming pink lotus, and conch.",
+        "seoAltText": "Rich ink-and-watercolor portrait on weathered gray parchment depicting serene blue four-armed Lord Vishnu in golden crown, Vaishnava tilak, jasmine-rose garland, and yellow silk dhoti holding a golden mace, pink lotus blossom, and white conch."
     },
     {
         "id": "p1153",
-        "title": "SPIRITUAL 059 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 059 – Mahabharata Krishna Arjuna Chariot Noir Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-059.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-059.webp"
+        "description": "Stark black-and-ivory ink relief showcasing Krishna and Arjuna blowing sacred war conches from their carved Hastinapura battle chariot.",
+        "label": "SPIRITUAL-059.webp",
+        "seoTitle": "Mahabharata Krishna Arjuna Chariot The Beginning Poster",
+        "metaDescription": "Bold black-and-ivory woodcut illustration depicting Krishna and Arjuna sounding war conches aboard the Kurukshetra war chariot.",
+        "seoAltText": "High-contrast black-and-cream screenprint depicting crowned Lord Krishna gripping chariot reins beside warrior Arjuna sounding war conches under an ornate chariot canopy below serif THE BEGINNING text and Mahabharata Hastinapura prologue."
     },
     {
         "id": "p1154",
-        "title": "SPIRITUAL 060 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 060 – Lord Vishnu Teal Sunburst Gayatri Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-060.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-060.webp"
+        "description": "Sleek slate-teal sculpture rendering four-armed Lord Vishnu seated with Sudarshana Chakra, conch, and mace beside the Vishnu Gayatri mantra.",
+        "label": "SPIRITUAL-060.webp",
+        "seoTitle": "Lord Vishnu Teal Sunburst Gayatri Mantra Sculpture Poster",
+        "metaDescription": "Modern slate-teal devotional artwork depicting seated four-armed Lord Vishnu holding discus, conch, and mace beside Sanskrit mantra.",
+        "seoAltText": "Muted slate-teal digital sculpture portrait of serene crowned four-armed Lord Vishnu holding his spinning Sudarshana Chakra, white conch shell, and carved Kaumodaki mace before fine golden radial halo lines and vertical yellow VISHNU typography."
     },
     {
         "id": "p1155",
-        "title": "SPIRITUAL 061 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 061 – Jesus Is Alive Gothic Manuscript Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-061.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-061.webp"
+        "description": "Medieval Gothic manuscript collage layering vivid red Jesus Is Alive display lettering over an ink-etched scene of Christ teaching.",
+        "label": "SPIRITUAL-061.webp",
+        "seoTitle": "Jesus Is Alive Blackletter Manuscript Woodcut Art Poster",
+        "metaDescription": "Dramatic Gothic scripture background pairing bold vermilion Jesus Is Alive typography with a black-and-white etching of Christ preaching.",
+        "seoAltText": "Blackletter Gothic manuscript sheet topped with bold vermilion serif typography reading JESUS IS ALIVE above a monochrome etching of Jesus raising his outstretched arm while preaching to a gathered crowd."
     },
     {
         "id": "p1156",
-        "title": "SPIRITUAL 062 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 062 – Lord Shiva Tiger Skin Solar Blueprint Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-062.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-062.webp"
+        "description": "Sharp neo-mythological schematic depicting muscular azure Lord Shiva coiled with Vasuki serpent and tiger skin before a golden sun dial.",
+        "label": "SPIRITUAL-062.webp",
+        "seoTitle": "Lord Shiva Cosmic Tiger Skin Trishul Blueprint Poster",
+        "metaDescription": "Crisp comic-style blueprint print of azure Lord Shiva wearing tiger skin and Vasuki snake while wielding trishul and damaru.",
+        "seoAltText": "Split indigo-and-white technical schematic artwork portraying muscular blue-grey Lord Shiva crowned with crescent moon, matted locks, coiled green cobra, rudraksha beads, tiger-skin drape, and gold trishul-damaru before a bright sun disc."
     },
     {
         "id": "p1157",
-        "title": "SPIRITUAL 063 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 063 – Sacred Heart of Jesus Teal Impasto Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-063.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-063.webp"
+        "description": "Expressionist palette-knife oil painting in vibrant teal, gold, and magenta framing Christ holding a radiant Sacred Heart cross.",
+        "label": "SPIRITUAL-063.webp",
+        "seoTitle": "Sacred Heart of Jesus Teal Palette Knife Oil Art Poster",
+        "metaDescription": "Vibrant turquoise-and-magenta impasto Christian painting depicting haloed Jesus Christ lifting a radiant Sacred Heart with a golden cross.",
+        "seoAltText": "Textured palette-knife impasto painting against vibrant teal framing haloed Jesus Christ in rich blue-and-crimson robes gently holding an illuminated hot-pink Sacred Heart embossed with a glowing golden cross."
     },
     {
         "id": "p1158",
-        "title": "SPIRITUAL 064 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 064 – Dancing Ekadanta Ganesha Sky Ribbon Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-064.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-064.webp"
+        "description": "Joyful sky-blue mythological vector illustration showing vermilion-toned Lord Ganesha dancing barefoot atop swirling golden silk ribbons.",
+        "label": "SPIRITUAL-064.webp",
+        "seoTitle": "Lord Ganesha Sky Blue Silk Ribbon Celestial Art Poster",
+        "metaDescription": "Uplifting azure cloud illustration presenting joyful four-gold-ribboned crimson Lord Ganesha dancing barefoot before a pale moon.",
+        "seoAltText": "Crisp cel-shaded illustration on a bright sky-blue cloudscape showing smiling terracotta Lord Ganesha adorned in saffron dhoti and trailing golden ribbons dancing joyfully in front of an ivory full moon halo."
     },
     {
         "id": "p1159",
-        "title": "SPIRITUAL 065 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 065 – Floral Flute Krishna Minimal Cream Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-065.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-065.webp"
+        "description": "Graceful cream vector art showcasing flower-decked blue Lord Krishna peacefully playing his bamboo flute before a saffron yellow halo.",
+        "label": "SPIRITUAL-065.webp",
+        "seoTitle": "Lord Krishna Floral Hair Bamboo Flute Minimal Cream Poster",
+        "metaDescription": "Graceful cream minimalist art depicting blossom-adorned blue Lord Krishna gently playing his bamboo flute before a golden circle.",
+        "seoAltText": "Warm ivory flat-vector illustration profiling peaceful closed-eye blue Lord Krishna adorned with peacock feathers, white jasmine, orange blossoms, red-and-white Vaishnava tilak, and gold necklaces playing a bamboo flute before a mustard halo."
     },
     {
         "id": "p1160",
-        "title": "SPIRITUAL 066 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 066 – Allah Jalla Jalaluhu 99 Names Calligraphy Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-066.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-066.webp"
+        "description": "Reverent warm cream Islamic calligraphy frame uniting majestic dark umber Allah Jalla Jalaluhu lettering with all 99 Beautiful Names.",
+        "label": "SPIRITUAL-066.webp",
+        "seoTitle": "Allah Jalla Jalaluhu 99 Names Arabic Calligraphy Poster",
+        "metaDescription": "Elegant parchment-cream Islamic Arabic calligraphy poster centering Allah Jalla Jalaluhu framed by golden Thuluth script of the 99 Names.",
+        "seoAltText": "Ornate gold-cornered cream parchment Islamic print showcasing sweeping dark brown Arabic calligraphy of Allah Jalla Jalaluhu harmoniously surrounded by delicate light-gold Diwani and Thuluth calligraphy of the 99 Names of Allah."
     },
     {
         "id": "p1161",
-        "title": "SPIRITUAL 067 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 067 – Mahadev Multi Armed Supreme Creator Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-067.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-067.webp"
+        "description": "Commanding obsidian wall art framing multi-armed silhouetted Mahadev in Tripundra ash stripes against tall crimson Mahadev typography.",
+        "label": "SPIRITUAL-067.webp",
+        "seoTitle": "Mahadev Ten Armed Lord Shiva Supreme Creator Dark Poster",
+        "metaDescription": "Powerful dark silhouette poster unveiling multi-armed Mahadev meditating amidst mist clouds over red Mahadev block typography.",
+        "seoAltText": "Dramatic matte-black wall art centering a multi-armed meditating silhouette of Lord Shiva wearing white Tripundra forehead lines amidst curling white clouds before giant crimson MAHADEV letters and LORD SHIVA IS THE SUPREME CREATOR text."
     },
     {
         "id": "p1162",
-        "title": "SPIRITUAL 068 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 068 – King of Kings Messiah Ascending Dark Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-068.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-068.webp"
+        "description": "Monochrome vintage canvas honoring Jesus Christ as King of Kings and the Messiah with Acts ascension lines and gospel reflection.",
+        "label": "SPIRITUAL-068.webp",
+        "seoTitle": "King of Kings The Messiah Ascending Jesus Return Poster",
+        "metaDescription": "Moody distressed monochrome Christian poster reading King of Kings and The Messiah behind an ascending Christ etching and gospel prose.",
+        "seoAltText": "Weathered charcoal Christian typographic artwork reading KING OF KINGS above tall grey THE MESSIAH headlines behind an upward-gazing woodcut rendering of ascending Jesus Christ, handwritten return notes, and bottom gospel caption."
     },
     {
         "id": "p1163",
-        "title": "Quotes 001 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 001 – Aami Madhavikkutty Malayalam Love Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-001.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-001.webp"
+        "description": "Poetic black-and-white Kerala portrait graced by a fresh scarlet hibiscus beside poignant Malayalam longing lines addressed to Aami.",
+        "label": "quotes-001.webp",
+        "seoTitle": "Aami Madhavikkutty Malayalam Love Quote Hibiscus Poster",
+        "metaDescription": "Soulful monochrome Malayalam literary quote print graced by a vivid crimson hibiscus blossom and poignant romantic lines to Aami.",
+        "seoAltText": "Intimate monochrome close-up portrait of a Malayali woman wearing a small silver nose stud with a vivid crimson hibiscus flower tucked in her dark hair beside white Malayalam script expressing enduring unseen love to Aami."
     },
     {
         "id": "p1164",
-        "title": "Quotes 002 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 002 – Albert Einstein Yesterday Today Tomorrow Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-002.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-002.webp"
+        "description": "Minimalist jet-black typography split pitting Albert Einstein's half-portrait against his timeless maxim on learning, living, and hoping.",
+        "label": "quotes-002.webp",
+        "seoTitle": "Albert Einstein Learn Yesterday Live Today Quote Poster",
+        "metaDescription": "Sleek black-and-white split portrait uniting Albert Einstein with classic serif typography: Learn from yesterday, live for today, hope for tomorrow.",
+        "seoAltText": "Crisp monochrome black studio poster pairing a detailed half-portrait of Albert Einstein on the right with stacked white serif typography reading LEARN FROM YESTERDAY LIVE FOR TODAY HOPE FOR TOMORROW along the center seam."
     },
     {
         "id": "p1165",
-        "title": "Quotes 003 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 003 – No Excuses Big Dreams Big Sacrifices Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-003.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-003.webp"
+        "description": "Moody teal-lit locker room photograph profiling a hooded boxer resting beside stenciled No Excuses and Big Sacrifices motivation.",
+        "label": "quotes-003.webp",
+        "seoTitle": "No Excuses Big Dreams Big Sacrifices Boxer Gym Poster",
+        "metaDescription": "Gritty slate-teal fitness motivation wall print picturing a hooded boxer sitting beneath stenciled No Excuses and Big Sacrifices text.",
+        "seoAltText": "Atmospheric blue-teal gym photograph showing a hooded fighter wearing boxing gloves sitting against locker paneling below stenciled wall lettering NO EXCUSES and bold white motivational text Big DREAMS need Big SACRIFICES."
     },
     {
         "id": "p1166",
-        "title": "Quotes 004 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 004 – Land Rover Defender Matte Slate SUV Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-004.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-004.webp"
+        "description": "Sleek dark automotive editorial showcasing the sculpted nose and halo LEDs of a dark green Land Rover Defender beside bold typography.",
+        "label": "quotes-004.webp",
+        "seoTitle": "Land Rover Defender Dark Emerald Luxury SUV Art Poster",
+        "metaDescription": "Editorial dark matte automotive print profiling the Land Rover Defender front fascia, circular LEDs, and bold white DEFENDER lettering.",
+        "seoAltText": "Minimalist black studio print displaying the front profile and framed side crop of a dark forest-green Land Rover Defender with glowing circular headlights beside giant white DEFENDER lettering and brand heritage text."
     },
     {
         "id": "p1167",
-        "title": "Quotes 005 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 005 – Cherry Blossom Bonsai Sakura Kanji Art Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-005.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-005.webp"
+        "description": "Serene woodblock-style beige comic panel diptych showcasing a wind-swept pink cherry blossom tree with falling petals and Japanese kanji.",
+        "label": "quotes-005.webp",
+        "seoTitle": "Cherry Blossom Bonsai Sakura Kanji Woodblock Print Poster",
+        "metaDescription": "Calm minimalist beige woodblock wall print depicting a blooming pink sakura bonsai tree with drifting petals and Japanese calligraphy.",
+        "seoAltText": "Three-panel off-white Asian ink and pastel-pink woodblock layout illustrating a gnarled pink cherry blossom tree shedding petals beside bold black Japanese kanji, silhouette branches, and Studio Bewan footer tag."
     },
     {
         "id": "p1168",
-        "title": "Quotes 006 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 006 – Mercedes AMG Petronas F1 George Russell Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-006.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-006.webp"
+        "description": "Technical white motorsport sheet profiling George Russell's #63 Silver Arrow F1 chassis over bold vertical F1 AMG team lettering.",
+        "label": "quotes-006.webp",
+        "seoTitle": "Mercedes AMG F1 W15 George Russell #63 Racing Poster",
+        "metaDescription": "Clean silver-and-white Formula 1 print featuring George Russell's #63 Mercedes-AMG Petronas F1 racer with signature and Mercedes emblems.",
+        "seoAltText": "Side-profile white Formula 1 spec print showcasing the silver-and-teal #63 Mercedes-AMG Petronas F1 race car with Pirelli P Zero tires, IWC and TeamViewer livery, #63 George Russell autograph, Mercedes star logos, and vertical black F1 AMG letters."
     },
     {
         "id": "p1169",
-        "title": "Quotes 007 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 007 – Bharathiyar Turban Tamil Resilience Poem Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-007.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-007.webp"
+        "description": "Bold saffron minimalist vector portrait honoring Tamil poet Subramania Bharati with his defiant verse against falling like weaklings.",
+        "label": "quotes-007.webp",
+        "seoTitle": "Bharathiyar Saffron Turban Tamil Courage Poem Poster",
+        "metaDescription": "Vibrant marigold minimal vector print capturing Mahakavi Subramania Bharati's turban and fierce gaze above his iconic Tamil courage poem.",
+        "seoAltText": "Minimalist golden-yellow wall print showing the deep teal turban, red bindi, piercing eyes, and upturned handlebar mustache of poet Subramania Bharati above crisp black Tamil handwritten lyrics reading Pala Vedikkai Manitharai Pol."
     },
     {
         "id": "p1170",
-        "title": "Quotes 008 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 008 – Ilaiyaraaja Tamil Song Quote Stencil Art Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-008.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-008.webp"
+        "description": "Warm terracotta stencil portrait highlighting smiling composer Ilaiyaraaja beneath his proud Tamil verse on timeless melodies.",
+        "label": "quotes-008.webp",
+        "seoTitle": "Ilaiyaraaja Tamil Song Quote Terracotta Vector Art Poster",
+        "metaDescription": "Warm terracotta tribute profiling joyful Ilaiyaraaja in white shawl underneath bold cream Tamil typography celebrating eternal music.",
+        "seoAltText": "Muted brick-red collector art framing a cream stencil illustration of smiling elder Ilaiyaraaja clasping his hands beneath stacked ivory Tamil display lettering reading Naan Paadadha Paattugal Illai."
     },
     {
         "id": "p1171",
-        "title": "Quotes 009 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 009 – Bharathiyar Split Crimson Black Tamil Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-009.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-009.webp"
+        "description": "Stark crimson-and-charcoal divided portrait of Mahakavi Bharathiyar fused with bold Tamil calligraphy and solitary walking silhouettes.",
+        "label": "quotes-009.webp",
+        "seoTitle": "Bharathiyar Split Crimson Black Tamil Stencil Art Poster",
+        "metaDescription": "High-contrast crimson-and-black split illustration of Subramania Bharati overlaid with sculptural white and red Tamil typography.",
+        "seoAltText": "Atmospheric split charcoal-and-blood-red graphic featuring half of turbaned poet Subramania Bharati's fierce mustached face fused seamlessly with large sculptural white and scarlet Tamil lettering and small striding figure."
     },
     {
         "id": "p1172",
-        "title": "Quotes 010 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 010 – Godfather Vito Corleone Be Legendary Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-010.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-010.webp"
+        "description": "Classic chiaroscuro Godfather print pairing Don Vito Corleone's solemn pose with bold scarlet typography championing legendary ambition.",
+        "label": "quotes-010.webp",
+        "seoTitle": "Vito Corleone Godfather Be Legendary Crimson Quote Poster",
+        "metaDescription": "Moody black-and-crimson motivational wall art framing Marlon Brando's Don Vito Corleone behind bold red Be Legendary lettering.",
+        "seoAltText": "Dark chiaroscuro film frame of tuxedoed Marlon Brando as Don Vito Corleone placing his hand over his chest overlaid with stark centered crimson typography reading FUCK AVERAGE BE LEGENDARY."
     },
     {
         "id": "p1173",
-        "title": "Quotes 011 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 011 – Seivadhu Thunindhu Sei Tamil Sky Roof Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-011.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-011.webp"
+        "description": "Bright summer sky and traditional clay roof tiles crowned with Avvaiyar's timeless Tamil courage maxim on bold decisive action.",
+        "label": "quotes-011.webp",
+        "seoTitle": "Seivadhu Thunindhu Sei Tamil Proverb Sky Tile Roof Poster",
+        "metaDescription": "Refreshing summer-sky photography over terracotta roof tiles centered with crisp white Tamil Aathichoodi quote Seivadhu Thunindhu Sei.",
+        "seoAltText": "Vivid sunlit summer blue sky stretching above classic South Indian ribbed terracotta clay roof tiles centered with bold white Tamil typography reading Seivadhu Thunindhu Sei."
     },
     {
         "id": "p1174",
-        "title": "Quotes 012 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 012 – Fight Like a Girl Disco Cherries Gloves Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-012.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-012.webp"
+        "description": "Playful wine-red aesthetic collage uniting sparkly disco ball, ripe cherries, and red boxing gloves beneath bold Fight Like a Girl headers.",
+        "label": "quotes-012.webp",
+        "seoTitle": "Fight Like a Girl Boxing Gloves Disco Ball Cherry Poster",
+        "metaDescription": "Bold wine-red empowered feminine wall print pairing bright Fight Like a Girl type with red boxing gloves, twin cherries, and disco mirror ball.",
+        "seoAltText": "Deep burgundy matte wall print reading stacked bold scarlet serif FIGHT LIKE A GIRL typography above a surreal photographic trio featuring a mirrored silver disco ball, glossy red pair of cherries, and crimson leather boxing gloves."
     },
     {
         "id": "p1175",
-        "title": "Quotes 013 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 013 – Grand Theft Auto Vice City Pop Grid Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-013.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-013.webp"
+        "description": "Retro neon-pink and azure comic cover mosaic assembling iconic Vice City choppers, sports cars, beach characters, and classic logo.",
+        "label": "quotes-013.webp",
+        "seoTitle": "GTA Vice City Pop Art Collage Collector Wall Print Poster",
+        "metaDescription": "Vibrant neon-pink and palm-beach grid tribute celebrating Grand Theft Auto Vice City with classic retro comic scenes and script logo.",
+        "seoAltText": "Matte black comic-panel mosaic featuring Grand Theft Auto Vice City cover vignettes including helicopter, red sportbike, yellow Countach-style supercar, speedboat, exploding car, and character portraits under white and neon-pink script."
     },
     {
         "id": "p1176",
-        "title": "Quotes 014 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 014 – Michael Jackson King of Pop Spotlight Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-014.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-014.webp"
+        "description": "Iconic scarlet theatre sheet trapping the King of Pop's gravity-defying toe-stand silhouette inside a clean bright conical beam.",
+        "label": "quotes-014.webp",
+        "seoTitle": "Michael Jackson King of Pop Red Spotlight Dance Poster",
+        "metaDescription": "Bold scarlet tribute poster spotlighting Michael Jackson's famous toe-stand dance silhouette beneath textured King of Pop typography.",
+        "seoAltText": "Textured crimson collector poster featuring black distressed KING OF POP headline above a sharp pink-white conical spotlight illuminating Michael Jackson's signature arched toe-stand dance silhouette and cursive autograph."
     },
     {
         "id": "p1177",
-        "title": "Quotes 015 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 015 – Michael Jackson Midnight Blue Live Art Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-015.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-015.webp"
+        "description": "Cobalt nocturnal fan tribute merging Michael Jackson's halftone microphone performance with moonwalk cutouts, crown, and Spotify code.",
+        "label": "quotes-015.webp",
+        "seoTitle": "Michael Jackson Cobalt Collage Invincible Concert Poster",
+        "metaDescription": "Deep indigo collector collage uniting live microphone performance art of Michael Jackson with Invincible eye art and Spotify code.",
+        "seoAltText": "Deep cobalt graphic poster combining a bright halftoned portrait of Michael Jackson singing into a mic with a full-length smooth criminal stance, Invincible eye medallion, King of Pop summary text, and cursive signature."
     },
     {
         "id": "p1178",
-        "title": "Quotes 016 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 016 – Think Less Do More Chunky Retro Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-016.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-016.webp"
+        "description": "Playful cream minimalist print featuring interlocking charcoal bubble typography reminding creators to Think Less Do More.",
+        "label": "quotes-016.webp",
+        "seoTitle": "Think Less Do More Retro Chunky Charcoal Quote Poster",
+        "metaDescription": "Minimalist cream wall print spotlighting bold hand-lettered dark charcoal groovy block text reading Think Less Do More.",
+        "seoAltText": "Clean soft-cream typographic artwork filled edge-to-edge with playful chunky dark-charcoal groovy hand-lettering interlocked tightly to spell Think Less Do MORE."
     },
     {
         "id": "p1179",
-        "title": "Quotes 017 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 017 – Tupac Shakur Gods With You Scarlet Art Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-017.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-017.webp"
+        "description": "Electrifying scarlet hip-hop editorial framing backwards-cap Tupac Shakur under bold You're Never Alone God's With You typography.",
+        "label": "quotes-017.webp",
+        "seoTitle": "Tupac Shakur You Are Never Alone Gods With You Red Poster",
+        "metaDescription": "Bold scarlet graphic poster framing halftoned Tupac Shakur under chrome-ringed You're never alone, God's with you headlines.",
+        "seoAltText": "Vivid vermilion streetwear print displaying high-contrast black-and-red portrait of Tupac Shakur wearing a reversed White Sox cap beside Doberman art, small tracklists, chrome orbits, and heavy dark you're never alone, God's with you text."
     },
     {
         "id": "p1180",
-        "title": "Quotes 018 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 018 – Mammootty Do It Anyway Smoke Ring Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-018.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-018.webp"
+        "description": "Effortlessly cool monochrome frame featuring Mammootty blowing a carefree smoke ring from a chair beneath rebellious Do It Anyway text.",
+        "label": "quotes-018.webp",
+        "seoTitle": "Mammootty Smoking Chair Do It Anyway Monochrome Poster",
+        "metaDescription": "Stylish black-and-white Malayalam attitude print showing Mammootty laughing with a cigarette smoke ring below Do It Anyway text.",
+        "seoAltText": "Charcoal monochrome candid portrait showing moustached Mammootty in a plaid shirt and mundu lounging casually in an armchair blowing a smoke ring while holding a cigarette below bold white do it anyway typography."
     },
     {
         "id": "p1181",
-        "title": "Quotes 019 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 019 – Tamil Peace Desk Calligraphy Relax Art Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-019.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-019.webp"
+        "description": "Dreamy olive-and-teal photographic scene of a young man resting atop a classroom desk beneath flowing yellow Tamil peace poetry.",
+        "label": "quotes-019.webp",
+        "seoTitle": "Tamil Peace Quote Desk Relax Amaidhiyai Maarividu Poster",
+        "metaDescription": "Minimalist teal-and-taupe mood poster featuring a relaxed figure atop a desk underneath flowing yellow Tamil calligraphy on inner peace.",
+        "seoAltText": "Muted taupe-and-teal wall photograph showing a young man in blue shirt and earphones lying ankle-crossed on a wooden desk below elegant tilted butter-yellow Tamil calligraphy reading Amaidhiyai Thedadhe Amaidhiyai Maarividu."
     },
     {
         "id": "p1182",
-        "title": "Quotes 020 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 020 – Confidence Looks Cute On Me Coquette Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-020.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-020.webp"
+        "description": "Sweet pastel pink coquette vintage glitter print pairing twin maroon bow-tied cherries with playful Confidence Looks Cute On Me lettering.",
+        "label": "quotes-020.webp",
+        "seoTitle": "Confidence Looks Cute On Me Pink Coquette Cherries Poster",
+        "metaDescription": "Pastel-pink coquette wall print displaying twin burgundy bow-tied cherries beneath sparkly vintage lettering reading Confidence Looks Cute On Me.",
+        "seoAltText": "Soft blush-pink sparkling illustration showcasing two shiny burgundy cherries tied with a pink satin ribbon beneath curved maroon CONFIDENCE lettering and stars above LOOKS Cute ON ME EST. 1998 text."
     },
     {
         "id": "p1183",
-        "title": "Quotes 021 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 021 – Scuderia Ferrari F1 Charles Leclerc #16 Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-021.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-021.webp"
+        "description": "Crisp white motorsport spec sheet profiling Charles Leclerc's #16 crimson Scuderia Ferrari Formula 1 car over bold vertical F1 Ferrari lettering.",
+        "label": "quotes-021.webp",
+        "seoTitle": "Ferrari F1 Charles Leclerc #16 Racing Profile Art Poster",
+        "metaDescription": "Clean crimson-and-white Formula 1 profile poster featuring Charles Leclerc's #16 Ferrari race car, autograph, and Prancing Horse crests.",
+        "seoAltText": "Side-profile white Motorsport print showcasing the crimson #16 Scuderia Ferrari F1 race car with HP, Shell, Ray-Ban, and Pirelli livery above vertical scarlet F1 FERRARI lettering, #16 Charles Leclerc signature, and Prancing Horse shields."
     },
     {
         "id": "p1184",
