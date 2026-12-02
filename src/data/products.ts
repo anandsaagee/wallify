@@ -10758,93 +10758,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p493",
-        "title": "Football 031 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 031 – Neymar Jr PSG Celestial Sketch Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-031.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-031.webp"
+        "description": "Intricate charcoal ink and gold geometric illustration honoring Neymar Jr celebrating in Paris.",
+        "label": "football-031.webp",
+        "seoTitle": "Neymar Jr PSG Gold Geometry Illustration Poster",
+        "metaDescription": "Charcoal monochrome ink portrait with golden celestial circles framing an outstretched-arm celebration in Paris Saint-Germain kit.",
+        "seoAltText": "Charcoal ink-sketch athletic artwork accented with glowing golden sacred-geometry rings and thin gold data lines. Centered from waist up in right-facing profile, tattooed Neymar Jr wearing wrist tape and a Fly Emirates Paris Saint-Germain jersey raises both arms skyward amidst subtle technical callout blocks."
     },
     {
         "id": "p494",
-        "title": "Football 032 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 032 – Cristiano Ronaldo All Or Nothing Grit Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-032.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-032.webp"
+        "description": "Dramatic Premier League action photograph capturing Cristiano Ronaldo dodging sliding tackles.",
+        "label": "football-032.webp",
+        "seoTitle": "Cristiano Ronaldo All Or Nothing Man Utd Poster",
+        "metaDescription": "Gritty pitch action frame spotlighting an attacker in a dark number 7 kit hurdling between two red-shirted sliding defenders.",
+        "seoAltText": "Moody pitch photograph under bold cream condensed title All or NOTHING with small JT monogram at top. Center depicts Cristiano Ronaldo in a black AIG Manchester United shirt and white number 7 shorts leaping clear between two sliding Middlesbrough defenders in red Garmin jerseys."
     },
     {
         "id": "p495",
-        "title": "Football 033 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 033 – Lionel Messi Barcelona Swoosh Retro Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-033.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-033.webp"
+        "description": "Classic grey, crimson, and navy FC Barcelona print spotlighting young Lionel Messi opening both arms.",
+        "label": "football-033.webp",
+        "seoTitle": "Lionel Messi Barcelona Retro Swoosh Poster",
+        "metaDescription": "Muted grey-framed club banner showcasing a young playmaker stretching both arms wide over a golden-yellow stripe emblem.",
+        "seoAltText": "Clean neutral-grey framed retro FC Barcelona tribute featuring a red-navy-red striped block behind young Lionel Messi in blue-and-red Unicef number 10 uniform with arms extended wide in front of a golden Nike swoosh. Distressed gold lettering reads LIONEL MESSI above BARCELONA, club crest, and autograph."
     },
     {
         "id": "p496",
-        "title": "Football 034 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 034 – Cristiano Ronaldo Prime United French Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-034.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-034.webp"
+        "description": "Gritty Old Trafford career montage showcasing Cristiano Ronaldo walking off in his classic #7 shirt.",
+        "label": "football-034.webp",
+        "seoTitle": "Cristiano Ronaldo Prime United #7 Collage Poster",
+        "metaDescription": "Crisp white tribute blending a mud-stained rear view in red number 7 kit with four energetic early-era celebrations and French caption.",
+        "seoAltText": "Textured white football tribute montage pairing a rear muddy walk-off cutout of Cristiano Ronaldo in long-sleeve red MUFC number 7 jersey with four monochrome-red AIG and Vodafone action panels behind bold red CRISTIANO RONALDO text. Lower left features French headline Le Prime United and commentary."
     },
     {
         "id": "p497",
-        "title": "Football 035 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 035 – Julian Alvarez Man City Matchday 19 Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-035.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-035.webp"
+        "description": "Energetic torn-paper Premier League matchday collage celebrating Julian Alvarez in Manchester City colors.",
+        "label": "football-035.webp",
+        "seoTitle": "Julian Alvarez Manchester City Matchday 19 Poster",
+        "metaDescription": "Colorful torn-paper matchday art pairing blue lightning-patterned number 19 action cuts with club badges and kick-off time details.",
+        "seoAltText": "Vibrant paint-splattered paper-cutout collage for Nottingham Forest vs Manchester City at City Ground featuring hand-lettered SUN. 28 MATCHDAY 16:20. Three torn cutouts present Julian Alvarez wearing Manchester City lightning-pattern number 19 kit with World Champions badge alongside Premier League, City, and Forest crests."
     },
     {
         "id": "p498",
-        "title": "Football 036 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 036 – Kylian Mbappe Ici Cest Paris PSG Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-036.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-036.webp"
+        "description": "Bold royal blue Paris Saint-Germain tribute combining Kylian Mbappe with Eiffel Tower landmarks.",
+        "label": "football-036.webp",
+        "seoTitle": "Kylian Mbappe Paris Saint-Germain Blue Poster",
+        "metaDescription": "Electric blue athletic collage unifying joyful club celebrations in number 7 navy stripes alongside Paris skyline monuments.",
+        "seoAltText": "Cool Parisian blue-and-white graphic tribute displaying the Eiffel Tower, Arc de Triomphe, and bold header ICI C'EST PARIS beside vertical outlined MBAPPE letters and cursive Kylian script. Dual action portraits feature Kylian Mbappe smiling and sprinting with open arms in navy Jordan ALL PSG number 7 kit."
     },
     {
         "id": "p499",
-        "title": "Football 037 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 037 – Malo Gusto Chelsea Matchday 31 Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-037.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-037.webp"
+        "description": "Distressed off-white matchday print capturing Chelsea defender Malo Gusto dribbling past the opposition.",
+        "label": "football-037.webp",
+        "seoTitle": "Malo Gusto Chelsea vs Everton Matchday Poster",
+        "metaDescription": "Editorial off-white matchday flyer showing a dreadlocked defender driving forward in royal blue kit over brushed black letters.",
+        "seoAltText": "Creased white editorial matchday poster topped with Chelsea and Everton crests beside MATCH DAY 31. Full-body blue-shirted Malo Gusto with flying braided locs drives a football down the left over subtle portrait halftone behind black CHELSEA brushwork and white text CHELSEA VS EVERTON STAMFORD BRIDGE 15th april 2024."
     },
     {
         "id": "p500",
-        "title": "Football 038 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 038 – Hector Bellerin Sporting CP Green Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-038.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-038.webp"
+        "description": "Minimalist emerald watercolor screenprint honoring defender Hector Bellerin in his #19 Sporting CP kit.",
+        "label": "football-038.webp",
+        "seoTitle": "Hector Bellerin Sporting CP 19 Halftone Poster",
+        "metaDescription": "Vibrant teal-green minimalist paper cutout highlighting a rear-view defender in number 19 stripes with playful vertical lettering.",
+        "seoAltText": "Watercolor emerald-green football print stamped with a small Sporting CP crest at center bottom. Inside a jagged off-white paper cutout, coarse black halftone art shows Hector Bellerin looking left from behind in a Sporting number 19 kit and striped socks flanked by sketchy white text Hector Bellerin Sporting C.P."
     },
     {
         "id": "p501",
-        "title": "Football 039 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 039 – Cristiano Ronaldo Number 7 Red Devil Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-039.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-039.webp"
+        "description": "Bold comic-halftone red design starring young Cristiano Ronaldo in his Vodafone jersey inside a massive 7.",
+        "label": "football-039.webp",
+        "seoTitle": "Cristiano Ronaldo Red Devil Number 7 Art Poster",
+        "metaDescription": "Dynamic scarlet dotted graphic accented with silver chrome thorns behind a roaring forward cupping his ears in red club stripes.",
+        "seoAltText": "Bold red-and-black halftone comic sports poster topped by crisp white CRISTIANO RONALDO text above a giant glowing white numeral 7 pierced by silver liquid-metal thorns. Foreground features shouting Cristiano Ronaldo in red Vodafone Manchester United jersey cupping his ears beside red label THE RED DEVIL and narrative bio text."
     },
     {
         "id": "p502",
-        "title": "Football 040 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 040 – Barcelona Squad Cactus Jack Boys Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-040.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-040.webp"
+        "description": "Moody crimson-and-monochrome poster showcasing FC Barcelona stars in special-edition Cactus Jack kits.",
+        "label": "football-040.webp",
+        "seoTitle": "FC Barcelona Cactus Jack Squad Poster",
+        "metaDescription": "Dramatic dark crimson portrait grouping monochrome club teammates in Cactus Jack sponsor jerseys beneath weathered white block lettering.",
+        "seoAltText": "Moody burgundy backdrop topped by rugged cream block typography reading THE BARCA BOYS. Five monochrome portraits show FC Barcelona stars wearing special Cactus Jack sponsor shirts, with Robert Lewandowski seated front center beneath standing teammates including Jules Kounde and Lamine Yamal."
     },
     {
         "id": "p503",
