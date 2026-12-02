@@ -11478,183 +11478,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p553",
-        "title": "Hollywood 003 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 003 – The Wolf Of Wall Street DiCaprio Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-003.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-003.webp"
+        "description": "Iconic cinema wall poster starring Leonardo DiCaprio as Jordan Belfort surrounded by confetti and brokerage chaos in Martin Scorsese's The Wolf of Wall Street.",
+        "label": "hollywood-003.webp",
+        "seoTitle": "The Wolf of Wall Street Leonardo DiCaprio Movie Poster",
+        "metaDescription": "Pinstripe Wall Street portrait of Leonardo DiCaprio as Jordan Belfort amid flying confetti and chaotic brokerage madness.",
+        "seoAltText": "Cinema wall poster for The Wolf of Wall Street centering Leonardo DiCaprio as Jordan Belfort clasping his hands in a dark pinstriped suit, striped tie, and gold watch while airborne paper currency confetti showers past frenzied Stratton Oakmont traders behind him beneath bold yellow header typography reading LEONARDO DiCAPRIO, A MARTIN SCORSESE PICTURE, and THE WOLF OF WALL STREET."
     },
     {
         "id": "p554",
-        "title": "Hollywood 004 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 004 – Daredevil Matt Murdock Marvel Noir Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-004.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-004.webp"
+        "description": "Noir Marvel Comics print pairing lawyer Matt Murdock in signature round sunglasses with crimson Daredevil cowl motifs above the New York skyline.",
+        "label": "hollywood-004.webp",
+        "seoTitle": "Daredevil Matt Murdock Charlie Cox Marvel Comics Poster",
+        "metaDescription": "High-contrast cream-and-crimson poster pairing Matt Murdock in round tinted glasses with red horned cowl cutouts over New York.",
+        "seoAltText": "Grunge cream-and-crimson Marvel Comics poster featuring Charlie Cox as Matt Murdock adjusting his suit tie in round dark sunglasses reflecting city buildings while two crimson horned Daredevil cowl panels frame his forehead over a monochrome Manhattan skyline, bold red DAREDEVIL lettering, Matthew Murdock., and MARVEL typography."
     },
     {
         "id": "p555",
-        "title": "Hollywood 005 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 005 – Paul Walker Its Never Goodbye Tribute Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-005.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-005.webp"
+        "description": "Heartfelt memorial portrait honoring actor Paul Walker against a starry black backdrop beneath handwritten farewell script.",
+        "label": "hollywood-005.webp",
+        "seoTitle": "Paul Walker Its Never Goodbye Memorial Portrait Poster",
+        "metaDescription": "Monochrome portrait of Paul Walker in a white tee set against deep starry black beneath crisp handwritten goodbye lettering.",
+        "seoAltText": "Memorial tribute portrait on a speckled black night-sky background depicting Paul Walker from the shoulders up in a plain white crew-neck T-shirt looking calmly ahead below casual white brush script reading I'ts never Goodbye."
     },
     {
         "id": "p556",
-        "title": "Hollywood 006 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 006 – Cameron Boyce Forever Halftone Memorial Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-006.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-006.webp"
+        "description": "Tactile halftone memorial poster honoring actor Cameron Boyce in monochrome dot-screen detail beneath clean Forever script.",
+        "label": "hollywood-006.webp",
+        "seoTitle": "Cameron Boyce Forever Monochrome Halftone Memorial Poster",
+        "metaDescription": "Minimalist black-and-white halftone tribute portrait of actor Cameron Boyce in a white USC crewneck beneath Forever script.",
+        "seoAltText": "Black-and-white coarse halftone dot-screen portrait against dark gray diagonal scanlines featuring actor Cameron Boyce wearing a white USC crewneck sweatshirt and waving his right hand beneath thin white handwritten Forever lettering."
     },
     {
         "id": "p557",
-        "title": "Hollywood 007 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 007 – Marty Supreme Timothee Chalamet Vintage Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-007.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-007.webp"
+        "description": "Dynamic retro-styled cinema print showcasing Timothée Chalamet mid-stride in Marty Supreme against distressed crimson typography.",
+        "label": "hollywood-007.webp",
+        "seoTitle": "Marty Supreme Timothee Chalamet Retro Red Run Poster",
+        "metaDescription": "Vintage crimson running poster featuring Timothée Chalamet in 1950s attire sprinting forward with a black duffle bag.",
+        "seoAltText": "Distressed crimson textured poster for Marty Supreme portraying Timothée Chalamet mid-stride in side profile wearing dark pleated trousers, a white tank top, unbuttoned blue shirt trailing behind, and spectacles while carrying a glossy black duffle bag in front of pale slate MARTY SUPREME lettering, three white stars, and bottom text reading DREAM BIG."
     },
     {
         "id": "p558",
-        "title": "Hollywood 008 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 008 – Al Pacino Six Classic Film Roles Collage Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-008.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-008.webp"
+        "description": "Collector's career showcase bringing together six landmark Al Pacino performances from The Godfather and Scarface to Serpico.",
+        "label": "hollywood-008.webp",
+        "seoTitle": "Al Pacino Godfather Scarface Six Film Roles Collage Poster",
+        "metaDescription": "Six-tier cinema showcase celebrating Al Pacino across The Godfather, Serpico, Dog Day Afternoon, Scarface, Panic, and Devil's Advocate.",
+        "seoAltText": "Six-row widescreen split collage honoring actor Al Pacino through twelve stills paired with bold original title logos: The Godfather, Serpico, Dog Day Afternoon, Scarface, The Panic in Needle Park, and The Devil's Advocate."
     },
     {
         "id": "p559",
-        "title": "Hollywood 009 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 009 – Maaveeran Sivakarthikeyan Close-Up Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-009.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-009.webp"
+        "description": "Atmospheric teal-and-maroon poster spotlighting Sivakarthikeyan in Madonne Ashwin's acclaimed Tamil action drama Maaveeran.",
+        "label": "hollywood-009.webp",
+        "seoTitle": "Maaveeran Sivakarthikeyan Yellow Red Cinema Art Poster",
+        "metaDescription": "Teal-and-crimson atmospheric close-up of Sivakarthikeyan as Sathya in Madonne Ashwin's fantasy action film Maaveeran.",
+        "seoAltText": "Moody teal and brick-red close-up profile poster for Maaveeran showing actor Sivakarthikeyan in a maroon shirt gazing down sharply to the right while bright yellow SIVAKARTHIKEYAN, bold MAAVEERAN title, director Madonne Ashwin credit, and full crew billing float over his cheek."
     },
     {
         "id": "p560",
-        "title": "Hollywood 010 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 010 – Retro Suriya Pooja Hegde Rose Garden Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-010.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-010.webp"
+        "description": "Nostalgic rose-bordered film poster pairing Suriya and Pooja Hegde in Karthik Subbaraj's vibrant romantic action drama Retro.",
+        "label": "hollywood-010.webp",
+        "seoTitle": "Retro Suriya Pooja Hegde Karthik Subbaraj Film Poster",
+        "metaDescription": "Pastel rose-framed cinema print pairing Suriya in a 1990s track jacket with Pooja Hegde in a lime floral saree for Retro.",
+        "seoAltText": "Pastel botanical movie poster for Retro bordered by lush pink garden roses framing Suriya with sculpted mustache and red-and-navy collar jacket carrying a black leather bag beside smiling Pooja Hegde in a yellow-green floral saree beneath pink jagged RETRO typography and Karthik Subbaraj credits."
     },
     {
         "id": "p561",
-        "title": "Hollywood 011 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 011 – Mercy For None Netflix Noir Tunnel Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-011.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-011.webp"
+        "description": "Dark gritty noir key art for Netflix's Mercy for None featuring So Ji-sub looming in a blood-spattered tunnel.",
+        "label": "hollywood-011.webp",
+        "seoTitle": "Mercy For None Netflix So Ji-sub Noir Action Series Poster",
+        "metaDescription": "Gritty teal concrete tunnel poster depicting So Ji-sub in a dark suit holding a blood-stained bat in Mercy for None.",
+        "seoAltText": "Bleak teal-tinted noir poster for the Netflix series Mercy for None showing So Ji-sub in a rumpled suit holding a baseball bat downward beside unconscious figures slumped in a blood-spattered concrete underpass above white brush script reading N SERIES Mercy for None."
     },
     {
         "id": "p562",
-        "title": "Hollywood 013 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 013 – Once Upon A Time In Hollywood Vintage Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-013.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-013.webp"
+        "description": "Sun-drenched 1969 retro montage poster celebrating Leonardo DiCaprio, Brad Pitt, and Margot Robbie in Tarantino's Once Upon a Time in Hollywood.",
+        "label": "hollywood-013.webp",
+        "seoTitle": "Once Upon A Time In Hollywood Tarantino Cast Print Poster",
+        "metaDescription": "Sun-drenched 1969 illustrated collage uniting Leonardo DiCaprio, Brad Pitt, and Margot Robbie in Tarantino's Hollywood.",
+        "seoAltText": "Warm retro sunset-orange cream-bordered montage poster for Once Upon a Time in Hollywood starring painted portraits of Leonardo DiCaprio in yellow turtleneck, Brad Pitt in aviator sunglasses, and Margot Robbie in white-rimmed shades above Cinerama Dome, Spahn Ranch, Cadillac, and flamethrower scenes."
     },
     {
         "id": "p563",
-        "title": "Hollywood 014 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 014 – Quentin Tarantino 20 Years Montage Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-014.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-014.webp"
+        "description": "Collector screenprint tribute by Ken Taylor honoring twenty years of Quentin Tarantino cinema filled with iconic film Easter eggs.",
+        "label": "hollywood-014.webp",
+        "seoTitle": "Quentin Tarantino XX 20 Years Ken Taylor Tribute Poster",
+        "metaDescription": "Ken Taylor red-and-black illustration honoring twenty years of Quentin Tarantino films with Red Apple and Nova motifs.",
+        "seoAltText": "Detailed crimson-and-slate screenprint artwork by Ken Taylor centering Quentin Tarantino in a blue suit aiming a Super 8 film camera surrounded by Pulp Fiction, Reservoir Dogs, Kill Bill, Inglourious Basterds, True Romance, and Death Proof motifs above jagged beige TARANTINO XX lettering and CELEBRATING 20 YEARS OF FILMMAKING."
     },
     {
         "id": "p564",
-        "title": "Hollywood 015 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 015 – Parasite Bong Joon Ho Censored Eyes Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-015.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-015.webp"
+        "description": "Iconic Cannes Palme d'Or architectural movie poster for Bong Joon Ho's Oscar-winning thriller Parasite.",
+        "label": "hollywood-015.webp",
+        "seoTitle": "Parasite Bong Joon Ho Palme dOr Censored Eyes Film Poster",
+        "metaDescription": "Iconic architectural lawn poster for Bong Joon Ho's Palme d'Or thriller Parasite with black and white eye censor bars.",
+        "seoAltText": "Official international cinema poster for Parasite showing Park family members lounging on the sunny manicured villa lawn while Kim Ki-taek and Ki-woo stand outside the glass house with monochrome censor bars covering every face's eyes and pale disembodied legs at bottom left beneath white PARASITE typography."
     },
     {
         "id": "p565",
-        "title": "Hollywood 016 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 016 – Paul Walker 1973-2013 Cobalt Scanline Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-016.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-016.webp"
+        "description": "Stylish cobalt-blue scanline memorial poster honoring Paul Walker (1973–2013) with his memorable reflection on living fully.",
+        "label": "hollywood-016.webp",
+        "seoTitle": "Paul Walker 1973 2013 Cobalt Blue Scanline Tribute Poster",
+        "metaDescription": "Electric cobalt scanline tribute marking Paul Walker (1973–2013) alongside his signature quote on living life to the fullest.",
+        "seoAltText": "Sleek black-and-cobalt scanline portrait honoring Paul Walker framed in horizontal blue stripes inside a dark matte border beneath giant blue PAUL WALKER headers, flanked at the base by 1973 and 2013 years and his quote beginning The Dream is to have it all."
     },
     {
         "id": "p566",
-        "title": "Hollywood 017 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 017 – Pirates Of The Caribbean Black Pearl Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-017.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-017.webp"
+        "description": "Classic moonlit theatrical key art uniting Captain Jack Sparrow, Will Turner, Elizabeth Swann, and Barbossa aboard the Black Pearl.",
+        "label": "hollywood-017.webp",
+        "seoTitle": "Pirates of the Caribbean The Curse of the Black Pearl Poster",
+        "metaDescription": "Golden moonlit adventure key art uniting Jack Sparrow, Will Turner, Elizabeth Swann, and Barbossa over the ghostly Black Pearl.",
+        "seoAltText": "Theatrical adventure poster for Pirates of the Caribbean: The Curse of the Black Pearl featuring Johnny Depp as Captain Jack Sparrow armed with pistol and cutlass flanked by Orlando Bloom, Keira Knightley, and Geoffrey Rush above the tattered Black Pearl sailing beneath a huge amber full moon."
     },
     {
         "id": "p567",
-        "title": "Hollywood 018 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 018 – Pirates Of The Caribbean Stranger Tides Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-018.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-018.webp"
+        "description": "Dramatic swashbuckling key art highlighting Captain Jack Sparrow on haunted waters in Pirates of the Caribbean: On Stranger Tides.",
+        "label": "hollywood-018.webp",
+        "seoTitle": "Pirates of the Caribbean Stranger Tides Johnny Depp Poster",
+        "metaDescription": "Dramatic ocean adventure key art starring Captain Jack Sparrow flanked by mermaids and burning pirate galleons in golden dusk.",
+        "seoAltText": "Action adventure key art for Pirates of the Caribbean: On Stranger Tides centering Johnny Depp as Captain Jack Sparrow in red bandana, braided locks, waist pistols, and waistcoat standing on a palm-lined beach beside ghostly mermaids and a flaming pirate ship above skull scroll typography."
     },
     {
         "id": "p568",
-        "title": "Hollywood 019 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 019 – Whiplash Miles Teller Drummer Screenprint Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-019.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-019.webp"
+        "description": "High-voltage crimson and gold minimalist print capturing Andrew Neiman's blistering percussion intensity in Damien Chazelle's Whiplash.",
+        "label": "hollywood-019.webp",
+        "seoTitle": "Whiplash Red Yellow Miles Teller Drummer Movie Poster",
+        "metaDescription": "Bold crimson-and-gold screenprint capturing Andrew Neiman shouting furiously behind brass cymbals and sheet music in Whiplash.",
+        "seoAltText": "Minimalist charcoal screenprint poster for Whiplash depicting Miles Teller as drummer Andrew Neiman rendered in stark fiery orange-red leaning open-mouthed over golden sheet music and shimmering cymbals below jagged yellow WHIPLASH letters and tagline text."
     },
     {
         "id": "p569",
-        "title": "Hollywood 020 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 020 – Whiplash Andrew Fletcher Gold Montage Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-020.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-020.webp"
+        "description": "Brass-toned theatrical montage contrasting J.K. Simmons's fierce conducting with Miles Teller's relentless drumming in Whiplash.",
+        "label": "hollywood-020.webp",
+        "seoTitle": "Whiplash Damien Chazelle Gold Jazz Montage Movie Poster",
+        "metaDescription": "Sepia-gold multi-panel drama print pairing Miles Teller and J.K. Simmons across tense rehearsal confrontations in Whiplash.",
+        "seoAltText": "Warm brass-gold and sepia montage poster for Whiplash stacking dramatic jazz conservatory rehearsal frames of drummer Miles Teller and conductor J.K. Simmons snapping or conducting over massive dark WHIPLASH lettering and footer credit DIRECTED BY DAMIEN CHAZELLE."
     },
     {
         "id": "p570",
-        "title": "Hollywood 021 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 021 – Reservoir Dogs Bloodied Vinyl Tarantino Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-021.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-021.webp"
+        "description": "Clever crimson minimalist wall print blending Tarantino's suited Reservoir Dogs walk with a bloodied Like a Virgin vinyl record.",
+        "label": "hollywood-021.webp",
+        "seoTitle": "Reservoir Dogs Like a Virgin Bloodied Vinyl Movie Poster",
+        "metaDescription": "Crimson minimalist poster uniting the suited Reservoir Dogs walking past a massive blood-splattered Madonna vinyl record.",
+        "seoAltText": "Vibrant scarlet poster for Quentin Tarantino's Reservoir Dogs dominated by a giant black vinyl LP labeled madonna like a virgin splattered in red blood beside monochrome cutouts of the six sunglasses-wearing robbers walking in black suits above crisp white RESERVOIR DOGS credits."
     },
     {
         "id": "p571",
-        "title": "Hollywood 022 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 022 – Statue Of Liberty Embrace Shine Bright Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-022.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-022.webp"
+        "description": "Striking red, white, and black graphic editorial poster spotlighting the Statue of Liberty alongside classic quotes on freedom.",
+        "label": "hollywood-022.webp",
+        "seoTitle": "Statue of Liberty Red Pop Editorial Quote Wall Art Poster",
+        "metaDescription": "Crisp red-and-white editorial poster celebrating the Statue of Liberty with historic freedom quotes by Lazarus, Shaw, and Hoover.",
+        "seoAltText": "Bold gothic-header editorial print pairing a grayscale Statue of Liberty holding her torch high against a saturated crimson background with white lettering reading EMBRACE LIBERTY AND SHINE BRIGHT, top freedom quotes by Emma Lazarus, George Bernard Shaw, and Herbert Hoover, and vertical story text."
     },
     {
         "id": "p572",
-        "title": "Hollywood 023 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 023 – Inception Spinning Top Typography Movie Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-023.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-023.webp"
+        "description": "Sleek modernist print for Christopher Nolan's Inception integrating Cobb's spinning top totem directly into bold distressed typography.",
+        "label": "hollywood-023.webp",
+        "seoTitle": "Inception Christopher Nolan Spinning Top Typographic Poster",
+        "metaDescription": "Distressed cream typographic print featuring Cobb's spinning top weaving through a synopsis and cast list from Inception.",
+        "seoAltText": "Grainy gray-and-cream typographic poster centered around a tilted black-and-halftone spinning totem silhouette cutting through INCEP TION title typography, JULY 10 2010 date, Christopher Nolan production credits, two columns of plot text, and a bottom cast billing line."
     },
     {
         "id": "p573",
