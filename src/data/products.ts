@@ -13638,39 +13638,51 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p733",
-        "title": "Hollywood 184 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 184 – Paul Walker Fast and Furious Tribute Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-184.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-184.webp"
+        "description": "Six-panel monochrome-and-cobalt tribute uniting Paul Walker's most memorable portraits beside his blue Skyline GT-R R34 and famous speed quote.",
+        "label": "hollywood-184.webp",
+        "seoTitle": "Paul Walker Fast and Furious Skyline GT-R Tribute Poster",
+        "metaDescription": "Tribute collage honoring Paul Walker with candid portraits, his blue Nissan Skyline GT-R R34, and the speed quote.",
+        "seoAltText": "Six-frame tribute collage featuring five black-and-white portraits of Paul Walker laughing and posing above a full-color bottom banner showing him leaning against a blue Nissan Skyline GT-R R34, printed with Happy B Day and the quote If one day speed kills me, do not cry because I was smiling."
     },
     {
         "id": "p734",
-        "title": "Hollywood 185 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 185 – Scarface Tony Montana Split Suit Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-185.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-185.webp"
+        "description": "High-contrast black-and-white vertical split art capturing a blood-splattered Al Pacino smoking a cigar as Tony Montana in Brian De Palma's Scarface.",
+        "label": "hollywood-185.webp",
+        "seoTitle": "Scarface Al Pacino Split Suit Blood Spatter Art Poster",
+        "metaDescription": "Stark black-and-white split portrait of Al Pacino smoking as Tony Montana with crimson blood spatter and Scarface credits.",
+        "seoAltText": "Split-tone black-and-white movie poster for Brian De Palma's Scarface contrasting a blood-speckled Al Pacino smoking a cigar in a white tuxedo on the left against stark dark shadow, bold SCARFACE lettering, cast names, and THE WORLD IS YOURS tagline on the right."
     },
     {
         "id": "p735",
-        "title": "Hollywood 186 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 186 – Scarface The World Is Yours Script Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-186.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-186.webp"
+        "description": "Crimson damask crime broadsheet framing Al Pacino's cigar-smoking Tony Montana beside iconic dialogue quotes, TM crests, and film stills.",
+        "label": "hollywood-186.webp",
+        "seoTitle": "Scarface Tony Montana Crimson Damask Quote Montage Poster",
+        "metaDescription": "Deep crimson Scarface broadsheet pairing Tony Montana's cigar portrait with iconic movie quotes, TM crests, and stills.",
+        "seoAltText": "Ornate crimson damask-bordered Scarface poster featuring gold TM monogram medallions, stacked Scarface headline typography, famous Tony Montana monologue excerpts, four small movie stills, and a lower black-and-white portrait of Al Pacino in tuxedo holding a cigar."
     },
     {
         "id": "p736",
-        "title": "Hollywood 187 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 187 – Steve Harrington Retro Rebel Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-187.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-187.webp"
+        "description": "Grunge monochrome-and-crimson Stranger Things fan print spotlighting sunglasses-clad Steve Harrington hoisting his nailed baseball bat.",
+        "label": "hollywood-187.webp",
+        "seoTitle": "Steve Harrington Retro Rebel Stranger Things Star Poster",
+        "metaDescription": "Stranger Things grunge portrait showcasing Steve Harrington with sunglasses, spiked bat, star flare, and red Upside Down vines.",
+        "seoAltText": "Cream textured Stranger Things fan-art poster featuring monochrome Steve Harrington wearing sunglasses and holding his spiked wooden bat over a red circular Upside Down tentacle backdrop, accented with a white star flare over stacked RETRO REBEL HARRINGTON type and the slogan Babysitter of hawkins."
     },
     {
         "id": "p737",
@@ -20631,57 +20643,75 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p1392",
-        "title": "Tamil 001 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 001 – Raavanan Chiyaan Vikram Hooded Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-001.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-001.webp"
+        "description": "Rain-soaked earth-toned character portrait of Chiyaan Vikram peering from beneath a mud-stained burlap hood in Mani Ratnam's Raavanan.",
+        "label": "tamil-001.webp",
+        "seoTitle": "Raavanan Chiyaan Vikram Mani Ratnam Rain Hooded Poster",
+        "metaDescription": "Gritty wet earth-toned close-up of Chiyaan Vikram peering from a burlap cloak in Mani Ratnam's Raavanan.",
+        "seoAltText": "Intense close-up movie poster for Mani Ratnam's Raavanan showing a rain-drenched, mud-streaked Chiyaan Vikram staring forward from inside a rough brown burlap hood above beige RAAVANAN lettering and credits for A.R. Rahman, Santosh Sivan, and Sreekar Prasad."
     },
     {
         "id": "p1393",
-        "title": "Tamil 002 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 002 – Lucky Baskhar Dulquer Salmaan Bank Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-002.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-002.webp"
+        "description": "Vintage banknote-framed ensemble poster showcasing Dulquer Salmaan in retro 1980s banking attire alongside Meenakshi Chaudhary.",
+        "label": "tamil-002.webp",
+        "seoTitle": "Lucky Baskhar Dulquer Salmaan Vintage Banknote Movie Poster",
+        "metaDescription": "Reserve-banknote bordered poster starring Dulquer Salmaan as banker Baskhar alongside Meenakshi Chaudhary and cast.",
+        "seoAltText": "Vintage green-bordered banknote movie poster for Venky Atluri's Lucky Baskhar displaying bespoke bespectacled Dulquer Salmaan in a plaid shirt with Meenakshi Chaudhary in a patterned saree and supporting cast above a Magadha Bank vintage car street scene and golden LUCKY BASKHAR rupee-symbol title."
     },
     {
         "id": "p1394",
-        "title": "Tamil 003 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 003 – Karthik Subbaraj Gangsters Filmography Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-003.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-003.webp"
+        "description": "Deep crimson auteur tribute featuring filmmaker Karthik Subbaraj in glowing Gangsters visor glasses above his acclaimed movie lineup.",
+        "label": "tamil-003.webp",
+        "seoTitle": "Karthik Subbaraj Gangsters Neon Visor Filmography Poster",
+        "metaDescription": "Crimson director tribute featuring Karthik Subbaraj wearing glowing Gangsters sunglasses above Pizza to DoubleX titles.",
+        "seoAltText": "Deep crimson minimalist director poster showing a half-lit portrait of filmmaker Karthik Subbaraj in dark sunglasses overlaid with glowing GANGSTERS reflection text, crowned with KARTHIK SUBBARAJ typography and a white bottom band listing films from Pizza to Jigarthanda Double X."
     },
     {
         "id": "p1395",
-        "title": "Tamil 004 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 004 – Nayakan Kamal Haasan Seaside Diptych Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-004.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-004.webp"
+        "description": "Two-tier nostalgic diptych celebrating Mani Ratnam's crime classic with Kamal Haasan and Saranya Ponvannan by the Gateway of India.",
+        "label": "tamil-004.webp",
+        "seoTitle": "Nayakan Kamal Haasan Mani Ratnam Seaside Diptych Poster",
+        "metaDescription": "Soft coastal two-panel tribute to Nayakan showing young Kamal Haasan and Saranya Ponvannan beside the Gateway of India.",
+        "seoAltText": "Misty coastal two-panel poster for Nayakan pairing an upper seafront scene of young Kamal Haasan and Saranya Ponvannan looking across the Gateway of India with a lower full-width seaside frame of pigeons flying around the monument beneath minimalist Nayakan typography."
     },
     {
         "id": "p1396",
-        "title": "Tamil 005 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 005 – Virumaandi Kamal Haasan Courtroom Montage Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-005.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-005.webp"
+        "description": "Parchment vintage thriller montage pairing Kamal Haasan and Pasupathy with a hanging rope, panchayat council stills, and crossed-out Sandiyar title.",
+        "label": "tamil-005.webp",
+        "seoTitle": "Virumaandi Kamal Haasan Sandiyar Parchment Montage Poster",
+        "metaDescription": "Aged parchment montage of Kamal Haasan and Pasupathy in Virumaandi with crossed-out Sandiyar text and hanging noose motif.",
+        "seoAltText": "Cream textured multi-panel poster for Kamal Haasan's Virumaandi displaying a monochrome close-up of Kamal Haasan beside a dangling noose rope, a wide rural panchayat frame, bottom portraits of Kamal Haasan and Pasupathy, and bold VIRUMAANDI type beside Tamil Sandiyar crossed out in red."
     },
     {
         "id": "p1397",
-        "title": "Tamil 006 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 006 – Vaaranam Aayiram Suriya Simran Archival Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-006.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-006.webp"
+        "description": "Muted sage taped-scrapbook print framing Suriya and Simran beside vintage handwritten script notes and an antique whitewall sedan.",
+        "label": "tamil-006.webp",
+        "seoTitle": "Vaaranam Aayiram Suriya Simran Taped Archival Art Poster",
+        "metaDescription": "Muted sage archival collage framing Suriya and Simran with vintage ledger handwriting and a classic black sedan.",
+        "seoAltText": "Sage-green scrapbook-style Vaaranam Aayiram print featuring taped cutout stills of bespectacled Suriya with Simran laughing together beside torn vintage fountain-pen ledger text and a black classic sedan under clean serif Vaaranam Aayiram typography."
     },
     {
         "id": "p1398",
