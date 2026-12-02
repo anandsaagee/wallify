@@ -18198,183 +18198,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p1114",
-        "title": "SPIRITUAL 020 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 020 – Parashurama Warrior Sage Battle Axe Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-020.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-020.webp"
+        "description": "Minimalist polaroid-style black print showcasing saffron-robed sage Parashurama gripping his crescent battle-axe above bold lettering.",
+        "label": "SPIRITUAL-020.webp",
+        "seoTitle": "Parashurama Sixth Avatar Battle Axe Warrior Sage Poster",
+        "metaDescription": "Striking minimalist white-framed illustration of sage Parashurama carrying his crescent battle-axe over black background text.",
+        "seoAltText": "Jet-black minimalist wall print enclosing a white-bordered portrait of silver-bearded Parashurama in orange robes and rudraksha beads hoisting a large battle axe across his shoulder over bold black PARASURAM display type and sixth avatar caption."
     },
     {
         "id": "p1115",
-        "title": "SPIRITUAL 021 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 021 – Gautama Buddha Golden Halo Meditation Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-021.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-021.webp"
+        "description": "Serene lotus-seated illustration of Gautama Buddha in saffron and teal robes cradling a mossy Earth globe amid blossoming roses.",
+        "label": "SPIRITUAL-021.webp",
+        "seoTitle": "Buddha Meditating Golden Mandala Halo Earth Orb Poster",
+        "metaDescription": "Peaceful illustrated artwork depicting lotus-seated Gautama Buddha holding a tiny Earth orb before a carved gold mandala halo.",
+        "seoAltText": "Tranquil painting of serene eyes-closed Gautama Buddha in saffron and deep-blue robes raising his right hand in teaching mudra while holding an emerald globe before a golden circular relief halo framed by billows of clouds and roses."
     },
     {
         "id": "p1116",
-        "title": "SPIRITUAL 022 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 022 – Theyyam Kerala Sacred Ritual Collage Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-022.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-022.webp"
+        "description": "Editorial monochrome-and-scarlet cultural triptych honoring North Kerala's sacred Theyyam tradition with bold headline typography.",
+        "label": "SPIRITUAL-022.webp",
+        "seoTitle": "Theyyam North Kerala Sacred Fire Ritual Collage Poster",
+        "metaDescription": "Striking editorial black-and-crimson collage showcasing Kerala's sacred Theyyam performers beside flowing wave lines and text.",
+        "seoAltText": "Charcoal graphic design grid uniting three black-and-white photographs of intricately painted and crowned Kerala Theyyam performers beside swirl patterns, crimson swirl accent, bold THEYYAM lettering, and When Man Becomes Myth subtitle."
     },
     {
         "id": "p1117",
-        "title": "SPIRITUAL 023 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 023 – Floating Lord Krishna Sunburst Halo Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-023.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-023.webp"
+        "description": "Divine crimson artwork portraying cosmic blue Lord Krishna levitating in tranquil meditation mudra before a blazing golden sun.",
+        "label": "SPIRITUAL-023.webp",
+        "seoTitle": "Cosmic Lord Krishna Flaming Golden Sun Halo Art Poster",
+        "metaDescription": "Dramatic deep-maroon spiritual illustration of celestial blue Lord Krishna hovering in meditation before an ornate golden sun halo.",
+        "seoAltText": "Textured dark-crimson devotional print depicting luminous-eyed blue Lord Krishna wearing a peacock feather crown and flowing silver-blue dhoti levitating barefoot in Chin mudra centered over an intricate flaming gold sun halo."
     },
     {
         "id": "p1118",
-        "title": "SPIRITUAL 024 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 024 – Lord Krishna Tearful Sketch Trust in God Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-024.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-024.webp"
+        "description": "Moving minimalist charcoal drawing capturing Lord Krishna's soulful tear-glistening eyes beneath bold Trust in God typography.",
+        "label": "SPIRITUAL-024.webp",
+        "seoTitle": "Lord Krishna Tearful Charcoal Portrait Trust in God Poster",
+        "metaDescription": "Minimalist black-and-gold charcoal sketch featuring Lord Krishna's gentle tearful gaze beneath clean Trust in GOD lettering.",
+        "seoAltText": "Matte-black wall print centering a detailed amber-toned charcoal drawing of curly-haired Lord Krishna with Tilak, peacock plume, and glistening tears beneath stark white Trust in GOD headline text."
     },
     {
         "id": "p1119",
-        "title": "SPIRITUAL 025 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 025 – Jesus Christ Crimson Halo Vector Art Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-025.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-025.webp"
+        "description": "Clean graphic-novel style vector portrait capturing scarred Jesus gazing heavenward before an ivory halo against scarlet red.",
+        "label": "SPIRITUAL-025.webp",
+        "seoTitle": "Jesus Christ Scarlet Halo Vector Illustration Wall Poster",
+        "metaDescription": "Vibrant scarlet graphic-art portrait framing a cel-shaded Jesus Christ in white tunic and red mantle against an ivory halo.",
+        "seoAltText": "Clean cel-shaded illustration on rich crimson backdrop framing bearded Jesus Christ in cream tunic and red mantle looking upward toward light with a soft ivory circular halo behind his flowing locks."
     },
     {
         "id": "p1120",
-        "title": "SPIRITUAL 026 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 026 – Jesus Christ Manga Crown Matthew 17 20 Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-026.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-026.webp"
+        "description": "Bold black-and-yellow manga-style Christian art contrasting a thorny-crowned bowed figure beside Japanese katakana and scripture.",
+        "label": "SPIRITUAL-026.webp",
+        "seoTitle": "Jesus Christ Manga Crown of Thorns Mustard Seed Poster",
+        "metaDescription": "Edgy manga-aesthetic Christian print pairing a gold thorn-crowned ink drawing with Japanese katakana and Matthew 17:20 verses.",
+        "seoAltText": "Vertical split monochrome-and-gold graphic pairing a dramatic ink-shaded figure wearing a spiky golden crown of thorns on the left with blocky JESUS CHRIST and yellow Japanese katakana typography, yellow cross, and Matthew 17:20 mustard seed scripture on the right."
     },
     {
         "id": "p1121",
-        "title": "SPIRITUAL 027 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 027 – Jesus the Good Shepherd Mountain Flock Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-027.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-027.webp"
+        "description": "Soft misty-blue pastoral painting portraying Jesus Christ guiding a flock of white sheep across alpine hills with his wooden staff.",
+        "label": "SPIRITUAL-027.webp",
+        "seoTitle": "Jesus Good Shepherd Blue Mountain Sheep Flock Art Poster",
+        "metaDescription": "Serene misty-blue gouache artwork depicting Jesus walking with a wooden shepherd's crook alongside wooly sheep through mountain vales.",
+        "seoAltText": "Calm cobalt-and-ivory gouache painting picturing bearded Jesus Christ in white robe and deep-navy cloak carrying a gnarled wooden staff while guiding a flock of sheep forward beneath hazy blue mountain ridges."
     },
     {
         "id": "p1122",
-        "title": "SPIRITUAL 028 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 028 – It Is Finished Red Cross Distress Art Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-028.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-028.webp"
+        "description": "Raw black-and-crimson woodcut screenprint centering the empty Calvary cross above white distressed It is finished typography.",
+        "label": "SPIRITUAL-028.webp",
+        "seoTitle": "It Is Finished Crimson Calvary Cross Grunge Art Poster",
+        "metaDescription": "Stark matte-black and scarlet screenprint centering a textured Calvary cross rising above distressed It is finished lettering.",
+        "seoAltText": "Gritty black textured print highlighting a bright crimson halftone cross standing upon a jagged scarlet Calvary mound wrapped in crisp weathered white It is finished exclamation text."
     },
     {
         "id": "p1123",
-        "title": "SPIRITUAL 029 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 029 – Krishna Conch Shell Almighty Chariot Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-029.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-029.webp"
+        "description": "Powerhouse scarlet Kurukshetra design depicting Lord Krishna sounding his Panchajanya conch from an ornate chariot before Almighty text.",
+        "label": "SPIRITUAL-029.webp",
+        "seoTitle": "Krishna Panchajanya Conch Almighty Chariot Scarlet Poster",
+        "metaDescription": "High-impact red-and-black Kurukshetra art showing Lord Krishna blowing the Panchajanya conch beside stacked Almighty typography.",
+        "seoAltText": "Scarlet graphic illustration capturing garlanded Lord Krishna holding chariot reins while blowing his white Panchajanya conch atop an engraved war chariot below repeating black-and-white ALMIGHTY columns and dharma caption text."
     },
     {
         "id": "p1124",
-        "title": "SPIRITUAL 030 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 030 – Lord Krishna Crimson Orb Ivory Print Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-030.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-030.webp"
+        "description": "Clean off-white editorial devotional print highlighting Lord Krishna's dark silhouette standing before a luminous scarlet moon.",
+        "label": "SPIRITUAL-030.webp",
+        "seoTitle": "Lord Krishna Crimson Moon Ivory Light Minimalist Poster",
+        "metaDescription": "Minimalist ivory-backdrop wall print presenting Lord Krishna's shadowed silhouette before a scarlet full moon beneath black typography.",
+        "seoAltText": "Crisp off-white devotional print contrasting black KRISHNA header lettering and a four-line dharma reflection above the backlit silhouette of peacock-feathered Lord Krishna standing in dhoti before a glowing crimson moon."
     },
     {
         "id": "p1125",
-        "title": "SPIRITUAL 031 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 031 – Blue Medicine Buddha Saffron Oil Art Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-031.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-031.webp"
+        "description": "Richly textured ochre oil painting illustrating indigo-skinned Medicine Buddha in gold-trim saffron robes holding a bronze bowl.",
+        "label": "SPIRITUAL-031.webp",
+        "seoTitle": "Blue Medicine Buddha Gold Robes Oil Painting Art Poster",
+        "metaDescription": "Warm ochre oil-painted artwork portraying serene blue-skinned Buddha in ornate gold-trimmed saffron robes holding a bronze bowl.",
+        "seoAltText": "Warm textured golden oil painting showing serene eyes-closed blue-skinned Medicine Buddha with coiled curls, crimson urna dot, and gold-scrolled orange monastic robes cradling a dark brass alms bowl before an ornate stone halo."
     },
     {
         "id": "p1126",
-        "title": "SPIRITUAL 032 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 032 – Lord Krishna Lotus Reflection Eye Art Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-032.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-032.webp"
+        "description": "Luminous macro impasto oil painting capturing sapphire-blue Lord Krishna's soulful eye cradling a blooming pink lotus blossom.",
+        "label": "SPIRITUAL-032.webp",
+        "seoTitle": "Lord Krishna Macro Blue Eye Lotus Reflection Art Poster",
+        "metaDescription": "Expressive close-up oil painting capturing sapphire Lord Krishna's eye reflecting a delicate pink lotus and golden starlight.",
+        "seoAltText": "Close-up impasto oil painting of blue-skinned Lord Krishna's brow and golden U-tilak framing a glossy eye whose pupil glows with a four-point star sparkle above a blooming pink-and-white sacred lotus flower."
     },
     {
         "id": "p1127",
-        "title": "SPIRITUAL 033 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 033 – Kalki Tenth Avatar White Horse Sword Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-033.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-033.webp"
+        "description": "Sculptural chiaroscuro print unveiling armored Lord Kalki wielding an ornate blade atop a rearing stallion beneath crimson mandalas.",
+        "label": "SPIRITUAL-033.webp",
+        "seoTitle": "Kalki Avatar Reaping White Horse Sword Mandala Art Poster",
+        "metaDescription": "Sculpted monochrome-and-crimson devotional print depicting Lord Kalki riding his rearing white steed beneath a Gita shloka.",
+        "seoAltText": "Dramatic chiaroscuro print on obsidian framing marble-toned Lord Kalki wielding a greatsword atop his rearing white stallion before a white grid and red lotus mandala, anchored by glowing KALKI type and Sanskrit Gita verse."
     },
     {
         "id": "p1128",
-        "title": "SPIRITUAL 034 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 034 – Lord Shiva Starry Sky Gods Plan Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-034.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-034.webp"
+        "description": "Dreamy Van Gogh starry-night swirl composition elevating azure Lord Shiva with silver trident beneath sun, moon, and Gods Plan type.",
+        "label": "SPIRITUAL-034.webp",
+        "seoTitle": "Lord Shiva Starry Night Swirl Gods Plan Trishul Poster",
+        "metaDescription": "Painterly indigo Starry Night homage depicting upturned azure Lord Shiva with trishul beneath crescent moon, sun, and Gods Plan text.",
+        "seoAltText": "Swirling cobalt impasto painting inspired by Starry Night merging golden crescent moon and radiant orange sun sky overhead with upturned closed-eye azure Lord Shiva adorned in crescent tilak, gold earrings, and silver trishul beside GOD'S PLAN typography."
     },
     {
         "id": "p1129",
-        "title": "SPIRITUAL 035 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 035 – Maa Saraswati Veena Crimson Cyber Info Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-035.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-035.webp"
+        "description": "Contemporary editorial black infographic highlighting crimson-lit Maa Saraswati playing her veena atop her swan beside wisdom essays.",
+        "label": "SPIRITUAL-035.webp",
+        "seoTitle": "Maa Saraswati Veena Crimson Editorial Wisdom Grid Poster",
+        "metaDescription": "Modern black editorial tribute uniting crimson-lit Maa Saraswati playing the veena atop a swan with clean Sanskrit mantra and notes.",
+        "seoAltText": "Sleek matte-black graphic poster spotlighting a crimson-illuminated carved sculpture of four-armed Maa Saraswati playing her veena aboard a swan beside bold white Saraswati typography, Om symbol, mantra script, and structured wisdom cards."
     },
     {
         "id": "p1130",
-        "title": "SPIRITUAL 036 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 036 – Lord Vishnu Anantashayana Gold Mandala Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-036.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-036.webp"
+        "description": "Metallic gold-wire slate mural showing tranquil Lord Vishnu holding a pink lotus while reclining across the coiled serpent Sheshnag.",
+        "label": "SPIRITUAL-036.webp",
+        "seoTitle": "Lord Vishnu Reclining on Sheshnag Gold Mandala Art Poster",
+        "metaDescription": "Intricate slate-blue and metallic gold-line devotional wall print picturing Lord Vishnu holding a lotus atop multi-headed Sheshnag.",
+        "seoAltText": "Textured slate-blue devotional mural overlaid with metallic gold wireframe lotus blooms and radial mandala rings, depicting crowned Lord Vishnu in saffron dhoti holding a pink lotus while resting serenely upon coiled seven-hooded Sheshnag."
     },
     {
         "id": "p1131",
-        "title": "SPIRITUAL 037 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 037 – Cyber Mecha Hanuman Golden Mace Vector Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-037.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-037.webp"
+        "description": "Sharp neo-mecha mythological illustration equipping cyber-armored Lord Hanuman with a massive golden gada before a crimson sun disc.",
+        "label": "SPIRITUAL-037.webp",
+        "seoTitle": "Cyberpunk Mecha Hanuman Golden Gada Rising Sun Art Poster",
+        "metaDescription": "Sharp vector neo-mythology artwork depicting cyber-armored Lord Hanuman shoulder-carrying his golden mace before a red sun.",
+        "seoAltText": "Crisp light-gray comic vector print presenting cybernetically plated Lord Hanuman in saffron sash and magenta dhoti resting an ornate golden gada mace on his shoulder amid white smoke trails before a rising crimson sun and steel-blue HANU-MAN text."
     },
     {
         "id": "p1132",
-        "title": "SPIRITUAL 038 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 038 – Gautama Buddha Steel Blue Pop Vector Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-038.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-038.webp"
+        "description": "Serene high-contrast slate-blue and cream graphic portrait framing serene closed-eye Buddha in sculpted minimalist lines.",
+        "label": "SPIRITUAL-038.webp",
+        "seoTitle": "Gautama Buddha Minimalist Slate Blue Zen Vector Poster",
+        "metaDescription": "Calm slate-blue and cream duotone meditation print capturing serene closed-eye Gautama Buddha with clean vector contours.",
+        "seoAltText": "Peaceful duotone vector illustration in slate-blue and off-white shading portraying meditative Gautama Buddha with eyes gently lowered, forehead urna dot, elongated earlobes, and folded monastic shoulder robes."
     },
     {
         "id": "p1133",
-        "title": "SPIRITUAL 039 Minimalist Spiritual Poster – Premium Matte Finish",
+        "title": "Spiritual 039 – Krishna 001 Strategic Prince Editorial Poster",
         "category": "Spiritual",
         "basePrice": 49,
         "image": "/assets/SPIRITUAL/SPIRITUAL-039.webp",
-        "description": "Level up your space with this premium spiritual wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "SPIRITUAL-039.webp"
+        "description": "Sleek off-white monochrome character card profiling intense anime-style Krishna above encyclopedic Mahabharata wisdom and 001 stamp.",
+        "label": "SPIRITUAL-039.webp",
+        "seoTitle": "Krishna 001 Strategic Prince Anime Monochrome Card Poster",
+        "metaDescription": "Swiss-grid monochrome devotional profile featuring crossed-arm anime Lord Krishna above crimson-free editorial facts and 001 badge.",
+        "seoAltText": "Off-white architectural profile print crowned by tall serif KRISHNA lettering, layering a black-and-white arms-crossed anime Krishna standing over cropped expressive eyes beside Bhagavad Gita bio copy and bold 001 index typography."
     },
     {
         "id": "p1134",
