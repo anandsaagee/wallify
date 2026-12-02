@@ -13503,93 +13503,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p809",
-        "title": "Mollywood 073 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Solo – Dulquer Salmaan Crimson Gunpoint Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-073.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-073.webp"
+        "description": "Gritty torn-paper red action poster starring Dulquer Salmaan in Bejoy Nambiar's Solo.",
+        "label": "mollywood-073.webp",
+        "seoTitle": "Solo Dulquer Salmaan Bejoy Nambiar Action Poster",
+        "metaDescription": "Ripped-paper red action poster for Bejoy Nambiar's Solo featuring Dulquer Salmaan aiming a pistol over an armored vehicle standoff.",
+        "seoAltText": "Torn-edge cream-bordered action poster for Bejoy Nambiar's anthology film Solo starring Dulquer Salmaan. Upper crimson frame shows bearded Dulquer aiming a handgun straight toward the viewer above an illuminated garage standoff with silhouetted figures and police vehicles, paired with DULQUER SALMAAN and stylized Solo title typography."
     },
     {
         "id": "p810",
-        "title": "Mollywood 074 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Once Upon a Time in Hollywood – Retro 2019 Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-074.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-074.webp"
+        "description": "Sun-washed painted Hollywood Boulevard poster starring Leonardo DiCaprio and Brad Pitt.",
+        "label": "mollywood-074.webp",
+        "seoTitle": "Once Upon a Time in Hollywood DiCaprio Pitt Poster",
+        "metaDescription": "Golden retro-illustrated poster for Quentin Tarantino's Once Upon a Time in Hollywood starring Leonardo DiCaprio and Brad Pitt.",
+        "seoAltText": "Hand-painted golden California theatrical poster for Quentin Tarantino's 2019 film Once Upon a Time in Hollywood topped by DICAPRIO PITT and tagline GLITZ GLAMOUR FAME FORTUNE MADNESS THIS TOWN'S GOT IT ALL. A large painted portrait of Leonardo DiCaprio and full-body Brad Pitt in denim jacket tower above classic Hollywood Boulevard marquees and vintage cars."
     },
     {
         "id": "p811",
-        "title": "Mollywood 075 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "The Avengers – Battle of New York Ensemble Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-075.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-075.webp"
+        "description": "Blockbuster Marvel superhero team poster uniting Iron Man, Captain America, Thor, and Hulk.",
+        "label": "mollywood-075.webp",
+        "seoTitle": "Marvel The Avengers 2012 Superhero Team Poster",
+        "metaDescription": "Action-packed 2012 superhero poster for Marvel's The Avengers showing Iron Man, Thor, Hulk, Captain America, Black Widow, and Hawkeye.",
+        "seoAltText": "Explosive theatrical superhero poster for Marvel's The Avengers set in a shattered New York City skyline with Stark Tower glowing behind. Iron Man raises a repulsor gauntlet front-left alongside Thor with Mjolnir, Captain America with his shield, leaping Hulk, Black Widow, Hawkeye, and Nick Fury above metallic MARVEL THE AVENGERS MAY 4 typography."
     },
     {
         "id": "p812",
-        "title": "Mollywood 076 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Rajavinte Makan – 93rd Day Vincent Gomes Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-076.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-076.webp"
+        "description": "Landmark 1986 gangland celebration poster highlighting Mohanlal as Vincent Gomes.",
+        "label": "mollywood-076.webp",
+        "seoTitle": "Rajavinte Makan Vincent Gomes Mohanlal Poster",
+        "metaDescription": "Vintage monochrome 93rd-day theatre poster for Thampi Kannanthanam's Rajavinte Makan starring Mohanlal as Vincent Gomes and Ambika.",
+        "seoAltText": "Dark slate vintage Malayalam theatrical poster celebrating 93 days of Thampi Kannanthanam's 1986 gangster hit Rajavinte Makan beneath a large 93 numeral. Mohanlal as Vincent Gomes aims a handgun forward in a patterned blazer next to Ambika's framed portrait, flanked by a theatre schedule and bottom inset portraits including Ratheesh above stylized Malayalam title text."
     },
     {
         "id": "p813",
-        "title": "Mollywood 077 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Thalavattam – Second Week Mohanlal Vintage Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-077.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-077.webp"
+        "description": "Classic 1986 monochrome cinema poster featuring Mohanlal and Karthika in Priyadarshan's hit.",
+        "label": "mollywood-077.webp",
+        "seoTitle": "Thalavattam 1986 Mohanlal Karthika Retro Poster",
+        "metaDescription": "Vintage black-and-white second-week poster for Priyadarshan's Thalavattam starring Mohanlal and Karthika with Kerala theatre schedule.",
+        "seoAltText": "Archival monochrome 1986 release poster for Priyadarshan's Malayalam drama Thalavattam dominated by a huge numeral 2 in the upper left and a Kerala theatre schedule column on the right. Bottom left features cutouts of mustachioed Mohanlal in layered jacket and smiling Karthika in a saree above bold Malayalam Thalavattam lettering and Seven Arts credits."
     },
     {
         "id": "p814",
-        "title": "Mollywood 078 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Harry Potter Deathly Hallows Part 2 – Finale Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-078.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-078.webp"
+        "description": "Dramatic fantasy finale poster featuring Harry, Ron, Hermione, and the Gringotts dragon.",
+        "label": "mollywood-078.webp",
+        "seoTitle": "Harry Potter Deathly Hallows Part 2 Finale Poster",
+        "metaDescription": "Epic fantasy poster for Harry Potter and the Deathly Hallows Part 2 showing Harry, Ron, Hermione, burning Hogwarts, and a fire-breathing dragon.",
+        "seoAltText": "Dark epic fantasy theatrical poster for Harry Potter and the Deathly Hallows Part 2 with Harry Potter in profile looking left alongside worried Ron Weasley and Hermione Granger gripping her wand before a burning Hogwarts castle. Below them, a white dragon breathes bright orange flames beside metallic silver and teal title text reading Harry Potter AND THE DEATHLY HALLOWS PART 2 7."
     },
     {
         "id": "p815",
-        "title": "Mollywood 079 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Inspector Balram – 1991 Second Week Wall Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-079.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-079.webp"
+        "description": "Classic monochrome theatre-run poster starring Mammootty as police officer Inspector Balram.",
+        "label": "mollywood-079.webp",
+        "seoTitle": "Inspector Balram Mammootty Vintage Police Poster",
+        "metaDescription": "Archival 1991 second-week theatrical poster for I.V. Sasi's Inspector Balram starring Mammootty in crisp khaki police uniform.",
+        "seoAltText": "Monochrome archival 1991 theatre-run poster for I.V. Sasi and T. Damodaran's Malayalam action thriller Inspector Balram stamped 2-am varam and 3.5.91 release listings. Multiple portraits show Mammootty in police officer cap and uniform alongside a woman on a corded phone, bold Malayalam Inspector Balram lettering, and Liberty Release credits."
     },
     {
         "id": "p816",
-        "title": "Mollywood 080 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Padayani – Vintage Mammootty & Mohanlal Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-080.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-080.webp"
+        "description": "Nostalgic 1986 theatrical collage uniting Mammootty, Mohanlal, Shobhana, and Sukumaran.",
+        "label": "mollywood-080.webp",
+        "seoTitle": "Padayani 1986 Mammootty Mohanlal Shobhana Poster",
+        "metaDescription": "Cream monochrome 1986 Malayalam vintage poster for Padayani starring Mammootty, Mohanlal, Shobhana, and producer Sukumaran.",
+        "seoAltText": "Retro cream-and-sepia theatrical poster for T.S. Mohan's 1986 Malayalam thriller Padayani. A large portrait of Shobhana wearing a dark bindi overlooks Mammootty in a bold striped shirt embracing Mohanlal in checks, with an inset of Sukumaran below and Malayalam Padayani title typography at top."
     },
     {
         "id": "p817",
-        "title": "Mollywood 081 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Oru Vadakkan Veeragatha – Mammootty Chanthu Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-081.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-081.webp"
+        "description": "Monumental temple courtyard portrait of Mammootty as Chanthu in Hariharan's period epic.",
+        "label": "mollywood-081.webp",
+        "seoTitle": "Oru Vadakkan Veeragatha Mammootty Chanthu Poster",
+        "metaDescription": "Period action poster for Oru Vadakkan Veeragatha showcasing Mammootty as Chanthu beside temple pillars with M.T. Vasudevan Nair credits.",
+        "seoAltText": "Full-length historical drama poster for Hariharan and M.T. Vasudevan Nair's Oru Vadakkan Veeragatha depicting Mammootty as warrior Chanthu Chekavar inside a stone pillared courtyard. Shirtless with rudraksha beads, traditional white kalaripayattu mundu, and a crimson waist sash, he rests one hand on a pillar below cream Malayalam title calligraphy and credits."
     },
     {
         "id": "p818",
-        "title": "Mollywood 082 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Irupatham Noottandu – Sagar Alias Jacky Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-082.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-082.webp"
+        "description": "Iconic 1987 monochrome theatrical poster starring Mohanlal as Sagar Alias Jacky and Ambika.",
+        "label": "mollywood-082.webp",
+        "seoTitle": "Irupatham Noottandu Mohanlal Vintage Wall Poster",
+        "metaDescription": "Black-and-white 1987 theatrical poster for K. Madhu's Irupatham Noottandu featuring Mohanlal pointing a gun beside Ambika.",
+        "seoAltText": "Authentic black-and-white vintage Malayalam film poster for the 1987 gangster classic Irupatham Noottandu starring Mohanlal and Ambika. Mohanlal as Sagar Alias Jacky wears sunglasses, peaked cap, and necktie while aiming a pistol skyward above a close-up portrait of Ambika, large 3D Malayalam title lettering, and credits for M. Mani, K. Madhu, and Aroma Release."
     },
     {
         "id": "p819",
