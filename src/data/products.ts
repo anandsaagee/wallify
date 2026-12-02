@@ -14133,93 +14133,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p879",
-        "title": "Mollywood 143 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kireedam Mohanlal Sethumadhavan Blue Drama Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-143.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-143.webp"
+        "description": "Raw midnight-blue dramatic fan poster from the tragic Malayalam classic Kireedam, portraying Mohanlal as Sethumadhavan in the unforgettable climax.",
+        "label": "mollywood-143.webp",
+        "seoTitle": "Kireedam Mohanlal Sethumadhavan Blue Drama Poster",
+        "metaDescription": "Intense midnight-blue Kireedam Malayalam classic fan poster capturing Mohanlal as Sethumadhavan gripping a knife in the emotional climax.",
+        "seoAltText": "Dramatic midnight-blue Malayalam cinema fan poster for Kireedam showing a distressed, sweat-streaked Mohanlal as Sethumadhavan in a dark striped shirt gripping a long knife with both hands amidst a dark rustic fence, accented with subtle crack textures above glowing white Malayalam title lettering reading Kireedam."
     },
     {
         "id": "p880",
-        "title": "Mollywood 144 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Charlie Dulquer & Parvathy Yellow Waves Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-144.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-144.webp"
+        "description": "Bright pastel-yellow collage poster for Martin Prakkat's Malayalam favorite Charlie, featuring Dulquer Salmaan and Parvathy Thiruvothu above blue waves.",
+        "label": "mollywood-144.webp",
+        "seoTitle": "Charlie Dulquer & Parvathy Yellow Waves Poster",
+        "metaDescription": "Sunny yellow Charlie Malayalam movie poster showing Dulquer Salmaan and Parvathy Thiruvothu smiling above swirling blue woodblock waves.",
+        "seoAltText": "Pastel yellow Malayalam movie fan poster for Charlie showing monochrome portraits of bearded Dulquer Salmaan in a white shirt holding up a phone and smiling Parvathy Thiruvothu in glasses beside him, framed along the bottom by stylized blue ocean waves and topped by two blue butterflies and floral turquoise Malayalam Charlie calligraphy."
     },
     {
         "id": "p881",
-        "title": "Mollywood 145 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Sarvam Maya Nivin Pauly & Aju Varghese Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-145.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-145.webp"
+        "description": "Delightful forest-green grid-paper fan poster for Akhil Sathyan's Malayalam comedy Sarvam Maya, starring Nivin Pauly and Aju Varghese.",
+        "label": "mollywood-145.webp",
+        "seoTitle": "Sarvam Maya Nivin Pauly & Aju Varghese Art Poster",
+        "metaDescription": "Charming forest-green grid poster for Akhil Sathyan's Sarvam Maya showing Nivin Pauly and Aju Varghese laughing amidst floral blooms.",
+        "seoAltText": "Forest-green graph-grid Malayalam movie poster for Firefly Films' Sarvam Maya directed by Akhil Sathyan, signed @DOPASIGN. Smiling Nivin Pauly in a striped shirt and mundu walks beside laughing Aju Varghese in a teal patterned shirt and mundu along a mossy ground strip framed by white and pink flowers in opposite corners beneath cream Malayalam Sarvam Maya lettering."
     },
     {
         "id": "p882",
-        "title": "Mollywood 146 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "C.I.D. Moosa Thinkaviyal Comic Book Cover Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-146.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-146.webp"
+        "description": "Playful comic-book cover illustration for Johny Antony's Malayalam comedy hit C.I.D. Moosa, starring Dileep, Bhavana, and Ashish Vidyarthi.",
+        "label": "mollywood-146.webp",
+        "seoTitle": "C.I.D. Moosa Thinkaviyal Comic Book Cover Poster",
+        "metaDescription": "Retro comic-book cover poster for C.I.D. Moosa featuring Dileep in detective hat alongside Cochin Haneefa, Harisree Ashokan & Arjun.",
+        "seoAltText": "Retro comic-book cover poster labeled THINKAVIYAL COMICS 2024 for C.I.D. Moosa directed by Johny Antony and written by Udayakrishna-Sibi K. Thomas. Illustrated Dileep in a black fedora, sunglasses, and striped scarf occupies the foreground in front of blue comic panels showing Cochin Haneefa in uniform, Harisree Ashokan, Jagathy Sreekumar, and German Shepherd Arjun beneath red English-Malayalam C.I.D. Moosa lettering."
     },
     {
         "id": "p883",
-        "title": "Mollywood 147 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Guppy Malayalam Movie Auto-Rickshaw Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-147.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-147.webp"
+        "description": "Vibrant watercolor-styled poster for the heartwarming Malayalam drama Guppy, showcasing Chethan Jayalal and friends aboard a decorated auto-rickshaw.",
+        "label": "mollywood-147.webp",
+        "seoTitle": "Guppy Malayalam Movie Auto-Rickshaw Group Poster",
+        "metaDescription": "Colorful watercolor Guppy Malayalam drama poster showing Chethan Jayalal and friends riding a flower-decorated auto-rickshaw.",
+        "seoAltText": "Colorful pastel watercolor-textured Malayalam movie poster for Guppy. Chethan Jayalal sits at the handlebars of a flower-stickered pale green Bajaj RE auto-rickshaw numbered KL 81 7126 surrounded by four smiling young boys standing and leaning along the frame, topped by mossy-green 3D Malayalam title lettering reading Guppy."
     },
     {
         "id": "p884",
-        "title": "Mollywood 148 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kiliye Kiliye Kalyani Priyadarshan Red Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-148.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-148.webp"
+        "description": "Gothic crimson music-remix fan poster featuring Kalyani Priyadarshan amidst swirling white bats and bold Kiliye Kiliye typography.",
+        "label": "mollywood-148.webp",
+        "seoTitle": "Kiliye Kiliye Kalyani Priyadarshan Bat Art Poster",
+        "metaDescription": "Blood-red gothic Kiliye Kiliye fan poster featuring Kalyani Priyadarshan gripping a blade surrounded by swooping white bats.",
+        "seoAltText": "Deep crimson-red gothic graphic poster featuring Kalyani Priyadarshan looking intently back over her shoulder in a dark sleeveless top while gripping a knife downward. Swooping white bats scatter across the red background alongside The Independenters, S. Janaki, Ilaiyaraaja, Afrobeat Mix, and layered dark-and-white Kiliye Kiliye typography."
     },
     {
         "id": "p885",
-        "title": "Mollywood 149 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Goat Thoma Spadikam Mohanlal Sunglasses Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-149.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-149.webp"
+        "description": "Minimalist graphic tribute poster celebrating Mohanlal's legendary Aadu Thoma in Spadikam with bold yellow GOAT typography and Ray-Ban swagger.",
+        "label": "mollywood-149.webp",
+        "seoTitle": "Goat Thoma Spadikam Mohanlal Sunglasses Art Poster",
+        "metaDescription": "Iconic Spadikam GOAT Thoma halftone poster showing Mohanlal adjusting aviator sunglasses over yellow typography and goat silhouette.",
+        "seoAltText": "Off-white graphic Malayalam cinema tribute poster honoring Mohanlal as Aadu Thoma from Spadikam. A high-contrast halftone portrait shows Mohanlal adjusting dark aviator sunglasses with his finger against a grey goat silhouette and towering yellow GOAT lettering, overlaid across his chest by white-outlined THOMA typography."
     },
     {
         "id": "p886",
-        "title": "Mollywood 150 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Amrutham Gamaya Mohanlal Hariharan Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-150.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-150.webp"
+        "description": "Poetic monochrome tribute poster for Hariharan and M.T. Vasudevan Nair's 1987 Malayalam classic Amrutham Gamaya, starring Mohanlal.",
+        "label": "mollywood-150.webp",
+        "seoTitle": "Amrutham Gamaya Mohanlal Hariharan Movie Poster",
+        "metaDescription": "Poetic monochrome Amrutham Gamaya Malayalam drama poster directed by Hariharan and written by M.T. starring Mohanlal with Sanskrit verse.",
+        "seoAltText": "Soft-focus monochrome Malayalam drama poster for Amrutham Gamaya directed by Hariharan, written by M.T. Vasudevan Nair, and produced by P.K.R. Pillai. An intense close-up portrait of Mohanlal fills the frame beneath cast credits Mohanlal, Vineeth, Geetha, Parvathi and white serif AMRUTHAM GAMAYA lettering, with the Upanishad prayer lines printed at the bottom."
     },
     {
         "id": "p887",
-        "title": "Mollywood 151 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Thattathin Marayathu Textured Grain Edition Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-151.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-151.webp"
+        "description": "Speckled film-grain edition of the Thattathin Marayathu romance fan poster, featuring Nivin Pauly and Isha Talwar over slate-purple typography.",
+        "label": "mollywood-151.webp",
+        "seoTitle": "Thattathin Marayathu Textured Grain Edition Poster",
+        "metaDescription": "Grainy textured Thattathin Marayathu Malayalam romance poster pairing monochrome Nivin Pauly and Isha Talwar over speckled slate-blue type.",
+        "seoAltText": "Speckled film-grain monochrome Malayalam romance fan poster for Thattathin Marayathu. Black-and-white figures of smiling Isha Talwar in a white headscarf and Nivin Pauly in a white t-shirt stand centered in front of giant grainy slate-purple THATTATHIN MARAYATHU typography on a speckled light background."
     },
     {
         "id": "p888",
-        "title": "Mollywood 152 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "C.I.D. Moosa Dileep Crimson & Black Movie Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-152.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-152.webp"
+        "description": "Vibrant scarlet-and-black halftone tribute poster for Johny Antony's Malayalam comedy classic C.I.D. Moosa, starring Dileep.",
+        "label": "mollywood-152.webp",
+        "seoTitle": "C.I.D. Moosa Dileep Crimson & Black Movie Poster",
+        "metaDescription": "Bold crimson halftone C.I.D. Moosa Malayalam comedy poster by Johny Antony starring Dileep in fedora and shades beside his detective dog.",
+        "seoAltText": "Bright red and black halftone Malayalam comedy movie poster for C.I.D. Moosa directed by Johny Antony. Dileep stands center in a sleeveless black vest, striped scarf, sunglasses, and detective fedora beside his German Shepherd dog, with an inset of Dileep, Harisree Ashokan, and Cochin Haneefa in hats beneath bold black C.I.D. MOOSA title lettering."
     },
     {
         "id": "p889",
