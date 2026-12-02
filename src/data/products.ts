@@ -14493,93 +14493,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p919",
-        "title": "Mollywood 184 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Mangalassery Pattalam Devasuram Mohanlal Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-184.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-184.webp"
+        "description": "High-contrast crimson-and-monochrome tribute poster celebrating Mohanlal as Mangalassery Neelakandan and his loyal gang from Devasuram.",
+        "label": "mollywood-184.webp",
+        "seoTitle": "Mangalassery Pattalam Devasuram Mohanlal Poster",
+        "metaDescription": "Bold red-and-monochrome Mangalassery Pattalam poster from Devasuram featuring Mohanlal as Neelakandan seated with his loyal gang.",
+        "seoAltText": "Vibrant crimson-and-monochrome Malayalam cinema tribute poster from Devasuram. Mohanlal in a dark shirt and white mundu sits center on steps flanked by his four mustachioed companions in shirts and mundus, beneath towering condensed white Malayalam title lettering reading Mangalassery Pattalam."
     },
     {
         "id": "p920",
-        "title": "Mollywood 185 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kumbalangi Nights Brotherhood Cast Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-185.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-185.webp"
+        "description": "Distressed purple-and-rust fan poster celebrating the four brothers of Kumbalangi Nights—Saji, Boney, Franky, and Bobby.",
+        "label": "mollywood-185.webp",
+        "seoTitle": "Kumbalangi Nights Brotherhood Cast Tribute Poster",
+        "metaDescription": "Warm distressed Brotherhood fan poster from Kumbalangi Nights starring Soubin Shahir, Sreenath Bhasi, Mathew Thomas, and Shane Nigam.",
+        "seoAltText": "Weathered rust-red Malayalam movie fan poster reading BROTHERHOOD in giant condensed white letters beneath a short synopsis of the four brothers Saji, Boney, Franky, and Bobby. Across the bottom in violet-tinted monochrome sit Soubin Shahir, Sreenath Bhasi, Mathew Thomas, and Shane Nigam smiling together, with an Aesthetic Kwid badge centered below."
     },
     {
         "id": "p921",
-        "title": "Mollywood 186 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Irupatham Noottandu Sagar Alias Jacky Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-186.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-186.webp"
+        "description": "Iconic 1987 crimson tribute poster for K. Madhu's Malayalam gangster classic Irupatham Noottandu, featuring Mohanlal as Sagar Alias Jacky.",
+        "label": "mollywood-186.webp",
+        "seoTitle": "Irupatham Noottandu Sagar Alias Jacky Poster",
+        "metaDescription": "Iconic 1987 Irupatham Noottandu crimson poster directed by K. Madhu featuring Mohanlal as Sagar Alias Jacky pointing a revolver.",
+        "seoAltText": "Scratched crimson-red Malayalam crime thriller poster reading a K. Madhu film and .1987 beneath bold cream Malayalam title lettering Irupatham Noottandu. Centered in white-outlined black-and-white cutout, Mohanlal as Sagar Alias Jacky wears a white shirt, black tie, peaked cap, sunglasses, and black trousers while aiming a pistol straight forward, above SAGAR.ALIAS.JACKY text."
     },
     {
         "id": "p922",
-        "title": "Mollywood 187 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vaikom Muhammad Basheer Green & Red Roses Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-187.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-187.webp"
+        "description": "Archival emerald-green bookmark-style tribute poster celebrating Vaikom Muhammad Basheer with blooming red roses and his poetic Malayalam quote.",
+        "label": "mollywood-187.webp",
+        "seoTitle": "Vaikom Muhammad Basheer Green & Red Roses Poster",
+        "metaDescription": "Emerald-green archival tribute poster of Vaikom Muhammad Basheer surrounded by blooming red roses and his iconic Malayalam literary quote.",
+        "seoAltText": "Elongated emerald-green arched tribute poster featuring two monochrome portraits of Vaikom Muhammad Basheer—standing in white kurta at center and a close-up in dark-rimmed glasses below—layered over lush red garden roses, with a vertical Malayalam quote along the left green border about blooming and spreading fragrance for future generations."
     },
     {
         "id": "p923",
-        "title": "Mollywood 188 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vaikom Muhammad Basheer Postage Stamp Art Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-188.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-188.webp"
+        "description": "Vintage postage-stamp tribute poster honoring Malayalam literary legend Vaikom Muhammad Basheer beneath blooming red bougainvillea.",
+        "label": "mollywood-188.webp",
+        "seoTitle": "Vaikom Muhammad Basheer Postage Stamp Art Poster",
+        "metaDescription": "Artistic postage-stamp tribute poster of literary icon Vaikom Muhammad Basheer beneath red bougainvillea blooms titled Oru Ezhuthukaran.",
+        "seoAltText": "Red-and-black halftone botanical poster framing a white serrated postage-stamp cutout titled PRIME X. Inside, an archival color photograph shows Vaikom Muhammad Basheer standing in white kurta and mundu gazing up beneath vivid red bougainvillea flowers, accompanied by Malayalam text reading Oru Ezhuthukaran and white serif Vaikom Muhammad Basheer lettering."
     },
     {
         "id": "p924",
-        "title": "Mollywood 189 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Star Boy Prithviraj Sukumaran Retro Pop Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-189.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-189.webp"
+        "description": "Bold red-and-yellow retro graphic fan poster titled Star Boy, featuring Prithviraj Sukumaran in purple duotone holding a baseball bat.",
+        "label": "mollywood-189.webp",
+        "seoTitle": "Star Boy Prithviraj Sukumaran Red Pop-Art Poster",
+        "metaDescription": "Bold crimson and indigo Star Boy fan poster starring Prithviraj Sukumaran holding a baseball bat beneath oversized retro yellow typography.",
+        "seoAltText": "Vibrant vermilion-red and yellow pop-art tribute poster reading Stories of @aesthetic.kwid and FT: PRITHVIRAJ SUKUMARAN. In indigo-purple duotone, Prithviraj Sukumaran wears a denim-style jacket and rests a baseball bat in his hands beneath giant yellow bubble-block STAR BOY lettering."
     },
     {
         "id": "p925",
-        "title": "Mollywood 190 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Mayaanadhi Tovino Thomas & Aishwarya Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-190.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-190.webp"
+        "description": "Passionate crimson theatrical poster for Aashiq Abu's romantic Malayalam drama Mayaanadhi, starring Tovino Thomas and Aishwarya Lekshmi.",
+        "label": "mollywood-190.webp",
+        "seoTitle": "Mayaanadhi Tovino & Aishwarya Lekshmi Poster",
+        "metaDescription": "Intimate crimson Mayaanadhi Malayalam romance poster directed by Aashiq Abu starring Tovino Thomas and Aishwarya Lekshmi with Rex Vijayan music.",
+        "seoAltText": "Grainy crimson-red Malayalam movie poster for Mayaanadhi directed by Aashiq Abu, written by Syam Pushkaran and Dileesh Nair, and scored by Rex Vijayan. In the lower half, Aishwarya Lekshmi and motion-blurred Tovino Thomas hold each other in close romantic profile beneath bright white Malayalam title lettering reading Mayaanadhi and cast credits."
     },
     {
         "id": "p926",
-        "title": "Mollywood 191 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Manichitrathazhu Collector Edition Movie Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-191.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-191.webp"
+        "description": "Collector's edition collage poster for Fazil's timeless 1993 Malayalam horror-comedy classic Manichitrathazhu, starring Mohanlal, Shobana, and Suresh Gopi.",
+        "label": "mollywood-191.webp",
+        "seoTitle": "Manichitrathazhu Collector Edition Malayalam Poster",
+        "metaDescription": "Collector's edition Manichitrathazhu Malayalam classic poster by Fazil featuring Mohanlal, Shobana as Nagavalli, and Suresh Gopi.",
+        "seoAltText": "White-background collector's edition collage poster for Fazil's Manichitrathazhu with Collector's Edition PS seal at top right. Shobana poses in classical Bharatanatyam dance costume at upper left above Mohanlal in a red kurta and turban raising his palm center, Suresh Gopi smiling at lower right, and illustrated lock-and-lamp motifs across blue Malayalam Manichitrathazhu lettering."
     },
     {
         "id": "p927",
-        "title": "Mollywood 192 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Madhavikutty Kamala Surayya Malayalam Quote Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-192.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-192.webp"
+        "description": "Poetic tribute portrait of iconic Malayalam writer Madhavikutty (Kamala Surayya) paired with her poignant Malayalam quote on love.",
+        "label": "mollywood-192.webp",
+        "seoTitle": "Madhavikutty Kamala Surayya Malayalam Quote Poster",
+        "metaDescription": "Evocative portrait poster of Malayalam author Madhavikutty in glasses and maroon saree featuring her iconic Malayalam love quote.",
+        "seoAltText": "Soft-focus portrait poster of Malayalam author Madhavikutty against a deep teal background. Wearing red-framed spectacles and a maroon-and-orange saree, she touches her cheek thoughtfully while crisp white Malayalam quote text along the bottom reads Annorikkal neeyum ninte pranayavum enikku lahariyayirunnu, ennal innenikku athellam anyamanu, signed Madhavikutty."
     },
     {
         "id": "p928",
-        "title": "Mollywood 193 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Trance Fahadh Faasil Anwar Rasheed Movie Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-193.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-193.webp"
+        "description": "High-energy neon-magenta theatrical poster for Anwar Rasheed's Malayalam psychological thriller Trance, starring Fahadh Faasil.",
+        "label": "mollywood-193.webp",
+        "seoTitle": "Trance Fahadh Faasil Anwar Rasheed Movie Poster",
+        "metaDescription": "Electric neon-pink Trance Malayalam thriller poster directed by Anwar Rasheed starring Fahadh Faasil leaping in scrubs and dark shades.",
+        "seoAltText": "Original Malayalam thriller movie poster for Trance directed by Anwar Rasheed with cinematography by Amal Neerad and sound by Resul Pookutty, dated December 2019. Illuminated in magenta over dark blue scanlines, Fahadh Faasil in pink scrubs, surgical cap, and sunglasses leaps barefoot in the center surrounded by five smaller cutouts below glitch-styled white TRANCE lettering."
     },
     {
         "id": "p929",
