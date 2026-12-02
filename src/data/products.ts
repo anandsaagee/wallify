@@ -14853,93 +14853,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p959",
-        "title": "Mollywood 224 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Keri Vaada Makkale Godfather Anjooran Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-224.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-224.webp"
+        "description": "Iconic crimson Malayalam dialogue poster from Godfather featuring N.N. Pillai as Anjooran paired with his classic line Keri Vaada Makkale.",
+        "label": "mollywood-224.webp",
+        "seoTitle": "Keri Vaada Makkale Godfather Anjooran Poster",
+        "metaDescription": "Bold crimson Malayalam dialogue poster featuring N.N. Pillai as Anjooran from Godfather beneath crisp white Keri Vaada Makkale lettering.",
+        "seoAltText": "Minimalist bold crimson Malayalam movie dialogue poster featuring a painted black-and-white close-up portrait of N.N. Pillai as Anjooran in a white shirt collar with ash tilak on his forehead, beneath oversized crisp white Malayalam typography reading Keri Vaada Makkale."
     },
     {
         "id": "p960",
-        "title": "Mollywood 225 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Dulquer Salmaan Scrapbook Collage Wall Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-225.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-225.webp"
+        "description": "Aesthetic torn-paper scrapbook collage celebrating Malayalam cinema star Dulquer Salmaan across six distinct film and fashion looks.",
+        "label": "mollywood-225.webp",
+        "seoTitle": "Dulquer Salmaan Scrapbook Paper Cutout Poster",
+        "metaDescription": "Aesthetic scrapbook collage poster of Malayalam star Dulquer Salmaan with six film & fashion cutouts, vintage postbox, moth & floral art.",
+        "seoAltText": "Vintage scrapbook paper-cutout collage poster of Malayalam actor Dulquer Salmaan on textured beige and torn white paper. Six monochrome and warm-toned cutouts depict him in a plaid shirt, black suit, striped shirt and tie, bomber jacket, sunglasses, and headband, accented by an Indian postbox reading Letters Goa-367, an orange moth, botanical flowers, and bold Dulquer salmaan text."
     },
     {
         "id": "p961",
-        "title": "Mollywood 226 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Rajamanikyam Mammootty Bellary Raja Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-226.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-226.webp"
+        "description": "Bold black-and-yellow tribute poster celebrating Mammootty's swaggering Bellary Raja in the Malayalam blockbuster comedy-action hit Rajamanikyam.",
+        "label": "mollywood-226.webp",
+        "seoTitle": "Rajamanikyam Mammootty Bellary Raja Action Poster",
+        "metaDescription": "Bold black-and-yellow Rajamanikyam movie poster featuring Mammootty as Bellary Raja in dark kurta, gold chains, peaked cap & sunglasses.",
+        "seoAltText": "Black-and-yellow graphic Malayalam movie poster for Rajamanikyam featuring Mammootty as Bellary Raja in three poses: standing center in a dark kurta, layered gold chains, aviator sunglasses, and peaked cap holding a walking stick, flanked by two monochrome cutouts in the same signature outfit. Giant yellow condensed MANIKYAM lettering and glowing white cursive Raja manikym span the top."
     },
     {
         "id": "p962",
-        "title": "Mollywood 227 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Anjooran N.N. Pillai Godfather Character Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-227.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-227.webp"
+        "description": "Minimalist character tribute poster spotlighting N.N. Pillai's unforgettable Anjooran in Siddique-Lal's Malayalam comedy classic Godfather.",
+        "label": "mollywood-227.webp",
+        "seoTitle": "Anjooran Godfather N.N. Pillai Character Poster",
+        "metaDescription": "Minimalist cream-and-red Godfather character poster spotlighting N.N. Pillai as Anjooran with Siddique-Lal film credits.",
+        "seoAltText": "Clean off-white minimalist character poster for Godfather dated 15 NOV 1991. Centered against a bold crimson semicircle and halftone red dots, veteran actor N.N. Pillai wears glasses, a white shirt, and forehead ash marks, flanked below by red ANJOORAN N. N PILLAI text, bold black GODFATHER title, and crew credits for Siddique-Lal and Swargachitra Appachan."
     },
     {
         "id": "p963",
-        "title": "Mollywood 228 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Aavesham Ranga Fahadh Faasil Warehouse Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-228.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-228.webp"
+        "description": "Intense climax scene poster from Jithu Madhavan's Malayalam action-comedy Aavesham, depicting Fahadh Faasil as Ranga in front of warehouse flames.",
+        "label": "mollywood-228.webp",
+        "seoTitle": "Aavesham Ranga Fahadh Faasil Warehouse Fire Poster",
+        "metaDescription": "Intense Aavesham climax poster featuring Fahadh Faasil as Ranga in a retro colorblock track jacket standing before warehouse flames.",
+        "seoAltText": "Dramatic cinematic Malayalam movie poster from Aavesham showing clean-shaven Fahadh Faasil with a close-cropped haircut wearing a navy, olive, white, and red striped colorblock zip track jacket and dark trousers. Looking intently forward while pulling an item from his pocket, he stands before blazing orange warehouse fires glowing in the blurred dark background."
     },
     {
         "id": "p964",
-        "title": "Mollywood 229 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Lucky Baskhar Dulquer Salmaan Yellow & Black Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-229.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-229.webp"
+        "description": "High-contrast yellow-and-black pop-art character poster for Lucky Baskhar, featuring Dulquer Salmaan in vintage eyeglasses and checkered office attire.",
+        "label": "mollywood-229.webp",
+        "seoTitle": "Lucky Baskhar Dulquer Salmaan Pop-Art Poster",
+        "metaDescription": "Bold black-and-yellow Lucky Baskhar pop-art poster featuring Dulquer Salmaan in glasses, checkered shirt & tie with rupee title typography.",
+        "seoAltText": "Pop-art poster for Lucky Baskhar on a solid black background featuring halftone illustrated Dulquer Salmaan in vintage aviator glasses, a yellow-and-lavender checkered shirt, dark tie, and trousers with hands in pockets. Bold distressed yellow title lettering LUCKY BASKHAR incorporating a rupee symbol sits behind him beside release date 31.10.24."
     },
     {
         "id": "p965",
-        "title": "Mollywood 230 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Mammootty & Dulquer Vaappachi Nostalgic Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-230.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-230.webp"
+        "description": "Heartfelt father-son tribute poster by Anto Cutz pairing an archival photo of Mammootty and young Dulquer Salmaan with nostalgic Malayalam dialogue.",
+        "label": "mollywood-230.webp",
+        "seoTitle": "Mammootty & Dulquer Vaappachi Fan Tribute Poster",
+        "metaDescription": "Heartfelt Anto Cutz fan tribute poster pairing an archival photo of Mammootty and young Dulquer Salmaan with speech bubble nostalgia.",
+        "seoAltText": "Warm peach-toned fan tribute collage by Anto Cutz showing two silhouetted figures gazing from behind parted curtains at a nostalgic archival color photograph of Mammootty in a striped polo shirt and white watch reading alongside young Dulquer Salmaan. Comic speech bubbles read Time goes fast, alle vaappachi and Hmm!!."
     },
     {
         "id": "p966",
-        "title": "Mollywood 231 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Fahadh Faasil FaFa Purple Pop-Art Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-231.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-231.webp"
+        "description": "Energetic neon-purple graphic tribute poster celebrating Malayalam actor Fahadh Faasil with leaping typography and bold pop-art styling.",
+        "label": "mollywood-231.webp",
+        "seoTitle": "Fahadh Faasil FaFa Purple Pop-Art Tribute Poster",
+        "metaDescription": "Electric purple pop-art Fahadh Faasil tribute poster featuring leaping FAFA typography, teal sunglasses, number 04 & career bio.",
+        "seoAltText": "Bright violet pop-art Malayalam actor tribute poster for Fahadh Faasil. Wearing a white cap, teal sunglasses, and loose scrubs, Fahadh Faasil leaps barefoot across bold slanted white FAFA letters and stacked outline FAHADH FAASIL background text, alongside a smaller standing portrait, oversized 04 numerals, and a concise actor biography at bottom center."
     },
     {
         "id": "p967",
-        "title": "Mollywood 232 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Dulquer Salmaan Crimson Halftone Collage Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-232.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-232.webp"
+        "description": "Romantic red halftone collage artwork showcasing Dulquer Salmaan in a tailored dark suit holding hands with a woman in a crimson gown amid vintage motifs.",
+        "label": "mollywood-232.webp",
+        "seoTitle": "Dulquer Salmaan Halftone Red Vintage Collage Poster",
+        "metaDescription": "Artistic halftone crimson collage poster featuring Dulquer Salmaan in a dark suit holding hands with a woman in red amidst ornate vintage motifs.",
+        "seoAltText": "Vibrant crimson halftone collage Malayalam cinema poster featuring Dulquer Salmaan seen in profile wearing a black suit holding hands with a smiling woman in a sleeveless crimson evening gown. Ornate gold corner filigree, hanging vintage lanterns, an engraved golden sun peeking from clouds, and dark blue crashing ocean waves frame the silhouette cutouts."
     },
     {
         "id": "p968",
-        "title": "Mollywood 233 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Charlie Minimalist Silhouette Martin Prakkat Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-233.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-233.webp"
+        "description": "Minimalist cream fan poster for Martin Prakkat's Malayalam adventure-drama Charlie, rendering Dulquer Salmaan's hair and beard in negative space.",
+        "label": "mollywood-233.webp",
+        "seoTitle": "Charlie Minimalist Silhouette Malayalam Movie Poster",
+        "metaDescription": "Minimalist cream Charlie Malayalam movie poster by Martin Prakkat showcasing Dulquer Salmaan's beard silhouette and floral Malayalam calligraphy.",
+        "seoAltText": "Minimalist cream-colored Malayalam movie poster for Charlie directed by Martin Prakkat. In the center, only the dark sculpted hair, mustache, and beard of Dulquer Salmaan define his face in negative space, centered above teal floral-decorated Malayalam calligraphy reading Charlie and clean serif text reading A film By Director Martin Prakkat."
     },
     {
         "id": "p969",
