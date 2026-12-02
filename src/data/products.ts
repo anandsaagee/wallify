@@ -12438,183 +12438,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p633",
-        "title": "Hollywood 084 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 084 – Spider-Man Dark Red Collage Suit Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-084.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-084.webp"
+        "description": "Atmospheric dark-crimson graphic poster framing Spider-Man adjusting his webbed suit gauntlet against translucent collage lettering.",
+        "label": "hollywood-084.webp",
+        "seoTitle": "Spider-Man Dark Crimson Web Slinger Upgraded Suit Poster",
+        "metaDescription": "Dark crimson Spider-Man collage framing Peter Parker adjusting his red-and-black gauntlet beside Spider-Man typography.",
+        "seoAltText": "Moody dark-crimson hero graphic displaying Spider-Man in his sleek red-and-black webbed suit fastening his wrist gauntlet before faded translucent SPIDERMAN letters, retro waveform stamps, small @Devilartsam credits, and responsibility footer text."
     },
     {
         "id": "p634",
-        "title": "Hollywood 085 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 085 – Spider-Man 2 Train Stop Sam Raimi Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-085.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-085.webp"
+        "description": "Dramatic selective-red halftone tribute immortalizing Peter Parker halting the elevated train in Sam Raimi's Spider-Man 2.",
+        "label": "hollywood-085.webp",
+        "seoTitle": "Spider-Man 2 Sam Raimi Elevated Train Stop Red Ink Poster",
+        "metaDescription": "Selective-red monochrome print capturing Tobey Maguire halting the runaway elevated train in Sam Raimi's Spider-Man 2.",
+        "seoAltText": "High-contrast black-and-white halftone cinema poster with selective bright red on Tobey Maguire's torso depicting Peter Parker with outstretched arms halting the elevated passenger train before alarmed commuters, topped by bold SPIDER-MAN TWO and Sam Raimi credits."
     },
     {
         "id": "p635",
-        "title": "Hollywood 086 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 086 – Doctor Strange Multiverse Scarlet Witch Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-086.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-086.webp"
+        "description": "Retro Bronze-Age comic-cover tribute capturing Scarlet Witch's multidimensional fury in Doctor Strange in the Multiverse of Madness.",
+        "label": "hollywood-086.webp",
+        "seoTitle": "Doctor Strange Multiverse of Madness Scarlet Witch Poster",
+        "metaDescription": "Retro Marvel comic cover framing Scarlet Witch with glowing eyes shattering into floating geometric shards across crimson.",
+        "seoAltText": "Vintage Marvel Studios No. 2 variant comic-book cover illustration for Doctor Strange in the Multiverse of Madness depicting Wanda Maximoff in her red Scarlet Witch crown with glowing white eyes and fingers as reality fractures into geometric crimson fragments."
     },
     {
         "id": "p636",
-        "title": "Hollywood 087 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 087 – Stranger Things One Last Adventure Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-087.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-087.webp"
+        "description": "Distressed retro horror-adventure poster uniting Eleven and the Hawkins boys above vintage salmon-tinted Season Five portraits.",
+        "label": "hollywood-087.webp",
+        "seoTitle": "Stranger Things Eleven One Last Adventure Retro TV Poster",
+        "metaDescription": "Distressed charcoal-and-salmon TV poster pairing Millie Bobby Brown's Eleven above four framed Hawkins party portraits.",
+        "seoAltText": "Distressed dark-charcoal Stranger Things poster topped by iconic red outlined title lettering framing monochrome Millie Bobby Brown as Eleven before red Castle Byers artwork, bold ONE LAST STRANGE ADVENTURE text, and four coral portrait boxes below."
     },
     {
         "id": "p637",
-        "title": "Hollywood 088 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 088 – Lost Monochrome Dharma Octagon Cast Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-088.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-088.webp"
+        "description": "Detailed monochrome botanical illustration uniting Lost's core island survivors inside a geometric Dharma octagon.",
+        "label": "hollywood-088.webp",
+        "seoTitle": "Lost TV Series Anthony Petrie Octagon Jungle Cast Poster",
+        "metaDescription": "Monochrome botanical screenprint packing Jack, Locke, Kate, Sawyer, and island castaways inside an octagonal Dharma frame.",
+        "seoAltText": "Intricate black-and-cream screenprint for Lost by Anthony Petrie enclosing portraits of Jack Shephard, John Locke, Hurley, Charlie, Kate, Claire, Jin, Sawyer, Sun, and Sayid inside an octagonal Dharma emblem bordered by jungle ferns, handcuffs, sneaker, and LOST text."
     },
     {
         "id": "p638",
-        "title": "Hollywood 089 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 089 – Thor Ragnarok Chris Hemsworth Helmet Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-089.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-089.webp"
+        "description": "Bold dark-charcoal comic illustration portraying gladiator Thor in his winged Sakaar helm surrounded by crackling lightning.",
+        "label": "hollywood-089.webp",
+        "seoTitle": "Thor Ragnarok Chris Hemsworth Sakaar Gladiator Helmet Poster",
+        "metaDescription": "Electric dark-slate illustration showcasing Chris Hemsworth in winged Sakaar gladiator armor amidst crackling lightning arcs.",
+        "seoAltText": "Illustrated dark slate movie poster for Marvel Studios' Thor: Ragnarok focusing on bearded Chris Hemsworth wearing his bronze winged gladiator helmet, flowing scarlet cape, and Sakaarian armor laced with white lightning arcs above crisp white THOR RAGNAROK typography."
     },
     {
         "id": "p639",
-        "title": "Hollywood 090 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 090 – Thiruchitrambalam Dhanush Nithya Menen Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-090.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-090.webp"
+        "description": "Warm green-toned slice collage spotlighting Dhanush and Nithya Menen in the heartwarming Tamil comedy drama Thiruchitrambalam.",
+        "label": "hollywood-090.webp",
+        "seoTitle": "Thiruchitrambalam Dhanush Nithya Menen Tamil Film Poster",
+        "metaDescription": "Warm green-and-gold diagonal slice collage uniting Dhanush and Nithya Menen beneath torn-paper Thiruchitrambalam typography.",
+        "seoAltText": "Warm forest-green diagonal montage poster for Mithran R. Jawahar's Thiruchitrambalam showcasing Dhanush in helmet and polo shirts across warm candid expressions beside smiling Nithya Menen in a green kurta beneath a torn cream-paper centerpiece bearing ornate THIRUCHITRAMBALAM credits."
     },
     {
         "id": "p640",
-        "title": "Hollywood 091 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 091 – No Time To Die Ana De Armas Paloma 007 Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-091.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-091.webp"
+        "description": "Glamorous action character poster starring Ana de Armas as CIA agent Paloma wielding twin firearms in No Time to Die.",
+        "label": "hollywood-091.webp",
+        "seoTitle": "No Time to Die Ana de Armas Paloma 007 Bond Film Poster",
+        "metaDescription": "Sleek James Bond character poster starring Ana de Armas in a navy gown armed with twin handguns against stencil 007 typography.",
+        "seoAltText": "Sleek James Bond character poster for No Time to Die featuring Ana de Armas as Paloma in a deep navy silk evening gown, diamond bracelet, and ruby lipstick holding a pistol and submachine gun behind bold white stencil NO TIME TO DIE lettering and weathered 007 background numerals."
     },
     {
         "id": "p641",
-        "title": "Hollywood 092 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 092 – Titanic 3D Jack And Rose Embrace Movie Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-092.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-092.webp"
+        "description": "Warm golden-lit romantic key art uniting Leonardo DiCaprio and Kate Winslet in James Cameron's timeless epic Titanic.",
+        "label": "hollywood-092.webp",
+        "seoTitle": "Titanic 3D Leonardo DiCaprio Kate Winslet Embrace Poster",
+        "metaDescription": "Warm golden-lit theatrical print framing Leonardo DiCaprio and Kate Winslet embracing beside brushed gold TITANIC lettering.",
+        "seoAltText": "Backlit amber-and-charcoal theatrical re-release poster for James Cameron's Titanic centering Leonardo DiCaprio in unbuttoned shirt and Kate Winslet embracing closely amid floating embers above brushed steel-and-gold TITANIC typography and 3D release credits."
     },
     {
         "id": "p642",
-        "title": "Hollywood 093 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 093 – Titanic Classic Vintage Painted Ensemble Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-093.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-093.webp"
+        "description": "Classic vintage painted epic poster pairing Jack Dawson and Rose DeWitt Bukater above the sinking ocean liner and cast.",
+        "label": "hollywood-093.webp",
+        "seoTitle": "Titanic Vintage Painted Jack Rose Captain Smith Film Poster",
+        "metaDescription": "Classic illustrated epic poster pairing Jack and Rose above the sinking Titanic, Captain Smith, Cal Hockley, and Molly Brown.",
+        "seoAltText": "Vintage painted theatrical artwork for James Cameron's Titanic depicting Jack Dawson and Rose DeWitt Bukater gazing upward past the tilting lighted ocean liner and lifeboat above portraits of Kathy Bates, Bernard Hill, David Warner, and Billy Zane over golden TITANIC lettering."
     },
     {
         "id": "p643",
-        "title": "Hollywood 094 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 094 – The Truman Show Photo Mosaic Lifetime Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-094.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-094.webp"
+        "description": "Ingenious photomosaic cinema print assembling hundreds of miniature stills from Seahaven into Jim Carrey's iconic portrait.",
+        "label": "hollywood-094.webp",
+        "seoTitle": "The Truman Show Jim Carrey Photo Mosaic Lifetime Poster",
+        "metaDescription": "Clever photographic mosaic constructing Jim Carrey's face out of hundreds of tiny Truman Show broadcast frames and sky hues.",
+        "seoAltText": "Mosaic theatrical poster for The Truman Show composing a giant close-up portrait of Jim Carrey out of hundreds of color-sorted miniature movie and sky scene tiles above wide white JIM CARREY header lettering and red bottom banner reading the TRUMAN show THE STORY OF A LIFETIME."
     },
     {
         "id": "p644",
-        "title": "Hollywood 095 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 095 – Inglourious Basterds Alamo Tyler Stout Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-095.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-095.webp"
+        "description": "Illustrated 2009 collector screenprint uniting Lt. Aldo Raine, Shosanna Dreyfus, and Hans Landa for Inglourious Basterds.",
+        "label": "hollywood-095.webp",
+        "seoTitle": "Inglourious Basterds Tyler Stout Alamo Screenprint Poster",
+        "metaDescription": "Intricate crimson-and-cream 2009 wartime screenprint uniting Lt. Aldo Raine, Shosanna, Hans Landa, and the Basterds cast.",
+        "seoAltText": "Detailed Alamo Drafthouse collector screenprint by Tyler Stout for Quentin Tarantino's Inglourious Basterds packing portraits of Brad Pitt, Melanie Laurent, Christoph Waltz, Diane Kruger, Eli Roth, Michael Fassbender, and cast thumbnails above crimson distressed title typography."
     },
     {
         "id": "p645",
-        "title": "Hollywood 096 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 096 – Five Feet Apart Haley Lu Cole Sprouse Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-096.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-096.webp"
+        "description": "Tender monochrome snow overhead wall print bordered in pastel pink celebrating Stella and Will in Five Feet Apart.",
+        "label": "hollywood-096.webp",
+        "seoTitle": "Five Feet Apart Haley Lu Richardson Cole Sprouse Snow Poster",
+        "metaDescription": "Soft pink-bordered monochrome romantic print picturing Haley Lu Richardson and Cole Sprouse lying happily apart in fresh snow.",
+        "seoAltText": "Soft pastel-pink framed overhead monochrome photograph for Five Feet Apart showing Cole Sprouse as Will and Haley Lu Richardson as Stella bundled in winter coats smiling across untouched snow on either side of delicate pink calligraphy reading Five FEET Apart and bottom quote text."
     },
     {
         "id": "p646",
-        "title": "Hollywood 097 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 097 – Better Call Saul Sall Good Man Briefcase Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-097.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-097.webp"
+        "description": "Folded yellow-and-rust comic poster showcasing Jimmy McGill striding forward beside Kim Wexler, Gus Fring, and Mike Ehrmantraut.",
+        "label": "hollywood-097.webp",
+        "seoTitle": "Better Call Saul Sall Good Man Yellow Briefcase Art Poster",
+        "metaDescription": "Folded retro mustard-and-rust poster centering Saul Goodman carrying his briefcase beside Kim, Gus, Nacho, and Mike.",
+        "seoAltText": "Creased two-tone mustard and terracotta television poster by Nate Gonzales depicting Bob Odenkirk as Saul Goodman marching forward with an AMC briefcase flanked by Rhea Seehorn as Kim Wexler and right profiles of Gus Fring, Nacho Varga, and Mike Ehrmantraut under BETTER CALL SAUL!"
     },
     {
         "id": "p647",
-        "title": "Hollywood 098 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 098 – Stranger Things Mind Flayer Crimson Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-098.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-098.webp"
+        "description": "Chilling scarlet-and-black silkscreen poster pitting Eleven and her four Hawkins friends against the looming Mind Flayer.",
+        "label": "hollywood-098.webp",
+        "seoTitle": "Stranger Things Mind Flayer Crimson All Friends Poster",
+        "metaDescription": "Moody scarlet-on-black silkscreen showing Eleven approaching before the towering Mind Flayer and four Hawkins friends.",
+        "seoAltText": "Dark distressed crimson-and-black screenprint for Stranger Things showing Millie Bobby Brown's Eleven walking toward the viewer on steps before the spider-like Mind Flayer silhouette, flanked by Dustin, Lucas, Will, and Mike beneath red STRANGER THINGS and ALL FRIENDS WELCOME."
     },
     {
         "id": "p648",
-        "title": "Hollywood 099 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 099 – Forrest Gump Tom Hanks Park Bench Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-099.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-099.webp"
+        "description": "Minimalist iconic 1994 theatrical wall print starring Tom Hanks seated on the bus-stop bench in Forrest Gump.",
+        "label": "hollywood-099.webp",
+        "seoTitle": "Forrest Gump Tom Hanks Iconic Park Bench 1994 Movie Poster",
+        "metaDescription": "Classic clean-white 1994 theatrical poster showing Tom Hanks seated on the wooden bench beside his brown leather suitcase.",
+        "seoAltText": "Minimalist white 1994 theatrical movie poster for Robert Zemeckis's Forrest Gump viewing Tom Hanks in a beige suit from behind seated on a wooden bus-stop bench next to his leather suitcase beneath red and blue typography reading Tom Hanks is Forrest Gump and July 6."
     },
     {
         "id": "p649",
-        "title": "Hollywood 100 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 100 – Stranger Things Steve Scoops Ahoy VHS Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-100.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-100.webp"
+        "description": "Nostalgic VHS-sleeve graphic poster featuring Steve Harrington in his blue Scoops Ahoy uniform against retro vertical stripes.",
+        "label": "hollywood-100.webp",
+        "seoTitle": "Stranger Things Steve Harrington Scoops Ahoy VHS Art Poster",
+        "metaDescription": "Retro VHS-inspired striped portrait showcasing Steve Harrington in his blue Scoops Ahoy sailor uniform and AHOY typography.",
+        "seoAltText": "Retro VHS-styled vertical striped illustration featuring Stranger Things fan-favorite Steve Harrington with trademark swooped brown hair wearing his blue Scoops Ahoy sailor shirt, red neckerchief, and nametag above bold navy AHOY lettering and JULY 4 stamp."
     },
     {
         "id": "p650",
-        "title": "Hollywood 101 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 101 – Breaking Bad Heisenberg Ensemble RV Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-101.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-101.webp"
+        "description": "Rich slate-and-crimson ensemble montage packing Walter White, Jesse Pinkman, and Breaking Bad icons down to the desert RV.",
+        "label": "hollywood-101.webp",
+        "seoTitle": "Breaking Bad Walter White Gus Fring RV Cast Collage Poster",
+        "metaDescription": "Rich slate-and-crimson Breaking Bad ensemble towering Walter White over Jesse, Gus, Saul, Mike, and the desert meth RV.",
+        "seoAltText": "Muted blue-gray and burgundy ensemble wall art for Breaking Bad centering giant bald Walter White above stacked portraits of Jesse, Gus, Saul, Hank, Mike, Skyler, Hector, and the Cousins atop a pink teddy bear, Los Pollos bucket, Heisenberg sketches, and the Fleetwood Bounder RV."
     },
     {
         "id": "p651",
-        "title": "Hollywood 102 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 102 – Lost Oceanic Flight 815 Polar Bear Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-102.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-102.webp"
+        "description": "Sunlit jungle montage uniting the overgrown Oceanic Flight 815 fuselage, polar bear, statue foot, and Lost survivors.",
+        "label": "hollywood-102.webp",
+        "seoTitle": "Lost Oceanic 815 Plane Crash Jungle Castaways TV Poster",
+        "metaDescription": "Golden jungle collage placing the mossy Oceanic Flight 815 cabin, polar bear, and twelve Lost castaways beneath island foliage.",
+        "seoAltText": "Dramatic golden-hour island montage for Lost displaying a mossy Oceanic Flight 815 airplane fuselage topped by a resting polar bear beside a distant four-toed statue ruin, foliage-filled LOST lettering beneath 4 8 15 16 23 42, and twelve castaways standing in the foreground."
     },
     {
         "id": "p652",
-        "title": "Hollywood 103 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 103 – Godzilla White Sun Red Kaiju Roar Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-103.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-103.webp"
+        "description": "Striking scarlet-and-white rising-sun silhouette capturing Godzilla roaring through swirling attack helicopters.",
+        "label": "hollywood-103.webp",
+        "seoTitle": "Godzilla 2014 Red White Sun Silhouette Helicopters Poster",
+        "metaDescription": "Stark red-and-white contrast print silhouetted against a bright disc showing Godzilla roaring through circling helicopters.",
+        "seoAltText": "High-contrast scarlet-and-white monster movie poster framing Godzilla's roaring textured black profile in front of a crisp white circular disc as crimson military helicopters weave across ruined skyline towers above bold white GODZILLA and red Japanese katakana."
     },
     {
         "id": "p653",
