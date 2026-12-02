@@ -20598,183 +20598,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p1314",
-        "title": "Quotes 152 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 152 – Red Dead Redemption Lasso Sunset Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-152.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-152.webp"
+        "description": "Atmospheric Wild West double-exposure wall art celebrating Frontier grit and Red Dead Redemption.",
+        "label": "quotes-152.webp",
+        "seoTitle": "Red Dead Redemption John Marston Sunset Poster",
+        "metaDescription": "Double-exposure black-and-amber Red Dead Redemption wall art framing a lassoing cowboy rider inside John Marston's western outlaw silhouette.",
+        "seoAltText": "Jet-black western video game silhouette print framing an amber sunset rider lassoing an outlaw past a prairie windmill inside the white hat-and-revolver outline of John Marston above chunky Red Dead Redemption typography."
     },
     {
         "id": "p1315",
-        "title": "Quotes 153 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 153 – Krishna Flute Thirukkural Tamil Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-153.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-153.webp"
+        "description": "Timeless Tamil Thirukkural wisdom paired with serene Lord Krishna flute artwork on warm cream paper.",
+        "label": "quotes-153.webp",
+        "seoTitle": "Lord Krishna Flute Thirukkural Tamil Quote Poster",
+        "metaDescription": "Cream minimalist spiritual art pairing flute-playing Lord Krishna with Tiruvalluvar's timeless Tamil Thirukkural verse honoring steady effort.",
+        "seoAltText": "Warm cream organic-blob devotional quote poster portraying sapphire-skinned Lord Krishna with a peacock feather playing a golden bansuri flute beneath classic Tamil Thirukkural verse Deivathan aagaatheninum muyarchithan meivarutha kooli tharum."
     },
     {
         "id": "p1316",
-        "title": "Quotes 154 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 154 – Life Is Tough But So Am I Anime Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-154.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-154.webp"
+        "description": "Resilient twilight anime aesthetic uniting sword-planted battlefield calm with stoic willpower.",
+        "label": "quotes-154.webp",
+        "seoTitle": "Life's Tough But So Am I Sword Field Anime Poster",
+        "metaDescription": "Atmospheric twilight anime quote poster depicting a dark-robed swordsman amid battlefield katanas under bold 'life's tough, but so am I.' type.",
+        "seoAltText": "Moody dusk meadow anime illustration depicting a scarred ash-haired swordsman in a black kimono standing between upright katana blades under looming storm clouds and bold translucent typography reading life's tough, but so am I."
     },
     {
         "id": "p1317",
-        "title": "Quotes 155 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 155 – Disco Fever August 1979 Concert Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-155.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-155.webp"
+        "description": "Retro 1970s crimson concert flyer energy paying homage to the golden era of Saturday Night disco.",
+        "label": "quotes-155.webp",
+        "seoTitle": "The Disco Fever 1979 Vintage Crimson Flyer Poster",
+        "metaDescription": "Crumpled vintage crimson 1979 Disco Fever concert print starring sparkling disco balls and legends from ABBA and Chic to Earth Wind and Fire.",
+        "seoAltText": "Distressed crumpled red vintage music festival poster headline One Night Only Saturday Night 29 Aug 1979 featuring three gleaming mirror disco balls flanked by artist names Rod Stewart, Chaka Khan, Cher, Chic, Earth Wind & Fire, Kool & The Gang, and ABBA above The Disco Fever."
     },
     {
         "id": "p1318",
-        "title": "Quotes 156 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 156 – Land Rover Defender No Time to Die Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-156.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-156.webp"
+        "description": "Cinematic winter SUV wall art blending smoked sunset drama with rugged Defender heritage.",
+        "label": "quotes-156.webp",
+        "seoTitle": "Land Rover Defender No Time to Die Dusk Smoke Poster",
+        "metaDescription": "Atmospheric twilight off-road print showing a dark Land Rover Defender in snow framed by trailing smoke swirls and crimson 'no time to die' script.",
+        "seoAltText": "Moody alpine dusk automotive poster picturing a dark bronze Land Rover Defender parked on snow beneath tall white DEFENDER letters, swirling pale smoke plumes, red script reading no time to die, and heritage text below."
     },
     {
         "id": "p1319",
-        "title": "Quotes 157 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 157 – Motion Without End Ocean Wave Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-157.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-157.webp"
+        "description": "Meditative cobalt woodcut wave print capturing rhythmic oceanic power for calm living spaces.",
+        "label": "quotes-157.webp",
+        "seoTitle": "Motion Without End Ocean Etched Cobalt Wave Poster",
+        "metaDescription": "Classic Prussian blue woodcut ocean art print featuring curling Japanese-style cresting waves and drifting clouds above 'Motion Without End.'",
+        "seoAltText": "White archival art print drawn in fine Prussian cobalt ink illustrating towering foaming curls of swirling ocean waves beneath wispy clouds above centered navy serif footer reading MOTION WITHOUT END / OCEAN ETCHED."
     },
     {
         "id": "p1320",
-        "title": "Quotes 158 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 158 – Neymar Jr No 10 Brazil Yellow Collage Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-158.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-158.webp"
+        "description": "High-voltage Selecao football flair showcasing Neymar Jr #10 in canary-yellow Brazil colors.",
+        "label": "quotes-158.webp",
+        "seoTitle": "Neymar Jr #10 Brazil Yellow Green Action Poster",
+        "metaDescription": "Bold yellow-and-green football poster spotlighting Neymar Jr's #10 Brazil jersey juggling a football beside monochrome portrait art and bold 10.",
+        "seoAltText": "Vibrant yellow and forest-green football print displaying huge green NEYMAR and 10 typography behind a monochrome portrait of Neymar Jr kissing a match ball and a foreground color cutout juggling the ball in #10 Brazil kit."
     },
     {
         "id": "p1321",
-        "title": "Quotes 159 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 159 – Get Up Nobody Cares Southpaw Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-159.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-159.webp"
+        "description": "Unfiltered combat sports grit starring Billy Hope for boxing gyms and high-drive workspaces.",
+        "label": "quotes-159.webp",
+        "seoTitle": "Southpaw Billy Hope Get Up Until You Win Poster",
+        "metaDescription": "Gritty dark gym motivation print starring Jake Gyllenhaal's Billy Hope from Southpaw with the bold challenge 'Get up, nobody cares until you win.'",
+        "seoAltText": "Dark atmospheric boxing quote poster picturing bruised shirtless Jake Gyllenhaal as Billy Hope in Southpaw looking sharply left beneath crisp white typography reading Get up, Nobody cares about your story until you Win."
     },
     {
         "id": "p1322",
-        "title": "Quotes 160 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 160 – Top Gun Maverick Make It Legendary Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-160.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-160.webp"
+        "description": "Supersonic naval aviation poise celebrating Captain Maverick and daring flight ambition.",
+        "label": "quotes-160.webp",
+        "seoTitle": "Top Gun Maverick One Life Make It Legendary Poster",
+        "metaDescription": "Cinematic Top Gun Maverick aircraft carrier cockpit poster starring Tom Cruise beneath bold 'one life, make it legendary.' aviation typography.",
+        "seoAltText": "Muted grey-olive fighter jet poster framed inside the cockpit looking over Capt. Maverick's helmeted shoulders along an aircraft carrier deck beneath bold black typography reading one life, make it legendary."
     },
     {
         "id": "p1323",
-        "title": "Quotes 161 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 161 – Scuderia Ferrari SF-25 Top View Stripes Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-161.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-161.webp"
+        "description": "Commanding crimson Scuderia Ferrari bird's-eye print built for motorsport lounges and studios.",
+        "label": "quotes-161.webp",
+        "seoTitle": "Scuderia Ferrari SF-25 Dual Stripe Top-Down Poster",
+        "metaDescription": "Deep burgundy studio print presenting an overhead bird's-eye Scuderia Ferrari SF-25 car centered on pastel stripes with Prancing Horse badge.",
+        "seoAltText": "Vertical deep crimson Formula 1 wall print showcasing a top-down Ferrari SF-25 race car featuring HP blue accents and numbers 16 and 44 atop twin pale pink vertical stripes topped by the yellow Ferrari crest and bold white Ferrari wordmark."
     },
     {
         "id": "p1324",
-        "title": "Quotes 162 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 162 – No Plan B Make It Happen Red Black Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-162.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-162.webp"
+        "description": "Zero-excuses minimalist manifesto engineered in stark red and black for relentless focus.",
+        "label": "quotes-162.webp",
+        "seoTitle": "No Plan B Make This Happen Red Black Quote Poster",
+        "metaDescription": "Minimalist matte black motivational wall print stamped in stark crimson uppercase type reading 'NO PLAN B. I'LL MAKE THIS SHIT HAPPEN.'",
+        "seoAltText": "Matte jet-black minimalist quote poster centered with bold heavy scarlet uppercase typography reading NO PLAN B. above I'LL MAKE THIS SHIT HAPPEN. plus corner header stamps POWERED BY GOD and ART WITH PURPOSE above a tiny white star."
     },
     {
         "id": "p1325",
-        "title": "Quotes 163 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 163 – Cherry Cherry Lady Retro Red Phone Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-163.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-163.webp"
+        "description": "Retro cabaret glamour uniting glossy crimson rotary style with smoky checkerboard aesthetics.",
+        "label": "quotes-163.webp",
+        "seoTitle": "Cherry Cherry Lady Retro Red Rotary Phone Poster",
+        "metaDescription": "Glamorous noir aesthetic poster pairing a glossy crimson rotary phone on checkerboard tiles with ace cards, dice, cherries, and retro script.",
+        "seoAltText": "Framed off-white retro glam poster showcasing a shiny red rotary telephone resting on a black-and-white tiled floor beside spade playing cards, dice, and a cigarette-holding hand beneath cursive crimson Cherry Cherry Lady lettering with hanging dark cherries."
     },
     {
         "id": "p1326",
-        "title": "Quotes 164 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 164 – Lionel Messi Argentina No 10 Youth Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-164.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-164.webp"
+        "description": "Vintage textured tribute celebrating a young Lionel Messi and Argentina's three world crowns.",
+        "label": "quotes-164.webp",
+        "seoTitle": "Lionel Messi Argentina #10 Denim Heritage Poster",
+        "metaDescription": "Textured blue denim Argentina #10 tribute featuring young Lionel Messi balancing a ball alongside three World Cup stars and Spanish career stats.",
+        "seoAltText": "Textured indigo-denim football collage featuring oversized cream LIO NEL MESSI and 10 typography, Argentine flag with three gold stars, Adidas emblem, Spanish biography text, and young long-haired Lionel Messi balancing a yellow-striped football on his head."
     },
     {
         "id": "p1327",
-        "title": "Quotes 165 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 165 – If You Never Try Risk It Red Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-165.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-165.webp"
+        "description": "Punchy scarlet minimalist courage print calling creators and builders to take the leap.",
+        "label": "quotes-165.webp",
+        "seoTitle": "If You Never Try Risk It Stark Red Quote Poster",
+        "metaDescription": "High-energy scarlet hustle poster combining giant condensed black typography 'If You Never Try You'll Never Know' with 'Risk It' motivation.",
+        "seoAltText": "Solid bright vermilion-red motivational poster stacked top-left with heavyweight condensed black uppercase letters reading IF YOU NEVER TRY YOU'LL NEVER KNOW opposite bottom-right RISK IT and tiny corner caption There is no right moment. There is you."
     },
     {
         "id": "p1328",
-        "title": "Quotes 166 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 166 – Obanai Iguro Never Give Up Anime Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-166.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-166.webp"
+        "description": "Stoic Serpent Hashira resolve from Demon Slayer paired with inspiring personal-growth words.",
+        "label": "quotes-166.webp",
+        "seoTitle": "Obanai Iguro Demon Slayer Never Give Up Poster",
+        "metaDescription": "Nighttime Demon Slayer Serpent Hashira quote print featuring Obanai Iguro and Kaburamaru paired with an inspiring persistence message.",
+        "seoAltText": "Dark midnight-blue Demon Slayer anime quote print depicting Serpent Hashira Obanai Iguro in striped black-and-white haori with white snake Kaburamaru below white centered quote text reading The one thing you should never give up on is the desire to become the person you want to be."
     },
     {
         "id": "p1329",
-        "title": "Quotes 167 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 167 – The Amazing Spider-Man Pastel Rose Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-167.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-167.webp"
+        "description": "Dreamy monochrome pastel rose pop-art swinging cleanly above illustrated New York skyline lights.",
+        "label": "quotes-167.webp",
+        "seoTitle": "Amazing Spider-Man Pastel Rose Swinging Art Poster",
+        "metaDescription": "Soft bubblegum-rose minimalist comic print of Spider-Man swinging across city rooftops before a bright crescent moon and arched serif title.",
+        "seoAltText": "Monochrome cotton-candy pink comic poster depicting Spider-Man swinging across white-lit city skyscraper silhouettes in front of a pale cream moon sphere framed by arched light-pink display lettering reading THE AMAZING SPIDER-MAN."
     },
     {
         "id": "p1330",
-        "title": "Quotes 168 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 168 – Land Rover Defender 167 UYP Dark Spec Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-168.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-168.webp"
+        "description": "Dark architectural slate-grey Land Rover Defender study balancing bold typography and luxury utility.",
+        "label": "quotes-168.webp",
+        "seoTitle": "Land Rover Defender 167 UYP Charcoal Inset Poster",
+        "metaDescription": "Moody charcoal automotive wall print contrasting a matte black Land Rover Defender front stance with a top-down hood panel and off-road caption.",
+        "seoAltText": "Textured slate-grey automotive wall print presenting a stealth charcoal Land Rover Defender bearing front plate 167 UYP below an inset overhead hood photograph and stacked dark grey typography reading DEF END ER beside off-road durability text."
     },
     {
         "id": "p1331",
-        "title": "Quotes 169 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 169 – Saturn Pastel Pink Space Spec Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-169.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-169.webp"
+        "description": "Dreamy dusty-rose planetary science art uniting Saturn's icy rings with Swiss typography.",
+        "label": "quotes-169.webp",
+        "seoTitle": "Saturn Pink Rings Cosmic Telemetry Fact Poster",
+        "metaDescription": "Deep plum outer-space aesthetic poster showcasing a glowing rose-pink Saturn, translucent ice rings, echoing typography, and orbital telemetry.",
+        "seoAltText": "Deep cosmic-plum astronomy print featuring a luminous blush-pink striped planet Saturn and concentric rings floating over repeating outlined SATURN stacks alongside informational paragraphs and distance/mass figures 58 232 km."
     },
     {
         "id": "p1332",
-        "title": "Quotes 170 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 170 – Mercedes-AMG Petronas F1 W14 Top View Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-170.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-170.webp"
+        "description": "Precision Silver Arrows motorsport geometry in sleek black, brushed chrome, and Petronas teal.",
+        "label": "quotes-170.webp",
+        "seoTitle": "Mercedes-AMG Petronas F1 W14 Top-Down Teal Poster",
+        "metaDescription": "Sleek diagonal black-and-Petronas-teal overhead print of the black Mercedes-AMG F1 W14 Technic chassis with silver emblem and team typography.",
+        "seoAltText": "Diagonal black, white, and Petronas-teal vertical Formula 1 print presenting a top-down overhead build of the black Mercedes-AMG Petronas F1 W14 race car alongside metallic silver AMG PETRONAS FORMULA ONE TEAM lettering and Mercedes star badge."
     },
     {
         "id": "p1333",
-        "title": "Quotes 171 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 171 – The Batman Crimson Rain Moonlight Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-171.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-171.webp"
+        "description": "Gothic pulp-comic drama capturing Robert Pattinson's Caped Crusader beneath crimson skies.",
+        "label": "quotes-171.webp",
+        "seoTitle": "The Batman Crimson Rain Gothic Moon Art Poster",
+        "metaDescription": "Neo-noir crimson-and-ivory illustration of The Batman brooding in pouring Gotham rain before a stark white full moon and bat emblem title.",
+        "seoAltText": "Cream-bordered red-and-black pulp comic illustration of The Batman standing sideways under heavy red rain beside a glowing ivory moon and Gotham skyline silhouette above distressed ivory title lettering THE BATMAN concealing the bat symbol."
     },
     {
         "id": "p1334",
