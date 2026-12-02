@@ -13773,93 +13773,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p839",
-        "title": "Mollywood 103 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Nayakan – Velu Naicker Red & Black Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-103.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-103.webp"
+        "description": "Gritty monochrome and crimson tribute to Mani Ratnam's gangster epic Nayakan.",
+        "label": "mollywood-103.webp",
+        "seoTitle": "Nayakan Velu Naicker Kamal Haasan Gangster Poster",
+        "metaDescription": "Dark grunge collage poster starring Kamal Haasan as Velu Naicker in Mani Ratnam's classic Nayakan with bold red title lettering.",
+        "seoAltText": "Dark distressed black-and-white crime drama collage crowned by massive crimson block lettering reading NAYAKAN above script signature Mani Rathanam and gray dialogue quote NEEGA NALAVAR ELLA KETAVARA. Multiple monochrome portraits show Kamal Haasan as Velu Naicker across youth, bespectacled middle age, and boyhood above red tagline THE NAME IS VELU NAICKER."
     },
     {
         "id": "p840",
-        "title": "Mollywood 104 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "ABCD – American-Born Confused Desi Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-104.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-104.webp"
+        "description": "Grained dual-panel monochrome poster starring Dulquer Salmaan and Jacob Gregory in ABCD.",
+        "label": "mollywood-104.webp",
+        "seoTitle": "ABCD Dulquer Salmaan Martin Prakkat Wall Poster",
+        "metaDescription": "Monochrome dual-panel poster for Martin Prakkat's ABCD starring Dulquer Salmaan and Jacob Gregory in classic Bulls and Celtics jerseys.",
+        "seoAltText": "Minimalist grained black-and-white dual-frame poster on light gray stock for Martin Prakkat's Malayalam comedy ABCD American-born Confused Desi. Upper frame shows Dulquer Salmaan and Jacob Gregory sitting back-to-back on a concrete bench with Gregory in a Bulls jersey, while bottom still shows them in shades and a Celtics jersey beneath the film synopsis."
     },
     {
         "id": "p841",
-        "title": "Mollywood 105 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Romancham – Candlelight Seance Comic Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-105.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-105.webp"
+        "description": "Spooky retro comic poster of Soubin Shahir and Arjun Ashokan's hit Romancham.",
+        "label": "mollywood-105.webp",
+        "seoTitle": "Romancham Jithu Madhavan Horror Comedy Poster",
+        "metaDescription": "Halftone comic-book horror comedy poster for Romancham directed by Jithu Madhavan showing Soubin Shahir and cast around candles.",
+        "seoAltText": "Vintage halftone comic-magazine cover for the 2023 Malayalam horror comedy Romancham headed FEB 2023 #1, JOHNPAUL GEORGE, and A FILM BY JITHU MADHAVAN. Seven wide-eyed roommates including Soubin Shahir at bottom center and Arjun Ashokan peer upward in a radial circle around flickering candles, ouija notes, and off-white Malayalam Romancham script."
     },
     {
         "id": "p842",
-        "title": "Mollywood 106 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Premam – Unfinished Hope Postage Stamp Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-106.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-106.webp"
+        "description": "Olive-green vintage stamp artwork celebrating Nivin Pauly and Sai Pallavi in Premam.",
+        "label": "mollywood-106.webp",
+        "seoTitle": "Premam Unfinished Hope Nivin Sai Pallavi Poster",
+        "metaDescription": "Sage-green postage stamp poster of Nivin Pauly as George and Sai Pallavi as Malar from Premam under Unfinished Hope typography.",
+        "seoAltText": "Perforated vintage cream postage-stamp frame centered on a muted sage-green background honoring the Malayalam romantic hit Premam. Under elegant cream serif typography reading UNFINISHED HOPE, a sketched monochrome halftone portrait captures bearded Nivin Pauly as George and smiling Sai Pallavi as Malar facing each other amidst delicate botanical line drawings."
     },
     {
         "id": "p843",
-        "title": "Mollywood 107 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kilukkam – Vintage August 15 Theatrical Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-107.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-107.webp"
+        "description": "Original black-and-white 1991 release poster for Priyadarshan's comedy classic Kilukkam.",
+        "label": "mollywood-107.webp",
+        "seoTitle": "Kilukkam Mohanlal Revathi Vintage Malayalam Poster",
+        "metaDescription": "Authentic monochrome vintage theatrical poster for Priyadarshan's Kilukkam starring Mohanlal and Revathi holding a white umbrella.",
+        "seoAltText": "Authentic retro monochrome Malayalam theatrical poster for Priyadarshan's 1991 comedy classic Kilukkam stamped AUGUST 15 in the top right and Film Publicity Screening Committee badge at bottom left. Revathi reclines in a garden chair holding a bright umbrella as Mohanlal approaches by a white fence above large white Malayalam Kilukkam title lettering and three actor portrait panels below."
     },
     {
         "id": "p844",
-        "title": "Mollywood 108 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Adaminte Makan Abu – Painted Portrait Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-108.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-108.webp"
+        "description": "Soulful purple painted portrait honoring Salim Ahamed's National Award-winning film.",
+        "label": "mollywood-108.webp",
+        "seoTitle": "Adaminte Makan Abu Salim Kumar Painted Poster",
+        "metaDescription": "Expressive purple-and-cream illustrated poster of Salim Kumar in a patterned skullcap from Salim Ahamed's Abu, Son of Adam.",
+        "seoAltText": "Richly colored digital portrait painting for Salim Ahamed's acclaimed Malayalam film Adaminte Makan Abu depicting actor Salim Kumar looking down pensively with a grey-streaked beard and intricate yellow-cream patterned skullcap against a soft light gray backdrop. White sans-serif typography on the right reads ABU, SON OF ADAM, tagline THE MOST MISUNDERSTOOD RELIGION IN THE WORLD IS ALL ABOUT LOVE, and crew credits including Madhu Ambat."
     },
     {
         "id": "p845",
-        "title": "Mollywood 109 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Summer in Bethlehem – Teal Window Frame Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-109.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-109.webp"
+        "description": "Pastel teal window-frame tribute to Sibi Malayil's 1998 hit Summer in Bethlehem.",
+        "label": "mollywood-109.webp",
+        "seoTitle": "Summer in Bethlehem Jayaram Suresh Gopi Poster",
+        "metaDescription": "Nostalgic pastel teal window poster depicting Jayaram and Suresh Gopi from Sibi Malayil's classic Summer in Bethlehem.",
+        "seoAltText": "Clean minimalist cream-and-teal editorial poster framed like a painted wooden house window with Summer in bethlehem in bold white serif text above the panes. Inside the warm yellow-lit window, Jayaram wearing a red-and-white headband and Suresh Gopi in a blue shirt lean over a retro boombox, paired with credits for Sibi Malayil, Ranjith, Mohanlal, Suresh Gopi, and Jayaram below."
     },
     {
         "id": "p846",
-        "title": "Mollywood 110 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Thallumaala – Monochrome Wedding Squad Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-110.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-110.webp"
+        "description": "Edgy black-and-white editorial layout featuring Tovino Thomas and squad from Thallumaala.",
+        "label": "mollywood-110.webp",
+        "seoTitle": "Thallumaala Tovino Thomas Monochrome Movie Poster",
+        "metaDescription": "High-contrast black-and-white editorial poster for Khalid Rahman's Thallumaala featuring Tovino Thomas as Wazim with story synopsis.",
+        "seoAltText": "Newspaper-inspired black-and-white Malayalam action-comedy poster topped by bold condensed serif lettering reading THALLUMAALA and an editorial synopsis about Wazim alongside credit a film by Khalid Rahman. Two upper brawl-standoff panels sit above a striking main still of Tovino Thomas walking center-front in sunglasses and an embroidered jacket flanked by dressed-up crew members."
     },
     {
         "id": "p847",
-        "title": "Mollywood 111 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Entha Machane Deivam – Purple Typography Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-111.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-111.webp"
+        "description": "Bold violet-toned graphic poster featuring popular Malayalam catchphrase Entha Machane Deivam.",
+        "label": "mollywood-111.webp",
+        "seoTitle": "Entha Machane Deivam Violet Malayalam Wall Poster",
+        "metaDescription": "Deep violet graphic wall poster pairing a halftone youth portrait in a striped jersey with towering Entha Machane Deivam typography.",
+        "seoAltText": "Vibrant violet-purple textured graphic art print stacked with tall cream condensed serif lettering reading ENTHA MACHANE DEIVAM? in layered faded repetition. In the lower foreground, a monochrome yellow-tinted halftone bust shows a curly-haired mustachioed young man in a black athletic T-shirt with white shoulder stripes."
     },
     {
         "id": "p848",
-        "title": "Mollywood 112 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "1983 – Vintage Cycling Cricket Cast Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-112.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-112.webp"
+        "description": "Distressed sepia 10-year anniversary poster for Abrid Shine's Malayalam cricket classic 1983.",
+        "label": "mollywood-112.webp",
+        "seoTitle": "1983 Movie Nivin Pauly Vintage Malayalam Poster",
+        "metaDescription": "Warm sepia anniversary poster of Nivin Pauly and friends cycling with cricket bats from the beloved Malayalam sports drama 1983.",
+        "seoAltText": "Weathered sepia-toned vintage film poster celebrating 10 YEARS OF 1983, the 2014 Malayalam cricket drama starring Nivin Pauly. At the bottom, Nivin Pauly in a red-and-white checkered shirt leads smiling village teammates riding bicycles with wooden cricket bats along a dusty rural road beneath distressed deep-red 1983 typography and its Malayalam title script."
     },
     {
         "id": "p849",
