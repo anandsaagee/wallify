@@ -12864,12 +12864,15 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p737",
-        "title": "Mollywood 001 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Devadoothan – Misty Lakeside Kurta Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-001.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-001.webp"
+        "description": "Serene lakeside still featuring Mohanlal in Sibi Malayil's musical mystery Devadoothan.",
+        "label": "mollywood-001.webp",
+        "seoTitle": "Devadoothan Lakeside Mohanlal Malayalam Poster",
+        "metaDescription": "Dreamy lakeside poster for Sibi Malayil's 2000 classic Devadoothan showing Mohanlal in a sage kurta beside peaceful misty waters.",
+        "seoAltText": "Tranquil teal-green outdoor poster for Sibi Malayil's 2000 Malayalam romantic horror mystery Devadoothan printed with an English synopsis above bold white geometric Malayalam title typography and itx.gawtham credit. Long-haired bearded Mohanlal as Vishal Krishnamoorthy sits thoughtfully in a sage-green kurta, off-white trousers, and sandals on a grassy slope overlooking a misty lake and hills."
     },
     {
         "id": "p738",
