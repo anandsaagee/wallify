@@ -28,9 +28,14 @@ export const FAQS: FAQItem[] = [
       'Our tiered bulk savings unlock automatic free posters: Buy 5 Get 1 FREE, Buy 7 Get 2 FREE, Buy 10 Get 3 FREE, and Buy 20 Get 7 FREE! Free posters are automatically unlocked in your bag without needing coupon codes.',
   },
   {
-    question: 'How long does delivery take across Kerala and India?',
+    question: 'How long does order processing and delivery take across India?',
     answer:
-      'All orders are carefully packed in rigid, crush-proof packaging and dispatched within 24 to 48 hours. Delivery takes 2–3 business days across Kerala and 3–5 business days across the rest of India.',
+      'Orders are processed and printed only after payment confirmation and normally dispatch within 1–2 business days. Prepaid shipping is free across all of India (Cash on Delivery is not available). Estimated delivery is 3–6 business days after dispatch; delivery estimates are not guaranteed and remote locations may require additional delivery time.',
+  },
+  {
+    question: 'What is your return, replacement, and cancellation policy?',
+    answer:
+      'Because each print is made to order, general returns, change-of-mind returns, design/size selection exchanges, and standard order cancellations after placement are not accepted (custom orders cannot be cancelled once production begins). However, if you receive a damaged, defective, incorrect, or missing item, report it within 48 hours of delivery with a mandatory continuous unboxing video and requested photos for verification and replacement.',
   },
   {
     question: 'Can I print custom images or posters?',

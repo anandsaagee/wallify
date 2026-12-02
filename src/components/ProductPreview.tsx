@@ -14,6 +14,7 @@ import {
   generatePosterCaption,
   generatePosterProductDescription,
 } from '../utils/seoHelpers';
+import { buildProductOfferSchema } from '../data/ecommercePolicy';
 
 interface Product {
   id: string;
@@ -178,40 +179,11 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({ product, initial
           "@type": "Brand",
           "name": "WallifyStore"
         },
-        "offers": {
-          "@type": "Offer",
-          "url": seoUrl,
-          "priceCurrency": "INR",
-          "price": currentSize.price,
-          "priceValidUntil": "2027-12-31",
-          "availability": "https://schema.org/InStock",
-          "itemCondition": "https://schema.org/NewCondition",
-          "shippingDetails": {
-            "@type": "OfferShippingDetails",
-            "shippingRate": {
-              "@type": "MonetaryAmount",
-              "value": "50",
-              "currency": "INR"
-            },
-            "shippingDestination": {
-              "@type": "DefinedRegion",
-              "addressCountry": "IN"
-            },
-            "deliveryTime": {
-              "@type": "ShippingDeliveryTime",
-              "businessDays": {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["https://schema.org/Monday", "https://schema.org/Saturday"]
-              },
-              "transitTime": {
-                "@type": "QuantitativeValue",
-                "minValue": 2,
-                "maxValue": 5,
-                "unitCode": "DAY"
-              }
-            }
-          }
-        }
+        "offers": buildProductOfferSchema({
+          price: currentSize.price,
+          url: seoUrl,
+          priceValidUntil: "2027-12-31",
+        }),
       },
       {
         "@type": "BreadcrumbList",
@@ -461,11 +433,47 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({ product, initial
           </a>
         </div>
 
-        {/* Delivery Info */}
-        <div className="px-4 pt-2.5">
-          <p className="text-xs font-medium text-gray-700/60 leading-relaxed">
-            * Delivery charges will be calculated based on your pincode.
+        {/* Delivery & Policy Info */}
+        <div className="px-4 pt-2.5 space-y-1.5">
+          <p className="text-xs font-medium text-gray-700/75 leading-relaxed">
+            Free prepaid shipping across India (COD unavailable) · Order processing takes 1–2 business days;
+            estimated delivery 3–6 business days after dispatch (remote locations may require additional time).
           </p>
+          <div className="flex flex-wrap gap-x-3 gap-y-1 text-[11px] font-bold text-black/70">
+            <a
+              href="/content-policy#shipping-policy"
+              onClick={(e) => {
+                e.preventDefault();
+                window.history.pushState({}, '', '/content-policy#shipping-policy');
+                window.dispatchEvent(new PopStateEvent('popstate'));
+              }}
+              className="hover:text-primary underline decoration-black/20 underline-offset-2"
+            >
+              Shipping Policy
+            </a>
+            <a
+              href="/content-policy#return-policy"
+              onClick={(e) => {
+                e.preventDefault();
+                window.history.pushState({}, '', '/content-policy#return-policy');
+                window.dispatchEvent(new PopStateEvent('popstate'));
+              }}
+              className="hover:text-primary underline decoration-black/20 underline-offset-2"
+            >
+              Return &amp; Replacement
+            </a>
+            <a
+              href="/content-policy#cancellation-policy"
+              onClick={(e) => {
+                e.preventDefault();
+                window.history.pushState({}, '', '/content-policy#cancellation-policy');
+                window.dispatchEvent(new PopStateEvent('popstate'));
+              }}
+              className="hover:text-primary underline decoration-black/20 underline-offset-2"
+            >
+              Cancellation Policy
+            </a>
+          </div>
         </div>
 
         {/* Fan-art / unofficial merchandise notice */}

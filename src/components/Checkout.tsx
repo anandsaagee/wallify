@@ -4,6 +4,7 @@ import { useCart } from '../hooks/useCart';
 import { OptimizedImage } from './OptimizedImage';
 import { FanArtNotice } from './FanArtNotice';
 import { isSaleActive, SALE } from '../utils/sale';
+import { ecommercePolicy } from '../data/ecommercePolicy';
 
 interface CheckoutProps {
   onBack: () => void;
@@ -22,7 +23,7 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
   });
 
   const [shippingError, setShippingError] = useState<string | null>(null);
-  const [shippingZone, setShippingZone] = useState<{name: string, charge: number, days: string} | null>(null);
+  const [shippingZone, setShippingZone] = useState<{ name: string; charge: number; days: string; isRemote: boolean } | null>(null);
 
   useEffect(() => {
     const pin = formData.pincode.replace(/\D/g, '');
@@ -31,37 +32,38 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
       setShippingError(null);
       return;
     }
-    
+
     if (pin.length === 6) {
       const prefix = parseInt(pin.substring(0, 3), 10);
-      
+
       if (prefix < 100 || prefix > 855) {
         setShippingError('Delivery unavailable to this PIN code.');
         setShippingZone(null);
         return;
       }
-      
-      let zone;
+
+      const isRemote = prefix === 194 || prefix === 744 || (prefix >= 780 && prefix <= 799);
+      let zoneName = 'All India';
       if (prefix >= 670 && prefix <= 699) {
-        zone = { name: 'Kerala', charge: 50, days: '5–7 days' };
+        zoneName = 'Kerala';
       } else if (prefix >= 500 && prefix <= 699) {
-        zone = { name: 'South India', charge: 60, days: '5–7 days' };
-      } else if (prefix === 194 || prefix === 744 || (prefix >= 780 && prefix <= 799)) {
-        zone = { name: 'Remote Area', charge: 120, days: '8–10 days' };
-      } else {
-        zone = { name: 'All India', charge: 80, days: '6–9 days' };
+        zoneName = 'South India';
+      } else if (isRemote) {
+        zoneName = 'Remote Area';
       }
-      
-      setShippingZone(zone);
+
+      setShippingZone({
+        name: zoneName,
+        charge: ecommercePolicy.shippingFee,
+        days: ecommercePolicy.shipping.estimatedDeliveryLabel,
+        isRemote,
+      });
       setShippingError(null);
     }
   }, [formData.pincode]);
 
   const saleOn = isSaleActive();
-  const bulkSurcharge = totals.totalPaidItems > 25 ? 10 : 0;
-  // Free delivery during anniversary sale
-  const baseShipping = shippingZone ? shippingZone.charge + bulkSurcharge : 0;
-  const shippingCharge = saleOn ? 0 : baseShipping;
+  const shippingCharge = ecommercePolicy.shippingFee;
   const finalTotalWithShipping = totals.finalTotal + shippingCharge;
 
   const handleInputChange = React.useCallback((e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -108,10 +110,8 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
       message += `\n💰 *SUBTOTAL: ₹${totals.subtotal}*\n`;
       if (saleOn && totals.saleDiscount > 0) {
         message += `🎉 *ANNIVERSARY SALE -${SALE.discountPct}% DISCOUNT: -₹${totals.saleDiscount}*\n`;
-        message += `🚚 *DELIVERY: FREE (Anniversary Sale)*\n`;
-      } else {
-        message += `🚚 *DELIVERY (${shippingZone?.name}): ₹${shippingZone?.charge}${bulkSurcharge > 0 ? ` + ₹${bulkSurcharge} bulk surcharge` : ''}*\n`;
       }
+      message += `🚚 *SHIPPING (${shippingZone?.name}): FREE (Prepaid Only · No COD)*\n`;
       message += `💰 *TOTAL AMOUNT: ₹${finalTotalWithShipping}*\n`;
       message += `--------------------------\n`;
       message += `_Sent via Wallify Store_`;
@@ -339,23 +339,9 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
             )}
 
             <div className="flex justify-between text-sm font-bold">
-              <span className="text-black/70">Delivery</span>
-              <span className={saleOn ? 'text-red-600 font-black' : 'text-black font-black'}>
-                {saleOn
-                  ? '🎉 FREE'
-                  : !shippingZone
-                  ? 'Enter pincode below'
-                  : bulkSurcharge > 0
-                  ? `₹${shippingZone.charge} + ₹${bulkSurcharge}`
-                  : `₹${shippingZone.charge}`}
-              </span>
+              <span className="text-black/70">Shipping (Prepaid across India)</span>
+              <span className="text-emerald-700 font-black">FREE</span>
             </div>
-            {bulkSurcharge > 0 && (
-              <div className="flex justify-between text-xs font-bold">
-                <span className="text-amber-800">Bulk surcharge (&gt;25 posters)</span>
-                <span className="text-amber-800">+₹10</span>
-              </div>
-            )}
 
             <div className="pt-3 border-t border-black/10 flex justify-between items-end">
               <span className="text-sm font-black text-black/80 uppercase tracking-wider">Total</span>
@@ -375,9 +361,15 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
                 <CheckCircle2 className="w-4 h-4 text-emerald-700" />
               </div>
               <div>
-                <p className="text-xs font-bold text-emerald-800">Delivery to {formData.pincode} ({shippingZone.name})</p>
+                <p className="text-xs font-bold text-emerald-800">
+                  Free Shipping to {formData.pincode} ({shippingZone.name})
+                </p>
                 <p className="text-[11px] text-emerald-700 mt-0.5 leading-relaxed font-medium">
-                  Estimated delivery in {shippingZone.days}
+                  Order processing: {ecommercePolicy.orderProcessing.processingDaysLabel} · Estimated
+                  delivery: {shippingZone.days}.{' '}
+                  {shippingZone.isRemote
+                    ? ecommercePolicy.shipping.remoteLocationsNote
+                    : 'Estimates are not guaranteed; remote areas may take longer.'}
                 </p>
               </div>
             </div>
@@ -477,12 +469,35 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
             )}
 
             <div className="bg-primary/10 border border-primary/20 rounded-2xl p-4 flex gap-4 items-start mt-6">
-              <div className="p-2 bg-primary/20 rounded-lg text-black">
+              <div className="p-2 bg-primary/20 rounded-lg text-black shrink-0">
                 <ShieldCheck size={20} />
               </div>
-              <div>
-                <h3 className="text-sm font-black uppercase tracking-tight text-black">Direct WhatsApp Order</h3>
-                <p className="text-xs text-black/70 mt-1 font-medium">We'll verify and process your order securely via WhatsApp.</p>
+              <div className="space-y-1.5">
+                <h3 className="text-sm font-black uppercase tracking-tight text-black">
+                  Prepaid Orders Only · Direct WhatsApp Order
+                </h3>
+                <p className="text-xs text-black/75 font-medium leading-relaxed">
+                  We process orders in {ecommercePolicy.orderProcessing.processingDaysLabel} after prepaid
+                  payment confirmation via WhatsApp. <strong>Cash on Delivery (COD) is not available.</strong>{' '}
+                  Shipping is free across India ({ecommercePolicy.shipping.estimatedDeliveryLabel}).
+                </p>
+                <p className="text-[11px] text-black/60 leading-relaxed">
+                  Standard orders cannot be cancelled once placed. General returns are not accepted;
+                  damaged, defective, wrong, or missing items are eligible for verified replacement
+                  within {ecommercePolicy.returnPolicy.complaintWindowHours} hours with a mandatory
+                  unboxing video.{' '}
+                  <a
+                    href="/content-policy#return-policy"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      window.history.pushState({}, '', '/content-policy#return-policy');
+                      window.dispatchEvent(new PopStateEvent('popstate'));
+                    }}
+                    className="font-bold text-black underline decoration-primary decoration-2"
+                  >
+                    Read Store Policies
+                  </a>
+                </p>
               </div>
             </div>
 

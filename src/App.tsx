@@ -25,14 +25,25 @@ import { getCleanPosterName, getProductSlug } from './utils/seoHelpers';
 import { getImageUrl } from './utils/imageUrl';
 import { FALLBACK_IMAGE } from './data/config';
 import { getSearchSuggestions, SearchSuggestion } from './utils/productSearch';
+import { buildOrganizationSchema, WEBSITE_ID } from './data/ecommercePolicy';
 
 type View = 'store' | 'checkout' | 'content-policy';
+
+function isPolicyPath(path: string): boolean {
+  return (
+    path === '/content-policy' ||
+    path === '/policies' ||
+    path === '/shipping-policy' ||
+    path === '/return-policy' ||
+    path === '/cancellation-policy'
+  );
+}
 
 /** Resolve the initial view from the URL on first load */
 function getInitialView(): View {
   if (typeof window === 'undefined') return 'store';
   const path = window.location.pathname.toLowerCase();
-  if (path === '/content-policy') return 'content-policy';
+  if (isPolicyPath(path)) return 'content-policy';
   if (path === '/checkout') return 'checkout';
   return 'store';
 }
@@ -170,7 +181,7 @@ const AppContent: React.FC = () => {
   useEffect(() => {
     const handlePopState = () => {
       const path = window.location.pathname.toLowerCase();
-      if (path === '/content-policy') {
+      if (isPolicyPath(path)) {
         setView('content-policy');
         setSelectedProduct(null);
         return;
@@ -248,6 +259,7 @@ const AppContent: React.FC = () => {
     '@graph': [
       {
         '@type': 'WebSite',
+        '@id': WEBSITE_ID,
         name: 'WallifyStore',
         url: 'https://wallifystore.in',
         potentialAction: {
@@ -257,21 +269,7 @@ const AppContent: React.FC = () => {
         },
       },
       ...(selectedCategory === 'All'
-        ? [
-            {
-              '@type': 'Organization',
-              name: 'WallifyStore',
-              url: 'https://wallifystore.in',
-              logo: 'https://wallifystore.in/wallify-logo.jpg',
-              description: 'Online store selling premium HD wall posters and framed room art in India.',
-              contactPoint: {
-                '@type': 'ContactPoint',
-                contactType: 'customer support',
-                areaServed: 'IN',
-                availableLanguage: ['en', 'ml'],
-              },
-            },
-          ]
+        ? [buildOrganizationSchema()]
         : [
             {
               '@type': 'BreadcrumbList',
@@ -310,14 +308,16 @@ const AppContent: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-background text-black flex flex-col">
-      <SEO 
-        title={activeCategorySeo.metaTitle}
-        description={activeCategorySeo.metaDescription}
-        keywords={activeCategorySeo.metaKeywords}
-        canonicalUrl={categoryCanonicalUrl}
-        type="website"
-        jsonLd={seoJsonLd}
-      />
+      {view === 'store' && !selectedProduct && (
+        <SEO
+          title={activeCategorySeo.metaTitle}
+          description={activeCategorySeo.metaDescription}
+          keywords={activeCategorySeo.metaKeywords}
+          canonicalUrl={categoryCanonicalUrl}
+          type="website"
+          jsonLd={seoJsonLd}
+        />
+      )}
       <Header setView={handleSetView} />
 
       <div className={view === 'store' ? 'flex-1' : 'pt-24 flex-1'}>

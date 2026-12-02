@@ -64,22 +64,30 @@ export const Footer: React.FC = () => {
           </span>
         </a>
 
-        {/* Legal links */}
+        {/* Legal & Store Policies */}
         <nav
-          aria-label="Legal"
+          aria-label="Store policies and legal"
           className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 px-4 font-body text-xs font-semibold text-muted"
         >
-          <a
-            href="/content-policy"
-            onClick={(e) => {
-              e.preventDefault();
-              window.history.pushState({}, '', '/content-policy');
-              window.dispatchEvent(new PopStateEvent('popstate'));
-            }}
-            className="hover:text-primary transition-colors hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2 rounded-sm"
-          >
-            Copyright &amp; Content Policy
-          </a>
+          {[
+            { href: '/content-policy#shipping-policy', label: 'Shipping Policy' },
+            { href: '/content-policy#return-policy', label: 'Return & Replacement Policy' },
+            { href: '/content-policy#cancellation-policy', label: 'Cancellation Policy' },
+            { href: '/content-policy', label: 'Copyright & Content Policy' },
+          ].map(({ href, label }) => (
+            <a
+              key={href}
+              href={href}
+              onClick={(e) => {
+                e.preventDefault();
+                window.history.pushState({}, '', href);
+                window.dispatchEvent(new PopStateEvent('popstate'));
+              }}
+              className="hover:text-primary transition-colors hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary focus-visible:outline-offset-2 rounded-sm"
+            >
+              {label}
+            </a>
+          ))}
         </nav>
 
         <p className="font-body text-xs text-gray-400 text-center">

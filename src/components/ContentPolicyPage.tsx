@@ -1,30 +1,40 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { SEO } from './SEO';
-import { ExternalLink, Info, AlertTriangle, BookOpen } from 'lucide-react';
+import { ExternalLink, Info, AlertTriangle, BookOpen, Truck, ShieldAlert, Ban } from 'lucide-react';
+import { ecommercePolicy, ORGANIZATION_ID } from '../data/ecommercePolicy';
 
 /**
- * ContentPolicyPage — renders the /content-policy route.
- * Sections A–D, table of contents with anchor links, responsive mobile-first.
- * Matches WallifyStore design tokens exactly (DM Serif Display / DM Sans,
- * #FACB15 primary, rounded-2xl cards, bg-black/[0.03] surfaces).
+ * ContentPolicyPage — renders WallifyStore's consolidated Store & Content Policies
+ * across /content-policy, /shipping-policy, /return-policy, and /cancellation-policy.
+ * Matches WallifyStore design tokens (DM Serif Display / DM Sans, #FACB15 primary).
  */
 
-const POLICY_DATE = '31 October 2026';
+const POLICY_DATE = '2 December 2026';
 const CONTACT_EMAIL = 'wallifystore1@gmail.com';
 
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: 'Copyright & Content Policy | WallifyStore',
+  name: 'Store, Shipping, Return & Content Policies | WallifyStore',
   url: 'https://wallifystore.in/content-policy',
   description:
-    'WallifyStore copyright and content policy covering fan art, unofficial merchandise, customer-uploaded artwork and rights-holder takedown contact.',
+    'WallifyStore official policies covering free India prepaid shipping (no COD), 1-2 day order processing, 48-hour replacement with unboxing video, cancellations, and copyright/content guidelines.',
   publisher: {
-    '@type': 'Organization',
-    name: 'WallifyStore',
-    url: 'https://wallifystore.in',
+    '@id': ORGANIZATION_ID,
   },
 };
+
+function getTargetSectionId(): string | null {
+  if (typeof window === 'undefined') return null;
+  if (window.location.hash) {
+    return window.location.hash;
+  }
+  const path = window.location.pathname.toLowerCase();
+  if (path === '/shipping-policy') return '#shipping-policy';
+  if (path === '/return-policy') return '#return-policy';
+  if (path === '/cancellation-policy') return '#cancellation-policy';
+  return null;
+}
 
 /* ── Small reusable atoms ─────────────────────────────────────────────────── */
 
@@ -65,11 +75,31 @@ const Card: React.FC<{
 /* ── Main component ───────────────────────────────────────────────────────── */
 
 export const ContentPolicyPage: React.FC = () => {
+  useEffect(() => {
+    const syncScroll = () => {
+      const targetId = getTargetSectionId();
+      if (targetId) {
+        requestAnimationFrame(() => {
+          document.querySelector(targetId)?.scrollIntoView({ behavior: 'smooth' });
+        });
+      } else {
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }
+    };
+    syncScroll();
+    window.addEventListener('hashchange', syncScroll);
+    window.addEventListener('popstate', syncScroll);
+    return () => {
+      window.removeEventListener('hashchange', syncScroll);
+      window.removeEventListener('popstate', syncScroll);
+    };
+  }, []);
+
   return (
     <>
       <SEO
-        title="Copyright & Content Policy | WallifyStore"
-        description="Learn about WallifyStore's approach to fan art, unofficial merchandise, customer-uploaded artwork, and how rights holders can contact us for takedown requests."
+        title="Store, Shipping, Return & Content Policies | WallifyStore"
+        description="Official WallifyStore policies: free prepaid shipping across India (no COD), 1–2 business days processing, 3–6 business days delivery, no general returns, 48-hour replacement with unboxing video, cancellations, and content rights."
         canonicalUrl="https://wallifystore.in/content-policy"
         type="website"
         jsonLd={jsonLd}
@@ -82,15 +112,15 @@ export const ContentPolicyPage: React.FC = () => {
         <div className="bg-black/[0.02] border-b border-black/[0.06] px-4 pt-28 pb-10 sm:pt-32 sm:pb-12">
           <div className="max-w-2xl mx-auto">
             <span className="text-xs font-black text-primary uppercase tracking-widest font-body">
-              WallifyStore · Legal
+              WallifyStore · Policies &amp; Legal
             </span>
             <h1 className="text-3xl sm:text-5xl font-display text-black tracking-tight mt-2 leading-tight">
-              Copyright &amp; Content Policy
+              Store, Shipping, Return &amp; Content Policies
             </h1>
             <p className="font-body text-sm text-black/55 mt-3 leading-relaxed max-w-xl">
-              This page explains the types of content we carry, our relationship
-              with rights holders, how we handle customer-uploaded artwork, and
-              how to contact us if you believe your rights have been infringed.
+              Clear guidelines covering WallifyStore order processing, free prepaid shipping across
+              India, replacements for damaged or incorrect deliveries, cancellations, and intellectual
+              property disclosures.
             </p>
           </div>
         </div>
@@ -111,6 +141,9 @@ export const ContentPolicyPage: React.FC = () => {
             </div>
             <ol className="font-body text-sm space-y-2.5 list-none">
               {[
+                { href: '#shipping-policy', label: '1', title: 'Shipping & Order Processing Policy' },
+                { href: '#return-policy', label: '2', title: 'Return & Replacement Policy' },
+                { href: '#cancellation-policy', label: '3', title: 'Cancellation Policy' },
                 { href: '#section-a', label: 'A', title: 'Types of content we deal with' },
                 { href: '#section-b', label: 'B', title: 'Our products are not official merchandise' },
                 { href: '#section-c', label: 'C', title: 'Customer-uploaded artwork policy' },
@@ -136,6 +169,125 @@ export const ContentPolicyPage: React.FC = () => {
               ))}
             </ol>
           </nav>
+
+          {/* ══════════════════════════════════════════════════════════════════
+              SECTION 1 — Shipping & Order Processing Policy
+          ════════════════════════════════════════════════════════════════════ */}
+          <section aria-labelledby="shipping-policy-heading">
+            <SectionAnchor id="shipping-policy" />
+            <SectionHeading label="Store Policy · Shipping" title="Shipping & Order Processing Policy" />
+            <div className="space-y-4 font-body text-sm text-black/65 leading-relaxed">
+              <div className="grid sm:grid-cols-2 gap-3">
+                <Card
+                  icon={<Truck className="w-5 h-5" aria-hidden="true" />}
+                  title="Free Prepaid Shipping Across India"
+                  body="All WallifyStore orders include free shipping throughout India. Prepaid payments only — Cash on Delivery (COD) is not available, and no hidden COD or shipping charges apply."
+                />
+                <Card
+                  icon={<span className="text-base font-black" aria-hidden="true">⏱️</span>}
+                  title="Order Processing & Delivery Time"
+                  body={`Orders are processed and printed after payment confirmation and dispatched within ${ecommercePolicy.orderProcessing.processingDaysLabel}. Estimated delivery is ${ecommercePolicy.shipping.estimatedDeliveryLabel}.`}
+                />
+              </div>
+              <p>
+                After payment confirmation, your prints are queued for production and protective flat
+                packaging. Dispatch normally takes {ecommercePolicy.orderProcessing.dispatchDaysLabel}.
+              </p>
+              <p>
+                Transit times are estimated at {ecommercePolicy.shipping.estimatedDeliveryLabel}. Delivery
+                timelines are estimates rather than guarantees, and remote or serviceable out-of-area PIN
+                codes may require additional transit time depending on courier routing.
+              </p>
+            </div>
+          </section>
+
+          {/* ══════════════════════════════════════════════════════════════════
+              SECTION 2 — Return & Replacement Policy
+          ════════════════════════════════════════════════════════════════════ */}
+          <section aria-labelledby="return-policy-heading">
+            <SectionAnchor id="return-policy" />
+            <SectionHeading label="Store Policy · Returns" title="Return & Replacement Policy" />
+            <div className="space-y-4 font-body text-sm text-black/65 leading-relaxed">
+              <p>
+                Every poster at WallifyStore is printed to order on 300 GSM archival matte stock. For
+                this reason, <strong>general returns are not accepted</strong> once an order has been
+                delivered, including change-of-mind returns or exchange requests for incorrectly
+                chosen poster designs or sizes (A6, A5, A4, A3). Minor variations between backlit
+                digital displays and printed ink tones are normal in print production and are not
+                grounds for replacement.
+              </p>
+
+              <Card
+                icon={<ShieldAlert className="w-5 h-5" aria-hidden="true" />}
+                title={`Eligible Replacements (${ecommercePolicy.returnPolicy.complaintWindowHours}-Hour Window)`}
+                body="If your parcel arrives with transit damage, manufacturing defects, wrong prints, or missing items, we will gladly arrange a verified replacement when reported promptly."
+              />
+
+              <p className="font-semibold text-black/80">
+                Replacement eligibility covers four verified situations:
+              </p>
+              <ul className="space-y-2 pl-1">
+                {[
+                  'Damaged products received in transit.',
+                  'Defective print or frame finishing.',
+                  'Incorrect poster design, size, or frame variant delivered.',
+                  'Missing poster or item from your confirmed order.',
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-2.5">
+                    <span className="shrink-0 mt-1.5 w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <div className="bg-primary/10 border border-primary/30 rounded-2xl p-5 space-y-2">
+                <p className="font-body text-[11px] font-black uppercase tracking-widest text-black">
+                  Mandatory Verification Process
+                </p>
+                <ul className="space-y-1.5 text-sm text-black/80">
+                  <li>
+                    • Report any issue within{' '}
+                    <strong>{ecommercePolicy.returnPolicy.complaintWindowHours} hours of delivery</strong> via
+                    WhatsApp (+91 77364 97186) or {CONTACT_EMAIL}.
+                  </li>
+                  <li>
+                    • A clear, unedited <strong>360-degree unboxing video</strong> starting from the sealed
+                    package label is mandatory as supporting evidence.
+                  </li>
+                  <li>
+                    • Supporting photographs of the product/packaging and your order details may be
+                    requested to complete verification.
+                  </li>
+                  <li>
+                    • All replacement claims are subject to verification. Where replacement cannot be
+                    fulfilled (for example, stock or fulfilment constraints), a refund will be processed in
+                    accordance with this policy and applicable Indian consumer protection laws.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          {/* ══════════════════════════════════════════════════════════════════
+              SECTION 3 — Cancellation Policy
+          ════════════════════════════════════════════════════════════════════ */}
+          <section aria-labelledby="cancellation-policy-heading">
+            <SectionAnchor id="cancellation-policy" />
+            <SectionHeading label="Store Policy · Cancellations" title="Cancellation Policy" />
+            <div className="space-y-4 font-body text-sm text-black/65 leading-relaxed">
+              <Card
+                icon={<Ban className="w-5 h-5" aria-hidden="true" />}
+                title="Order Cancellation Rules"
+                body="Standard orders are routed straight to print queue once placed and cannot be cancelled after successful placement. Custom or personalised print orders cannot be cancelled once production has started."
+              />
+              <p>
+                Please double-check your poster selection, size, framing option, and delivery PIN code
+                before confirming your prepaid order. Cancellation refunds are not offered for placed
+                standard orders or in-production custom prints, except where required under applicable
+                consumer protection laws.
+              </p>
+            </div>
+          </section>
 
           {/* ══════════════════════════════════════════════════════════════════
               SECTION A — Types of content
