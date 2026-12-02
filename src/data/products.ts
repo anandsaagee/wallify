@@ -20715,273 +20715,363 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p1398",
-        "title": "Tamil 007 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 007 – 96 Ram and Jaanu Double Exposure Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-007.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-007.webp"
+        "description": "Dreamy sunset-rose and twilight-blue double exposure blending Ram and Jaanu embracing above nostalgic doodle typography for '96.",
+        "label": "tamil-007.webp",
+        "seoTitle": "96 Vijay Sethupathi Trisha Double Exposure Art Poster",
+        "metaDescription": "Sunset-and-indigo double exposure celebrating '96 with Ram and Jaanu embracing above retro doodle-filled 96 numerals.",
+        "seoAltText": "Warm rose-and-indigo double exposure movie art for '96 showing Vijay Sethupathi and Trisha Krishnan embracing silhouetted against twilight clouds above crisp white 96 numerals packed with Ilaiyaraaja, cassette, DOS command prompt, and vintage 1990s line icons."
     },
     {
         "id": "p1399",
-        "title": "Tamil 008 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 008 – Kantara Rishab Shetty Daiva Legend Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-008.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-008.webp"
+        "description": "Torchlit amber-and-shadow mythological ensemble poster uniting Rishab Shetty with the Kambala race and sacred Bhoota Kola ritual.",
+        "label": "tamil-008.webp",
+        "seoTitle": "Kantara Rishab Shetty Bhoota Kola Mythic Art Poster",
+        "metaDescription": "Fiery orange Kantara poster featuring Rishab Shetty above rushing Kambala buffaloes and the glowing Panjurli Daiva ritual.",
+        "seoAltText": "Rich burnt-amber theatrical collage for Hombale Films' Kantara framing Rishab Shetty with Sapthami Gowda, Kishore, and Achyuth Kumar over racing Kambala buffaloes, village forest life, and a blazing Panjurli Daiva Kola fire ritual under gold KANTARA title text."
     },
     {
         "id": "p1400",
-        "title": "Tamil 009 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 009 – Thalapathy Vijay TVK Rally Yes We Can Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-009.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-009.webp"
+        "description": "High-contrast crimson monochrome rally print capturing Thalapathy Vijay raising his joined hands in namaste before the Tamil Nadu outline.",
+        "label": "tamil-009.webp",
+        "seoTitle": "Thalapathy Vijay TVK Rally Yes We Can Monochrome Poster",
+        "metaDescription": "Bold crimson-and-black tribute featuring Thalapathy Vijay greeting supporters at the TVK podium beside the Yes We Can crest.",
+        "seoAltText": "Stark monochrome-and-crimson vertical poster highlighting Thalapathy Vijay at the Tamilaga Vettri Kazhagam stage raising both palms in a namaste salute before a dark red Tamil Nadu map backdrop, stamped with YES WE CAN and Tamil TVK emblems."
     },
     {
         "id": "p1401",
-        "title": "Tamil 010 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 010 – Kamal Haasan Monochrome Retro Orchids Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-010.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-010.webp"
+        "description": "Vintage cream halftone romantic print pairing monochrome young Kamal Haasan beside his saree-clad co-star against scarlet text and orchids.",
+        "label": "tamil-010.webp",
+        "seoTitle": "Kamal Haasan Retro Saree Scene Crimson Orchids Art Poster",
+        "metaDescription": "Classic black-and-white still of young Kamal Haasan paired with bold crimson lyric block text and deep red orchid blooms.",
+        "seoAltText": "Speckled off-white vintage graphic pairing monochrome young Kamal Haasan in a tucked half-sleeve shirt watching a woman in a patterned dark saree and shoulder bag walk past, framed by oversized crimson NEE MARANNU condensed lettering and red orchid blossoms."
     },
     {
         "id": "p1402",
-        "title": "Tamil 011 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 011 – Jigarthanda DoubleX Raghava Lawrence Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-011.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-011.webp"
+        "description": "Fiery burnt-orange Karthik Subbaraj western print framing Raghava Lawrence aiming twin revolvers across a dusty crowd.",
+        "label": "tamil-011.webp",
+        "seoTitle": "Jigarthanda DoubleX Raghava Lawrence Dual Revolvers Poster",
+        "metaDescription": "Searing orange retro western artwork of Raghava Lawrence drawing dual revolvers in Karthik Subbaraj's Jigarthanda DoubleX.",
+        "seoAltText": "Blazing orange western-style theatrical poster for Jigarthanda DoubleX showing a rear low-angle view of Raghava Lawrence in denim jacket aiming two revolvers at a cheering crowd beneath distressed white JIGAR THANDA DOUBLEX lettering and Santhosh Narayanan credits."
     },
     {
         "id": "p1403",
-        "title": "Tamil 012 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 012 – OK Kanmani Aadhi and Tara Neon Pink Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-012.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-012.webp"
+        "description": "Electric magenta minimalist romance print framing silhouettes of Dulquer Salmaan and Nithya Menen sharing a close nose-to-nose gaze.",
+        "label": "tamil-012.webp",
+        "seoTitle": "OK Kanmani Dulquer Salmaan Nithya Menen Magenta Poster",
+        "metaDescription": "Vibrant neon-magenta minimalist poster capturing Adi and Tara in OK Kanmani beneath a tiny paper plane and sunglasses icon.",
+        "seoAltText": "Minimalist flat-vector hot-pink poster for Mani Ratnam's OK Kanmani depicting silhouettes of Dulquer Salmaan as Aadhi and Nithya Menen as Tara nose-to-nose below a flying white origami paper plane and circular sunglass portrait vignette."
     },
     {
         "id": "p1404",
-        "title": "Tamil 013 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 013 – Raanjhanaa Dhanush and Sonam Kapoor Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-013.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-013.webp"
+        "description": "Clean monochrome cinema print contrasting candid laughter from Dhanush and Sonam Kapoor beneath burnt-orange Banaras title typography.",
+        "label": "tamil-013.webp",
+        "seoTitle": "Raanjhanaa Dhanush Sonam Kapoor Minimalist Frame Poster",
+        "metaDescription": "Minimalist black-bordered Raanjhanaa art print featuring monochrome Dhanush and Sonam Kapoor laughing under orange typography.",
+        "seoAltText": "Sleek black-framed collector poster pairing burnt-orange RAANJHANAA headline text and 2013 release specs above a timeless black-and-white wide frame of Dhanush watching Sonam Kapoor laugh outdoors in Banaras."
     },
     {
         "id": "p1405",
-        "title": "Tamil 014 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 014 – Jai Bhim Suriya Legal Drama Montage Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-014.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-014.webp"
+        "description": "Warm parchment-gold legal drama collage uniting Advocate Chandru with High Court towers and oppressed Irular villagers.",
+        "label": "tamil-014.webp",
+        "seoTitle": "Jai Bhim Suriya Advocate Chandru Double Exposure Poster",
+        "metaDescription": "Warm sepia double exposure of Suriya as Advocate Chandru in Jai Bhim uniting courtroom pillars and marginalized villagers.",
+        "seoAltText": "Textured cream-and-gold double exposure poster for Tha.Se. Gnanavel's Jai Bhim merging an upper side profile of Suriya in a lawyer's robe with scenes of oppressed rural families beside High Court columns under stacked JAI BHIM title text."
     },
     {
         "id": "p1406",
-        "title": "Tamil 015 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 015 – Mankatha Ajith Kumar Appo Meethi Panam Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-015.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-015.webp"
+        "description": "Tri-panel crimson halftone gangster strip capturing Vinayak Mahadev grinning over a cigarette in Venkat Prabhu's Mankatha.",
+        "label": "tamil-015.webp",
+        "seoTitle": "Mankatha Ajith Kumar Appo Meethi Panam Crimson Grid Poster",
+        "metaDescription": "Scarlet three-tier halftone montage starring Ajith Kumar smoking as Vinayak Mahadev beside Mankatha's Appo Meethi Panam line.",
+        "seoAltText": "Crimson distressed three-panel halftone strip featuring Ajith Kumar in a white shirt with salt-and-pepper hair smoking and grinning mischievously, topped by bold cream Mankatha dialogue text asking APPO MEETHI PANAM."
     },
     {
         "id": "p1407",
-        "title": "Tamil 016 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 016 – Ponniyin Selvan Karthi Vanthiyathevan Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-016.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-016.webp"
+        "description": "Carved bronze Chola archway frame presenting Karthi riding joyfully forward as Vandiyathevan before war elephants and cavalry.",
+        "label": "tamil-016.webp",
+        "seoTitle": "Ponniyin Selvan Karthi Vanthiyathevan Bronze Frame Poster",
+        "metaDescription": "Imperial bronze character poster starring Karthi on horseback as Vanthiyathevan ahead of charging Chola war elephants.",
+        "seoAltText": "Ornate gold-bronze temple archway poster for Mani Ratnam's Ponniyin Selvan Part One showing Karthi smiling astride a prancing brown horse in Chola warrior armor before charging war elephants and spearmen."
     },
     {
         "id": "p1408",
-        "title": "Tamil 017 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 017 – Sarpatta Parambarai Kabilan Coaching Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-017.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-017.webp"
+        "description": "Atmospheric sepia boxing drama print showing Rangan Vaathiyar lacing Kabilan's blue gloves before the decisive Sarpatta bout.",
+        "label": "tamil-017.webp",
+        "seoTitle": "Sarpatta Parambarai Arya Pasupathy Boxing Gloves Poster",
+        "metaDescription": "Atmospheric vintage boxing drama poster of coach Pasupathy tying Arya's blue gloves in Pa. Ranjith's Sarpatta Parambarai.",
+        "seoAltText": "Moody dark-sepia theatrical poster for Pa. Ranjith's Sarpatta Parambarai showing shirtless Arya looking down while Pasupathy in a traditional white veshti ties his blue leather boxing gloves beneath an ornate SARPATTA PARAMBARAI emblem."
     },
     {
         "id": "p1409",
-        "title": "Tamil 018 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 018 – 96 Night Highway Doodle Typography Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-018.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-018.webp"
+        "description": "Nostalgic midnight-teal theatrical sheet capturing Trisha and Vijay Sethupathi walking down a lit highway beneath doodle-filled 96 numerals.",
+        "label": "tamil-018.webp",
+        "seoTitle": "96 C Prem Kumar Night Highway Doodle Numeral Art Poster",
+        "metaDescription": "Official-style midnight highway poster for C. Prem Kumar's '96 uniting Trisha and Vijay Sethupathi below doodle numerals.",
+        "seoAltText": "Deep slate-teal movie poster for C. Prem Kumar's '96 featuring huge white numerals packed with retro school icons above Trisha Krishnan in a yellow kurta and Vijay Sethupathi in a grey T-shirt walking side by side along a twin-lit night flyover."
     },
     {
         "id": "p1410",
-        "title": "Tamil 019 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 019 – Maaveeran Rajinikanth Playing Card Art Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-019.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-019.webp"
+        "description": "Aged King-of-Hearts playing card art pairing two mirrored retro portraits of Superstar Rajinikanth across a torn Tamil Maaveeran banner.",
+        "label": "tamil-019.webp",
+        "seoTitle": "Maaveeran Rajinikanth Mirrored Playing Card Art Poster",
+        "metaDescription": "Vintage King-of-Hearts playing card artwork uniting mirrored Rajinikanth portraits across a torn lightning Maaveeran banner.",
+        "seoAltText": "Weathered off-white playing-card graphic marked K Heart top-left and inverted A bottom-right, framing a brooding upper painting and smiling upside-down lower portrait of young Rajinikanth divided by a torn paper strip bearing bold red Tamil Maaveeran script and glowing lightning."
     },
     {
         "id": "p1411",
-        "title": "Tamil 020 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 020 – Vaaranam Aayiram Suriya Sameera Collage Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-020.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-020.webp"
+        "description": "Sunlit rain-drenched sepia montage celebrating Suriya and Sameera Reddy's iconic romance in Gautham Vasudev Menon's classic.",
+        "label": "tamil-020.webp",
+        "seoTitle": "Vaaranam Aayiram Suriya Sameera Rain Embrace Art Poster",
+        "metaDescription": "Warm sepia fan montage celebrating Vaaranam Aayiram with Suriya hugging Sameera Reddy in the rain and gentle smile portraits.",
+        "seoAltText": "Rain-streaked sepia collage art honoring Vaaranam Aayiram with Suriya in his white cross necklace and 521 jacket resting his chin lovingly on smiling Sameera Reddy's head, flanked by stripped-shirt Suriya and sari-clad Sameera portraits."
     },
     {
         "id": "p1412",
-        "title": "Tamil 021 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 021 – Naanum Rowdy Dhaan Vijay Nayanthara Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-021.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-021.webp"
+        "description": "Skyline romantic comedy poster picturing Pondy Pandi riding beside Kadambari under Pondicherry church steeples in Naanum Rowdy Dhaan.",
+        "label": "tamil-021.webp",
+        "seoTitle": "Naanum Rowdy Dhaan Vijay Sethupathi Nayanthara Poster",
+        "metaDescription": "Teal coastal theatrical poster starring Vijay Sethupathi and Nayanthara under handgun-ornamented Naanum Rowdy Dhaan title art.",
+        "seoAltText": "Pastel sky-and-street theatrical poster for Vignesh Shivan's Naanum Rowdy Dhaan displaying Vijay Sethupathi in a white T-shirt glancing back beside Nayanthara in a navy top holding a maroon cloth bag below pistol-framed title typography."
     },
     {
         "id": "p1413",
-        "title": "Tamil 022 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 022 – Vantha Rajavathaan Varuven STR Blue Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-022.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-022.webp"
+        "description": "Electric cobalt celebrity artwork spotlighting Silambarasan TR in retro sunglasses and shimmering black coat over bold yellow block text.",
+        "label": "tamil-022.webp",
+        "seoTitle": "Vantha Rajavathaan Varuven Simbu Blue Yellow Art Poster",
+        "metaDescription": "Bold cobalt-and-gold fan artwork showcasing Silambarasan TR in textured black jacket and dark shades over stacked title text.",
+        "seoAltText": "Vibrant cobalt-blue typographic portrait capturing Silambarasan TR in man-bun, thick beard, tinted retro glasses, and patterned black long coat looking downward in profile before giant stacked yellow VANTHA RAJAVATHAAN VARUVEN block lettering."
     },
     {
         "id": "p1414",
-        "title": "Tamil 023 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 023 – Vaaranam Aayiram Train Romance Kraft Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-023.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-023.webp"
+        "description": "Folded cream kraft-paper art print framing Suriya and Meghna resting side by side above a gentle reflection on everyday love.",
+        "label": "tamil-023.webp",
+        "seoTitle": "Vaaranam Aayiram Folded Kraft Paper Love Quote Poster",
+        "metaDescription": "Minimalist folded kraft-paper art print capturing Suriya and Sameera Reddy's tender train moment in Vaaranam Aayiram.",
+        "seoAltText": "Distressed folded beige cardstock graphic framed with clean black rounded lines depicting Suriya looking warmly at Sameera Reddy resting her head beside him under vintage brown serif Vaaranam Aayiram title lettering and an intimate bottom quote about love."
     },
     {
         "id": "p1415",
-        "title": "Tamil 024 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 024 – Pokkiri Vijay Rust Jacket Chain Frame Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-024.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-024.webp"
+        "description": "Gritty azure action print featuring Thalapathy Vijay wrapping tape around his fist before stacked ivory Pokkiri headlines and steel chains.",
+        "label": "tamil-024.webp",
+        "seoTitle": "Pokkiri Thalapathy Vijay Cobalt Action Chain Frame Poster",
+        "metaDescription": "Kinetic cobalt action poster showing Thalapathy Vijay wrapping his knuckles before stacked white Pokkiri typography.",
+        "seoAltText": "Deep cobalt halftone action art showcasing Thalapathy Vijay wearing a rust-red sleeveless vest over plaid shirt, wrapping white cloth around his right fist while standing before tripled tall ivory POKKIRI lettering framed by metal chains."
     },
     {
         "id": "p1416",
-        "title": "Tamil 025 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 025 – Kandukondain Kandukondain 20 Years Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-025.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-025.webp"
+        "description": "Warm doorway ensemble print uniting Ajith Kumar, Mammootty, Tabu, Aishwarya Rai, and Abbas laughing in celebratory ivory attire.",
+        "label": "tamil-025.webp",
+        "seoTitle": "Kandukondain Kandukondain 20 Years Ensemble Art Poster",
+        "metaDescription": "20th-anniversary celebration art uniting Ajith, Mammootty, Tabu, Aishwarya Rai, and Abbas before Rajiv Menon's classic portal.",
+        "seoAltText": "Painterly anniversary tribute for Rajiv Menon's Kandukondain Kandukondain picturing Ajith Kumar, Tabu, Aishwarya Rai Bachchan, Mammootty, and Abbas all dressed in cream-and-white laughing together in a carved wooden doorway beneath stylized Tamil title script."
     },
     {
         "id": "p1417",
-        "title": "Tamil 026 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 026 – Maestro Ilaiyaraaja Crimson Parchment Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-026.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-026.webp"
+        "description": "Torn scarlet parchment portrait honoring music legend Ilaiyaraaja in white shawl and headphones with his handwritten Tamil autograph.",
+        "label": "tamil-026.webp",
+        "seoTitle": "Maestro Ilaiyaraaja Crimson Torn Parchment Signature Poster",
+        "metaDescription": "Warm sepia portrait of composer Ilaiyaraaja in headphones on torn scarlet parchment signed with his Tamil autograph.",
+        "seoAltText": "Torn deep-crimson parchment sheet pinned over dark timber boards presenting a sepia painting of composer Ilaiyaraaja wearing studio headphones, rudraksha beads, and white shawl with eyes closed and hand on his cheek below gold MAESTRO lettering and his Tamil signature."
     },
     {
         "id": "p1418",
-        "title": "Tamil 027 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 027 – Sarpatta Parambarai Kabilan Comeback Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-027.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-027.webp"
+        "description": "Stark matte-black monochrome ring art capturing victorious Kabilan clenching his gloves in front of huge crimson Comeback headlines.",
+        "label": "tamil-027.webp",
+        "seoTitle": "Sarpatta Parambarai Kabilan Crimson Comeback Ring Poster",
+        "metaDescription": "Dramatic monochrome boxing ring print of Arya standing over his defeated rival in front of towering crimson Comeback lettering.",
+        "seoAltText": "Minimalist black-and-crimson ring art showing shirtless black-and-white Arya as Kabilan in R.K white star boxing shorts flexing his gloved fists above a floored opponent inside ring ropes beneath giant red condensed COMEBACK typography."
     },
     {
         "id": "p1419",
-        "title": "Tamil 028 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 028 – Vaazhai Mari Selvaraj Banana Field Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-028.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-028.webp"
+        "description": "Poetic sky-framed poster depicting four village boys perched amid green banana plantations in Mari Selvaraj's heartfelt drama.",
+        "label": "tamil-028.webp",
+        "seoTitle": "Vaazhai Mari Selvaraj Banana Plantation Sky Art Poster",
+        "metaDescription": "Poetic natural landscape theatrical poster for Mari Selvaraj's Vaazhai featuring four young boys among lush banana fields.",
+        "seoAltText": "Panoramic overcast countryside movie poster for Mari Selvaraj's Vaazhai showing four shirtless young village boys resting atop a dirt mound with a tiffin carrier and puppy amidst endless green plantain fields under white brush Tamil Vaazhai typography."
     },
     {
         "id": "p1420",
-        "title": "Tamil 029 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 029 – Maaveeran Sivakarthikeyan Cobalt Green Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-029.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-029.webp"
+        "description": "Editorial royal-blue-and-lime superhero print blending Sivakarthikeyan's comic stance with hero definitions and Veerame Jayam tagline.",
+        "label": "tamil-029.webp",
+        "seoTitle": "Maaveeran Sivakarthikeyan Hero Definition Neon Art Poster",
+        "metaDescription": "Royal-blue and acid-green graphic print starring Sivakarthikeyan as Maaveeran beside hero typography and Veerame Jayam burst.",
+        "seoAltText": "Retro magazine-grid poster in royal blue and neon lime showcasing high-contrast Sivakarthikeyan clenching his fist below arched MAAVEERAN lettering, framed by Madonne Ashwin credits, dictionary definitions of Hero and Courage, and a spiky VEERAME JAYAM speech burst."
     },
     {
         "id": "p1421",
-        "title": "Tamil 030 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 030 – Leo Parthiban White Shirt Diagonal Art Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-030.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-030.webp"
+        "description": "Fractured amber-and-snow action layout spotlighting Thalapathy Vijay as blood-flecked Parthiban amidst Lokesh Kanagaraj's winter landscape.",
+        "label": "tamil-030.webp",
+        "seoTitle": "Leo Thalapathy Vijay White Shirt Diagonal Split Art Poster",
+        "metaDescription": "Kinetic diagonal slice art starring bearded Thalapathy Vijay in bloodstained white shirt against snowy Leo hills and intense eye crops.",
+        "seoAltText": "Slash-composition sepia action print spotlighting salt-and-pepper bearded Thalapathy Vijay glancing back in a stained white overshirt across snowy Kashmiri hills flanked by intense cropped eye panels and bold slanted WHITE SHIRT MIDDLE AGED MAN typography."
     },
     {
         "id": "p1422",
-        "title": "Tamil 031 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 031 – Sillunu Oru Kaadhal Munbe Vaa Music Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-031.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-031.webp"
+        "description": "Deep burgundy music-player artwork framing Suriya, Jyothika, and Bhumika Chawla inside the Munbe Vaa soundtrack screen.",
+        "label": "tamil-031.webp",
+        "seoTitle": "Sillunu Oru Kaadhal Munbe Vaa Suriya Music Card Poster",
+        "metaDescription": "Spotify-card soundtrack print for Munbe Vaa highlighting Suriya in red hoodie beside Jyothika and Bhumika Chawla.",
+        "seoAltText": "Burgundy streaming-card layout reading Munbe Vaa Naresh Iyer Shreya Ghoshal below the golden album cover of Sillunu Oru Kaadhal displaying Suriya in a red A-71 hoodie flanked by Bhumika Chawla at a vintage microphone and smiling Jyothika."
     },
     {
         "id": "p1423",
-        "title": "Tamil 032 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 032 – Meiyazhagan Karthi Arvind Swamy Bicycle Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-032.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-032.webp"
+        "description": "Lantern-lit nocturnal friendship print uniting Karthi and Arvind Swamy beside a classic Raleigh bicycle in C. Prem Kumar's Meiyazhagan.",
+        "label": "tamil-032.webp",
+        "seoTitle": "Meiyazhagan Karthi Arvind Swamy Raleigh Bicycle Art Poster",
+        "metaDescription": "Warm lantern-lit Meiyazhagan poster featuring Karthi and Arvind Swamy chatting beside an antique black Raleigh bicycle.",
+        "seoAltText": "Warm amber nocturnal poster for C. Prem Kumar's Meiyazhagan centering a vintage black Raleigh bicycle with cursive cream Meiyazhagan script across the frame, pairing Karthi in a green tee and veshti with Arvind Swamy seated over a glowing kerosene lantern below silhouette shoulders."
     },
     {
         "id": "p1424",
-        "title": "Tamil 033 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 033 – Pudhupettai Kokki Kumar Gangster Art Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-033.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-033.webp"
+        "description": "Sunbaked ochre underworld tribute picturing Dhanush in dark sunglasses slumped in a plastic chair before his ruthless Pudhupettai crew.",
+        "label": "tamil-033.webp",
+        "seoTitle": "Pudhupettai Kokki Kumar Dhanush Ochre Gangster Art Poster",
+        "metaDescription": "Gritty ochre gangster collector print starring Dhanush as Kokki Kumar lounging surrounded by his fierce Pudhupettai gang.",
+        "seoAltText": "Sepia-ochre gangster artwork for Selvaraghavan's Pudhupettai capturing sunglasses-wearing Dhanush reclining in a plastic chair surrounded by six looming gang members beneath painted brown-and-white KOKKI KUMAR lettering and Tamil Pudhupettai title text."
     },
     {
         "id": "p1425",
-        "title": "Tamil 034 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 034 – Vada Chennai GTA Parody Comic Grid Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-034.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-034.webp"
+        "description": "Roughened crimson comic-panel parody remaking Vetri Maaran's Vada Chennai gang sagas in signature Grand Theft Auto cover framing.",
+        "label": "tamil-034.webp",
+        "seoTitle": "Vada Chennai Anbu GTA Parody Crimson Comic Grid Poster",
+        "metaDescription": "Crimson halftone GTA-style parody grid uniting Dhanush and Aishwarya Rajesh inside iconic Vada Chennai underworld panels.",
+        "seoAltText": "Distressed matte-black and red-halftone cover parody framing comic tiles of Dhanush, Aishwarya Rajesh, Samuthirakani, Kishore, and North Madras tenements under iconic stacked grand theft auto and Tamil Vada Chennai title typography with a corner R-star emblem."
     },
     {
         "id": "p1426",
-        "title": "Tamil 035 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 035 – AR Rahman Sunflower Blue Butterflies Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-035.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-035.webp"
+        "description": "Vibrant coral-red pop art portrait presenting monochrome composer A. R. Rahman haloed by a bright yellow sunflower and azure butterflies.",
+        "label": "tamil-035.webp",
+        "seoTitle": "AR Rahman Coral Pop Art Sunflower Blue Butterflies Poster",
+        "metaDescription": "Stripped crimson pop portrait of monochrome AR Rahman framed by a golden sunflower halo and iridescent blue Morpho butterflies.",
+        "seoAltText": "Bright coral-pink minimalist portrait presenting a black-and-white smiling A. R. Rahman standing with crossed arms in a striped white kurta centered over a glowing yellow sunflower surrounded by six iridescent blue Morpho butterflies."
     },
     {
         "id": "p1427",
-        "title": "Tamil 036 Minimalist Tamil Poster – Premium Matte Finish",
+        "title": "Tamil 036 – Rajinikanth Chumma Pannu Acid Yellow Poster",
         "category": "Tamil",
         "basePrice": 49,
         "image": "/assets/tamil/tamil-036.webp",
-        "description": "Level up your space with this premium tamil wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "tamil-036.webp"
+        "description": "Sharp acid-yellow sneaker-parody graphic pairing denim-clad Superstar Rajinikanth on his bike with bold Tamil Chumma Pannu Swoosh typography.",
+        "label": "tamil-036.webp",
+        "seoTitle": "Rajinikanth Chumma Pannu Acid Yellow Parody Art Poster",
+        "metaDescription": "Acid-yellow retro graphic parody pairing Rajinikanth on a motorcycle with a bold Swoosh and Tamil Chumma Pannu lettering.",
+        "seoAltText": "Acid-yellow and matte-black parody print picturing sunglass-wearing Rajinikanth in a denim jacket leaning over a classic round-headlight motorcycle behind a massive black swoosh and diagonal white Tamil Chumma Pannu lettering alongside JUST DO IT corner text."
     },
     {
         "id": "p1428",
