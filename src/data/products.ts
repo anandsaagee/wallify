@@ -19278,183 +19278,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p1204",
-        "title": "Quotes 042 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 042 – Deadpool Chimichangas City Night Art Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-042.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-042.webp"
+        "description": "Irreverent cream-bordered comic sheet starring arms-crossed Deadpool with dual back katanas before midnight city skyscrapers.",
+        "label": "quotes-042.webp",
+        "seoTitle": "Deadpool Ryan Reynolds Chimi Changas City Night Art Poster",
+        "metaDescription": "Cream-bordered Deadpool illustration showing the red-suited antihero arms crossed before a dusk city under bold chimichanga banter.",
+        "seoAltText": "Cream-bordered Deadpool illustration profiling masked Wade Wilson crossing his arms with twin hilted katanas strapped behind his shoulders before illuminated skyscrapers under DEADPOOL lettering and cheeky chimichangas header text."
     },
     {
         "id": "p1205",
-        "title": "Quotes 043 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 043 – Land Rover Defender 110 Gloss Black SUV Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-043.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-043.webp"
+        "description": "Minimalist monochrome studio profile highlighting a stealthy gloss-black Defender 110 over crisp grey typography and engine stats.",
+        "label": "quotes-043.webp",
+        "seoTitle": "Land Rover Defender 110 Gloss Black 5.0L V12 SUV Poster",
+        "metaDescription": "Sleek gray-and-black studio print showcasing the gloss black Land Rover Defender 110 above 518 HP performance specifications.",
+        "seoAltText": "Clean neutral-gray and charcoal automotive spec poster presenting a jet-black Land Rover Defender 110 three-quarter studio stance before giant muted DEFENDER lettering, Land Rover oval badge, and bottom engine figures."
     },
     {
         "id": "p1206",
-        "title": "Quotes 044 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 044 – Whiplash JK Simmons It Gets Easier Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-044.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-044.webp"
+        "description": "Intense black concert-stage portrait capturing conductor Terence Fletcher above inspiring persistence typography Don't give up.",
+        "label": "quotes-044.webp",
+        "seoTitle": "Whiplash JK Simmons Terence Fletcher It Gets Easier Poster",
+        "metaDescription": "Minimalist dark stage print highlighting JK Simmons as Whiplash conductor Terence Fletcher beneath bold it gets easier motivation.",
+        "seoAltText": "Spotlit black conducting scene capturing J. K. Simmons in black short-sleeve tee with expressive conducting hands above music stands beneath large centered white typography reading don't give up, it gets easier."
     },
     {
         "id": "p1207",
-        "title": "Quotes 045 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 045 – Ford GT Sunset Runway One Day Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-045.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-045.webp"
+        "description": "Minimalist dusk airstrip photograph framing a gullwing-open navy Ford GT beside travelers under serene One day make sense type.",
+        "label": "quotes-045.webp",
+        "seoTitle": "Ford GT Sunset Runway One Day Make Sense Quote Poster",
+        "metaDescription": "Contemplative dusk runway print framing a midnight-blue striped Ford GT with open doors under one day it will all make sense text.",
+        "seoAltText": "Pastel twilight airstrip vista looking past the rear runway lights toward a striped navy Ford GT parked with raised dihedral doors and two figures resting beside bold minimalist text one day it will all make sense."
     },
     {
         "id": "p1208",
-        "title": "Quotes 046 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 046 – Samadhanam Kerala Backwaters Peace Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-046.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-046.webp"
+        "description": "Tranquil monsoon river bend fringed with lush palms and lily pads under calm bilingual typography declaring peace is everything.",
+        "label": "quotes-046.webp",
+        "seoTitle": "Samadhanam Peace Is Everything Kerala Backwaters Art Poster",
+        "metaDescription": "Serene overcast Kerala lagoon photograph adorned with bilingual Malayalam typography reading At the end of the day Samadhanam is everything.",
+        "seoAltText": "Quiet emerald Kerala backwater lagoon lined with dense tropical rainforest trees and water lilies reflecting pale overcast sky under clean serif and Malayalam lettering at the end of the day Samadhanam is everything."
     },
     {
         "id": "p1209",
-        "title": "Quotes 047 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 047 – Land Rover Defender Octa Faroe Green Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-047.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-047.webp"
+        "description": "Engineering multi-angle layout displaying the rugged Faroe Green Defender OCTA alongside terrain tread specs and torque metrics.",
+        "label": "quotes-047.webp",
+        "seoTitle": "Land Rover Defender Octa Edition One Faroe Green SUV Poster",
+        "metaDescription": "Charcoal spec sheet highlighting the Faroe Green Land Rover Defender OCTA surrounded by tire tread insets and 4.0-second acceleration telemetry.",
+        "seoAltText": "Muted matte-charcoal specification sheet displaying a Faroe Green Land Rover Defender Octa Edition One surrounded by tire tread, interior, and exhaust detail panels above 467 kW power figures and contour lines."
     },
     {
         "id": "p1210",
-        "title": "Quotes 048 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 048 – Confess Crystal Rose Crimson Y2K Print Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-048.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-048.webp"
+        "description": "Glittering chrome-magenta romance artwork centering a faceted diamond crystal rose inside retro cyber-sparkle grid frames.",
+        "label": "quotes-048.webp",
+        "seoTitle": "Confess Crystal Rose Crimson Y2K Glitter Aesthetic Poster",
+        "metaDescription": "Dreamy deep-rose futuristic graphic centering a faceted glass rose beneath glittering Confess calligraphy and retro pixel stars.",
+        "seoAltText": "Glossy crimson cyber-romantic aesthetic poster framing a sparkling crystal glass rose amid geometric pixel flourishes, sparkles, chrome CONFESS headline script, and romantic silver text headers."
     },
     {
         "id": "p1211",
-        "title": "Quotes 049 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 049 – Lionel Messi Barcelona Marble 10 Collage Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-049.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-049.webp"
+        "description": "Pastel pink marbled tribute uniting Lionel Messi's eras in Barcelona blaugrana stripes with vintage crest, #10 motif, and script.",
+        "label": "quotes-049.webp",
+        "seoTitle": "Lionel Messi Barcelona #10 Marble Collage Swirl Art Poster",
+        "metaDescription": "Swirling rose-ivory collector tribute assembling Lionel Messi's iconic FC Barcelona #10 moments beside handwritten signature art.",
+        "seoAltText": "Pink-and-cream marbled collector art framing multiple dynamic cutouts of Lionel Messi wearing FC Barcelona Unicef and Rakuten #10 jerseys lifting trophies beside burgundy Lionel Messi cursive and gold FCB crest."
     },
     {
         "id": "p1212",
-        "title": "Quotes 050 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 050 – Lotus Purity in Bloom Japanese Floral Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-050.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-050.webp"
+        "description": "Tranquil pastel blush watercolor honoring sacred Nelumbo nucifera lotuses before misty temple pagodas with poetic Japanese haiku.",
+        "label": "quotes-050.webp",
+        "seoTitle": "Lotus Nelumbo Nucifera Botanical Watercolor Japanese Poster",
+        "metaDescription": "Serene pale-blush watercolor lotus poster uniting blooming Nelumbo nucifera pads with peaceful Japanese reflections and pagoda mist.",
+        "seoAltText": "Pastel rose-cream botanical wall print illustrating soft-painted pink lotus flowers, seed pods, and lily pads before a hazy mountain pagoda surrounded by graceful Japanese calligraphy and Purity in Bloom Peace in Heart."
     },
     {
         "id": "p1213",
-        "title": "Quotes 051 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 051 – Mercedes AMG F1 W17 Best Or Nothing Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-051.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-051.webp"
+        "description": "Sleek obsidian-and-Petronas-teal motorsport print showcasing the #12 Mercedes-AMG F1 W17 front wing and full side aerodynamic profile.",
+        "label": "quotes-051.webp",
+        "seoTitle": "Mercedes AMG F1 W17 Kimi Antonelli #12 Silver Era Poster",
+        "metaDescription": "Dark slate and Petronas-teal Formula 1 print featuring the #12 Mercedes-AMG W17 car beneath The Best Or Nothing tagline.",
+        "seoAltText": "Midnight-black and Petronas-teal Formula 1 spec print presenting a front view of the #12 Mercedes-AMG W17 chassis above bold serif Mercedes lettering, full side-profile racer, and The Best Or Nothing motto."
     },
     {
         "id": "p1214",
-        "title": "Quotes 052 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 052 – Pink Martini Cherry Cocktail Bar Art Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-052.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-052.webp"
+        "description": "Chic blush-pink cocktail illustration showcasing two stemmed martini glasses garnished with twin crimson cherries above bold serif type.",
+        "label": "quotes-052.webp",
+        "seoTitle": "Pink Martini Cocktails Cherries Minimalist Bar Art Poster",
+        "metaDescription": "Stylish blush-rose bar print featuring twin chilled martini glasses garnished with skewed red cherries above clean MARTINI lettering.",
+        "seoAltText": "Retro-chic dusty-rose illustration featuring two crystal martini glasses filled with blush rosé cocktail and garnished with skewered red cherries casting diagonal shadows above bold black MARTINI display type."
     },
     {
         "id": "p1215",
-        "title": "Quotes 053 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 053 – Red Dead Redemption II Arthur Morgan Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-053.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-053.webp"
+        "description": "Scarlet western outlaw illustration casting bearded Arthur Morgan aiming his revolver before a yellow halo and Van der Linde riders.",
+        "label": "quotes-053.webp",
+        "seoTitle": "Red Dead Redemption II Arthur Morgan Western Art Poster",
+        "metaDescription": "Gritty crimson-and-gold western cover art starring Arthur Morgan drawing a revolver ahead of silhouetted Red Dead Redemption II riders.",
+        "seoAltText": "Crimson-backed western cover graphic presenting hat-wearing Arthur Morgan aiming a silver revolver above seven silhouetted horseback riders beneath Rockstar Games Presents RED DEAD REDEMPTION II title art."
     },
     {
         "id": "p1216",
-        "title": "Quotes 054 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 054 – Blue Lily Aesthetic Lan Se Editorial Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-054.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-054.webp"
+        "description": "Calming sky-blue floral magazine collage blending speckled cobalt lily blooms, Chinese typography, and reflections on the color blue.",
+        "label": "quotes-054.webp",
+        "seoTitle": "Blue Lily Aesthetics Lan Se Botanical Collage Wall Poster",
+        "metaDescription": "Peaceful slate-blue floral magazine print combining vivid speckled blue lilies, Chinese script, and calming prose on the color blue.",
+        "seoAltText": "Clean periwinkle editorial poster layering cutout BLUE petal lettering, a central vibrant speckled cobalt lily and bud, Chinese Lan Se characters, and peaceful English typography reflecting on the color blue."
     },
     {
         "id": "p1217",
-        "title": "Quotes 055 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 055 – Oru Vattam Koodi Misty Kerala Roof Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-055.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-055.webp"
+        "description": "Dreamy morning mist rising behind rain-washed Kerala clay roof tiles paired with O.N.V. Kurup's beloved nostalgic Malayalam verse.",
+        "label": "quotes-055.webp",
+        "seoTitle": "Oru Vattam Koodi Malayalam Nostalgic Kerala Roof Poster",
+        "metaDescription": "Evocative sunlit-mist Kerala rooftop photograph overlaid with nostalgic Malayalam poetry longing once more for childhood courtyard memories.",
+        "seoAltText": "Soft backlit misty morning view overlooking traditional sloped Kerala red-and-black clay tiled roofs crowned by towering canopy foliage with crisp white Malayalam lettering from Oru Vattam Koodiyen."
     },
     {
         "id": "p1218",
-        "title": "Quotes 056 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 056 – Lionel Messi Argentina Fist Pump Strip Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-056.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-056.webp"
+        "description": "Kinetic celeste-and-white halftone collage spotlighting bearded Argentina captain Lionel Messi raising a triumphant fist pump.",
+        "label": "quotes-056.webp",
+        "seoTitle": "Lionel Messi Argentina Captain Celebration Striped Poster",
+        "metaDescription": "Vibrant sky-blue-and-white comic halftone poster profiling Argentina #10 Lionel Messi lifting a celebratory fist beneath striped lines.",
+        "seoAltText": "Graphic diagonal-striped Argentina collector print centering bearded captain Lionel Messi raising his tattooed right fist in blue-and-white stripes wearing the green armband above corner AFA badge and QR stamp."
     },
     {
         "id": "p1219",
-        "title": "Quotes 057 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 057 – Madhavikkutty Ormakal Grey Portrait Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-057.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-057.webp"
+        "description": "Minimalist silver-grey tribute profiling author Madhavikkutty alongside poignant Malayalam reflections on living through cherished memory.",
+        "label": "quotes-057.webp",
+        "seoTitle": "Madhavikkutty Ormakal Malayalam Memory Quote Art Poster",
+        "metaDescription": "Understated cool-gray Malayalam literature print pairing writer Madhavikkutty's quiet gaze with heartfelt memory prose.",
+        "seoAltText": "Minimalist cool-grey literary print presenting a quiet monochrome portrait of author Madhavikkutty in the lower corner below crisp black Malayalam prose attributed to Madhavikkutty Ormakal."
     },
     {
         "id": "p1220",
-        "title": "Quotes 058 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 058 – Vaikom Muhammad Basheer Poetry Ink Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-058.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-058.webp"
+        "description": "Gentle misty ink portrait of literary legend Vaikom Muhammad Basheer beneath poignant Malayalam poetic dialogue about the red heart flower.",
+        "label": "quotes-058.webp",
+        "seoTitle": "Vaikom Muhammad Basheer Ente Hridayamayirunnu Quote Poster",
+        "metaDescription": "Misty grayscale ink sketch of Vaikom Muhammad Basheer framed beneath soulful Malayalam dialogue ending Ente hridayamayirunnu athu.",
+        "seoAltText": "Dreamy pale misty ink portrait of mustached Malayalam writer Vaikom Muhammad Basheer above smoky wash beneath graceful black and crimson Malayalam dialogue lines ending Ente Hridayamayirunnu Athu."
     },
     {
         "id": "p1221",
-        "title": "Quotes 059 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 059 – Do What Makes You Happy Bubble Pink Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-059.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-059.webp"
+        "description": "Cheerful pastel blush typographic wall art bursting with soft chunky bubble letters cheering Do What Makes You Happy.",
+        "label": "quotes-059.webp",
+        "seoTitle": "Do What Makes You Happy Bubble Pink Wall Quote Art Poster",
+        "metaDescription": "Uplifting monochrome blush-pink wall quote poster displaying chunky cheerful bubble lettering reading Do What Makes You Happy.",
+        "seoAltText": "Minimalist soft pastel-pink typographic print centered with thick joyful dusty-rose bubble lettering reading DO WHAT MAKES YOU HAPPY with tiny subtle drop shadows."
     },
     {
         "id": "p1222",
-        "title": "Quotes 060 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 060 – Land Rover Defender 110 Gallery Framed Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-060.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-060.webp"
+        "description": "Framed gallery studio showcase of the gloss-black Land Rover Defender 110 highlighting SUV proportions and 518 HP stats.",
+        "label": "quotes-060.webp",
+        "seoTitle": "Land Rover Defender 110 Framed Dark Gallery Spec Poster",
+        "metaDescription": "Black gallery-framed studio artwork displaying a gloss black Land Rover Defender 110 with LED halo headlights and engine telemetry.",
+        "seoAltText": "Gallery-bordered neutral studio sheet presenting a jet-black Land Rover Defender 110 SUV framed inside dark bevel trim above bottom spec bar reading 5.0L V12, 518 HP, 625 NM, 240 KMPH, and DEFENDER 110."
     },
     {
         "id": "p1223",
-        "title": "Quotes 061 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 061 – Go With The Flow Whale Tail Ocean Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-061.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-061.webp"
+        "description": "Breezy coastal impasto painting depicting a humpback whale breaching through cerulean ocean waves beneath Go With The Flow text.",
+        "label": "quotes-061.webp",
+        "seoTitle": "Go With The Flow Humpback Whale Tail Ocean Splash Poster",
+        "metaDescription": "Breezy blue-and-sand ocean painting depicting a humpback whale tail surging over white sea spray beside Go With The Flow typography.",
+        "seoAltText": "Textured ocean-blue and pale cream sea painting showcasing a colossal humpback whale fluke rising sharply through foaming surf underneath crisp cerulean sans-serif GO WITH THE FLOW headline typography."
     },
     {
         "id": "p1224",
