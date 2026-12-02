@@ -10398,93 +10398,123 @@ const productsPart1: ProductItem[] = [
 const productsPart2: ProductItem[] = [
     {
         "id": "p463",
-        "title": "Football 001 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 001 – Sergio Ramos 92:48 Real Madrid Collage Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-001.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-001.webp"
+        "description": "Dynamic manga-inspired graphic collage celebrating Sergio Ramos's dramatic 92:48 Real Madrid moment and Champions League triumph.",
+        "label": "football-001.webp",
+        "seoTitle": "Sergio Ramos 92:48 Real Madrid Football Poster",
+        "metaDescription": "Energetic white collage showcasing a Real Madrid captain in his white kit leaping with outstretched arms alongside a trophy celebration sketch.",
+        "seoAltText": "White comic-inspired graphic collage showing bearded Sergio Ramos in a white Fly Emirates Real Madrid home kit leaping joyfully with arms spread wide in front of a Spanish flag. Clock text reading 92:48, a Real Madrid crest, yellow and red cards, signature, jersey number 4, a black-and-white header manga panel, and a Champions League trophy celebration fill the layout above purple SERGIO RAMOS text."
     },
     {
         "id": "p464",
-        "title": "Football 002 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 002 – Cristiano Ronaldo GOAT Grunge Collage Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-002.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-002.webp"
+        "description": "Edgy crimson-and-black grunge collage showcasing Cristiano Ronaldo's iconic Manchester United years.",
+        "label": "football-002.webp",
+        "seoTitle": "Cristiano Ronaldo Manchester United GOAT Poster",
+        "metaDescription": "Gritty red and black grunge collage combining three monochrome portraits of a celebrated wing forward from two classic club eras.",
+        "seoAltText": "Red and charcoal grunge football graphic featuring three high-contrast monochrome cutouts of Cristiano Ronaldo in Manchester United kits: eyes closeup top-left, screaming AIG-era fist pump top-right, and ear-cupping Vodafone-era celebration at the bottom. Bold white typography reads CRISTIANO RONALDO, HATED BY MILLIONS LOVED BY BILLIONS, a six-item trait list, GOAT, and twin goat silhouettes."
     },
     {
         "id": "p465",
-        "title": "Football 003 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 003 – Lionel Messi Calm Before The Storm Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-003.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-003.webp"
+        "description": "Candid training-ground photography capturing Lionel Messi resting serenely on a football during Champions League practice.",
+        "label": "football-003.webp",
+        "seoTitle": "Lionel Messi Champions League Training Poster",
+        "metaDescription": "Muted film-grain pitch photograph of an Argentine forward seated calmly on a patterned football in a purple training bib before kickoff.",
+        "seoAltText": "Grainy green training-pitch photograph topped by bold white uppercase headline CALM BEFORE THE STORM. In side profile, long-haired Lionel Messi wears a purple training bib over a grey top and rests his chin thoughtfully on his hand while seated atop a red-and-white star-patterned football above IMPOSSIBLE IS NOTHING. and a two-line match caption."
     },
     {
         "id": "p466",
-        "title": "Football 004 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 004 – Cristiano Ronaldo CR7 Red Kit Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-004.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-004.webp"
+        "description": "Dramatic black-and-crimson tribute starring Cristiano Ronaldo in his iconic red long-sleeve number 7 shirt.",
+        "label": "football-004.webp",
+        "seoTitle": "Cristiano Ronaldo CR7 Red Jersey Football Poster",
+        "metaDescription": "Bold crimson and charcoal tribute framing a triumphant wing forward in a long-sleeved red jersey ahead of oversized dark red numerals.",
+        "seoAltText": "Crimson and textured black sports collage bordered in warm off-white, crowned by Manchester United, Nike, and AIG emblems above a white cursive autograph and UEFA Champions League logo. Center shows Cristiano Ronaldo in a red long-sleeve Manchester United AIG jersey with arms extended wide in front of huge dark-red letters CR7 and tall black CRISTIANO typography."
     },
     {
         "id": "p467",
-        "title": "Football 005 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 005 – Neymar Jr Five-Club Career Collage Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-005.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-005.webp"
+        "description": "Clean red, navy, and white career montage honoring Neymar Jr's journey across Santos, Barcelona, PSG, Al-Hilal, and Brazil.",
+        "label": "football-005.webp",
+        "seoTitle": "Neymar Jr Barcelona PSG Career Collage Poster",
+        "metaDescription": "Crisp geometric navy, red, and white collage tracing a Brazilian playmaker's spirited goals and celebrations across five club chapters.",
+        "seoAltText": "White-bordered geometric navy-and-red five-panel collage highlighting Brazilian star Neymar Jr across monochrome Santos debut, FC Barcelona, roaring PSG jersey between faded 11 and 10 numerals, blue Al-Hilal shaka gesture, and Santos tongue-out celebration shots. Bottom block reads NEYMAR JR, THE ONE PRINCE LEGEND, career summary text, and four club badges."
     },
     {
         "id": "p468",
-        "title": "Football 006 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 006 – Lionel Messi Argentina World Cup GOAT Collage Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-006.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-006.webp"
+        "description": "Triumphant sky-blue-and-white celebration collage honoring Lionel Messi's World Cup glory with Argentina.",
+        "label": "football-006.webp",
+        "seoTitle": "Lionel Messi Argentina World Cup GOAT Poster",
+        "metaDescription": "Celebratory Argentina montage combining youthful skill on the ball with jubilant golden trophy moments under bold serif lettering.",
+        "seoAltText": "Multi-panel sky-blue and white montage centered around giant black serif typography reading THE GOAT. Youthful long-haired Lionel Messi in Argentina number 10 heading a ball overlaps his bearded self holding the gold FIFA World Cup trophy with winner medal around his neck, surrounded by four World Cup lifting panels and a black-and-white Argentina squad celebration."
     },
     {
         "id": "p469",
-        "title": "Football 007 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 007 – Kaka God of Thunder Real Madrid Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-007.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-007.webp"
+        "description": "Electrifying black-and-gold graphic portrait spotlighting Brazilian legend Kaka in his classic Real Madrid kit.",
+        "label": "football-007.webp",
+        "seoTitle": "Kaka Real Madrid God of Thunder Football Poster",
+        "metaDescription": "Dark textured graphic artwork pairing a gold-toned upward portrait with a full-length sprint pose in crisp white club kit.",
+        "seoAltText": "Charcoal star-spangled graphic artwork reading RICARDO IZECSON DOS SANTOS LEITE KAKA above a golden lightning-veined square framing a shouting upward bust portrait of Kaka. Overlapping right shows full-length Kaka sprinting forward in a white Fly Emirates Real Madrid kit above GOD OF THUNDER and Spanish-Portuguese side text."
     },
     {
         "id": "p470",
-        "title": "Football 008 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 008 – Cristiano Ronaldo Carved Infographic & Trophies Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-008.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-008.webp"
+        "description": "Detailed monochrome engraving and gold foil career infographic showcasing Cristiano Ronaldo's milestones and silverware.",
+        "label": "football-008.webp",
+        "seoTitle": "Cristiano Ronaldo CR7 Career Infographic Poster",
+        "metaDescription": "Cream etched-style career chart combining an arms-crossed Portugal captain portrait with ornate silver-and-gold trophies and stats.",
+        "seoAltText": "Cream parchment infographic topped by a gold crown and CRISTIANO RONALDO THE LEGEND. THE STANDARD. Etched-style monochrome portrait shows Ronaldo in Portugal number 7 jersey and RESPECT armband with arms folded inside geometric circles above an ornate pile of Ballon d'Ors and European trophies around a CR7 emblem, flanked by career stats, club badges, quotes, and records."
     },
     {
         "id": "p471",
-        "title": "Football 009 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 009 – Neymar Monochrome Vintage Leap Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-009.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-009.webp"
+        "description": "Minimalist off-white screenprint capturing Neymar Jr leaping in victory beneath classic brush script.",
+        "label": "football-009.webp",
+        "seoTitle": "Neymar Jr Minimalist Cream Print Wall Poster",
+        "metaDescription": "Clean vintage off-white art print showing an airborne number 11 playmaker celebrating from behind under bold curved brush script.",
+        "seoAltText": "Warm off-white vintage screenprint topped by large sweeping charcoal brush lettering reading Neymar. Against a faint grey halftone square, a back-view illustration shows Neymar Jr wearing a number 11 shirt jumping joyfully mid-air with fist raised, paired below with career trophy counts and a brief biography paragraph."
     },
     {
         "id": "p472",
-        "title": "Football 010 Minimalist Football Poster – Premium Matte Finish",
+        "title": "Football 010 – Lionel Messi Blue Denim Argentina 10 Poster",
         "category": "Football",
         "basePrice": 49,
         "image": "/assets/football/football-010.webp",
-        "description": "Level up your space with this premium football wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "football-010.webp"
+        "description": "Textured blue denim collage showcasing young long-haired Lionel Messi balancing a ball in Argentina gear.",
+        "label": "football-010.webp",
+        "seoTitle": "Lionel Messi Argentina 10 Denim Art Poster",
+        "metaDescription": "Rich indigo denim-textured collage displaying three championship stars, signature script, and a young playmaker balancing a ball on his brow.",
+        "seoAltText": "Indigo ribbed denim-textured graphic poster accented with torn off-white paper edges, an Argentine flag, three gold stars, and an Adidas logo. Left column stacks LIO NEL MESSI over a Spanish biography paragraph and cream numeral 10, while right cutout shows long-haired young Lionel Messi in an Argentina tracksuit balancing a yellow-and-white football on his forehead beneath a faint silver signature."
     },
     {
         "id": "p473",
