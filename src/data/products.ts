@@ -12963,93 +12963,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p748",
-        "title": "Mollywood 012 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "P. Padmarajan – Violet Split-Mind Collage Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-012.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-012.webp"
+        "description": "Surreal purple halftone poster revealing classic film scenes inside P. Padmarajan's mind.",
+        "label": "mollywood-012.webp",
+        "seoTitle": "P. Padmarajan Split Mind Purple Cinema Poster",
+        "metaDescription": "Vibrant violet halftone tribute to auteur P. Padmarajan showing a torn forehead cutout filled with iconic Malayalam film characters.",
+        "seoAltText": "Vibrant purple halftone-dotted collage framing monochrome P. Padmarajan in front of a bright crimson circle and faint purple script. A jagged white horizontal paper tear across his forehead reveals a panorama of memorable Malayalam film stars from his classics including Mohanlal, Nitish Bharadwaj, Suparna Anand, Thilakan, and Mammootty."
     },
     {
         "id": "p749",
-        "title": "Mollywood 013 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Madhu – Mint Green Kurta Legend Portrait",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-013.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-013.webp"
+        "description": "Gentle close-up studio portrait honoring veteran Malayalam actor Madhu.",
+        "label": "mollywood-013.webp",
+        "seoTitle": "Madhu Veteran Malayalam Cinema Legend Poster",
+        "metaDescription": "Warm studio close-up portrait honoring evergreen Malayalam actor Madhu wearing a mint-green collared shirt and gentle smile.",
+        "seoAltText": "Soft warm-toned studio portrait honoring veteran Malayalam cinema icon Madhu looking tenderly toward the viewer. With neatly combed silver-streaked hair, full trimmed beard, light mustache, and gentle expression, he wears a crisp pale mint-green button-down collared shirt and gold chain."
     },
     {
         "id": "p750",
-        "title": "Mollywood 014 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "John Abraham – Crimson Disc Director Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-014.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-014.webp"
+        "description": "Bold black-and-crimson minimalist tribute honoring pioneering filmmaker John Abraham.",
+        "label": "mollywood-014.webp",
+        "seoTitle": "John Abraham Malayalam Filmmaker Crimson Poster",
+        "metaDescription": "Black and red-circle graphic tribute poster honoring avant-garde Malayalam director John Abraham laughing joyfully beneath bold calligraphy.",
+        "seoAltText": "Minimalist jet-black graphic tribute poster marked @RED.D.OT top-right, centering a flat vermilion-red disc behind an exuberant monochrome-warm portrait of pioneering Malayalam filmmaker John Abraham. Smiling widely with wild curls, thick moustache, beard, and loose collared shirt, his portrait rests before large distressed cream John lettering."
     },
     {
         "id": "p751",
-        "title": "Mollywood 015 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Rajamanikyam – Bellary Raja Gold Stripes Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-015.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-015.webp"
+        "description": "Bold black-and-gold action collage celebrating Mammootty's mass hit Rajamanikyam.",
+        "label": "mollywood-015.webp",
+        "seoTitle": "Rajamanikyam Mammootty Gold Action Wall Poster",
+        "metaDescription": "Striking black-and-gold tribute poster for Rajamanikyam featuring Mammootty as Bellary Raja in peaked cap, shades, and gold chains.",
+        "seoAltText": "Dramatic black-and-gold striped tribute collage topped by tall yellow block text MAMMOOTTY overlaid in flowing white script reading Raja manikym. Centered in full color, Mammootty as Bellary Raja stands in peaked cap, dark aviators, black kurta, gold necklaces, and walking cane flanked by two monochrome insets."
     },
     {
         "id": "p752",
-        "title": "Mollywood 016 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Beypore Sultan – Vaikom Muhammad Basheer Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-016.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-016.webp"
+        "description": "Editorial collage honoring literary icon Vaikom Muhammad Basheer aboard his boat.",
+        "label": "mollywood-016.webp",
+        "seoTitle": "Beypore Sultan Vaikom Basheer Bougainvillea Poster",
+        "metaDescription": "Mixed-media white crackled collage of Vaikom Muhammad Basheer by his boat with pink bougainvillea blooms and teal BEYPORE SULTAN lettering.",
+        "seoAltText": "Cracked white plaster collage celebrating Malayalam writer Vaikom Muhammad Basheer, graced with bright magenta bougainvillea blossoms top-right and a short biographical blurb top-left. Bold teal geometric display letters spelling BEYPORE SULTAN frame a monochrome profile bust and a bright yellow circle behind Basheer sitting atop a weathered wooden boat."
     },
     {
         "id": "p753",
-        "title": "Mollywood 017 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Mammootty – Grace in Every Era Distressed Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-017.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-017.webp"
+        "description": "Cool distressed parchment tribute celebrating Mammootty's enduring screen charisma.",
+        "label": "mollywood-017.webp",
+        "seoTitle": "Mammootty Grace in Every Era Distressed Poster",
+        "metaDescription": "Distressed off-white poster celebrating Mammootty in tinted sunglasses and sandy casual shirt under bold GRACE IN EVERY ERA typography.",
+        "seoAltText": "Torn-ink bordered vintage parchment poster featuring a five-star graphic, barcode, Malayalam mark MAN, and chunky dark retro lettering reading GRACE IN EVERY ERA. Full-waisted cutout portrays bearded Mammootty in amber-tinted aviators, folded-sleeve tan overshirt, pendant, and light denim with hands casually pocketed."
     },
     {
         "id": "p754",
-        "title": "Mollywood 018 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kammatipaadam – Dulquer & Shaun Pastel Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-018.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-018.webp"
+        "description": "Sunlit watercolor-sky theatrical poster featuring Dulquer Salmaan and Shaun Romy.",
+        "label": "mollywood-018.webp",
+        "seoTitle": "Kammatipaadam Pastel Sky Dulquer Movie Poster",
+        "metaDescription": "Pastel watercolor theatrical poster for Rajeev Ravi's Kammatipaadam pairing smiling Dulquer Salmaan with Shaun Romy on her bicycle.",
+        "seoAltText": "Pastel watercolor-sky theatrical poster for Rajeev Ravi's Malayalam drama Kammatipaadam produced by Prem Menon under Global United Media. In a warm plaid short-sleeve shirt, Dulquer Salmaan smiles broadly beside Shaun Romy in a bright pink salwar and purple dupatta pedaling a basketed bicycle below smoky Malayalam title lettering and MAY RELEASE."
     },
     {
         "id": "p755",
-        "title": "Mollywood 019 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Amal Neerad – Red-Outlined Minimalist Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-019.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-019.webp"
+        "description": "Stark jet-black portrait honoring acclaimed Malayalam director and cinematographer Amal Neerad.",
+        "label": "mollywood-019.webp",
+        "seoTitle": "Amal Neerad Malayalam Director Neon Red Poster",
+        "metaDescription": "Minimalist pitch-black poster outlining bearded director Amal Neerad in neon crimson with chunky black glasses and lit cigarette.",
+        "seoAltText": "Minimalist black-ground portrait tribute to Malayalam director and cinematographer Amal Neerad beneath bold red-shadowed white serif text reading a amal neerad film. Monochrome bust portrait shows him wearing thick square black spectacles, dark salt-and-pepper beard, and a cigarette outlined sharply in solid crimson."
     },
     {
         "id": "p756",
-        "title": "Mollywood 020 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Devadoothan – Midnight Musical Notes Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-020.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-020.webp"
+        "description": "Moody painted artwork starring Mohanlal amidst Carnatic notes from Sibi Malayil's Devadoothan.",
+        "label": "mollywood-020.webp",
+        "seoTitle": "Devadoothan Mohanlal Midnight Musical Poster",
+        "metaDescription": "Deep charcoal painted tribute poster for Sibi Malayil's Devadoothan showing Mohanlal in glasses surrounded by swirling Malayalam music notes.",
+        "seoAltText": "Atmospheric midnight-charcoal painted illustration for Sibi Malayil's musical mystery Devadoothan crediting Raghunath Paleri, Siyad Kokker, and Santhosh Thundiyil. Eyes closed in quiet rapture, long-haired bearded Mohanlal in spectacles and dark jacket stands encircled by faded Malayalam swara syllables above textured Malayalam title script."
     },
     {
         "id": "p757",
-        "title": "Mollywood 021 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vidheyan – Adoor Gopalakrishnan Editorial Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-021.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-021.webp"
+        "description": "Minimalist white-bordered poster honoring Adoor Gopalakrishnan's classic Malayalam drama Vidheyan.",
+        "label": "mollywood-021.webp",
+        "seoTitle": "Vidheyan Adoor Gopalakrishnan Film Card Poster",
+        "metaDescription": "Editorial film card poster for Adoor Gopalakrishnan's Vidheyan showing M.R. Gopakumar as Thommy beneath mounted bull horns with synopsis.",
+        "seoAltText": "Minimalist white-bordered film card for Adoor Gopalakrishnan and Paul Zacharia's 1994 Malayalam classic Vidheyan crediting Mammootty at bottom. Above bold white serif Vidheyan lettering, shirtless M.R. Gopakumar as Thommy wears a thin chain and gazes up under wooden ceiling beams mounted with carved bull horns alongside a printed synopsis."
     },
     {
         "id": "p758",
