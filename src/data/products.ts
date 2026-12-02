@@ -13323,93 +13323,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p789",
-        "title": "Mollywood 053 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Ustad Hotel – Sulaimani Tea Signboard Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-053.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-053.webp"
+        "description": "Charming cobalt-blue poster of Dulquer Salmaan and Thilakan sharing tea in Ustad Hotel.",
+        "label": "mollywood-053.webp",
+        "seoTitle": "Ustad Hotel Dulquer Thilakan Sulaimani Wall Poster",
+        "metaDescription": "Vibrant sky-blue poster for Ustad Hotel showing Dulquer Salmaan and Thilakan holding black tea glasses beneath the painted cafe signboard.",
+        "seoAltText": "Vibrant sky-blue framed art print inspired by the Malayalam culinary drama Ustad Hotel. Beneath a painted yellow-and-green wooden signboard reading Ustad HOTEL with a hanging filament bulb, smiling Dulquer Salmaan in a blue T-shirt and elder Thilakan in a white skullcap and pale pink shirt raise clear glasses of amber Sulaimani tea."
     },
     {
         "id": "p790",
-        "title": "Mollywood 054 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "The Patriarch – Mammootty Monochrome Street Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-054.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-054.webp"
+        "description": "Striking monochrome street portrait of Mammootty accented by bold crimson The Patriarch title.",
+        "label": "mollywood-054.webp",
+        "seoTitle": "The Patriarch Mammootty Street Style Wall Poster",
+        "metaDescription": "Monochrome vintage street poster of Mammootty in crisp white kurta and aviator shades accented by bold red The Patriarch typography.",
+        "seoAltText": "High-contrast monochrome street portrait stamped darshan. at top left, depicting Mammootty wearing dark aviator sunglasses, thick moustache, and an airy white collared kurta standing casually with hands tucked behind against retro commercial signage. Bold vibrant red serif lettering across the bottom declares the patriarch."
     },
     {
         "id": "p791",
-        "title": "Mollywood 055 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Sadakku – Terracotta Dance Halftone Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-055.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-055.webp"
+        "description": "High-energy terracotta halftone print capturing Mohanlal mid-dance under Sadakku text.",
+        "label": "mollywood-055.webp",
+        "seoTitle": "Sadakku Mohanlal Dance Halftone Graphic Poster",
+        "metaDescription": "Lively coral-red halftone poster of smiling Mohanlal in bandana and open white shirt crouching mid-dance over stacked SADAKKU lettering.",
+        "seoAltText": "Distressed coral-red screenprint poster stacked edge-to-edge with eight faded cream rows of bold SADAKKU typography and bottom credit SUBIXTHETIC. Centered in sharp blue-black halftone, a jubilant Mohanlal wearing a knotted bandana, open white shirt, and dark trousers leaps in a wide dance squat with arms raised."
     },
     {
         "id": "p792",
-        "title": "Mollywood 056 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Samrajyam – Split Monochrome Alexander Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-056.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-056.webp"
+        "description": "Crisp half-black, half-paper minimalist gangster artwork of Mammootty as Alexander.",
+        "label": "mollywood-056.webp",
+        "seoTitle": "Samrajyam Alexander Split Black White Wall Poster",
+        "metaDescription": "Bold split-contrast gangster poster of Mammootty as Alexander in dark aviators with crimson MAMMOOTTY AS ALEXANDER and Malayalam lettering.",
+        "seoAltText": "Minimalist folded-paper gangster art poster vertically divided into stark textured white and jet-black halves featuring a crosshatched monochrome illustration of bearded Mammootty in dark aviator sunglasses striding forward. Vivid red typography spells MAMMOOTTY AS ALEXANDER top-left alongside centered crimson Malayalam Samrajyam lettering."
     },
     {
         "id": "p793",
-        "title": "Mollywood 057 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Premam Malare – Music Player Square Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-057.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-057.webp"
+        "description": "Warm cream and burgundy music-player card honoring Vijay Yesudas and Premam's Malare.",
+        "label": "mollywood-057.webp",
+        "seoTitle": "Premam Malare Song Player Nivin Sai Pallavi Poster",
+        "metaDescription": "Music-player UI wall art featuring Nivin Pauly and Sai Pallavi from Premam overlaid with Malare track card by Vijay Yesudas.",
+        "seoAltText": "Rounded cream-bordered square music player poster blending a maroon Spotify-inspired interface for Malare by Vijay Yesudas and Rajesh Murugesan at timestamp 2:40 with a still from Premam. Below the bright yellow play button, Nivin Pauly as George and smiling Sai Pallavi as Malar gently clasp hands together."
     },
     {
         "id": "p794",
-        "title": "Mollywood 058 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kummatty – G. Aravindan Folklore Classic Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-058.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-058.webp"
+        "description": "Atmospheric slate-blue vintage tribute to G. Aravindan's restored Malayalam masterpiece Kummatty.",
+        "label": "mollywood-058.webp",
+        "seoTitle": "Kummatty G. Aravindan Folklore Cinema Wall Poster",
+        "metaDescription": "Minimalist slate-blue cinema tribute poster for G. Aravindan's acclaimed Malayalam folklore film Kummatty with quote by Martin Scorsese.",
+        "seoAltText": "Vertical-scratched vintage slate-blue tribute poster headed KUMMATTY Directed by G. Aravindan. Against a misty gray backdrop, the white-bearded folk bogeyman Kummatty in red dhoti and white shoulder sack extends a staff as a young girl in orange top and yellow skirt watches, accompanied below by an appreciation blurb referencing Martin Scorsese."
     },
     {
         "id": "p795",
-        "title": "Mollywood 059 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Charlie – Ocean Waves & Selfie Yellow Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-059.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-059.webp"
+        "description": "Playful pastel-yellow coastal artwork starring Dulquer Salmaan and Parvathy in Charlie.",
+        "label": "mollywood-059.webp",
+        "seoTitle": "Charlie Ocean Waves Selfie Dulquer Wall Poster",
+        "metaDescription": "Pastel yellow graphic poster for Martin Prakkat's Charlie featuring monochrome Dulquer Salmaan and Parvathy above blue curling ocean waves.",
+        "seoAltText": "Sunny pastel-yellow pop poster crowned by floral-embellished cyan Malayalam typography reading Charlie and two fluttering blue butterflies. Monochrome cutouts of smiling bearded Dulquer Salmaan in white kurta taking a selfie alongside bespectacled Parvathy Thiruvothu rise above bold stylized curling blue sea waves at the base."
     },
     {
         "id": "p796",
-        "title": "Mollywood 060 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kammatipaadam – Ensemble Retro Collage Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-060.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-060.webp"
+        "description": "Energetic cast collage honoring Dulquer Salmaan, Vinayakan, and Manikandan R. Achari.",
+        "label": "mollywood-060.webp",
+        "seoTitle": "Kammatipaadam Dulquer Vinayakan Collage Poster",
+        "metaDescription": "Vintage ensemble collage poster for Rajeev Ravi's Kammatipaadam featuring Dulquer Salmaan, Vinayakan, Manikandan R. Achari, and Shaun Romy.",
+        "seoAltText": "Multi-layered action-drama cast collage for Rajeev Ravi's Malayalam gangster film Kammatipaadam titled in fiery brown Malayalam script across the upper frame. Portraits depict laughing Dulquer Salmaan, Vinayakan holding gold-tooth props, Manikandan R. Achari, Shaun Romy, and supporting friends standing beside vintage motorcycles and a parked car."
     },
     {
         "id": "p797",
-        "title": "Mollywood 061 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kumbalangi Nights – Lagoon Boat Blossom Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-061.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-061.webp"
+        "description": "Scenic backwater poster capturing Fahadh Faasil and Grace Antony from Kumbalangi Nights.",
+        "label": "mollywood-061.webp",
+        "seoTitle": "Kumbalangi Nights Lagoon Boat Malayalam Poster",
+        "metaDescription": "Serene backwater wall poster for Kumbalangi Nights showing Fahadh Faasil rowing Grace Antony beneath bright pink bougainvillea blooms.",
+        "seoAltText": "Bright coastal lagoon theatrical poster framed at the top by blurred magenta bougainvillea flowers over sunlit coconut palms for the Malayalam film Kumbalangi Nights. Fahadh Faasil as Shammi in a striped shirt and shoulder mundu rows a wooden country boat while Grace Antony as Simi in white headscarf cradles a swaddled baby."
     },
     {
         "id": "p798",
-        "title": "Mollywood 062 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Thudarum – Sage Green Splendor Bike Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-062.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-062.webp"
+        "description": "Minimalist sage-green poster for Tharun Moorthy's Thudarum featuring Mohanlal on a Hero Splendor.",
+        "label": "mollywood-062.webp",
+        "seoTitle": "Thudarum Mohanlal Hero Splendor Malayalam Poster",
+        "metaDescription": "Mint-green monochrome graphic poster for Tharun Moorthy's Thudarum showing Mohanlal riding a Hero Splendor motorcycle with a pillion passenger.",
+        "seoAltText": "Clean sage-green graphic movie poster for Tharun Moorthy's Malayalam drama Thudarum produced by M. Ranjith under Rejaputhra and Aashirvad Release credits. Cream Malayalam title lettering crowns a sharp black-and-white cutout of bearded Mohanlal in plaid shirt and white mundu riding a Hero Splendor motorcycle with a curly-haired companion carrying a wrapped bottle behind him."
     },
     {
         "id": "p799",
