@@ -13233,93 +13233,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p779",
-        "title": "Mollywood 043 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Malik – Sulaiman White Kurta Portrait Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-043.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-043.webp"
+        "description": "Regal olive-toned character poster starring Fahadh Faasil as Sulaiman in Malik.",
+        "label": "mollywood-043.webp",
+        "seoTitle": "Malik Fahadh Faasil Crimson Title Wall Poster",
+        "metaDescription": "Moody olive character portrait of bearded Fahadh Faasil in white kurta seated gracefully under bold red brushed malik title lettering.",
+        "seoAltText": "Commanding character portrait poster for the Malayalam crime drama Malik topped by massive brushed crimson lettering reading malik with an extended macron. Seated in an antique carved wooden armchair against a textured dark olive wall, silver-streaked bearded Fahadh Faasil wears a crisp white collared kurta and raises his right hand in thoughtful authority."
     },
     {
         "id": "p780",
-        "title": "Mollywood 044 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Mammootty Villain Arc – Rust Brown Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-044.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-044.webp"
+        "description": "Edgy rust-brown dual portrait celebrating Mammootty's iconic Malayalam antihero roles.",
+        "label": "mollywood-044.webp",
+        "seoTitle": "Mammootty Villain Arc Plaid Antihero Wall Poster",
+        "metaDescription": "Bold rust-brown antihero tribute poster featuring two smoky plaid-shirt portraits of Mammootty under tall cream VILLAIN arc lettering.",
+        "seoAltText": "Deep rust-brown tribute graphic stamped poster peedia at bottom left with towering cream block typography reading MAMMOOTTY'S VILLAIN arc. Two contrasting portraits capture Mammootty in short-sleeve checkered shirts: laughing backwards in a wooden chair with a cigarette and smoke ring in front, and standing sternly behind wearing aviator sunglasses."
     },
     {
         "id": "p781",
-        "title": "Mollywood 045 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Drishyam – Georgekutty Crimson Quote Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-045.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-045.webp"
+        "description": "Minimalist scarlet dialogue poster highlighting Mohanlal's Georgekutty from Drishyam.",
+        "label": "mollywood-045.webp",
+        "seoTitle": "Drishyam Georgekutty Crimson Quote Wall Poster",
+        "metaDescription": "Minimalist crimson poster for Jeethu Joseph's Drishyam pairing Mohanlal as Georgekutty with his iconic Malayalam secret dialogue.",
+        "seoAltText": "Stark minimalist red poster topped by warm beige credits Mohanlal and Jeethu Joseph above the iconic quoted Malayalam dialogue Aa rahasyam ee bhoomiyil randamathoraal ariyilla... Beneath bold beige George Kutty and Drishyam lettering sits a pensive Mohanlal in a striped collared shirt reclining with a lit cigarette."
     },
     {
         "id": "p782",
-        "title": "Mollywood 046 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vaikom Muhammad Basheer – Beypore Halftone Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-046.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-046.webp"
+        "description": "Minimalist crimson sun and halftone tribute celebrating Malayalam writer Vaikom Muhammad Basheer.",
+        "label": "mollywood-046.webp",
+        "seoTitle": "Vaikom Muhammad Basheer Literary Minimalist Poster",
+        "metaDescription": "Cream and crimson sun-disc halftone art print portraying Malayalam literary legend Vaikom Muhammad Basheer writing in his deck chair.",
+        "seoAltText": "Minimalist cream halftone portrait art print featuring faint handwritten Vaikom Muhammad Basheer script and @RED.D.OT mark. Positioned before a stark crimson circle, shirtless bespectacled literary legend Vaikom Muhammad Basheer sits writing thoughtfully in a folding canvas chair beside a small wooden table stacked with manuscript sheets."
     },
     {
         "id": "p783",
-        "title": "Mollywood 047 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Ponman – Basil Joseph Kitchen Sunset Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-047.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-047.webp"
+        "description": "Dramatic dusk-window character poster featuring Basil Joseph for Jothish Shankar's Ponman.",
+        "label": "mollywood-047.webp",
+        "seoTitle": "Ponman Basil Joseph Jothish Shankar Movie Poster",
+        "metaDescription": "Warm dusk-lit theatrical poster for Jothish Shankar's Ponman showing Basil Joseph perched on a rustic kitchen counter cradling cash bundles.",
+        "seoAltText": "Richly detailed theatrical poster for Jothish Shankar's Malayalam film Ponman produced by Ajith Vinayaka Films. Lit by an orange sunset through a grilled window, bearded Basil Joseph sits atop a rustic wooden kitchen hearth in formal grey shirt and trousers with folded cash over his satchel below golden yellow Malayalam-English PonMAN title lettering."
     },
     {
         "id": "p784",
-        "title": "Mollywood 048 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Gen-Z Mohanlal – Retro Striped Cap Pop Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-048.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-048.webp"
+        "description": "Stylish charcoal topographic pop-art print pairing vintage Mohanlal swagger with Gen-Z text.",
+        "label": "mollywood-048.webp",
+        "seoTitle": "Mohanlal Gen Z Talking About You Retro Poster",
+        "metaDescription": "Charcoal line-art pop poster showcasing Mohanlal in vintage baseball cap and striped tank beside clean white GEN-Z talking about you text.",
+        "seoAltText": "Dark slate graphic poster textured with subtle topographic contour lines, crosses, and a faded monochrome portrait of Mohanlal behind the bold white title GEN-Z talking about you. In full color front-right, Mohanlal rests one foot up wearing a red-brimmed navy cap marked A, khaki utility shirt, striped tank tee, and denim shorts while holding a cigarette."
     },
     {
         "id": "p785",
-        "title": "Mollywood 049 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vettam – Thozi Neeyorukkunu Sepia Lyric Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-049.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-049.webp"
+        "description": "Nostalgic warm sepia lyric card starring Dileep and Bhavana from Priyadarshan's Vettam.",
+        "label": "mollywood-049.webp",
+        "seoTitle": "Vettam Thozi Neeyorukkunu Song Malayalam Poster",
+        "metaDescription": "Folded sepia song poster for Vettam pairing Dileep under an umbrella beside smiling Bhavana with Malayalam lyrics of Thozi Neeyorukkunu.",
+        "seoAltText": "Cream-and-sepia folded song tribute poster inspired by Vettam topped by an illustration of Dileep holding an umbrella beside joyful Bhavana in a cream headscarf and patterned dupatta. Malayalam song verse Thozi neeyorukkunu runs below alongside composer credits for Berny-Ignatius, B.R. Prasad, M.G. Sreekumar, and Sujatha Mohan."
     },
     {
         "id": "p786",
-        "title": "Mollywood 050 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Premam – Nalla Neram Lavender Trio Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-050.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-050.webp"
+        "description": "Crisp lavender and monochrome friendship poster starring Nivin Pauly and crew in Premam.",
+        "label": "mollywood-050.webp",
+        "seoTitle": "Premam Nalla Neram Nivin Pauly Friends Poster",
+        "metaDescription": "Purple-toned monochrome friendship poster from Premam featuring Nivin Pauly, Krishna Sankar, and Shabareesh Varma over NALLA NERAM lettering.",
+        "seoAltText": "Bold violet-toned graphic tribute print centered around a crisp white square stacked with tall purple block lettering opening with NALLA NERAM VARUM. In the monochrome foreground from Premam, Nivin Pauly smilingly holds a letter in a striped shirt flanked by Krishna Sankar leaning against a post left and Shabareesh Varma seated on a bicycle right."
     },
     {
         "id": "p787",
-        "title": "Mollywood 051 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Maheshinte Prathikaaram – Barefoot Rain Tree Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-051.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-051.webp"
+        "description": "Iconic barefoot still starring Fahadh Faasil from Dileesh Pothan's Maheshinte Prathikaaram.",
+        "label": "mollywood-051.webp",
+        "seoTitle": "Maheshinte Prathikaaram Barefoot Fahadh Poster",
+        "metaDescription": "Warm sunlit poster for Dileesh Pothan's Maheshinte Prathikaaram showing barefoot Fahadh Faasil under a sweeping rain tree with crew credits.",
+        "seoAltText": "Classic sunlit theatrical poster for Dileesh Pothan's Malayalam comedy-drama Maheshinte Prathikaaram produced by Aashiq Abu under OPM. Barefoot in a white striped polo tee and folded burgundy lungi, Fahadh Faasil gazes serenely up beneath a sprawling green rain tree beside black-burst Malayalam title calligraphy and February 5 release text."
     },
     {
         "id": "p788",
-        "title": "Mollywood 052 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "North 24 Kaatham – Forest Footbridge Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-052.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-052.webp"
+        "description": "Atmospheric outdoor still of Fahadh Faasil crossing a footbridge in North 24 Kaatham.",
+        "label": "mollywood-052.webp",
+        "seoTitle": "North 24 Kaatham Fahadh Faasil Bridge Poster",
+        "metaDescription": "Green forest still poster for North 24 Kaatham showing Fahadh Faasil stepping across a narrow cable footbridge beneath Malayalam typography.",
+        "seoAltText": "Deep forest-green Malayalam road-movie poster for North 24 Kaatham featuring clean white serif NORTH 24 beside bold yellow handwritten Malayalam Kaatham lettering and an ANTO CUTZ credit. Wearing sunglasses, light blue dress shirt, beige trousers, and a black shoulder bag, Fahadh Faasil steps cautiously along a rustic plank bridge while gripping cable handrails."
     },
     {
         "id": "p789",
