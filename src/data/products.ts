@@ -20358,183 +20358,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p1294",
-        "title": "Quotes 132 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 132 – Remember the Lesson Anime Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-132.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-132.webp"
+        "description": "Calm minimalist reflection paired with atmospheric shinobi anime artwork and crisp serif wisdom.",
+        "label": "quotes-132.webp",
+        "seoTitle": "Remember the Lesson Anime Gabimaru Quote Poster",
+        "metaDescription": "Minimalist cream anime quote poster with silver-haired shinobi art and bold serif text reading 'Remember the Lesson, Not the Disappointment.'",
+        "seoAltText": "Warm pale-grey minimalist anime poster depicting a messy white-haired shinobi with one glowing golden eye wearing a dark kimono amid rising wisps beneath centered black serif text reading Remember the Lesson, Not the Disappointment."
     },
     {
         "id": "p1295",
-        "title": "Quotes 133 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 133 – Big Ben Architecture Cobalt Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-133.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-133.webp"
+        "description": "Heritage London architectural blueprint print combining textured cobalt etching with Elizabeth Tower facts.",
+        "label": "quotes-133.webp",
+        "seoTitle": "Big Ben London Architecture Cobalt Print Poster",
+        "metaDescription": "Cobalt-blue halftone travel print of London's Big Ben Elizabeth Tower with historical facts, coordinates, and architectural credits.",
+        "seoAltText": "Cream textured paper architectural poster in rich cobalt blue displaying a halftone low-angle illustration of London's Big Ben clock tower, stacked BIG BEN header, Pugin and Barry credits, coordinates 51.5007 N 0.1245 W, and brief historical notes."
     },
     {
         "id": "p1296",
-        "title": "Quotes 134 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 134 – Kerala Clock Tower Malayalam Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-134.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-134.webp"
+        "description": "Serene optimistic Malayalam wall art pairing traditional Kerala timber architecture with hopeful typography.",
+        "label": "quotes-134.webp",
+        "seoTitle": "Kerala Clock Tower Hope Malayalam Quote Poster",
+        "metaDescription": "Optimistic Malayalam photo poster looking up at a heritage Kerala tiled clock tower against clear teal skies with hopeful Malayalam script.",
+        "seoAltText": "Bright teal-sky photography poster framed from below looking up at a traditional white-and-terracotta Kerala wooden-roofed clock pavilion beneath black Malayalam lettering reading Poyathinekkal ethrayo sundaramanu vannathum varanirikkunnathum."
     },
     {
         "id": "p1297",
-        "title": "Quotes 135 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 135 – Kaadum Malayum Thedi Travel Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-135.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-135.webp"
+        "description": "Soulful Malayalam wanderlust print celebrating foggy Western Ghats mountain trails and quiet solitude.",
+        "label": "quotes-135.webp",
+        "seoTitle": "Kaadum Malayum Thedi Malayalam Mountain Poster",
+        "metaDescription": "Misty mountain travel poster with bold olive Malayalam typography 'Kaadum Malayum Thedi' above a solo hiker in mountain fog.",
+        "seoAltText": "Atmospheric misty highland travel poster showing a lone traveler wearing a patterned red-and-cream woven poncho gazing into cloudy green slopes beneath retro olive-green starred Malayalam title lettering reading Kaadum Malayum Thedi."
     },
     {
         "id": "p1298",
-        "title": "Quotes 136 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 136 – Go The Extra Mile Never Crowded Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-136.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-136.webp"
+        "description": "Bold tangerine silhouette design built to energize workspaces and studios with relentless ambition.",
+        "label": "quotes-136.webp",
+        "seoTitle": "Go The Extra Mile Orange Minimalist Quote Poster",
+        "metaDescription": "Vibrant orange minimalist quote poster featuring a walking shadow silhouette with bold black 'Go The Extra Mile, It's Never Crowded.' type.",
+        "seoAltText": "Electric orange-red gradient motivational print showing a soft blurry human figure silhouette centered with heavy black sans-serif text reading GO THE EXTRA MILE, IT'S NEVER CROWDED. and a small black stick-figure emblem at bottom center."
     },
     {
         "id": "p1299",
-        "title": "Quotes 137 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 137 – Paris Eiffel Tower Terracotta Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-137.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-137.webp"
+        "description": "Warm European vintage illustration showcasing the intricate wrought-iron latticework of Paris's Eiffel Tower.",
+        "label": "quotes-137.webp",
+        "seoTitle": "Paris Eiffel Tower Terracotta Line Art Poster",
+        "metaDescription": "Warm cream and terracotta vintage Paris wall art illustrating the Eiffel Tower from below with refined serif and script typography.",
+        "seoAltText": "Muted cream framed travel illustration drawn in dusty terracotta linework looking upward at the geometric lattice arches of Paris's Eiffel Tower beneath outlined serif header PARIS and delicate cursive Eiffel Tower script."
     },
     {
         "id": "p1300",
-        "title": "Quotes 138 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 138 – Tuna Fresh Raw Marine Graphic Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-138.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-138.webp"
+        "description": "Editorial Japanese-fish-market typography and marine catch telemetry in a cool coastal cobalt palette.",
+        "label": "quotes-138.webp",
+        "seoTitle": "Tuna Raw Graphic Blue Brutalist Kitchen Poster",
+        "metaDescription": "Modern editorial culinary poster showcasing blue halftone Tuna art, raw fillet photo, catch coordinates, weight specs, and retro stamps.",
+        "seoAltText": "Brutalist off-white kitchen art print in ocean-blue halftone showing a textured Pacific tuna fish head, framed sashimi steak inset, barcode with coordinates, weight 3.6 kg specs, arrows, Fresh Raw Perfect tags, and sculptural Tuna display type."
     },
     {
         "id": "p1301",
-        "title": "Quotes 139 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 139 – Rengoku Set Your Heart Ablaze Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-139.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-139.webp"
+        "description": "Iconic Mugen Train inspiration uniting Flame Hashira Kyojuro Rengoku and Tanjiro Kamado at dawn.",
+        "label": "quotes-139.webp",
+        "seoTitle": "Rengoku Tanjiro Set Your Heart Ablaze Poster",
+        "metaDescription": "Touching Demon Slayer sunset poster of Rengoku and Tanjiro with the iconic quote 'Set your heart ablaze. Grit your teeth and look ahead.'",
+        "seoAltText": "Warm sunset field anime illustration from Demon Slayer showing tearful Tanjiro Kamado kneeling before a smiling wounded Kyojuro Rengoku amid glowing embers beneath black serif quote text ending Set your heart ablaze. Grit your teeth and look straight ahead."
     },
     {
         "id": "p1302",
-        "title": "Quotes 140 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 140 – Do Not Sabotage Yourself Freefall Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-140.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-140.webp"
+        "description": "Distressed monochrome self-growth reminder urging courage, mindset resilience, and steady upward flight.",
+        "label": "quotes-140.webp",
+        "seoTitle": "Do Not Sabotage Yourself Retro Freefall Poster",
+        "metaDescription": "Distressed off-white psychological quote poster with halftone freefall figure reading 'Do Not Sabotage Yourself' and 'You Are Your Own Worst Enemy.'",
+        "seoAltText": "Vintage creased cream typography poster in olive-charcoal ink reading DO NOT SABOTAGE YOURSELF over a grainy silhouette falling mid-air, YOU ARE YOUR OWN WORST ENEMY subtitle, and a five-frame filmstrip reading believe in yourself and turn your freefall into flight."
     },
     {
         "id": "p1303",
-        "title": "Quotes 141 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 141 – Arctic Monkeys Snap Out Of It Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-141.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-141.webp"
+        "description": "Electric indie-rock concert aesthetic celebrating Arctic Monkeys' classic AM anthem 'Snap Out of It.'",
+        "label": "quotes-141.webp",
+        "seoTitle": "Arctic Monkeys Snap Out Of It Blue Lyric Poster",
+        "metaDescription": "Dark charcoal indie rock lyric print for Arctic Monkeys' 'Snap Out of It' featuring bold snapping fingers, cyan burst, and AM soundwave.",
+        "seoAltText": "Charcoal-black music poster stamped with chunky white ARCTIC MONKEYS text over a sharp slate-blue starburst and pale blue-lit snapping fingers above the AM waveform line, lyric I WANNA GRAB BOTH YOUR SHOULDERS AND SHAKE, BABY, and SNAP OUT OF IT."
     },
     {
         "id": "p1304",
-        "title": "Quotes 142 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 142 – Auracle Retro Computing Collage Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-142.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-142.webp"
+        "description": "Atmospheric archival collage fusing vintage IBM mainframe listings with classical sculptural textures.",
+        "label": "quotes-142.webp",
+        "seoTitle": "Auracle Retro IBM Code Collage Wall Art Poster",
+        "metaDescription": "Surreal ice-blue typographic art print blending IBM 1401 assembly code sheets, Hashcat logs, halftone sculpture, and Gothic 'Auracle' lettering.",
+        "seoAltText": "Pale blue and white retro-futurist collage poster combining IBM 1401 Autocoder assembly code columns, alpine silhouettes, a dithered neoclassical embrace statue, and bold dark indigo serif lettering reading Auracle."
     },
     {
         "id": "p1305",
-        "title": "Quotes 143 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 143 – Land Rover Defender Solihull Woodcut Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-143.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-143.webp"
+        "description": "Rugged British 4x4 linocut craftsmanship honoring iconic Solihull off-road Defender engineering.",
+        "label": "quotes-143.webp",
+        "seoTitle": "Land Rover Defender Solihull Woodcut 4x4 Poster",
+        "metaDescription": "Intricate black-and-cream linocut Land Rover Defender poster featuring off-road medallions, mud tire emblem, Union Jack, and Solihull heritage.",
+        "seoAltText": "Vintage monochrome woodblock-style Land Rover Defender poster framed with Solihull England banners, top medallions showing off-road trail climbs and a chunky tire, central forest Defender, Union Jack flag, and flaming diff lock shift diagram."
     },
     {
         "id": "p1306",
-        "title": "Quotes 144 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 144 – Fight Club Lost Everything Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-144.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-144.webp"
+        "description": "Cult cinema philosophy from David Fincher's Fight Club rendered on dark atmospheric cinema paper.",
+        "label": "quotes-144.webp",
+        "seoTitle": "Fight Club Tyler Durden Lost Everything Quote Poster",
+        "metaDescription": "Moody Fight Club wall poster starring Brad Pitt and Edward Norton at night with Tyler Durden's iconic 'lost everything' philosophy quote.",
+        "seoAltText": "Dark cinematic Fight Club poster portraying Brad Pitt's Tyler Durden in a crimson leather jacket and Edward Norton's Narrator beneath white quote text reading It's only after we've lost everything that we're free to do anything - Tyler Durden (Fight Club)."
     },
     {
         "id": "p1307",
-        "title": "Quotes 145 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 145 – Vaaranam Aayiram God Replace Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-145.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-145.webp"
+        "description": "Warm Tamil romantic nostalgia from Vaaranam Aayiram pairing Suriya and Priya with uplifting prose.",
+        "label": "quotes-145.webp",
+        "seoTitle": "Vaaranam Aayiram Suriya Priya Tamil Quote Poster",
+        "metaDescription": "Warm terracotta Tamil cinema poster starring Suriya and Divya Spandana from Vaaranam Aayiram paired with an uplifting healing love quote.",
+        "seoAltText": "Rust-terracotta illustrated film quote poster depicting Suriya and Divya Spandana smiling together from Vaaranam Aayiram amid dark pine tree silhouettes beside tall cream display lettering reading WHEN YOU LOSE SOMEONE GOD ALWAYS REPLACE THEM BY BETTER."
     },
     {
         "id": "p1308",
-        "title": "Quotes 146 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 146 – Only Dead Fish Go With The Flow Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-146.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-146.webp"
+        "description": "Punchy independent-mindset wall art for creators, studios, and bold personality spaces.",
+        "label": "quotes-146.webp",
+        "seoTitle": "Only Dead Fish Go With The Flow Ocean Collage Poster",
+        "metaDescription": "Bold textured blue pop-art collage featuring a hand-cut fish illustration and the punchy quote 'Only Dead Fish Go With The Flow' in cream type.",
+        "seoAltText": "Textured ocean-blue collage art print displaying a cut-out metallic golden-olive minnow fish overlaid on swirling ochre spirals and silver starbursts framed by chunky cream lettering reading ONLY DEAD FISH GO WITH THE FLOW."
     },
     {
         "id": "p1309",
-        "title": "Quotes 147 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 147 – Let It Flow Coca-Cola Foam Can Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-147.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-147.webp"
+        "description": "Playful emotional-release typography anchored by an effervescent vintage Coca-Cola can illustration.",
+        "label": "quotes-147.webp",
+        "seoTitle": "Let It Flow Overflowing Coca-Cola Can Art Poster",
+        "metaDescription": "Retro red-and-cream pop-art poster showing a frosty foaming Coca-Cola can bursting below bold brush lettering 'let it flow' and 'suppressing it?'.",
+        "seoAltText": "Cream vintage pop-art poster showing a condensation-covered red Coca-Cola soda can overflowing with golden bubbles underneath bold crimson brush script reading let it flow, tiny sailboat sketch, ingredients watermark, and pill tag asking suppressing it?"
     },
     {
         "id": "p1310",
-        "title": "Quotes 148 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 148 – Max Verstappen Starboy Red Bull F1 Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-148.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-148.webp"
+        "description": "Rebellious F1 street-art energy showcasing #33 Max Verstappen and Oracle Red Bull Racing.",
+        "label": "quotes-148.webp",
+        "seoTitle": "Max Verstappen #33 Starboy Crimson F1 Wall Poster",
+        "metaDescription": "Gritty crimson-and-gold Formula 1 art print showcasing #33 Max Verstappen standing atop his Red Bull Honda car beside vertical 'STARBOY' type.",
+        "seoAltText": "Rotated vertical crimson grunge motorsports illustration depicting helmeted #33 Max Verstappen standing atop his Red Bull Racing Honda Formula 1 car beside bold distressed gold vertical typography reading STARBOY and AKHIRA.AI mark."
     },
     {
         "id": "p1311",
-        "title": "Quotes 149 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 149 – Land Rover Defender OCTA Olive V8 Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-149.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-149.webp"
+        "description": "Flagship V8 ruggedness showcased in matte sage-olive across clean multi-angle studio panels.",
+        "label": "quotes-149.webp",
+        "seoTitle": "Land Rover Defender OCTA Matte Olive V8 Spec Poster",
+        "metaDescription": "Dark charcoal Defender OCTA triptych print spotlighting matte olive bodywork, spare-wheel rear panels, and 386 kW supercharged V8 performance.",
+        "seoAltText": "Matte dark charcoal SUV spec poster presenting a sage-olive Land Rover Defender OCTA three-quarter view beneath three white-framed grille, rear plate 768 KAS, and side-profile panels alongside white Land Rover crest and 5.0L 386kW V8 specs."
     },
     {
         "id": "p1312",
-        "title": "Quotes 150 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 150 – Cristiano Ronaldo Just Do It Again Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-150.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-150.webp"
+        "description": "Relentless Portuguese football legacy celebrating Cristiano Ronaldo's Euro 2024 quest for greatness.",
+        "label": "quotes-150.webp",
+        "seoTitle": "Cristiano Ronaldo Euro 2024 Just Do It Again Poster",
+        "metaDescription": "Electric Portugal Euro 2024 tribute print capturing Cristiano Ronaldo's roaring celebration inside a gold Nike Swoosh with bold 'JUST DO IT. Again'.",
+        "seoAltText": "Deep maroon-navy football poster showcasing Cristiano Ronaldo in his #7 Portugal Euro 2024 jersey shouting with raised fist in front of a sand-gold Swoosh alongside his signature, career bio paragraph, and bold white JUST DO IT. Again slogan."
     },
     {
         "id": "p1313",
-        "title": "Quotes 151 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 151 – Max Verstappen 2021-2024 F1 Champion Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-151.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-151.webp"
+        "description": "Commemorative four-time world champion tribute print celebrating Max Verstappen's Red Bull dynasty.",
+        "label": "quotes-151.webp",
+        "seoTitle": "Max Verstappen 2021-2024 4x World Champion Poster",
+        "metaDescription": "Championship Oracle Red Bull Racing poster honoring Max Verstappen's 2021-2024 Formula 1 titles with triptych portraits and #33 car profile.",
+        "seoAltText": "Deep midnight-blue Formula 1 championship tribute displaying three rounded monochrome portraits of Max Verstappen behind his celebratory helmeted podium pose, side-profile Red Bull RB car, 2021-2024 title dates, and MAX VERSTAPPEN | 33 footer."
     },
     {
         "id": "p1314",
