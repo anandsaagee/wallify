@@ -21078,183 +21078,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p1354",
-        "title": "Quotes 192 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 192 – Charles Leclerc Ferrari No 16 Collage Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-192.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-192.webp"
+        "description": "High-octane Scuderia Ferrari #16 collage capturing Charles Leclerc's race focus, signature helmet, and crimson track presence.",
+        "label": "quotes-192.webp",
+        "seoTitle": "Charles Leclerc #16 Ferrari Helmet & F1 Car Poster",
+        "metaDescription": "Fiery crimson Formula 1 collage featuring Charles Leclerc resting on his #16 Ferrari helmet beside an oversized visor and track car.",
+        "seoAltText": "Red-and-white Formula 1 tribute collage showcasing a giant #16 Santander Bitdefender helmet above a front-on Ferrari #16 Mission Winnow car beside Charles Leclerc leaning arms-crossed beneath silver signature and Ferrari 16 title."
     },
     {
         "id": "p1355",
-        "title": "Quotes 193 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 193 – Mohanlal Shobhana Pranayam Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-193.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-193.webp"
+        "description": "Romantic Malayalam literary print blending classic cinema nostalgia with tender verses from Ithalukal Ezhuthukal.",
+        "label": "quotes-193.webp",
+        "seoTitle": "Mohanlal Shobhana Ithalukal Malayalam Love Poster",
+        "metaDescription": "Minimalist ivory Malayalam romance poster pairing Mohanlal and Shobhana floral artwork with Neville Clitus's timeless poem on love's journey.",
+        "seoAltText": "Off-white Malayalam poetry poster from Ithalukal Ezhuthukal featuring a muted sage-teal hand-drawn floral portrait of Mohanlal and Shobhana beside Malayalam verses by Neville Clitus reflecting on love's unbroken closeness and distance."
     },
     {
         "id": "p1356",
-        "title": "Quotes 194 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 194 – Cristiano Ronaldo CR7 Monochrome Strip Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-194.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-194.webp"
+        "description": "Clean graphic salute to Cristiano Ronaldo's iconic number 7 legacy in classic Old Trafford red and white.",
+        "label": "quotes-194.webp",
+        "seoTitle": "Cristiano Ronaldo #7 Man Utd Retro CR7 Strip Poster",
+        "metaDescription": "Minimalist cream football art featuring Cristiano Ronaldo #7 pointing skyward across crimson Manchester United stripes with CR7 autograph.",
+        "seoAltText": "Minimalist cream football print bisecting a burgundy-to-crimson stripe ribbon where black-and-white halftone Cristiano Ronaldo #7 raises one finger skyward flanked by Man United crest, CR7 autograph, biography note, CRISTIANO, barcode, and Swoosh."
     },
     {
         "id": "p1357",
-        "title": "Quotes 195 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 195 – Bharathiar Anbendru Kottu Murase Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-195.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-195.webp"
+        "description": "Minimalist monochrome homage to Tamil revolutionary poet Subramania Bharathi celebrating universal love.",
+        "label": "quotes-195.webp",
+        "seoTitle": "Bharathiar Tamil Anbendru Kottu Murase Art Poster",
+        "metaDescription": "Clean white minimalist Tamil wall art depicting Mahakavi Bharathiar's fierce brow and curled mustache above 'Anbendru Kottu Murase!' script.",
+        "seoAltText": "Stark minimalist black-on-white silhouette stencil featuring Mahakavi Subramania Bharathiar's intense eyebrows, eyes, and handlebar mustache centered above bold Tamil calligraphy reading Anbendru Kottu Murase!"
     },
     {
         "id": "p1358",
-        "title": "Quotes 196 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 196 – Thalapathy Vijay Success Smile Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-196.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-196.webp"
+        "description": "Unfiltered confidence in black and gold pairing Thalapathy Vijay's warmth with quiet triumph motivation.",
+        "label": "quotes-196.webp",
+        "seoTitle": "Thalapathy Vijay Kill Them With Success Quote Poster",
+        "metaDescription": "Matte black Tamil cinema motivation print pairing Thalapathy Vijay's confident smile with bold gold brush type 'Kill them with your success.'",
+        "seoAltText": "Matte jet-black portrait quote print depicting bearded Thalapathy Vijay smiling in a tailored suit with hand on chest above brushed metallic-gold lettering reading KILL THEM WITH YOUR SUCCESS AND BURY THEM WITH YOUR SMILE."
     },
     {
         "id": "p1359",
-        "title": "Quotes 197 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 197 – Luffy Infinite Chances One Piece Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-197.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-197.webp"
+        "description": "Boundless Straw Hat optimism reminding dreamers everywhere that endless possibilities await.",
+        "label": "quotes-197.webp",
+        "seoTitle": "Monkey D Luffy Infinite Chances One Piece Poster",
+        "metaDescription": "Minimalist off-white One Piece anime quote poster featuring Monkey D. Luffy raising his straw hat beneath bold 'Infinite Chances' lettering.",
+        "seoAltText": "Clean off-white anime motivation poster displaying smiling One Piece captain Monkey D. Luffy in red cardigan and navy cloak raising his straw hat under bold black serif type reading As long as you are alive, there are INFINITE CHANCES."
     },
     {
         "id": "p1360",
-        "title": "Quotes 198 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 198 – Charles Leclerc Ferrari SF-25 Red Wordmark Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-198.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-198.webp"
+        "description": "High-contrast crimson-on-white Ferrari studio print highlighting aerodynamic craft and #16 racing lineage.",
+        "label": "quotes-198.webp",
+        "seoTitle": "Ferrari #16 Leclerc Red Wordmark Marlboro F1 Poster",
+        "metaDescription": "Crisp white Formula 1 side profile showcasing Charles Leclerc's #16 Ferrari over bold red FERRARI lettering with Prancing Horse & Marlboro crests.",
+        "seoAltText": "Rotated vertical white Formula 1 studio poster showcasing #16 Scuderia Ferrari race car superimposed on bold red FERRARI letters, Charles Leclerc #16 signature top-left, black Prancing Horse seal, and Marlboro crest."
     },
     {
         "id": "p1361",
-        "title": "Quotes 199 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 199 – Dulquer Salmaan Die With Memories Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-199.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-199.webp"
+        "description": "Sunlit Kerala cinema wanderlust print inspired by Dulquer Salmaan's carefree spirit in bold ochre.",
+        "label": "quotes-199.webp",
+        "seoTitle": "Dulquer Salmaan Die With Memories Retro Yellow Poster",
+        "metaDescription": "Warm saffron halftone Malayalam cinema wall art starring Dulquer Salmaan raising his thumb below bold 'Die with memories not by dreams.' type.",
+        "seoAltText": "Warm amber-yellow rounded-frame pop-art print showing bearded Dulquer Salmaan in patterned attire giving a joyful thumbs-up beneath burnt-orange stacked typography reading DIE WITH MEMORIES NOT BY DREAMS."
     },
     {
         "id": "p1362",
-        "title": "Quotes 200 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 200 – Lewis Hamilton Mercedes W11 Champion Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-200.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-200.webp"
+        "description": "Sleek Petronas-teal Formula 1 tribute honoring Lewis Hamilton's dominant championship era with Mercedes.",
+        "label": "quotes-200.webp",
+        "seoTitle": "Lewis Hamilton Mercedes W11 2014-2020 Dominance Poster",
+        "metaDescription": "Moody teal championship F1 tribute uniting Lewis Hamilton's black Mercedes Petronas helmet with the W11 car and 2014-2020 title years.",
+        "seoAltText": "Dark slate-and-teal championship Formula 1 poster showcasing Lewis Hamilton in his black Monster Petronas helmet over silver MERCEDES typography, black W11 side-profile race car, 2014-2020 dates, W11 monogram, and Crafted for dominance tagline."
     },
     {
         "id": "p1363",
-        "title": "Quotes 201 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 201 – Land Rover Defender OCTA 626 HP Stance Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-201.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-201.webp"
+        "description": "Commanding twin-turbo V8 road presence distilled into stark black monochrome and 626 HP specs.",
+        "label": "quotes-201.webp",
+        "seoTitle": "Land Rover Defender OCTA Edition One 626 HP Poster",
+        "metaDescription": "Bold charcoal SUV wall print showcasing a menacing black Land Rover Defender OCTA head-on before monumental white lettering and 626 HP specs.",
+        "seoAltText": "Deep charcoal-black studio SUV print centered on a menacing gloss-black Land Rover Defender OCTA Edition One facing head-on under tall cream DEFENDER title, white OCTA mark, and 626 HP 750 Nm 0-100 in 4.0s caption."
     },
     {
         "id": "p1364",
-        "title": "Quotes 202 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 202 – Retro Pontiac GTO Burgundy Vertical Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-202.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-202.webp"
+        "description": "Bold mid-century automotive illustration honoring classic American muscle tail styling in rich burgundy.",
+        "label": "quotes-202.webp",
+        "seoTitle": "Retro Pontiac GTO Classic Burgundy Coupe Art Poster",
+        "metaDescription": "Mid-century burgundy and cream classic car illustration profiling a vintage Pontiac GTO rear stance against stacked 'RETRO' typography.",
+        "seoAltText": "Rotated vertical burgundy and cream vintage muscle car graphic depicting a classic Pontiac GTO rear three-quarter carrying CNV-LUV plate resting beside stacked maroon display letters reading RETRO RETRO RETRO."
     },
     {
         "id": "p1365",
-        "title": "Quotes 203 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 203 – Sam Raimi Spider-Man Crimson Emblem Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-203.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-203.webp"
+        "description": "Minimalist Sam Raimi trilogy tribute spotlighting the iconic metallic spider emblem etched into radial webbing.",
+        "label": "quotes-203.webp",
+        "seoTitle": "Sam Raimi Spider-Man Crimson Web Emblem Poster",
+        "metaDescription": "Bold scarlet superhero art centering Sam Raimi's geometric Spider-Man spider symbol over radial web lines and crisp vintage cream lettering.",
+        "seoAltText": "Deep crimson superhero poster framed with thin cream borders showcasing Sam Raimi's sharp Spider-Man chest emblem over radial dark-red spiderweb geometry above retro cream sans-serif title SPIDER-MAN."
     },
     {
         "id": "p1366",
-        "title": "Quotes 204 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 204 – McLaren MCL39 Orange Brutalist F1 Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-204.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-204.webp"
+        "description": "Edgy duotone motorsport editorial highlighting McLaren's modern Formula 1 MCL39 livery evolution.",
+        "label": "quotes-204.webp",
+        "seoTitle": "McLaren MCL39 Brutalist Duotone Orange F1 Poster",
+        "metaDescription": "Dark slate Formula 1 design pairing duotone papaya-orange panels of the McLaren MCL39 challenger with driver visor eyes and speed manifesto.",
+        "seoAltText": "Charcoal brutalist motorsport poster stacking orange-and-black grainy panels of the McLaren MCL39 Formula 1 car front and nose views beneath echoed MCLAREN header, STRENGTH SPEED CHALLENGE line, helmet eye cutouts, and kiwi emblem."
     },
     {
         "id": "p1367",
-        "title": "Quotes 205 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 205 – Pursuit of Happyness Protect Dream Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-205.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-205.webp"
+        "description": "Timeless cinematic resilience reminding dreamers to guard every ambition against the odds.",
+        "label": "quotes-205.webp",
+        "seoTitle": "Pursuit Of Happyness Will Smith Protect Dream Poster",
+        "metaDescription": "Inspiring cinema frame from The Pursuit of Happyness showing Chris Gardner adjusting his tie beside his son with 'You got a dream, protect it.'",
+        "seoAltText": "Warm backlit film still from The Pursuit of Happyness capturing Chris Gardner and his young son adjusting his dress shirt necktie together above muted golden caption text reading -You got a dream, you gotta protect it."
     },
     {
         "id": "p1368",
-        "title": "Quotes 206 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 206 – Tyler The Creator Call Me If You Get Lost Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-206.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-206.webp"
+        "description": "Bold distressed pink bootleg typography celebrating Tyler, The Creator's adventurous Call Me If You Get Lost era.",
+        "label": "quotes-206.webp",
+        "seoTitle": "Tyler The Creator Call Me If You Get Lost Pink Poster",
+        "metaDescription": "Crumpled pastel pink hip-hop lyric poster centering a cream star emblem stamped with bold black 'CALL ME IF YOU GET LOST' typography.",
+        "seoAltText": "Creased cotton-candy pink concert zine poster centered with a cream five-pointed star behind chunky distressed black capitals reading CALL ME IF YOU GET LOST above small TYLER THE CREATOR footer."
     },
     {
         "id": "p1369",
-        "title": "Quotes 207 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 207 – Sea It Comes In Waves Whale Collage Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-207.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-207.webp"
+        "description": "Dreamy coastal paper collage celebrating healing ocean tides, whales, and serene maritime balance.",
+        "label": "quotes-207.webp",
+        "seoTitle": "Sea It Comes In Waves Coastal Whale Collage Poster",
+        "metaDescription": "Artistic coastal scrapbook collage uniting a breaching humpback whale, diving fluke, white coral, cobalt starfish, and 'It comes in waves.'",
+        "seoAltText": "Mixed-media coastal typography collage headed slate-blue Sea alongside vertical wave-textured strip reading it comes in waves, illustrated humpback whale, diving tail fluke, white coral, cobalt starfish, crashing waves, and ocean reflection text."
     },
     {
         "id": "p1370",
-        "title": "Quotes 208 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 208 – Scuderia Ferrari No 16 Yellow Stripe Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-208.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-208.webp"
+        "description": "Sharp vertical F1 geometry fusing Modena yellow racing stripes with #16 Scuderia Ferrari heritage.",
+        "label": "quotes-208.webp",
+        "seoTitle": "Scuderia Ferrari #16 Leclerc Yellow Red Stripes Poster",
+        "metaDescription": "Sleek white studio F1 print showcasing the #16 Scuderia Ferrari challenger bordered by yellow and crimson stripes with Prancing Horse shield.",
+        "seoAltText": "Rotated vertical white Formula 1 poster showcasing #16 Scuderia Ferrari Santander car in crisp side profile set beside bold yellow and red angled stripes, yellow SF Prancing Horse shield, and SCUDERIA FERRARI FORMULA 1 TEAM badge."
     },
     {
         "id": "p1371",
-        "title": "Quotes 209 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 209 – Argentina 2026 World Cup Champions Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-209.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-209.webp"
+        "description": "High-voltage La Albiceleste tribute uniting Lionel Messi and Argentina's World Cup glory in electric blue.",
+        "label": "quotes-209.webp",
+        "seoTitle": "Argentina La Albiceleste Messi World Cup 2026 Poster",
+        "metaDescription": "Electrifying neon-blue football collage featuring captain Lionel Messi #10, Argentine teammates, and the golden World Cup trophy.",
+        "seoAltText": "Glowing electric-blue tournament collage titled FIFA WORLD CUP 2026 ARGENTINA LA ALBICELESTE centering captain Lionel Messi #10 above the radiant gold World Cup trophy flanked by teammates in striped kits and UNIDOS POR LA GLORIA."
     },
     {
         "id": "p1372",
-        "title": "Quotes 210 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 210 – Lily Stargazer Japanese Botanical Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-210.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-210.webp"
+        "description": "Elegant retro Japanese flora wall art honoring fragrant Stargazer lilies in delicate rose tones.",
+        "label": "quotes-210.webp",
+        "seoTitle": "Pink Stargazer Lily Japanese Botanical Bloom Poster",
+        "metaDescription": "Vintage ivory botanical print framing speckled pink Stargazer lilies, corner tulips, and Japanese floral captions in nostalgic woodblock hues.",
+        "seoAltText": "Warm ivory botanical print framed with rose-pink background block under bold LILY typography showing speckled white-and-magenta Stargazer lilies surrounded by teal leaves, corner tulip motifs, and Japanese kanji annotations."
     },
     {
         "id": "p1373",
-        "title": "Quotes 211 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 211 – A Ayyappan Kadalaass Malayalam Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-211.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-211.webp"
+        "description": "Melancholic Malayalam poetic reflection by legendary bard A. Ayyappan in Kadalaass typography.",
+        "label": "quotes-211.webp",
+        "seoTitle": "A Ayyappan Kadalaass Pranayam Malayalam Poem Poster",
+        "metaDescription": "Quiet blue-grey Malayalam poetry poster by Kadalaass pairing poet A. Ayyappan's portrait with his poignant verse on love and madness.",
+        "seoAltText": "Slate blue-grey Malayalam literary poster from Kadalaass Official showing spectacled mustache-wearing poet A. Ayyappan gazing thoughtfully below white script reading Randil oraalude bhranthu bhedamaakumbol pranayam marikkunnu."
     },
     {
         "id": "p1374",
