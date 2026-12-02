@@ -13158,183 +13158,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p693",
-        "title": "Hollywood 144 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 144 – Deadpool Arms Crossed Night Skyline Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-144.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-144.webp"
+        "description": "Bold crimson-and-black illustration featuring Deadpool folding his arms before city skyscrapers above towering Deadpool lettering.",
+        "label": "hollywood-144.webp",
+        "seoTitle": "Deadpool Ryan Reynolds Katanas Crimson Skyline Poster",
+        "metaDescription": "Comic-inspired crimson-and-charcoal illustration depicting masked Deadpool crossed-armed before city buildings with twin katanas.",
+        "seoAltText": "Cream-bordered red-and-black illustrated movie poster for Deadpool portraying the masked antihero crossing his arms with twin katana handles behind his shoulders against tall night skyscrapers beneath his chimichanga catchphrase and large crimson DEADPOOL title."
     },
     {
         "id": "p694",
-        "title": "Hollywood 145 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 145 – Deadpool Lollipop Pulp Fiction Parody Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-145.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-145.webp"
+        "description": "Playful dime-novel pulp magazine parody picturing Deadpool lounging on a bed with a green lollipop and Desert Eagle.",
+        "label": "hollywood-145.webp",
+        "seoTitle": "Deadpool 10 Cent Pulp Parody Lollipop Lounging Film Poster",
+        "metaDescription": "Cheeky 10-cent magazine parody depicting masked Deadpool lounging with a green lollipop, pistol, and New Mutants comic.",
+        "seoAltText": "Distressed 10-cent pulp magazine cover parody for Deadpool featuring the masked character kicking his boots up on a bed sucking a green lollipop beside a black pistol and vintage comic book below yellow DEADPOOL typography and WINNER SWEETEST ASS 2016 TEEN CHOICE AWARDS."
     },
     {
         "id": "p695",
-        "title": "Hollywood 146 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 146 – Django Unchained Sunset Horsemen Red Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-146.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-146.webp"
+        "description": "Stark folded crimson western silhouette framing Django and Dr. King Schultz riding before a glowing yellow desert sun.",
+        "label": "hollywood-146.webp",
+        "seoTitle": "Django Unchained Tarantino Sunset Horsemen Red Film Poster",
+        "metaDescription": "Minimalist crimson-folded western print framing two mounted riders silhouetted before a glowing yellow sun for Django Unchained.",
+        "seoAltText": "Folded crimson-and-ochre minimalist western poster for Quentin Tarantino's Django Unchained showing two silhouetted riders on horseback facing a radiant golden sunset above cast names FOXX WALTZ DICAPRIO and white DJANGO UNCHAINED lettering."
     },
     {
         "id": "p696",
-        "title": "Hollywood 147 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 147 – Doctor Strange Sanctum Window Crimson Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-147.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-147.webp"
+        "description": "Regal gold-and-scarlet Sanctum Sanctorum key art framing Doctor Strange from behind in his billowing Cloak of Levitation.",
+        "label": "hollywood-147.webp",
+        "seoTitle": "Doctor Strange Sanctum Sanctorum Scarlet Gold Rune Poster",
+        "metaDescription": "Minimalist scarlet-and-gold print framing Doctor Strange standing before the mystical Sanctum Sanctorum window seal.",
+        "seoAltText": "Symmetrical crimson-and-gold fantasy key art for Marvel Studios' Doctor Strange viewing the Sorcerer Supreme from behind with his Cloak of Levitation framing mystical sparks against the circular Sanctum Sanctorum seal and golden DOCTOR STRANGE typography."
     },
     {
         "id": "p697",
-        "title": "Hollywood 148 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 148 – Pablo Escobar El Patron Medellin Collage Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-148.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-148.webp"
+        "description": "Gritty monochrome-and-crimson dossier combining archival mugshots, Colombia map outlines, and El Patrón typography.",
+        "label": "hollywood-148.webp",
+        "seoTitle": "Pablo Escobar El Patron Medellin Mugshot Collage Poster",
+        "metaDescription": "Textured black-and-scarlet crime dossier featuring archival portraits, Colombia outline, and Medellín mugshot of Pablo Escobar.",
+        "seoAltText": "Weathered black-and-crimson editorial crime print topped by red-and-white PABLO ESCOBAR typography framing four red-backed archival portraits—including smoking profile and Carcel Medellin mugshot 128482—with white Colombia outline, EL PATRÓN heading, and bio paragraphs."
     },
     {
         "id": "p698",
-        "title": "Hollywood 149 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 149 – Loki God Of Mischief Sage Variant Collage Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-149.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-149.webp"
+        "description": "Textured sage-green television collage uniting Vote Loki, eye-strip close-ups, and TVA interrogation scenes with Mobius.",
+        "label": "hollywood-149.webp",
+        "seoTitle": "Loki Variant President Horned Crown Mobius TVA Art Poster",
+        "metaDescription": "Grainy sage-green Loki TV montage combining President Loki in golden horns, close-up eyes, and TVA table confrontation.",
+        "seoAltText": "Grainy olive-sage TV series montage for Marvel's Loki displaying horned Tom Hiddleston in campaign pin Vote Loki suit at top behind weathered white LOKI letters, twin eye close-ups, character bio, and bottom TVA conversation across a glowing table orb with Mobius."
     },
     {
         "id": "p699",
-        "title": "Hollywood 150 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 150 – Inception Red Diagonal Five Cast Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-150.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-150.webp"
+        "description": "Bold graphic scarlet-and-halftone movie print dividing Inception's core ensemble across angled comic frames.",
+        "label": "hollywood-150.webp",
+        "seoTitle": "Inception Red Diagonal Five Character Stencil Movie Poster",
+        "metaDescription": "Stark scarlet-and-black halftone print partitioning Leonardo DiCaprio, Cillian Murphy, Marion Cotillard, Tom Hardy, and Arthur.",
+        "seoAltText": "Graphic scarlet, gray, and black angular collage for Christopher Nolan's Inception partitioning five distressed stencil portraits of Leonardo DiCaprio with pistol, Cillian Murphy, Marion Cotillard aiming, Tom Hardy, and Joseph Gordon-Levitt above bold black INCEPTION lettering."
     },
     {
         "id": "p700",
-        "title": "Hollywood 151 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 151 – Godzilla Slate Scales Black Ocean Wave Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-151.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-151.webp"
+        "description": "Detailed charcoal-and-crimson vector print showing heavily armored Godzilla roaring above foaming ocean waves on pitch black.",
+        "label": "hollywood-151.webp",
+        "seoTitle": "Godzilla Pitch Black Ocean Waves Armored Scales Art Poster",
+        "metaDescription": "Pitch-black kaiju vector illustration depicting slate-armored Godzilla roaring with scarlet jaws amid white sea waves.",
+        "seoAltText": "Detailed comic-ink kaiju illustration isolated on deep matte black depicting dark slate-armored Godzilla turned left roaring with fiery crimson interior mouth while stylized turquoise-and-cream ocean waves and smoke swirl around his tail and legs."
     },
     {
         "id": "p701",
-        "title": "Hollywood 152 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 152 – Better Call Saul Payphone Despair Rating Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-152.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-152.webp"
+        "description": "Moody maroon-and-cream television editorial capturing Jimmy McGill hunched over a payphone beside IMDb ratings and series lore.",
+        "label": "hollywood-152.webp",
+        "seoTitle": "Better Call Saul Jimmy McGill Payphone Maroon Cream Poster",
+        "metaDescription": "Crumpled cream-and-burgundy drama print contrasting suited Jimmy McGill at a payphone beneath a looming closeup portrait.",
+        "seoAltText": "Distressed burgundy and wrinkled cream-paper TV poster for Better Call Saul placing suited Jimmy McGill slumped over a public payphone with dangling receiver beneath a towering monochrome closeup of Bob Odenkirk, bold BETTER CALL SAUL type, and IMDb 9.0/10 badge."
     },
     {
         "id": "p702",
-        "title": "Hollywood 153 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 153 – Dark Sulfur Gold Jonas Adam Martha Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-153.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-153.webp"
+        "description": "Eerie charcoal-and-sulfur-gold Winden collage linking young Jonas, Stranger Jonas, scarred Adam, and burning memories.",
+        "label": "hollywood-153.webp",
+        "seoTitle": "Dark Sulfur Gold Jonas Stranger Adam Winden Cast Poster",
+        "metaDescription": "Gold-on-black Dark TV montage connecting yellow-raincoat Jonas Kahnwald with older Stranger Jonas, Adam, and Winden scenes.",
+        "seoAltText": "Atmospheric black-and-sulfur-gold Winden collage for Netflix's Dark topped by gold DARK typography and time-loop quote linking yellow-coated Jonas Kahnwald with bearded adult Jonas and scarred Adam below framed insets of Martha and a silhouetted figure in fire."
     },
     {
         "id": "p703",
-        "title": "Hollywood 154 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 154 – Christopher Nolan IMAX Camera Set Portrait Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-154.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-154.webp"
+        "description": "Crisp behind-the-scenes black-and-white portrait capturing filmmaker Christopher Nolan sighting through a massive IMAX 70mm camera.",
+        "label": "hollywood-154.webp",
+        "seoTitle": "Christopher Nolan Behind The IMAX 70mm Camera Black White",
+        "metaDescription": "Monochrome behind-the-scenes cinema print showing director Christopher Nolan sighting through a large-format IMAX film camera.",
+        "seoAltText": "Sharp black-and-white behind-the-scenes photograph framing director Christopher Nolan in white dress shirt and dark blazer squinting through the eyepiece of a shoulder-free tripod-mounted IMAX film camera while resting his right hand on the tripod controls."
     },
     {
         "id": "p704",
-        "title": "Hollywood 155 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 155 – Game Of Thrones Jon Snow Kill The Boy Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-155.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-155.webp"
+        "description": "Dramatic blood-crimson wall print capturing Jon Snow gripping Longclaw alone before the charging cavalry line.",
+        "label": "hollywood-155.webp",
+        "seoTitle": "Game of Thrones Jon Snow Kill The Boy Battle of Bastards",
+        "metaDescription": "Blood-red siege silhouette showing armored Jon Snow drawing Longclaw amidst planted arrows beneath Maester Aemon's advice.",
+        "seoAltText": "Intense crimson siege poster for Game of Thrones viewing Jon Snow from behind in black quilted armor gripping his drawn sword Longclaw amidst mud-planted feathered arrows while mounted cavalry charge across red mist beneath white text reading KILL THE BOY, AND LET THE MAN BE BORN... JON SNOW."
     },
     {
         "id": "p705",
-        "title": "Hollywood 156 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 156 – Fast And Furious Monochrome Red Cast Grid Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-156.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-156.webp"
+        "description": "High-contrast black-and-crimson multi-panel print uniting Brian, Dom, Mia, and Letty beneath blurred The Fast and the Furious type.",
+        "label": "hollywood-156.webp",
+        "seoTitle": "The Fast and the Furious 2001 Cast Brian Dom Mia Letty",
+        "metaDescription": "Stark monochrome-and-red paneled collage grouping Paul Walker, Vin Diesel, Michelle Rodriguez, and Jordana Brewster.",
+        "seoAltText": "Distressed black-and-red boxed grid for 2001's The Fast and the Furious pairing motion-blurred crimson title lettering with grainy monochrome panels of Paul Walker as Brian O'Conner, Michelle Rodriguez standing center, Jordana Brewster, Vin Diesel in sunglasses, and street race car crops."
     },
     {
         "id": "p706",
-        "title": "Hollywood 157 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 157 – Godzilla Glowing Fire Silhouette Skyline Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-157.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-157.webp"
+        "description": "Minimalist fiery scarlet silhouette depicting Godzilla standing amid burning city ruins with glowing orange jaws and spikes.",
+        "label": "hollywood-157.webp",
+        "seoTitle": "Godzilla Crimson Ember Mouth Burning City Skyline Poster",
+        "metaDescription": "Fiery orange-and-red monster silhouette placing glowing-jaw Godzilla above burning skyscraper ruins under falling ash.",
+        "seoAltText": "Stark minimalist scarlet-and-orange kaiju illustration showing Godzilla's jet-black silhouette roaring upward with glowing white-orange fire in its mouth and pulsing dorsal spine veins over blazing city skyscraper silhouettes beneath slanted sparks."
     },
     {
         "id": "p707",
-        "title": "Hollywood 158 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 158 – Five Feet Apart Theatrical Profiles Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-158.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-158.webp"
+        "description": "Subtle off-white theatrical key art picturing Haley Lu Richardson and Cole Sprouse standing calmly across from each other.",
+        "label": "hollywood-158.webp",
+        "seoTitle": "Five Feet Apart 2019 Theatrical Romantic Drama Poster",
+        "metaDescription": "Clean frosty theatrical poster showing Haley Lu Richardson and Cole Sprouse smiling softly facing each other along a snowy ledge.",
+        "seoAltText": "Official theatrical romantic drama poster for 2019's Five Feet Apart showing Haley Lu Richardson and Cole Sprouse in warm winter knitwear standing in side profile with nasal oxygen cannulas separated by soft white twilight air beneath rose-pink FIVE FEET APART title type."
     },
     {
         "id": "p708",
-        "title": "Hollywood 159 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 159 – The Godfather 1972 Vito Corleone Halftone Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-159.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-159.webp"
+        "description": "Retro cream-and-charcoal diamond halftone portrait honoring Marlon Brando's Don Vito Corleone and 1972's cinema milestone.",
+        "label": "hollywood-159.webp",
+        "seoTitle": "The Godfather 1972 Marlon Brando Cigar Halftone Art Poster",
+        "metaDescription": "Vintage diamond-halftone screenprint portraying Marlon Brando's Vito Corleone holding a cigar beside puppet strings typography.",
+        "seoAltText": "Matte black and cream diamond-halftone portrait poster for 1972's The Godfather showing Marlon Brando as Don Vito Corleone holding a smoking cigar in tuxedo above the crisp white puppet-strings The Godfather logo, red director Francis Ford Coppola credit, and Gordon Willis typography note."
     },
     {
         "id": "p709",
-        "title": "Hollywood 160 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 160 – Harry Potter Half-Blood Prince Golden Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-160.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-160.webp"
+        "description": "Sunlit golden anniversary character poster uniting Harry Potter, Hermione, Ron, and Dumbledore before Hogwarts Castle.",
+        "label": "hollywood-160.webp",
+        "seoTitle": "Harry Potter and the Half-Blood Prince 6 Golden Poster",
+        "metaDescription": "Radiant gold Wizarding World montage uniting Harry Potter, Hermione, and Ron above Dumbledore in the Great Hall and Hogwarts.",
+        "seoAltText": "Glowing amber-gold Wizarding World theatrical poster for Harry Potter and the Half-Blood Prince framing Daniel Radcliffe, Emma Watson, and Rupert Grint beneath Hogwarts spires and flying silhouette above Professor Dumbledore standing before floating candles and giant numeral 6."
     },
     {
         "id": "p710",
-        "title": "Hollywood 161 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 161 – Harry Potter Goblet Of Fire Purple Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-161.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-161.webp"
+        "description": "Twilight-violet Wizarding World key art gathering Harry, Hermione, and Ron before Triwizard dragons and Black Lake merpeople.",
+        "label": "hollywood-161.webp",
+        "seoTitle": "Harry Potter and the Goblet of Fire 4 Purple Movie Poster",
+        "metaDescription": "Violet-toned Wizarding World montage pairing Harry Potter, Hermione, and Ron over merpeople, dragons, and purple numeral 4.",
+        "seoAltText": "Vibrant violet-purple Wizarding World fantasy poster for Harry Potter and the Goblet of Fire featuring Rupert Grint, Emma Watson, and Daniel Radcliffe beneath flying dragons above a Black Lake merperson vignette, Hogwarts lettering, and bright magenta numeral 4."
     },
     {
         "id": "p711",
-        "title": "Hollywood 162 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 162 – Harry Potter Order Of The Phoenix Teal Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-162.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-162.webp"
+        "description": "Cool electric-teal Wizarding World montage presenting wand-raising Harry, Ron, Hermione, Luna Lovegood, and a Thestral.",
+        "label": "hollywood-162.webp",
+        "seoTitle": "Harry Potter Order of the Phoenix 5 Teal Film Poster",
+        "metaDescription": "Frosty teal Wizarding World poster uniting wand-ready Harry Potter, Ron, and Hermione above Luna Lovegood and a Thestral.",
+        "seoAltText": "Icy cyan-and-teal Wizarding World poster for Harry Potter and the Order of the Phoenix starring wand-pointing Daniel Radcliffe beside Rupert Grint and Emma Watson against stormy Hogwarts skies, with Luna Lovegood tending a skeletal Thestral above glowing numeral 5."
     },
     {
         "id": "p712",
-        "title": "Hollywood 163 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 163 – Dhurandhar Aditya Dhar Espionage Thriller Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-163.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-163.webp"
+        "description": "Gritty burnt-orange and ink-black spy thriller print celebrating Aditya Dhar's espionage drama Dhurandhar.",
+        "label": "hollywood-163.webp",
+        "seoTitle": "Dhurandhar Aditya Dhar Orange Ink Espionage Thriller Poster",
+        "metaDescription": "Dark halftone-and-vermilion espionage print framing sunglasses silhouettes and crimson square character panels for Dhurandhar.",
+        "seoAltText": "Black-and-vermilion thriller print for Aditya Dhar's Dhurandhar featuring condensed burnt-orange title lettering above a coarse halftone sunglasses portrait lighting a cigarette, four red-backed ink character boxes, R rating box, and bilingual quote below."
     },
     {
         "id": "p713",
