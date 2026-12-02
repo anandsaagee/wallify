@@ -14943,93 +14943,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p969",
-        "title": "Mollywood 234 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vinodayathra Dileep & Meera Jasmine Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-234.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-234.webp"
+        "description": "Warm romantic comedy-drama poster for Sathyan Anthikad's Malayalam hit Vinodayathra, featuring Dileep and Meera Jasmine.",
+        "label": "mollywood-234.webp",
+        "seoTitle": "Vinodayathra Dileep & Meera Jasmine Movie Poster",
+        "metaDescription": "Warm romantic Vinodayathra Malayalam comedy-drama poster directed by Sathyan Anthikad starring Dileep and Meera Jasmine.",
+        "seoAltText": "Bright soft-lit Malayalam movie poster for Vinodayathra directed by Sathyan Anthikad. Meera Jasmine in a cream lace top and Dileep in a mustard-yellow collared shirt lean close forehead to forehead smiling affectionately, beneath Central Home Entertainment branding and above white tagline text reading life from every angle, bold red Malayalam title lettering Vinodayathra, and DVD Video logos."
     },
     {
         "id": "p970",
-        "title": "Mollywood 235 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "The Gangster Mammootty Red Crosshair Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-235.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-235.webp"
+        "description": "Vintage-styled crimson target poster titled The Gangster, featuring Malayalam megastar Mammootty in white kurta-pajama and classic aviator shades.",
+        "label": "mollywood-235.webp",
+        "seoTitle": "The Gangster Mammootty Red Crosshair Retro Poster",
+        "metaDescription": "Distressed retro crimson poster titled The Gangster featuring Mammootty in white kurta-pajama and dark aviators over a bold target crosshair.",
+        "seoAltText": "Weathered, creased retro crimson poster titled THE GANGSTER in bold yellow serif letters across the top. In the center, a black-and-white halftone Mammootty wearing dark aviator sunglasses, white kurta-pajama, and sandals sits perched on a low concrete wall directly in front of a giant black target crosshair graphic."
     },
     {
         "id": "p971",
-        "title": "Mollywood 236 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "The Goat Life Aadujeevitham Prithviraj Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-236.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-236.webp"
+        "description": "Sweeping desert survival poster for Blessy's Aadujeevitham (The Goat Life), scored by A.R. Rahman and starring Prithviraj Sukumaran as Najeeb.",
+        "label": "mollywood-236.webp",
+        "seoTitle": "The Goat Life Aadujeevitham Prithviraj Poster",
+        "metaDescription": "Sweeping Aadujeevitham The Goat Life poster directed by Blessy showing Prithviraj Sukumaran crossing golden desert dunes with A.R. Rahman music.",
+        "seoAltText": "Minimalist desert survival Malayalam movie poster for The Goat Life (Aadujeevitham) directed by Blessy with music by A.R. Rahman. Gaunt, long-haired Prithviraj Sukumaran in a plaid shirt trudges across vast rippled golden sand dunes leaving footprints behind him, beneath pale sand skies reading The GOATLIFE with a walking silhouette forming the letter I, tagline Every Birth is a Battle, and bottom film credits."
     },
     {
         "id": "p972",
-        "title": "Mollywood 237 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Godfather Dark Crimson Cast Collage Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-237.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-237.webp"
+        "description": "Dramatic dark crimson tribute poster for the Malayalam classic Godfather, uniting N.N. Pillai, Mukesh, Kanaka, Innocent, Thilakan, and Philomina in fiery collage style.",
+        "label": "mollywood-237.webp",
+        "seoTitle": "Godfather Dark Crimson Cast Collage Movie Poster",
+        "metaDescription": "Dramatic dark crimson Godfather Malayalam movie collage poster featuring N.N. Pillai, Mukesh, Kanaka, Innocent, Thilakan & Philomina.",
+        "seoAltText": "Dark black-and-red atmospheric Malayalam movie collage poster for Godfather. A large stern portrait of N.N. Pillai crowns the top above central portraits of Kanaka and Mukesh, surrounded by Innocent, Thilakan, Bheeman Raghu, Siddique, Philomina, a small vintage jeep, and a standing brother lineup above bold white Godfather lettering at the bottom."
     },
     {
         "id": "p973",
-        "title": "Mollywood 238 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Godfather GTA Cover Parody Malayalam Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-238.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-238.webp"
+        "description": "Clever Grand Theft Auto video-game cover parody celebrating Siddique-Lal's Malayalam comedy classic Godfather with comic-styled character panels.",
+        "label": "mollywood-238.webp",
+        "seoTitle": "Godfather GTA Parody Cover Malayalam Art Poster",
+        "metaDescription": "Playful Grand Theft Auto-style Godfather Malayalam parody poster with comic panels of N.N. Pillai, Mukesh, Innocent, Kanaka & Thilakan.",
+        "seoAltText": "Grand Theft Auto PC DVD-ROM parody cover poster for the Malayalam movie Godfather. Comic-illustrated black-bordered grid panels show N.N. Pillai seated in an armchair, Mukesh lighting a cigarette, Innocent wagging a finger, Philomina in a headscarf, Kanaka, and Siddique on a red phone, centered beneath white blocky grand theft auto text, Gothic Godfather lettering, Parental Advisory label, and Rockstar-style R* badge."
     },
     {
         "id": "p974",
-        "title": "Mollywood 239 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Charlie Dulquer Salmaan Woven Hoodie Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-239.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-239.webp"
+        "description": "Joyful cinematic portrait poster from Martin Prakkat's Malayalam adventure-drama Charlie, capturing Dulquer Salmaan beaming in his signature striped hoodie.",
+        "label": "mollywood-239.webp",
+        "seoTitle": "Charlie Dulquer Salmaan Striped Hoodie Poster",
+        "metaDescription": "Joyful Charlie Malayalam movie portrait poster featuring Dulquer Salmaan laughing in his colorful striped hoodie against blue skies.",
+        "seoAltText": "Vibrant outdoor Malayalam cinema portrait from Charlie showing bearded Dulquer Salmaan wearing a colorful woven striped baja hoodie pulled over his head, laughing joyfully with his arm raised against a soft pale blue sky and green trees in the background, with Nedumudi Venu blurred on the far left."
     },
     {
         "id": "p975",
-        "title": "Mollywood 240 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kumbalangi Nights High-Res Purple Card Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-240.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-240.webp"
+        "description": "Crisp monochrome-and-violet poster for Madhu C. Narayanan's Kumbalangi Nights, pairing the porch cast photograph with purple block typography and a Spotify code.",
+        "label": "mollywood-240.webp",
+        "seoTitle": "Kumbalangi Nights Purple Type & Cast Card Poster",
+        "metaDescription": "High-res monochrome Kumbalangi Nights poster framed with purple title typography and Spotify waveform featuring Soubin Shahir with a puppy.",
+        "seoAltText": "High-contrast monochrome Malayalam cinema poster for Kumbalangi Nights featuring a white card inset with purple Spotify waveform and giant purple lettering behind the cast. Soubin Shahir sits center cradling a tiny puppy flanked by Sreenath Bhasi with a soccer ball, Shane Nigam, Mathew Thomas, Anna Ben, Grace Antony, and Jasmine Metivier outside a brick house."
     },
     {
         "id": "p976",
-        "title": "Mollywood 241 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Kumbalangi Nights Crosswalk Crimson Art Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-241.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-241.webp"
+        "description": "Beatles Abbey Road-inspired fan art poster for Kumbalangi Nights, capturing the four brothers crossing giant white lettering on a weathered crimson backdrop.",
+        "label": "mollywood-241.webp",
+        "seoTitle": "Kumbalangi Nights Crosswalk Red Edition Poster",
+        "metaDescription": "Iconic Abbey Road-inspired Kumbalangi Nights poster on crimson red showing Shane Nigam, Sreenath Bhasi, Soubin Shahir & Mathew Thomas.",
+        "seoAltText": "Distressed crimson-red Malayalam movie fan poster for Kumbalangi Nights parodying the Abbey Road album cover. Black-and-white figures of Shane Nigam, Sreenath Bhasi, Soubin Shahir in white mundu, and Mathew Thomas walk single file from left to right across giant white perspective NIGHTS letters casting shadows, backed by stacked bold white KUMBALANGI text."
     },
     {
         "id": "p977",
-        "title": "Mollywood 242 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Ambili Soubin Shahir Bicycle & Floral Fan Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-242.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-242.webp"
+        "description": "Charming illustrated collage poster for the Malayalam feel-good drama Ambili, starring Soubin Shahir alongside Tanvi Ram and Naveen Nazim.",
+        "label": "mollywood-242.webp",
+        "seoTitle": "Ambili Soubin Shahir Floral & Bicycle Art Poster",
+        "metaDescription": "Whimsical Ambili Malayalam movie fan poster featuring Soubin Shahir in a knit beanie beside a vintage bicycle, flowers, and wedding portrait.",
+        "seoAltText": "Cream-toned Malayalam movie collage poster framed in black for Ambili. At top center, smiling Soubin Shahir in a knit pom-pom beanie and sweater vest spreads his arms beside a cartoon teddy bear and vintage black bicycle beneath floral-patterned red AMBILI lettering. At the bottom, bride Tanvi Ram in a white veil and groom Naveen Nazim in a heart-patterned beanie gaze joyfully at each other, framed by pastel hydrangea blooms."
     },
     {
         "id": "p978",
-        "title": "Mollywood 243 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Anuragi Mohanlal & I.V. Sasi Vintage Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-243.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-243.webp"
+        "description": "Authentic vintage black-and-white theatrical poster for I.V. Sasi's 1988 Malayalam romance-drama Anuragi, starring Mohanlal, Ramya Krishnan, and Urvashi.",
+        "label": "mollywood-243.webp",
+        "seoTitle": "Anuragi Mohanlal & Ramya Krishnan Retro Poster",
+        "metaDescription": "Vintage monochrome Anuragi Malayalam drama poster directed by I.V. Sasi featuring Mohanlal, Ramya Krishnan, and Urvashi with theater listings.",
+        "seoAltText": "Retro black-and-white Malayalam movie poster for Anuragi directed by I.V. Sasi with Nostalgic Movie Posters header. On the right, Mohanlal in a dark shirt stands behind Ramya Krishnan in a white blouse and dark skirt while Urvashi sits at bottom left in a white saree; a column of Kerala release theaters sits at mid-left above bold black Malayalam title lettering Anuragi."
     },
     {
         "id": "p979",
