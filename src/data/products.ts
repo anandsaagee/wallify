@@ -12678,183 +12678,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p653",
-        "title": "Hollywood 104 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 104 – Inception Mind Scene Of The Crime Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-104.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-104.webp"
+        "description": "Dramatic crimson-and-sepia print spotlighting Leonardo DiCaprio's Dom Cobb above the full Inception extraction crew and speeding freight train.",
+        "label": "hollywood-104.webp",
+        "seoTitle": "Inception Your Mind Is The Scene Of The Crime Art Poster",
+        "metaDescription": "Retro crimson-and-sepia poster placing Dom Cobb and the dream extraction team beside slanted INCEPTION typography.",
+        "seoAltText": "Retro red-and-charcoal cinema screenprint for Christopher Nolan's Inception topped by Leonardo DiCaprio towering over a flying jet, five vertical face crops, tagline YOUR MIND IS THE SCENE OF THE CRIME, the dream team assembled, slanted INCEPTION letters, and train and Mal vignettes."
     },
     {
         "id": "p654",
-        "title": "Hollywood 105 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 105 – Breaking Bad Yellow Hazmat Masterpiece Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-105.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-105.webp"
+        "description": "Stark charcoal screenprint spotlighting bright-yellow Breaking Bad hazmat suits alongside monochrome portraits of the core cast.",
+        "label": "hollywood-105.webp",
+        "seoTitle": "Breaking Bad Vince Gilligan Yellow Hazmat Cult TV Poster",
+        "metaDescription": "Dark charcoal wall print contrasting bright yellow Breaking Bad hazmat suits with black-and-white lead characters and reviews.",
+        "seoAltText": "Weathered charcoal TV tribute poster by Heypalle Design topped by cream BREAKING BAD block lettering framing yellow-suited Jesse Pinkman and Walter White behind black-and-white standing figures of Gus, Jesse, Walter, and Saul between playful five-star review blurbs and synopsis text."
     },
     {
         "id": "p655",
-        "title": "Hollywood 106 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 106 – Dark Winden Cooling Towers Portal Art Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-106.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-106.webp"
+        "description": "Atmospheric minimalist wall art depicting a falling traveler suspended in Winden's cobalt-blue portal above nuclear cooling towers.",
+        "label": "hollywood-106.webp",
+        "seoTitle": "Dark Netflix Winden Nuclear Portal Triquetra TV Poster",
+        "metaDescription": "Minimalist slate-gray graphic illustrating a falling traveler inside the blue Winden portal above steaming cooling towers.",
+        "seoAltText": "Minimalist slate-gray and black ink graphic for Netflix's Dark picturing a falling silhouette inside a swirling cobalt portal circled by twisted roots, radiation badges, and triquetra symbols above silhouetted forest treetops and steaming nuclear cooling towers, ending with D A R K."
     },
     {
         "id": "p656",
-        "title": "Hollywood 107 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 107 – Inception Cobalt Geometric Cast Wheel Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-107.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-107.webp"
+        "description": "Striking cobalt-blue kaleidoscopic movie print spiraling Christopher Nolan's Inception cast around Dom Cobb's spinning top totem.",
+        "label": "hollywood-107.webp",
+        "seoTitle": "Inception Cobalt Geometric Totem Cast Vortex Film Poster",
+        "metaDescription": "Cobalt-blue spiraling polygon poster revolving cast portraits around Dom Cobb's spinning totem above the falling white van.",
+        "seoAltText": "Cobalt-blue geometric vortex cinema poster for Christopher Nolan's Inception spiraling black-and-white portraits of Leonardo DiCaprio, Joseph Gordon-Levitt, Ellen Page, Tom Hardy, Ken Watanabe, Cillian Murphy, Michael Caine, and Marion Cotillard around a white spinning totem above a falling van."
     },
     {
         "id": "p657",
-        "title": "Hollywood 108 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 108 – Stranger Things Vecnas Curse Red Moon Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-108.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-108.webp"
+        "description": "Vintage cream-and-crimson horror print pairing Season 4 villain Vecna with six framed portraits of Hawkins' bravest kids.",
+        "label": "hollywood-108.webp",
+        "seoTitle": "Stranger Things Vecnas Curse Scarlet Moon Six Kids Poster",
+        "metaDescription": "Retro cream-and-crimson horror print centering Vecna before a red moon framed by Eleven, Max, Will, Mike, Dustin, and Lucas.",
+        "seoAltText": "Cream textured Stranger Things poster centering halftone Vecna raising his clawed left hand before a bright coral circle, flanked by six square monochrome character boxes of Eleven, Will, Mike, Dustin, Lucas, and Max above bold serif VECNA'S CURSE lettering."
     },
     {
         "id": "p658",
-        "title": "Hollywood 109 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 109 – Stranger Things The Gate Never Closed Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-109.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-109.webp"
+        "description": "Antique-gold on black Season 4 tribute pitting Vecna's shadowy tentacles against the united Hawkins party.",
+        "label": "hollywood-109.webp",
+        "seoTitle": "Stranger Things The Gate Is Never Closed Gold Dark Poster",
+        "metaDescription": "Antique-gold on black Season 4 print towering Vecna over Dustin, Will, Eleven, Mike, and Lucas beneath Upside Down lore.",
+        "seoAltText": "Antique beige-and-black distressed Season 4 poster for Stranger Things towering silhouette-veined Vecna overhead before bold NEVER CLOSED typography and Dustin, Will, Eleven, Mike, and Lucas lined along the foreground above tiny cyclist silhouettes."
     },
     {
         "id": "p659",
-        "title": "Hollywood 110 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 110 – Forrest Gump Box Of Chocolates Minimal Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-110.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-110.webp"
+        "description": "Minimalist blush-pink cinema tribute picturing an open chocolate box paired with Forrest Gump's famous proverb.",
+        "label": "hollywood-110.webp",
+        "seoTitle": "Forrest Gump Life Is a Box of Chocolates Pastel Art Poster",
+        "metaDescription": "Pastel pink minimalist poster highlighting an open chocolate assortment above blue FORREST GUMP typography and a floating feather.",
+        "seoAltText": "Textured pastel-pink minimalist cinema print for Robert Zemeckis's Forrest Gump featuring the quote LIFE IS A BOX OF CHOCOLATES... above an open overhead box of assorted chocolate truffles, stacked teal FORREST GUMP lettering, and a small white drifting feather."
     },
     {
         "id": "p660",
-        "title": "Hollywood 111 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 111 – Kaiju Crimson Cyan Fanged Monster Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-111.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-111.webp"
+        "description": "Electric crimson-and-cyan kaiju illustration spotlighting glowing armored monster scales and razor-sharp bioluminescent fangs.",
+        "label": "hollywood-111.webp",
+        "seoTitle": "Kaiju Glowing Cyan Fangs Red Monster Wall Art Poster",
+        "metaDescription": "Fiery orange-and-crimson illustration showcasing an armored sea monster's profile with bioluminescent cyan jaws and Kaiju kanji.",
+        "seoAltText": "Dramatic fiery vermilion-and-orange kaiju side portrait illustrating an armored sea beast with multi-eyed crimson sockets and jagged glowing neon-cyan jaws roaring left above crisp white KAIJU lettering overlaid on painted red kanji characters."
     },
     {
         "id": "p661",
-        "title": "Hollywood 112 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 112 – Stranger Things Upside Down Bikes Flip Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-112.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-112.webp"
+        "description": "Clever folded halftone flip poster mirroring Hawkins bike trails against the eerie teal Demogorgon realm.",
+        "label": "hollywood-112.webp",
+        "seoTitle": "Stranger Things Upside Down Bicycles Demogorgon Art Poster",
+        "metaDescription": "Folded halftone flip print pairing bicycling kids in scarlet woods with an inverted teal Demogorgon in the Upside Down.",
+        "seoAltText": "Creased two-world halftone horror print for Stranger Things pairing shadowed silhouettes of the Hawkins kids biking across a red dusk forest at top with an inverted teal Upside Down forest below where the Demogorgon looms upside down from tangled roots."
     },
     {
         "id": "p662",
-        "title": "Hollywood 113 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 113 – Godzilla King Of The Monsters Atomic Breath Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-113.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-113.webp"
+        "description": "Dramatic turquoise woodcut Titan print depicting Godzilla firing atomic breath skyward toward King Ghidorah, Rodan, and Mothra.",
+        "label": "hollywood-113.webp",
+        "seoTitle": "Godzilla King of the Monsters Atomic Breath Titans Poster",
+        "metaDescription": "Woodcut Titan wall print showing Godzilla blasting blue atomic breath toward Ghidorah flanked by Rodan and Mothra at sea.",
+        "seoAltText": "Detailed woodcut-style Titan screenprint for Godzilla: King of the Monsters showing Godzilla rising from turquoise waves blasting bright cyan atomic fire toward three-headed King Ghidorah before a red sun, flanked by wingbeats of Rodan and Mothra above a skyline."
     },
     {
         "id": "p663",
-        "title": "Hollywood 114 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 114 – Dark Split Timeline Jonas Kahnwald Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-114.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-114.webp"
+        "description": "Symmetrical purple-and-amber wall art splitting teenage and adult Jonas Kahnwald amid the tangled timelines of Netflix's Dark.",
+        "label": "hollywood-114.webp",
+        "seoTitle": "Dark Netflix Split Timeline Jonas Kahnwald Fanart Poster",
+        "metaDescription": "Symmetrical purple-and-amber Dark tribute splitting young yellow-coat Jonas and his older counterpart amid Winden timelines.",
+        "seoAltText": "Symmetrical cosmic purple-and-amber collage poster for Netflix's Dark bisecting teenage Jonas Kahnwald in a yellow raincoat on the left and his older bearded counterpart on the right above smaller Winden character portraits, a lantern-bearing figure, and DARK typography."
     },
     {
         "id": "p664",
-        "title": "Hollywood 115 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 115 – Loki The TVA Is Formidable Comic Panels Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-115.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-115.webp"
+        "description": "Retro comic-panel wall print uniting Loki, Mobius, and Sylvie inside the Time Variance Authority with classic series quotes.",
+        "label": "hollywood-115.webp",
+        "seoTitle": "Loki TVA Glorious Purpose Mobius Sylvie Comic Art Poster",
+        "metaDescription": "Distressed comic-book panel poster featuring Loki seated in the TVA above quotes from both Loki and Sylvie Laufeydottir.",
+        "seoAltText": "Distressed vintage comic-strip print topped by multicolor LOKI lettering featuring Tom Hiddleston seated at a desk inside the TVA beside Hunter B-15, Mobius holding a mug, and Casey above split bottom panels quoting Loki's glorious purpose and Sylvie's philosophy."
     },
     {
         "id": "p665",
-        "title": "Hollywood 116 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 116 – Inception Matte Red Spinning Totem Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-116.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-116.webp"
+        "description": "Bold matte-crimson collector print framing Dom Cobb's inverted metal spinning top beneath towering cream Inception lettering.",
+        "label": "hollywood-116.webp",
+        "seoTitle": "Inception Matte Crimson Inverted Top Minimalist Film Poster",
+        "metaDescription": "Rich matte-crimson cinema print contrasting oversized inverted spinning top iconography with vertical distressed typography.",
+        "seoAltText": "Matte crimson textured cinema poster for Inception centering Dom Cobb's oversized upside-down metal spinning top totem cast in dark shadow beneath tall weathered cream INCEPTION block typography, classic waking quote, and fine Christopher Nolan billing below."
     },
     {
         "id": "p666",
-        "title": "Hollywood 117 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 117 – Lost Oceanic Crash Survivors Silhouette Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-117.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-117.webp"
+        "description": "Sleek minimalist teal silhouette poster honoring Lost with the falling Flight 815 wreckage above its island castaways.",
+        "label": "hollywood-117.webp",
+        "seoTitle": "Lost Oceanic Airplane Crash Cast Silhouette Retro TV Poster",
+        "metaDescription": "Minimalist teal-and-green TV print pairing the falling Oceanic jet trail above a horizon silhouette lineup of Lost survivors.",
+        "seoAltText": "Retro cream-bordered teal-and-forest silhouette print for Lost depicting the burning white exhaust trail of breaking Flight 815 plunging across the sky above a crowd silhouette of island survivors, 4 8 15 16 23 42 digits, a Dharma octagon seal, and 04/08/15 timestamp."
     },
     {
         "id": "p667",
-        "title": "Hollywood 118 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 118 – Amazing Spider-Man #316 Venom McFarlane Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-118.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-118.webp"
+        "description": "Classic 1989 Todd McFarlane comic cover print pitting monstrous Venom against fallen Spider-Man under vivid pink speed lines.",
+        "label": "hollywood-118.webp",
+        "seoTitle": "The Amazing Spider-Man 316 Todd McFarlane Venom Back Cover",
+        "metaDescription": "Classic 1989 Todd McFarlane comic-cover print picturing Venom menacing fallen Spider-Man under bright pink speed-lines.",
+        "seoAltText": "Classic 1989 Todd McFarlane comic-book cover for The Amazing Spider-Man #316 illustrating monstrous black-and-white Venom looming with blood-dripping claws over fallen Spider-Man amidst green crystal rubble under hot-pink speed lines, Marvel corner box, and VENOM IS BACK! badge."
     },
     {
         "id": "p668",
-        "title": "Hollywood 119 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 119 – American Psycho Walking On Sunshine Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-119.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-119.webp"
+        "description": "Sharp cream-and-scarlet editorial print showcasing Christian Bale's Patrick Bateman flanked by iconic thriller stills and quotes.",
+        "label": "hollywood-119.webp",
+        "seoTitle": "American Psycho Walking on Sunshine Six Frame Cult Poster",
+        "metaDescription": "Cream editorial collage pairing Christian Bale in headphones with five scarlet Patrick Bateman thriller vignettes and quotes.",
+        "seoAltText": "Off-white black-bordered editorial cinema poster for American Psycho featuring monochrome Christian Bale wearing headphones at center flanked by five scarlet-backed stills—surgical mask, ax in raincoat, screaming face, grinning suit, and walking trio—with monologue text and I'M WALKING ON SUNSHINE..."
     },
     {
         "id": "p669",
-        "title": "Hollywood 120 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 120 – Avengers Infinity War Mad Titan Comic Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-120.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-120.webp"
+        "description": "Vintage Marvel comic cover homage portraying Thanos raising the gleaming Infinity Gauntlet over Earth's Mightiest Heroes.",
+        "label": "hollywood-120.webp",
+        "seoTitle": "Avengers Infinity War Thanos Gauntlet Retro Comic Poster",
+        "metaDescription": "Retro Marvel comic cover illustrating Thanos raising the Infinity Gauntlet above Captain America, Thor, Widow, and Hulk armor.",
+        "seoAltText": "Aged bronze-age Marvel Comics Group issue 1 cover art for Avengers: Infinity War illustrating roaring purple Thanos raising the gleaming six-stone Infinity Gauntlet above bearded Captain America, Thor, Bruce Banner in Hulkbuster armor, Black Widow, and War Machine."
     },
     {
         "id": "p670",
-        "title": "Hollywood 121 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 121 – Godzilla Blue Atomic Beam Night Skyline Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-121.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-121.webp"
+        "description": "Electric midnight-blue illustration depicting Godzilla unleashing a glowing cyan atomic blast into swirling starry clouds.",
+        "label": "hollywood-121.webp",
+        "seoTitle": "Godzilla Cyan Atomic Breath Starry Night Comic Art Poster",
+        "metaDescription": "Striking midnight-blue illustration capturing Godzilla blasting glowing cyan atomic fire into swirling starry storm clouds.",
+        "seoAltText": "Moody midnight-blue and glowing cyan comic artwork featuring Godzilla silhouetted amid ruined skyscrapers blasting a bright white-blue atomic energy beam high into billowing dark clouds against a starry night sky."
     },
     {
         "id": "p671",
-        "title": "Hollywood 122 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 122 – Avengers Endgame Theatrical Ensemble Movie Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-122.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-122.webp"
+        "description": "Official 2019 theatrical purple-and-gold ensemble wall poster uniting Iron Man, Captain America, Thor, and the Avengers.",
+        "label": "hollywood-122.webp",
+        "seoTitle": "Avengers Endgame Marvel Studios 2019 Theatrical Cast Poster",
+        "metaDescription": "Official cosmic purple theatrical key art uniting Iron Man, Captain America, Thor, Black Widow, and surviving Avengers.",
+        "seoAltText": "Official cosmic purple and violet theatrical poster for Marvel Studios' Avengers: Endgame featuring Robert Downey Jr., Chris Evans, Scarlett Johansson, Chris Hemsworth, Mark Ruffalo, Jeremy Renner, Brie Larson, Paul Rudd, Don Cheadle, Karen Gillan, Danai Gurira, Rocket, and Thanos above metallic title type."
     },
     {
         "id": "p672",
-        "title": "Hollywood 123 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 123 – Captain America Civil War Tyler Stout Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-123.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-123.webp"
+        "description": "Collector Mondo screenprint pitting Captain America's Avengers against Iron Man's faction in intricate comic linework.",
+        "label": "hollywood-123.webp",
+        "seoTitle": "Captain America Civil War Tyler Stout Mondo Screenprint",
+        "metaDescription": "Intricate crimson-and-steel Mondo screenprint illustrating Team Cap clashing with Team Iron Man across bold Civil War type.",
+        "seoAltText": "Intricate Tyler Stout Mondo screenprint illustration for Captain America: Civil War pitting Chris Evans, Falcon, Scarlet Witch, Hawkeye, Winter Soldier, and Ant-Man against Robert Downey Jr., Iron Man, War Machine, Vision, Black Widow, Black Panther, and Spider-Man above steel-and-crimson title typography."
     },
     {
         "id": "p673",
