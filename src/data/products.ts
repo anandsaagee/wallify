@@ -19758,183 +19758,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p1244",
-        "title": "Quotes 082 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 082 – Royal Enfield Malayalam Journey Story Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-082.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-082.webp"
+        "description": "Sunbaked desert tour showcase starring a leather-bagged Royal Enfield motorcycle below soothing Malayalam road-trip prose.",
+        "label": "quotes-082.webp",
+        "seoTitle": "Royal Enfield Motorcycle Malayalam Travel Story Poster",
+        "metaDescription": "Dusty desert motorcycle artwork showcasing a touring Royal Enfield with saddlebags below poetic Malayalam travel lines.",
+        "seoAltText": "Textured ochre-sky desert tour illustration depicting a matte silver Royal Enfield Bullet equipped with brown leather saddlebags below flying birds and cream Malayalam heading Ooro Yaathrayum Ooro Katha Parayunnu."
     },
     {
         "id": "p1245",
-        "title": "Quotes 083 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 083 – Silambarasan Loosu Paiyan Gold Stage Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-083.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-083.webp"
+        "description": "High-energy concert print starring Silambarasan TR performing on stage behind massive golden Loosu Paiyan lyrics.",
+        "label": "quotes-083.webp",
+        "seoTitle": "STR Loosu Paiyan Vallavan Live Stage Yellow Lyrics Poster",
+        "metaDescription": "Warm amber concert tribute spotlighting actor-singer Silambarasan TR dancing live behind stacked golden Vallavan lyric typography.",
+        "seoAltText": "Warm amber creased live-concert artwork showcasing suited Silambarasan TR performing mid-dance amid crowd floodlights under huge bold golden condensed lettering LOOSU PAIYAN UNMELATHAAN LOOSA SUTHURAAN."
     },
     {
         "id": "p1246",
-        "title": "Quotes 084 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 084 – Muhammad Ali Champion Effort Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-084.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-084.webp"
+        "description": "Timeless monochrome training frame of young heavyweight Muhammad Ali beside his enduring mantra on suffering now for glory.",
+        "label": "quotes-084.webp",
+        "seoTitle": "Muhammad Ali Dont Quit Suffer Now Live As Champion Poster",
+        "metaDescription": "Iconic monochrome boxing portrait capturing Muhammad Ali beside his famous championship mindset quote: Don't quit, suffer now.",
+        "seoAltText": "Close-up monochrome side portrait of determined heavyweight boxer Muhammad Ali beside clean bold white typography reading Don't quit. Suffer now and live the rest of your life as a champion."
     },
     {
         "id": "p1247",
-        "title": "Quotes 085 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 085 – Oruvenel Puzhayil Malayalam Sky Poem Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-085.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-085.webp"
+        "description": "Sunny pastel-blue campus courtyard frame elevating Pranaya Kalam song lyrics beside warm sandstone architectural arches.",
+        "label": "quotes-085.webp",
+        "seoTitle": "Oruvenel Puzhayil Pranaya Kalam Malayalam Lyric Sky Poster",
+        "metaDescription": "Light-filled azure-and-ochre Kerala rooftop composition highlighting poetic Malayalam lyrics from Pranaya Kalam's Oruvenel Puzhayil.",
+        "seoAltText": "Upward sunlit daytime view of warm terracotta campus balconies and leafy canopy beneath crisp Malayalam calligraphy and subtitle reading Oruvenel Puzhayil From Pranaya Kalam."
     },
     {
         "id": "p1248",
-        "title": "Quotes 086 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 086 – Indie Music Poster Wall Bedroom Art Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-086.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-086.webp"
+        "description": "Warm bohemian bedroom scene layered floor-to-ceiling with music and cinema prints flanking twin acoustic guitars.",
+        "label": "quotes-086.webp",
+        "seoTitle": "Indie Musician Rock Poster Wall Guitars Bedroom Art Poster",
+        "metaDescription": "Cozy bohemian studio bedroom wall packed with vintage concert posters, framed prints, oriental rug, and two acoustic guitars.",
+        "seoAltText": "Warm sunlit music lover's bedroom corner lined wall-to-wall with eclectic vintage rock and film posters above a patterned bed, twin acoustic guitars resting upright, and scattered sheet music pages."
     },
     {
         "id": "p1249",
-        "title": "Quotes 087 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 087 – Madhavikkutty Pulchaadi Black Bindi Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-087.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-087.webp"
+        "description": "Delicate ivory sketch portrait of smiling Madhavikkutty adorned with a crisp black bindi beneath ardent Malayalam prose.",
+        "label": "quotes-087.webp",
+        "seoTitle": "Madhavikkutty Pulchaadi Black Bindi Malayalam Quote Poster",
+        "metaDescription": "Gentle parchment charcoal sketch portrait of author Madhavikkutty smiling softly beside moving Malayalam devotion lines.",
+        "seoAltText": "Warm taupe textured charcoal illustration profiling smiling Madhavikkutty with a prominent round bindi beneath heartfelt Malayalam prose attributed to Madhavikkutty Pulchaadi."
     },
     {
         "id": "p1250",
-        "title": "Quotes 088 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 088 – Max Verstappen Dutch Lion #33 F1 Art Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-088.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-088.webp"
+        "description": "Sleek navy-and-red Formula 1 champion tribute honoring four-time champion Max Verstappen inside Oracle Red Bull Racing geometry.",
+        "label": "quotes-088.webp",
+        "seoTitle": "Max Verstappen #33 The Dutch Lion 4X F1 Champion Poster",
+        "metaDescription": "Bold navy-and-crimson racing collector print celebrating four-time Formula 1 champion Max Verstappen #33 with career stats.",
+        "seoAltText": "Midnight navy and crimson Formula 1 portrait centering helmeted Oracle Red Bull driver Max Verstappen raising gloved fists inside a double white diamond beneath tall VERSTAPPEN text, #33 numerals, and four-time champion stats."
     },
     {
         "id": "p1251",
-        "title": "Quotes 089 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 089 – Madhavikkutty Teal Border Love Quote Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-089.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-089.webp"
+        "description": "Soft museum-gray archival card pairing a candid vintage portrait of Madhavikkutty with peacock-teal typography on deep devotion.",
+        "label": "quotes-089.webp",
+        "seoTitle": "Madhavikkutty Aamiyude Lokam Peacock Teal Portrait Poster",
+        "metaDescription": "Graceful grey-and-teal Malayalam literature poster framing Madhavikkutty beside peacock quotation marks and heartfelt love lines.",
+        "seoAltText": "Minimalist light-grey literary print framing a peacock-teal bordered vintage color portrait of Kamala Surayya Madhavikkutty beside deep-teal Malayalam confession text."
     },
     {
         "id": "p1252",
-        "title": "Quotes 090 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 090 – The Batman Why Do We Fall Scarlet Art Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-090.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-090.webp"
+        "description": "Atmospheric crimson profile of armored Robert Pattinson Batman paired with Gotham's enduring proverb on resilience after falling.",
+        "label": "quotes-090.webp",
+        "seoTitle": "The Batman Crimson Profile Why Do We Fall Quote Art Poster",
+        "metaDescription": "Moody scarlet dark-knight profile spotlighting The Batman armor beneath cream serif typography asking Why Do We Fall.",
+        "seoAltText": "Gritty deep-scarlet superhero side profile capturing armored Batman gazing downward beneath warm cream serif quote typography reading WHY DO WE FALL SO THAT WE CAN LEARN TO PICK OURSELVES BACK UP."
     },
     {
         "id": "p1253",
-        "title": "Quotes 091 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 091 – Lewis Hamilton #44 Mercedes Teal F1 Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-091.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-091.webp"
+        "description": "Striking Petronas-turquoise flat-lay framing the matte-black #44 Lewis Hamilton Mercedes-AMG F1 racer over silver stripes.",
+        "label": "quotes-091.webp",
+        "seoTitle": "Lewis Hamilton #44 Mercedes AMG Teal Top View F1 Car Poster",
+        "metaDescription": "Vibrant Petronas-turquoise top-down Formula 1 poster showcasing Lewis Hamilton's black #44 Mercedes-AMG F1 racer and chrome star.",
+        "seoAltText": "Vibrant Petronas-teal vertical motorsport sheet centering an overhead render of Lewis Hamilton's black #44 neon-yellow accented Mercedes-AMG Formula 1 chassis between light turquoise center stripes, glowing AMG text, and chrome Mercedes star."
     },
     {
         "id": "p1254",
-        "title": "Quotes 092 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 092 – Nissan Skyline GT R R34 Brian Cyanotype Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-092.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-092.webp"
+        "description": "Sharp cobalt-on-silver halftone tribute showcasing Brian O'Conner's twin-turbo Nissan Skyline R34 with RB26DETT tuning heritage notes.",
+        "label": "quotes-092.webp",
+        "seoTitle": "Nissan Skyline GT R R34 Brian OConner Cyanotype Art Poster",
+        "metaDescription": "Crisp blue-and-silver halftone JDM wall print honoring the legendary RB26DETT Nissan Skyline R34 with dual chassis views and lore.",
+        "seoAltText": "Textured pale-gray JDM graphic framing cobalt-blue woodcut panels of a twin-striped Sparco Nissan Skyline GT-R R34 three-quarter front and rear view beneath NISSAN R34 SKYLINE headers and RB26DETT background text."
     },
     {
         "id": "p1255",
-        "title": "Quotes 093 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 093 – Scuderia Ferrari SF 25 #16 #44 Overhead Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-093.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-093.webp"
+        "description": "Crisp white top-down 2025 Formula 1 print profiling Scuderia Ferrari's red-and-white SF-25 carrying Leclerc #16 and Hamilton #44.",
+        "label": "quotes-093.webp",
+        "seoTitle": "Scuderia Ferrari SF 25 #16 #44 Overhead Livery White Poster",
+        "metaDescription": "Clean overhead white racing sheet celebrating Scuderia Ferrari's 2025 SF-25 F1 car with Charles Leclerc #16 and Lewis Hamilton #44.",
+        "seoAltText": "Clean overhead white Formula 1 team print displaying the scarlet-and-white SF-25 Ferrari challenger marked 16 and 44 atop bold red FERRARI lettering, sweeping black SF-25 brush script, Marlboro badge, and F1 emblem."
     },
     {
         "id": "p1256",
-        "title": "Quotes 094 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 094 – Ken Kaneki Tokyo Ghoul Spider Lily Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-094.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-094.webp"
+        "description": "Crimson-and-cream comic panel remix framing Tokyo Ghoul protagonist Ken Kaneki around a blood-red spider lily and anxiety reflections.",
+        "label": "quotes-094.webp",
+        "seoTitle": "Ken Kaneki Tokyo Ghoul Red Spider Lily Tragedy Art Poster",
+        "metaDescription": "Gritty scarlet-and-parchment Tokyo Ghoul wall art uniting Ken Kaneki panels, a red Higanbana flower, and emotional mental-health quotes.",
+        "seoAltText": "Vintage cream-and-crimson Tokyo Ghoul manga triptych framing white-haired Ken Kaneki under bold distressed KANEKI type above a vibrant scarlet spider lily and masked monologue panels reading A TRAGEDY."
     },
     {
         "id": "p1257",
-        "title": "Quotes 095 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 095 – ONV Kurup Malayalam Dream Poem Cream Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-095.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-095.webp"
+        "description": "Warm cream watercolor caricature of smiling poet O. N. V. Kurup beside beloved Malayalam lines on cherishing hopeful illusions.",
+        "label": "quotes-095.webp",
+        "seoTitle": "ONV Kurup Veruthee Mohangal Pulchaadi Malayalam Poem Poster",
+        "metaDescription": "Soft parchment literary wall tribute profiling smiling poet O. N. V. Kurup beside classic Malayalam stanzas on hopeful dreaming.",
+        "seoAltText": "Warm textured parchment watercolor illustration capturing bespectacled smiling Malayalam poet O. N. V. Kurup at bottom-left next to charcoal Malayalam couplet Verutheyee Mohangal credited to O N V Kurup Pulchaadi."
     },
     {
         "id": "p1258",
-        "title": "Quotes 096 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 096 – Land Rover Defender 90 Graphite SUV Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-096.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-096.webp"
+        "description": "Sleek matte-graphite studio composition displaying a Defender 90 front view paired against a smoky rear silhouette and spare tire.",
+        "label": "quotes-096.webp",
+        "seoTitle": "Land Rover Defender 90 Matte Grey Rear Profile 4x4 Poster",
+        "metaDescription": "Sophisticated charcoal Land Rover Defender 90 wall print pairing crisp front studio lighting with a misty spare-wheel rear profile.",
+        "seoAltText": "Matte-graphite two-tone automotive collage featuring a metallic dark grey three-door Land Rover Defender 90 bearing plate 769 KAS overlaid before an atmospheric smoky rear taillight view and Terrain Response summary."
     },
     {
         "id": "p1259",
-        "title": "Quotes 097 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 097 – Lose Your Mind Find Your Soul Vinyl Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-097.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-097.webp"
+        "description": "Whimsical slate-blue cosmic illustration featuring a vinyl-record-headed coffee drinker adrift amid hand-drawn Saturn rings and rockets.",
+        "label": "quotes-097.webp",
+        "seoTitle": "Lose Your Mind Find Your Soul Vinyl Record Cosmos Poster",
+        "metaDescription": "Charming retro cosmic illustration depicting a vinyl-spinning coffee drinker drifting through planets beneath Lose Your Mind Find Your Soul.",
+        "seoAltText": "Beige-bordered slate-black illustration depicting a person wearing a patterned tee whose head is a planetary vinyl record sipping steaming coffee among hand-sketched galaxies under cream LOSE YOUR MIND FIND YOUR SOUL banners."
     },
     {
         "id": "p1260",
-        "title": "Quotes 098 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 098 – Land Rover Defender 635 HP Showroom Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-098.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-098.webp"
+        "description": "Crisp white architectural showroom showcase centering a stealthy dark Defender SUV with Union Jack emblem and 635 HP specs.",
+        "label": "quotes-098.webp",
+        "seoTitle": "Land Rover Defender 635 HP 4.4L White Showroom Specs Poster",
+        "metaDescription": "Modern white architectural showroom print presenting a dark metallic Land Rover Defender V8 alongside 635 HP and 750 Nm specs.",
+        "seoAltText": "Minimalist glass-walled showroom studio artwork spotlighting a dark charcoal Land Rover Defender beneath tall gradient DEFENDER typography, Union Jack badge, and technical table listing 635 HP and 4.0s acceleration."
     },
     {
         "id": "p1261",
-        "title": "Quotes 099 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 099 – All In Gods Hands Spotlight Faith Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-099.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-099.webp"
+        "description": "Stark noir spotlight beam illuminating a silhouetted figure raising a finger heavenward beneath bold scarlet All In Gods Hands type.",
+        "label": "quotes-099.webp",
+        "seoTitle": "All In Gods Hands Crimson Spotlight Faith Quote Dark Poster",
+        "metaDescription": "High-contrast black-and-scarlet inspirational print spotlighting a backlit upward pointing silhouette below bold ALL IN GOD'S HANDS type.",
+        "seoAltText": "Minimalist matte-black spotlight silhouette showing an athlete bowing slightly while pointing one hand skyward into overhead light beams below towering vibrant scarlet typography reading ALL IN GOD'S HANDS."
     },
     {
         "id": "p1262",
-        "title": "Quotes 100 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 100 – Premam Butterflies Are Mentally Mental Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-100.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-100.webp"
+        "description": "Nostalgic ochre college tribute uniting Nivin Pauly, Shabareesh Varma, and Krishna Sankar beside Premam's signature love quote.",
+        "label": "quotes-100.webp",
+        "seoTitle": "Premam Butterflies Are Mentally Mental Nivin Pauly Poster",
+        "metaDescription": "Mustard-gold Malayalam movie wall print uniting George, Shambu, and Koya from Premam beneath Butterflies Are Mentally Mental.",
+        "seoAltText": "Warm ochre collage honoring Malayalam hit Premam depicting smiling Nivin Pauly holding a note flanked by Shabareesh Varma on a ledge and Krishna Sankar on a bicycle below navy text BUTTERFLIES ARE MENTALLY MENTAL, SO IS LOVE."
     },
     {
         "id": "p1263",
-        "title": "Quotes 101 Minimalist Quotes Poster – Premium Matte Finish",
+        "title": "Quotes 101 – Land Rover Defender 130 Cherry Red SUV Poster",
         "category": "Quotes",
         "basePrice": 49,
         "image": "/assets/quotes/quotes-101.webp",
-        "description": "Level up your space with this premium quotes wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "quotes-101.webp"
+        "description": "Bold monochrome crimson showcase aligning a metallic cherry-red Defender 130 profile with black alloy wheels against giant white type.",
+        "label": "quotes-101.webp",
+        "seoTitle": "Land Rover Defender 130 Cherry Red Side Profile SUV Poster",
+        "metaDescription": "Vibrant scarlet studio automotive print featuring the two-tone cherry-red and gloss-black Land Rover Defender 130 side profile.",
+        "seoAltText": "Vibrant scarlet monochrome studio profile showcasing a metallic red Land Rover Defender 130 SUV with gloss-black roof, alloy wheels, and spare tire parked before giant crisp ivory DEFENDER 130 lettering."
     },
     {
         "id": "p1264",
