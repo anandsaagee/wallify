@@ -14403,93 +14403,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p909",
-        "title": "Mollywood 174 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Bellari Raja Rajamanikyam Mammootty Quote Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-174.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-174.webp"
+        "description": "Punchy crimson dialogue poster celebrating Mammootty as Bellari Raja in the 2005 Malayalam blockbuster Rajamanikyam.",
+        "label": "mollywood-174.webp",
+        "seoTitle": "Bellari Raja Rajamanikyam Mammootty Quote Poster",
+        "metaDescription": "Fiery crimson Rajamanikyam dialogue poster starring Mammootty as Bellari Raja on a jeep hood with Thalle Yevan Puliyaanu Ketta quote.",
+        "seoAltText": "Bold crimson Malayalam dialogue poster reading RAJAMANIKYAM SINCE: 2005 at top right and signed ArtofAxhish. A black-and-white cutout shows smiling Mammootty as Bellari Raja wearing a peaked cap, sunglasses, black kurta, gold chains, and tucked black mundu sitting on a jeep hood holding a stick beside yellow BELLARI RAJA text and white quote THALLE YEVAN PULIYAANU KETTA.."
     },
     {
         "id": "p910",
-        "title": "Mollywood 175 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Bachelor Party Amal Neerad Action Movie Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-175.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-175.webp"
+        "description": "Stylized crimson-and-yellow action collage poster for Amal Neerad's Malayalam gangster thriller Bachelor Party, featuring its ensemble cast.",
+        "label": "mollywood-175.webp",
+        "seoTitle": "Bachelor Party Amal Neerad Malayalam Movie Poster",
+        "metaDescription": "Explosive crimson Bachelor Party Malayalam action poster by Amal Neerad starring Indrajith, Nithya Menen, Prithviraj, Rahman & Asif Ali.",
+        "seoAltText": "Vibrant crimson-and-yellow Malayalam gangster movie poster for Bachelor Party directed by Amal Neerad. Twin handguns frame yellow Malayalam-and-English title lettering above Nithya Menen holding a baby beside Indrajith Sukumaran, a green Tempo Traveller van carrying Vinayakan and Kalabhavan Mani, and Prithviraj Sukumaran, Rahman, and Asif Ali flanking the van along a white road stripe."
     },
     {
         "id": "p911",
-        "title": "Mollywood 176 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Sagar Alias Jacky Yellow Pop-Art Mohanlal Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-176.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-176.webp"
+        "description": "Bold dark-navy pop-art illustration celebrating Mohanlal as Sagar Alias Jacky from K. Madhu's classic crime thriller Irupatham Noottandu.",
+        "label": "mollywood-176.webp",
+        "seoTitle": "Sagar Alias Jacky Yellow Pop-Art Mohanlal Poster",
+        "metaDescription": "Bold dark-navy pop-art poster featuring Mohanlal as Sagar Alias Jacky in peaked cap and sunglasses aiming a pistol over yellow typography.",
+        "seoAltText": "Minimalist dark-navy pop-art illustration featuring Mohanlal as Sagar Alias Jacky in a peaked cap, sunglasses, yellow-tinted white shirt, black tie, and black trousers aiming a pistol straight forward, layered cleanly over massive bold yellow stacked lettering spelling SAGAR ALIAS JACKY."
     },
     {
         "id": "p912",
-        "title": "Mollywood 177 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Koode Anjali Menon Prithviraj & Nazriya Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-177.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-177.webp"
+        "description": "Serene lakeside theatrical poster for Anjali Menon's Malayalam drama Koode, featuring Prithviraj Sukumaran, Parvathy Thiruvothu, and Nazriya Nazim.",
+        "label": "mollywood-177.webp",
+        "seoTitle": "Koode Anjali Menon Prithviraj & Nazriya Poster",
+        "metaDescription": "Dreamy Koode Malayalam movie poster by Anjali Menon featuring Prithviraj, Parvathy & Nazriya atop a blue camper van by a misty lake.",
+        "seoAltText": "Original Malayalam drama movie poster for Koode directed by Anjali Menon and produced by M. Renjith. Seen from behind, Parvathy Thiruvothu, Prithviraj Sukumaran, and Nazriya Nazim sit atop a vintage turquoise-and-white Volkswagen camper van overlooking a misty mountain lake, framed by raindrop-speckled borders and circular Malayalam lyrics beside pastel teal Koode calligraphy."
     },
     {
         "id": "p913",
-        "title": "Mollywood 178 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Unda Mammootty Khalid Rahman Police Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-178.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-178.webp"
+        "description": "Gritty theatrical poster for Khalid Rahman's acclaimed Malayalam action-comedy Unda, starring Mammootty as Sub-Inspector Manikandan C.P.",
+        "label": "mollywood-178.webp",
+        "seoTitle": "Unda Mammootty Khalid Rahman Police Movie Poster",
+        "metaDescription": "Gritty Unda Malayalam action-drama poster directed by Khalid Rahman starring Mammootty as SI Manikandan C.P. seated beside a rifle.",
+        "seoAltText": "Original Malayalam movie poster for Unda directed by Khalid Rahman. Mammootty as SI Manikandan C.P. sits exhausted in a khaki police uniform and socks leaning against a weathered wall plastered with Hindi political election posters and an assault rifle resting beside him, beneath large cream brush-stroke Malayalam title lettering reading Unda and full credits."
     },
     {
         "id": "p914",
-        "title": "Mollywood 179 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vandanam Mohanlal & Girija Priyadarshan Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-179.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-179.webp"
+        "description": "Warm floral retro collage poster for Priyadarshan's 1989 Malayalam romantic comedy Vandanam, starring Mohanlal and Girija Shettar.",
+        "label": "mollywood-179.webp",
+        "seoTitle": "Vandanam Mohanlal & Girija Priyadarshan Poster",
+        "metaDescription": "Nostalgic Vandanam Malayalam romantic comedy poster directed by Priyadarshan featuring Mohanlal, Girija Shettar, floral collage & quotes.",
+        "seoAltText": "Warm amber-and-white floral collage Malayalam movie poster for Vandanam directed by Priyadarshan and written by V.R. Gopalakrishnan. Monochrome cutouts show Girija Shettar standing in profile on the left beside quote I Hate You and Mohanlal holding his cheeks in dismay on the right beside Still I Love You, surrounded by painted roses and daisies above bold black Malayalam Vandanam lettering."
     },
     {
         "id": "p915",
-        "title": "Mollywood 180 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Pathinezhinte Poonkaralil Thoovanathumbikal Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-180.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-180.webp"
+        "description": "Vibrant Spotify song-card typography poster pairing monochrome Mohanlal and Sumalatha from Thoovanathumbikal with pink floral accents.",
+        "label": "mollywood-180.webp",
+        "seoTitle": "Pathinezhinte Poonkaralil Thoovanathumbikal Art",
+        "metaDescription": "Stylized Spotify typography poster featuring Mohanlal and Sumalatha from Thoovanathumbikal with pink Pathinezhinte Poonkaralil lettering.",
+        "seoAltText": "White-background Malayalam cinema Spotify fan poster signed @sreeiiii.typos featuring a Spotify waveform code at top above stylized wavy magenta typography reading PATHINEZHINTE POONKARALIL, layered behind monochrome portraits of Mohanlal and Sumalatha from Thoovanathumbikal and framed by pink bougainvillea blooms."
     },
     {
         "id": "p916",
-        "title": "Mollywood 181 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Shobana Nagavalli Starstruck Pop-Art Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-181.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-181.webp"
+        "description": "Retro navy-and-yellow pop-art halftone poster celebrating Shobana's iconic classical dancer turn as Nagavalli in Manichitrathazhu.",
+        "label": "mollywood-181.webp",
+        "seoTitle": "Shobana Nagavalli Starstruck Pop-Art Poster",
+        "metaDescription": "Retro navy-and-yellow Starstruck halftone poster featuring Shobana as Nagavalli from Manichitrathazhu with a bold yellow star accent.",
+        "seoAltText": "Vintage halftone Malayalam cinema pop-art poster on textured navy blue featuring Shobana in classical Bharatanatyam costume and ornate headgear as Nagavalli, accented by a bright yellow five-point star over her left eye and stacked white and yellow STARSTRUCK typography filling the background."
     },
     {
         "id": "p917",
-        "title": "Mollywood 182 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Premam Yellow & Maroon Nivin & Sai Pallavi Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-182.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-182.webp"
+        "description": "High-contrast yellow-and-maroon fan poster from Premam, featuring George and Malar dancing joyfully beneath oversized typography.",
+        "label": "mollywood-182.webp",
+        "seoTitle": "Premam Yellow & Maroon Nivin & Sai Pallavi Poster",
+        "metaDescription": "Vibrant yellow-and-maroon Premam fan poster showing monochrome Sai Pallavi and Nivin Pauly dancing beneath towering maroon PREMAM lettering.",
+        "seoAltText": "Bright sunshine-yellow Malayalam movie fan poster for Premam signed Xisadnas. Across the lower half, monochrome portraits show Sai Pallavi in a patterned saree smiling with one arm raised and Nivin Pauly in a dark shirt laughing beside her, beneath towering condensed maroon PREMAM typography."
     },
     {
         "id": "p918",
-        "title": "Mollywood 183 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Bangalore Days Dulquer, Nivin & Nazriya Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-183.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-183.webp"
+        "description": "Joyful theatrical poster for Anjali Menon's Malayalam blockbuster Bangalore Days, starring Dulquer Salmaan, Nivin Pauly, and Nazriya Nazim.",
+        "label": "mollywood-183.webp",
+        "seoTitle": "Bangalore Days Dulquer, Nivin & Nazriya Poster",
+        "metaDescription": "Playful Bangalore Days Malayalam movie poster directed by Anjali Menon starring Dulquer Salmaan, Nivin Pauly, and Nazriya Nazim.",
+        "seoAltText": "Original cream-background Malayalam movie poster for Bangalore Days written and directed by Anjali Menon. Smiling Nivin Pauly in dark sunglasses piggybacks on Dulquer Salmaan in a denim vest and cargo pants while hugging Nazriya Nazim in jeans beside them, beneath swirling crimson Bangalore Days lettering and full film credits."
     },
     {
         "id": "p919",
