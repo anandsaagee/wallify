@@ -13398,183 +13398,243 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p713",
-        "title": "Hollywood 164 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 164 – Inception Sketch Orbiting Totem Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-164.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-164.webp"
+        "description": "Minimalist silver-gray wall print showcasing Dom Cobb's iconic spinning top spiraling inside dynamic hand-drawn loops.",
+        "label": "hollywood-164.webp",
+        "seoTitle": "Inception Christopher Nolan Sketch Orbiting Totem Poster",
+        "metaDescription": "Distressed silver-gray minimalist poster showcasing Cobb's brass spinning totem swirling above wire sketch lines.",
+        "seoAltText": "Speckled cool-gray minimalist poster for Christopher Nolan's Inception pairing textured black INCEPTION typography and bold tagline You Mustn't Be Afraid To Dream A Little Bigger, Darling above a split-and-orbiting black-and-red metal spinning totem illustration."
     },
     {
         "id": "p714",
-        "title": "Hollywood 165 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 165 – Christopher Nolan Complete Filmography Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-165.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-165.webp"
+        "description": "Gallery-white director tribute uniting silhouettes of Batman, Inception, Interstellar, Tenet, and Oppenheimer inside Christopher Nolan's profile.",
+        "label": "hollywood-165.webp",
+        "seoTitle": "Christopher Nolan Complete Filmography Monograph Art Poster",
+        "metaDescription": "Gallery-white director tribute blending Batman, Inception, Interstellar, Tenet, and Oppenheimer inside Nolan's portrait.",
+        "seoAltText": "Crisp white museum-frame monochrome print honoring director Christopher Nolan by weaving silhouettes from The Dark Knight, Inception, Interstellar, Dunkirk, Tenet, and Oppenheimer into his side portrait above serif CHRISTOPHER NOLAN typography and a 1998–2023 film list."
     },
     {
         "id": "p715",
-        "title": "Hollywood 166 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 166 – Inception Chromatic Painted Cast Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-166.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-166.webp"
+        "description": "Electric prism-edged painterly print uniting Leonardo DiCaprio's Dom Cobb, Marion Cotillard, Tom Hardy, and the spinning totem.",
+        "label": "hollywood-166.webp",
+        "seoTitle": "Inception Dreaming in Their Dreams Chromatic Paint Poster",
+        "metaDescription": "Chromatic painterly montage pairing Dom Cobb and Mal beside the Inception team and inverted spinning top totem.",
+        "seoAltText": "Chromatic oil-painted style movie poster for Christopher Nolan's Inception merging blue-rimmed Leonardo DiCaprio and sunlit Marion Cotillard around Joseph Gordon-Levitt, Ken Watanabe, Tom Hardy, Elliot Page, and a hovering inverted spinning top under glowing INCEPTION type."
     },
     {
         "id": "p716",
-        "title": "Hollywood 167 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 167 – Invincible Iron Man Classic Comic Montage Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-167.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-167.webp"
+        "description": "Vintage comic-book collage bursting with golden-red Iron Man repulsor action poses under classic Marvel header lettering.",
+        "label": "hollywood-167.webp",
+        "seoTitle": "The Invincible Iron Man Classic Comic Strip Montage Poster",
+        "metaDescription": "Vintage comic-book panel collage packing classic red-and-gold Iron Man flight poses and armor action frames.",
+        "seoAltText": "Cream vintage Silver-Age comic collage topped by red-and-black THE INVINCIBLE IRON MAN masthead layering classic red-and-gold armored Iron Man flight bursts, repulsor blasts, and crisp ink panel layouts across warm parchment tones."
     },
     {
         "id": "p717",
-        "title": "Hollywood 168 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 168 – The Iron Claw Von Erich Wrestling Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-168.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-168.webp"
+        "description": "Gritty monochrome-and-mustard wrestling drama print uniting the Von Erich brothers hugging beneath the held heavyweight championship belt.",
+        "label": "hollywood-168.webp",
+        "seoTitle": "The Iron Claw Von Erich Wrestling Brotherhood Gold Poster",
+        "metaDescription": "Hard-hitting monochrome-and-gold poster honoring the Von Erich brothers lifting the wrestling belt above three ring panels.",
+        "seoAltText": "Charcoal and mustard-gold distressed screenprint for A24's The Iron Claw centering the embracing Von Erich brothers above a heavyweight championship belt held over stacked yellow THE IRON CLAW typography, with three ring vignettes framed along the bottom."
     },
     {
         "id": "p718",
-        "title": "Hollywood 169 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 169 – Iron Man 3 Kneeling Armor Comic Cover Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-169.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-169.webp"
+        "description": "Vintage Marvel comic-cover print showing battered Tony Stark kneeling before his burning Malibu mansion as Iron Legion suits launch.",
+        "label": "hollywood-169.webp",
+        "seoTitle": "Iron Man 3 Shane Black Kneeling Armor Retro Comic Poster",
+        "metaDescription": "Retro comic cover showing battered Tony Stark kneeling beside his smoking Malibu cliffside estate as Iron Legion armor soars.",
+        "seoAltText": "Aged vintage Marvel Comics Group cover illustration for Shane Black's Iron Man 3 picturing battle-scarred Robert Downey Jr. in Mark 42 armor kneeling with helmet in hand before his burning cliffside home as The Mandarin looms above I AM IRON MAN dialogue."
     },
     {
         "id": "p719",
-        "title": "Hollywood 170 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 170 – Iron Man Tony Stark Mark 6 Blueprint Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-170.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-170.webp"
+        "description": "Burgundy technical blueprint collage spotlighting Iron Man firing his repulsor blast beside Jarvis quotes and Stark schematics.",
+        "label": "hollywood-170.webp",
+        "seoTitle": "Iron Man Tony Stark Mark 6 Repulsor Schematic Poster",
+        "metaDescription": "Crimson technical blueprint collage centering Iron Man firing a glowing chest and palm repulsor amidst Stark suit schematics.",
+        "seoAltText": "Deep burgundy and violet Stark Industries schematic poster pairing 3D crimson-and-gold Mark 6 Iron Man aiming his glowing palm repulsor forward with wireframe suit blueprints, J.A.R.V.I.S quote, I LOVE YOU 3000 text, bio blurb, and giant white TONY STARK lettering."
     },
     {
         "id": "p720",
-        "title": "Hollywood 171 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 171 – Joker Yellow Typography Street Smoke Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-171.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-171.webp"
+        "description": "Candid teal-toned cinema poster framing Joaquin Phoenix smoking as Joker in downtown traffic beneath bold yellow title type.",
+        "label": "hollywood-171.webp",
+        "seoTitle": "Joker 2019 Joaquin Phoenix Yellow Street Smoke Film Poster",
+        "metaDescription": "Atmospheric candid street frame capturing Arthur Fleck smoking in his crimson Joker suit beneath bold yellow title type.",
+        "seoAltText": "Teal-tinted street-photography cinema poster for Todd Phillips's Joker focusing on Joaquin Phoenix in full clown makeup, red blazer, yellow vest, and green shirt smoking on a crowded sidewalk below giant yellow JOKER header and tagline ALL IT TAKES IS ONE BAD DAY."
     },
     {
         "id": "p721",
-        "title": "Hollywood 172 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 172 – Second Show The Lalu Gang Emerald Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-172.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-172.webp"
+        "description": "Vibrant emerald-and-charcoal tribute celebrating Srinath Rajendran's 2012 Malayalam crime classic Second Show.",
+        "label": "hollywood-172.webp",
+        "seoTitle": "Second Show The Lalu Gang Srinath Rajendran Emerald Poster",
+        "metaDescription": "Vibrant emerald-teal graphic tribute spotlighting Dulquer Salmaan, Sunny Wayne, and Baburaj in 2012's Second Show.",
+        "seoAltText": "Monochromatic emerald-teal graphic wall print for Second Show centering Dulquer Salmaan flanked arm-around-shoulders with Baburaj, Sunny Wayne, and cast companion beneath towering mint THE LALU GANG typography and vertical director credit by Srinath Rajendran."
     },
     {
         "id": "p722",
-        "title": "Hollywood 173 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 173 – King Kong 1933 Classic Orange Tower Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-173.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-173.webp"
+        "description": "Iconic golden-age 1933 adventure art illustrating giant King Kong climbing the Empire State spire while swatting buzzing biplanes.",
+        "label": "hollywood-173.webp",
+        "seoTitle": "King Kong 1933 Empire State Building Classic Orange Poster",
+        "metaDescription": "Iconic 1933 orange adventure artwork depicting King Kong scaling the Empire State spire while swatting buzzing biplanes.",
+        "seoAltText": "Vibrant burnt-orange vintage 1933 theatrical adventure print created by Merian C. Cooper depicting giant roaring King Kong perched atop the Art Deco Empire State mast clutching Fay Wray overhead while crushing yellow biplanes under KING KONG THE GREATEST ADVENTURE STORY OF ALL TIME!"
     },
     {
         "id": "p723",
-        "title": "Hollywood 174 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 174 – King Kong 2005 Ann Darrow Empire State Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-174.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-174.webp"
+        "description": "Classic retro-styled adventure illustration uniting Naomi Watts, Jack Black, Adrien Brody, and the Empire State King Kong showdown.",
+        "label": "hollywood-174.webp",
+        "seoTitle": "King Kong 2005 Peter Jackson Ann Darrow Illustrated Poster",
+        "metaDescription": "Vintage sage-and-ochre illustration placing Ann Darrow beside Carl Denham and Jack Driscoll below Empire State King Kong.",
+        "seoAltText": "Warm sage-green and sunset-amber illustrated poster for Peter Jackson's 2005 King Kong placing Naomi Watts framed by tropical Skull Island palms above Jack Black with camera and Adrien Brody at typewriter beneath King Kong roaring atop the Empire State Building under biplane fire."
     },
     {
         "id": "p724",
-        "title": "Hollywood 175 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 175 – Scarface Power Money Editorial Cutout Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-175.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-175.webp"
+        "description": "Edgy multi-frame Scarface monograph layering Al Pacino's Tony Montana portrait with signature quotes and film still clippings.",
+        "label": "hollywood-175.webp",
+        "seoTitle": "Scarface Tony Montana Power Money Cutout Editorial Poster",
+        "metaDescription": "Gritty multi-frame editorial print centering Al Pacino as Tony Montana with cigar and M16 insets beside Scarface quotes.",
+        "seoAltText": "Multi-layered graphic magazine poster for 1983's Scarface topped by coral SCARFACE lettering and R badge placing Al Pacino's Tony Montana center with dotted scissor-cut eyes box, M16 and cigar insets, script typography reading The world is yours, and POWER MONEY."
     },
     {
         "id": "p725",
-        "title": "Hollywood 176 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 176 – Lost Periwinkle Blue Island Cast Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-176.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-176.webp"
+        "description": "Cool cobalt monochrome illustration uniting Lost survivors Desmond, Sayid, Locke, Juliet, the Kahana freighter, and frozen reef.",
+        "label": "hollywood-176.webp",
+        "seoTitle": "Lost TV Series Periwinkle Blue Island Cast Ensemble Poster",
+        "metaDescription": "Cobalt-monochrome ensemble illustration uniting Desmond, Sayid, Locke, Juliet, the Kahana ship, and the frozen island wheel.",
+        "seoAltText": "Monochromatic periwinkle-blue illustrated collage for Lost by Simon Arden stacking Desmond Hume, Juliet Burke, Sayid Jarrah, John Locke, Miles Straume holding a portrait, palm silhouettes, helicopter, and the Kahana ship above an icy rocky outcrop under textured LOST lettering."
     },
     {
         "id": "p726",
-        "title": "Hollywood 177 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 177 – Paul Walker Cobalt R34 Skyline Memorial Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-177.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-177.webp"
+        "description": "Heartfelt matte-charcoal memorial pairing Paul Walker's warm portrait above his cobalt Nissan Skyline GT-R R34 rear stance.",
+        "label": "hollywood-177.webp",
+        "seoTitle": "Paul Walker 1973 2013 Cobalt Blue Nissan Skyline R34 Poster",
+        "metaDescription": "Charcoal memorial pairing Paul Walker's smiling portrait with his cobalt Nissan Skyline R34 rear view and farewell quote.",
+        "seoAltText": "Clean charcoal memorial illustration dedicated to Paul Walker (1973–2013) displaying a warm painted bust portrait directly above the rear view of a glossy cobalt-blue Nissan Skyline GT-R R34 bearing license plate R.I.P PAUL WALKER above his white signature and speed quote."
     },
     {
         "id": "p727",
-        "title": "Hollywood 178 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 178 – Paul Walker Yellow Nissan Skyline Saga Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-178.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-178.webp"
+        "description": "Bold yellow-and-black Fast saga tribute collage uniting Paul Walker with his iconic Skyline GT-R R34 and Eclipse rides.",
+        "label": "hollywood-178.webp",
+        "seoTitle": "Paul Walker Fast Saga Yellow Nissan Skyline Collage Poster",
+        "metaDescription": "Vibrant yellow-and-black Fast saga collage uniting Paul Walker with his 2 Fast 2 Furious Skyline R34 and Escort rides.",
+        "seoAltText": "Striking canary-yellow and black automotive collage starring monochrome Paul Walker center under bold yellow PAUL WALKER lettering surrounded by his silver-blue 2 Fast 2 Furious Nissan Skyline GT-R R34, lime-striped cars, and lean-on-car scenes above Toyo Tires rear stance."
     },
     {
         "id": "p728",
-        "title": "Hollywood 179 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 179 – Brian OConner Nissan Skyline Blueprint Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-179.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-179.webp"
+        "description": "Detailed silver-and-cobalt automotive blueprint montage showcasing Brian O'Conner's Nissan Skyline GT-R R34 from every angle.",
+        "label": "hollywood-179.webp",
+        "seoTitle": "Brian OConner Skyline R34 GT Technical Car Montage Poster",
+        "metaDescription": "Silver-and-blue illustrated car montage uniting Paul Walker's Brian O'Conner with detailed Nissan Skyline R34 blueprints.",
+        "seoAltText": "Vector collage packed with multiple front, rear, and angled illustrations plus white wire blueprints of the blue-and-silver Nissan Skyline GT-R R34 alongside Paul Walker as Brian O'Conner, bold futuristic BRIAN O'CONNER text, RB26DETT notes, and iconic Paul Walker quote."
     },
     {
         "id": "p729",
-        "title": "Hollywood 180 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 180 – Al Pacino Sepia Minimalist Profile Bio Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-180.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-180.webp"
+        "description": "Minimalist cream gallery poster pairing a pensive young sepia still of Al Pacino with clean filmography specs.",
+        "label": "hollywood-180.webp",
+        "seoTitle": "Al Pacino Minimalist Sepia Profile Actor Biography Poster",
+        "metaDescription": "Minimalist off-white biography print framing young Al Pacino biting his knuckles above clean career filmography facts.",
+        "seoAltText": "Minimalist off-white gallery bio sheet topped by a soft pastel-dusk photograph of young Al Pacino leaning on his ringed knuckles in contemplation above condensed black AL PACINO 1967 - present header and stacked actor facts listing THE GODFATHER, SCARFACE, and HEAT."
     },
     {
         "id": "p730",
-        "title": "Hollywood 181 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 181 – Scarface Crimson Stark Vector M16 Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-181.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-181.webp"
+        "description": "Ultra-clean black, white, and vivid-crimson stencil artwork capturing Tony Montana's defiant final Scarface stand.",
+        "label": "hollywood-181.webp",
+        "seoTitle": "Scarface Tony Montana Bold Red Black White Stencil Poster",
+        "metaDescription": "Stark pop-stencil graphic contrasting black-and-white Tony Montana wielding his M16 rifle against solid crimson.",
+        "seoAltText": "High-contrast minimalist vector stencil poster on pure crimson red depicting Al Pacino as Tony Montana in stark black-and-white shadows screaming defiance while cradling his M16 rifle with underslung launcher across the lower half."
     },
     {
         "id": "p731",
-        "title": "Hollywood 182 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 182 – Paul Walker Vector Portrait Charcoal Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-182.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-182.webp"
+        "description": "Clean cell-shaded vector memorial portrait featuring Paul Walker folded-arm in black tee with crisp white autograph.",
+        "label": "hollywood-182.webp",
+        "seoTitle": "Paul Walker Arms Crossed Vector Portrait Autograph Poster",
+        "metaDescription": "Crisp vector-illustrated memorial portrait showing Paul Walker with folded arms beside his clean white autograph on charcoal.",
+        "seoAltText": "Minimalist slate-charcoal vector illustration presenting a sharp, warmly lit portrait of Paul Walker standing in a short-sleeve black crew neck T-shirt with arms folded across the bottom next to his crisp white stylized Paul Walker signature."
     },
     {
         "id": "p732",
-        "title": "Hollywood 183 Minimalist Hollywood Poster – Premium Matte Finish",
+        "title": "Hollywood 183 – Scarface Yellow Dialogue Dollar Bills Poster",
         "category": "Hollywood",
         "basePrice": 49,
         "image": "/assets/hollywood/hollywood-183.webp",
-        "description": "Level up your space with this premium hollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "hollywood-183.webp"
+        "description": "Kinetic crimson wall print capturing Tony Montana blazing away amid falling cash behind towering yellow dialogue typography.",
+        "label": "hollywood-183.webp",
+        "seoTitle": "Scarface Yellow Typography Flying Cash Muzzle Flash Poster",
+        "metaDescription": "Kinetic crimson cinema print placing firing Tony Montana amidst drifting cash behind glowing yellow dialogue typography.",
+        "seoAltText": "Motion-blurred crimson cult print for Scarface framing screaming Tony Montana firing his rifle amid fluttering dollar bills and glowing yellow muzzle flare through giant stacked SAY HELLO TO MY LITTLE FRIEND lettering."
     },
     {
         "id": "p733",
