@@ -13413,93 +13413,123 @@ const productsPart2: ProductItem[] = [
     },
     {
         "id": "p799",
-        "title": "Mollywood 063 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Nadodikkattu – Dasan & Vijayan Editorial Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-063.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-063.webp"
+        "description": "Clean editorial poster capturing Mohanlal and Sreenivasan in Sathyan Anthikad's comedy classic.",
+        "label": "mollywood-063.webp",
+        "seoTitle": "Nadodikkattu Sathyan Anthikad Comedy Wall Poster",
+        "metaDescription": "Minimalist cream-bordered poster for Sathyan Anthikad's classic Nadodikkattu showing Mohanlal as Dasan and Sreenivasan as Vijayan.",
+        "seoAltText": "Minimalist editorial film card poster for Sathyan Anthikad's 1987 Malayalam comedy classic Nadodikkattu topped by large off-white serif lettering. Inside, Mohanlal as Dasan in white shirt and checkered lungi animatedly gestures beside smiling Sreenivasan as Vijayan seated on the floor, accompanied by plot blurb and writer credits below."
     },
     {
         "id": "p800",
-        "title": "Mollywood 064 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Mohanlal 65 The Finest – Green & Yellow Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-064.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-064.webp"
+        "description": "Retro 65th milestone pop-art portrait celebrating Malayalam cinema icon Mohanlal.",
+        "label": "mollywood-064.webp",
+        "seoTitle": "Mohanlal 65 The Finest Pop Art Birthday Poster",
+        "metaDescription": "Vibrant green and yellow milestone poster honoring Mohanlal's 65th year with grayscale shaded portrait and The Finest calligraphy.",
+        "seoAltText": "Vibrant kelly-green and yellow pop-art milestone tribute print bordered in bright yellow and patterned with pixel floral outlines behind huge yellow numerals 65. Centered monochrome Mohanlal in dark rectangular sunglasses rests his chin on a hand holding a cigarette above block gold text MOHANLAL and sweeping yellow script The Finest."
     },
     {
         "id": "p801",
-        "title": "Mollywood 065 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Aaradi Manninte Janmi – 1972 P. Bhaskaran Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-065.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-065.webp"
+        "description": "Sky-blue 1972 vintage Malayalam poster featuring Sheela and Jayabharathi for P. Bhaskaran.",
+        "label": "mollywood-065.webp",
+        "seoTitle": "Aaradi Manninte Janmi P. Bhaskaran Retro Poster",
+        "metaDescription": "Retro sky-blue 1972 Malayalam cinema poster for P. Bhaskaran's Aaradi Manninte Janmi showcasing engraved portraits of Sheela and Jayabharathi.",
+        "seoAltText": "Classic sky-blue 1972 engraved theatrical poster for P. Bhaskaran's Malayalam drama Aaradi Manninte Janmi presented by Janani Films. Stylized halftone portraits of Jayabharathi and Sheela hover above a three-character scene and a dark band carrying cream Malayalam title lettering and Rajshri Release credits."
     },
     {
         "id": "p802",
-        "title": "Mollywood 066 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Bangalore Days – Blue Roadster Cast Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-066.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-066.webp"
+        "description": "Sunny garden theatrical poster starring Nivin Pauly and Dulquer Salmaan in Bangalore Days.",
+        "label": "mollywood-066.webp",
+        "seoTitle": "Bangalore Days Anjali Menon Blue Car Wall Poster",
+        "metaDescription": "Official sunlit theatrical poster for Anjali Menon's Malayalam hit Bangalore Days with Nivin Pauly and Dulquer Salmaan in a blue convertible.",
+        "seoAltText": "Sun-drenched garden archway theatrical poster for Anjali Menon's 2014 Malayalam hit Bangalore Days produced by Anwar Rasheed and Sophia Paul. Nivin Pauly and Dulquer Salmaan lean smiling out of a vintage cobalt-blue convertible with license plate MMH 1403 under radiant off-white sunburst lettering spelling Bangalore Days."
     },
     {
         "id": "p803",
-        "title": "Mollywood 067 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Nadipp Chakravarthi – Dulquer Yellow Wall Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-067.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-067.webp"
+        "description": "Graphic yellow-outlined monochrome tribute poster celebrating Dulquer Salmaan.",
+        "label": "mollywood-067.webp",
+        "seoTitle": "Nadipp Chakravarthi Dulquer Salmaan Graphic Poster",
+        "metaDescription": "Bold charcoal and bright yellow graphic poster starring monochrome smiling Dulquer Salmaan under NADIPP CHAKRAVARTHY lettering.",
+        "seoAltText": "High-contrast graphic tribute poster set on dark charcoal featuring a monochrome bust of smiling Dulquer Salmaan outlined in vivid yellow. Bold yellow block lettering across the top reads NADIPP with DULQUER SALMAAN above repeated yellow outlined stacks of CHAKRAVARTHY."
     },
     {
         "id": "p804",
-        "title": "Mollywood 068 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Ente Entethu Mathram – 1986 Mohanlal Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-068.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-068.webp"
+        "description": "Monochrome 1986 family drama poster starring Mohanlal, Karthika, and Baby Shalini.",
+        "label": "mollywood-068.webp",
+        "seoTitle": "Ente Entethu Mathram 1986 Mohanlal Vintage Poster",
+        "metaDescription": "Black-and-white 1986 Malayalam theatrical poster for Sasikumar's Ente Entethu Mathram starring Mohanlal, Karthika, and Baby Shalini.",
+        "seoAltText": "Weathered black-and-white archival theatre-run poster for Sasikumar's 1986 Malayalam family drama Ente Entethu Mathram topped by Kerala release listings. Main still shows bespectacled Mohanlal beside smiling Karthika hugging child actor Baby Shalini, paired below with small inset portraits of Lalu Alex and Mala Aravindan."
     },
     {
         "id": "p805",
-        "title": "Mollywood 069 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Vaishali – Bharathan Classic Theatrical Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-069.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-069.webp"
+        "description": "Mythological 1988 illustrated poster honoring Bharathan and M.T. Vasudevan Nair's Vaishali.",
+        "label": "mollywood-069.webp",
+        "seoTitle": "Vaishali 1988 Bharathan Suparna Anand Poster",
+        "metaDescription": "Vintage 1988 Malayalam theatrical poster for Bharathan's Vaishali starring Suparna Anand and Geetha beside royal chariot art.",
+        "seoAltText": "Vintage cream theatrical poster for the 1988 Malayalam mythological drama Vaishali written by M.T. Vasudevan Nair and directed by Bharathan. Suparna Anand raises one arm in sheer white drapery before a green sunburst above close portraits of Suparna Anand, Geetha as Malini, a horse-drawn royal chariot, and ornate yellow Malayalam title script."
     },
     {
         "id": "p806",
-        "title": "Mollywood 070 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "The Avengers – Illustrated Shield Crest Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-070.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-070.webp"
+        "description": "Retro monochrome and crimson illustrated ensemble poster for Marvel's The Avengers.",
+        "label": "mollywood-070.webp",
+        "seoTitle": "The Avengers Retro Illustrated Crest Wall Poster",
+        "metaDescription": "Illustrated greyscale and red crest poster for Marvel's The Avengers featuring Iron Man, Loki, Thor, Hulk, Captain America, and Black Widow.",
+        "seoAltText": "Comic-inspired monochrome and crimson illustrated tribute poster for Marvel's The Avengers set on off-white stock with gray MARVEL THE AVENGERS typography below. Inside a large red Avengers A emblem and S.H.I.E.L.D. badge, detailed portraits feature Iron Man, Thor, Hulk, Captain America, Black Widow, Hawkeye, Nick Fury, and horned Loki."
     },
     {
         "id": "p807",
-        "title": "Mollywood 071 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Django Unchained – Red Illustrated Movie Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-071.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-071.webp"
+        "description": "Explosive crimson-and-cream illustrated poster for Quentin Tarantino's Django Unchained.",
+        "label": "mollywood-071.webp",
+        "seoTitle": "Django Unchained Tarantino Illustrated Wall Poster",
+        "metaDescription": "Torn-crimson Western illustration for Quentin Tarantino's Django Unchained starring Jamie Foxx, Leonardo DiCaprio, and Christoph Waltz.",
+        "seoAltText": "Folded cream-and-crimson illustrated Western poster for Quentin Tarantino's Django Unchained featuring top credits JAMIE FOXX LEONARDO DICAPRIO above Jamie Foxx in cowboy hat and dark round glasses smoking a sparked fuse. Supporting illustrations depict Christoph Waltz, Kerry Washington, Samuel L. Jackson, and Leonardo DiCaprio above dynamite sticks and slanted title text."
     },
     {
         "id": "p808",
-        "title": "Mollywood 072 Minimalist Mollywood Poster – Premium Matte Finish",
+        "title": "Thanmathra – Beyond Love Family Embrace Poster",
         "category": "Mollywood",
         "basePrice": 49,
         "image": "/assets/mollywood/mollywood-072.webp",
-        "description": "Level up your space with this premium mollywood wall poster. Printed on high-quality, fade-resistant paper, this HD aesthetic wall art provides a stunning premium matte finish perfect for any room.",
-        "label": "mollywood-072.webp"
+        "description": "Heartwarming theatrical poster featuring Mohanlal and family from Blessy's classic Thanmathra.",
+        "label": "mollywood-072.webp",
+        "seoTitle": "Thanmathra Mohanlal Blessy Family Wall Poster",
+        "metaDescription": "Warm Malayalam family drama poster for Blessy's Thanmathra starring Mohanlal, Meera Vasudevan, Arjun Lal, and Baby Niranjana hugging.",
+        "seoAltText": "Original theatrical poster for Blessy's 2005 Malayalam drama Thanmathra titled in bold red Malayalam script above handwritten text beyond love... and credits for Raju Mathew and Sethu Sriram. At bottom, Mohanlal embraces his smiling family including Meera Vasudevan, Arjun Lal, and Baby Niranjana together against soft cushions."
     },
     {
         "id": "p809",
