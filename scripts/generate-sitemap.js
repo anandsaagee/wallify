@@ -98,6 +98,7 @@ function buildCategorySitemap(categoryName, categoryProducts) {
     const productUrl = getCanonicalProductUrl(p);
     const cleanTitle = getCleanPosterName(p.title);
     const escapedTitle = escapeXml(cleanTitle);
+    const imageTitle = /poster$/i.test(cleanTitle) ? escapedTitle : `${escapedTitle} Poster`;
     const imgUrl = p.image ? escapeXml(getImageUrl(p.image, { width: 1200 })) : '';
     lines.push('  <url>');
     lines.push(`    <loc>${escapeXml(productUrl)}</loc>`);
@@ -107,7 +108,7 @@ function buildCategorySitemap(categoryName, categoryProducts) {
     if (imgUrl) {
       lines.push('    <image:image>');
       lines.push(`      <image:loc>${imgUrl}</image:loc>`);
-      lines.push(`      <image:title>${escapedTitle} Poster</image:title>`);
+      lines.push(`      <image:title>${imageTitle}</image:title>`);
       lines.push(`      <image:caption>${escapedTitle} ${escapeXml(categoryName)} wall art print</image:caption>`);
       lines.push('    </image:image>');
     }

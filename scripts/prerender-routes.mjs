@@ -138,10 +138,11 @@ function renderHtml(template, meta) {
   }
 
   if (meta.bodyHtml) {
-    html = html.replace(
-      /<div id="root">[\s\S]*?<\/div>\s*(?=<script type="module")/i,
-      `<div id="root">${meta.bodyHtml}</div>\n    `
-    );
+    const rootPattern = /<div id="root">[\s\S]*<\/div>(?=\s*<\/body>)/i;
+    if (!rootPattern.test(html)) {
+      throw new Error('Could not locate #root container in template HTML');
+    }
+    html = html.replace(rootPattern, `<div id="root">${meta.bodyHtml}</div>`);
   }
 
   return html;
