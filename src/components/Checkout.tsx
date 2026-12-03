@@ -5,6 +5,8 @@ import { OptimizedImage } from './OptimizedImage';
 import { FanArtNotice } from './FanArtNotice';
 import { isSaleActive, SALE } from '../utils/sale';
 import { ecommercePolicy } from '../data/ecommercePolicy';
+import { SITE_URL } from '../data/config';
+import { SEO } from './SEO';
 
 interface CheckoutProps {
   onBack: () => void;
@@ -132,9 +134,20 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
   const paidItems = cart.filter((item) => !item.isFreeGift);
   const freeItems = cart.filter((item) => item.isFreeGift);
 
+  const checkoutSeo = (
+    <SEO
+      title="Checkout | WallifyStore"
+      description="Complete your WallifyStore wall poster order with free prepaid India shipping."
+      canonicalUrl={`${SITE_URL}/checkout`}
+      noindex={true}
+    />
+  );
+
   if (step === 'processing') {
     return (
-      <div className="flex flex-col items-center justify-center min-h-[70vh] px-6 text-center">
+      <>
+        {checkoutSeo}
+        <div className="flex flex-col items-center justify-center min-h-[70vh] px-6 text-center">
         <div
           className="w-12 h-12 border-4 border-primary border-t-transparent rounded-full mb-6 animate-spin"
         />
@@ -143,31 +156,37 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
           Please wait while we redirect you to WhatsApp to complete your order...
         </p>
       </div>
+      </>
     );
   }
 
   if (step === 'success') {
     return (
-      <div className="flex flex-col items-center justify-center min-h-[70vh] px-6 text-center">
-        <div className="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center mb-6 text-black">
-          <CheckCircle2 size={48} className="text-black" />
+      <>
+        {checkoutSeo}
+        <div className="flex flex-col items-center justify-center min-h-[70vh] px-6 text-center">
+          <div className="w-20 h-20 bg-primary/20 rounded-full flex items-center justify-center mb-6 text-black">
+            <CheckCircle2 size={48} className="text-black" />
+          </div>
+          <h2 className="text-3xl font-black tracking-tighter mb-2 text-black">ORDER PLACED!</h2>
+          <p className="text-black/70 text-sm max-w-[280px] mb-8 font-medium">
+            Thank you for your order. We'll send you a confirmation on WhatsApp shortly.
+          </p>
+          <button
+            onClick={onBack}
+            className="w-full max-w-xs h-14 bg-primary text-black font-black rounded-2xl active:scale-95 transition-all uppercase tracking-widest text-xs shadow-md shadow-primary/25 hover:brightness-105"
+          >
+            Back to Store
+          </button>
         </div>
-        <h2 className="text-3xl font-black tracking-tighter mb-2 text-black">ORDER PLACED!</h2>
-        <p className="text-black/70 text-sm max-w-[280px] mb-8 font-medium">
-          Thank you for your order. We'll send you a confirmation on WhatsApp shortly.
-        </p>
-        <button
-          onClick={onBack}
-          className="w-full max-w-xs h-14 bg-primary text-black font-black rounded-2xl active:scale-95 transition-all uppercase tracking-widest text-xs shadow-md shadow-primary/25 hover:brightness-105"
-        >
-          Back to Store
-        </button>
-      </div>
+      </>
     );
   }
 
   return (
-    <div className="max-w-2xl mx-auto px-4 py-6 pb-36 min-h-screen flex flex-col"
+    <>
+      {checkoutSeo}
+      <div className="max-w-2xl mx-auto px-4 py-6 pb-36 min-h-screen flex flex-col"
       style={{
         paddingLeft: 'max(16px, env(safe-area-inset-left))',
         paddingRight: 'max(16px, env(safe-area-inset-right))',
@@ -521,5 +540,6 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
         </div>
       )}
     </div>
+    </>
   );
 };

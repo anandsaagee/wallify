@@ -1,9 +1,93 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/abstract-wall-posters", "destination": "/category/abstract", "permanent": true },
+    { "source": "/anime-wall-posters", "destination": "/category/anime", "permanent": true },
+    { "source": "/automotive-wall-posters", "destination": "/category/automotive", "permanent": true },
+    { "source": "/football-wall-posters", "destination": "/category/football", "permanent": true },
+    { "source": "/hollywood-wall-posters", "destination": "/category/hollywood", "permanent": true },
+    { "source": "/mollywood-wall-posters", "destination": "/category/mollywood", "permanent": true },
+    { "source": "/music-wall-posters", "destination": "/category/music", "permanent": true },
+    { "source": "/quotes-wall-posters", "destination": "/category/quotes", "permanent": true },
+    { "source": "/spiritual-wall-posters", "destination": "/category/spiritual", "permanent": true },
+    { "source": "/tamil-wall-posters", "destination": "/category/tamil", "permanent": true },
+    {
+      "source": "/posters/abstract/abstract-141-japanese-tsubaki-camellia-botanical-art",
+      "destination": "/posters/abstract/abstract-141-japanese-tsubaki-camellia-botanical-art-poster-japanese-tsubaki-camellia-flower-abstract-wall-art",
+      "permanent": true
+    },
+    {
+      "source": "/posters/abstract/abstract-144-terracotta-citrus-slices-minimalist-print",
+      "destination": "/posters/abstract/abstract-144-terracotta-citrus-slices-minimalist-poster-terracotta-citrus-slices-art-kitchen-wall-decor",
+      "permanent": true
+    },
+    {
+      "source": "/posters/abstract/abstract-148-fc-barcelona-2015-treble-champions-football-art",
+      "destination": "/posters/abstract/abstract-148-fc-barcelona-2015-treble-champions-poster-fc-barcelona-2015-champions-football-typography-art",
+      "permanent": true
+    },
+    {
+      "source": "/posters/abstract/abstract-158-sakura-floral-typography-botanical-art-print",
+      "destination": "/posters/abstract/abstract-158-sakura-floral-typography-botanical-poster-japanese-sakura-typography-cherry-blossom-art-print",
+      "permanent": true
+    },
+    {
+      "source": "/posters/abstract/abstract-159-bauhaus-vinyl-record-piano-music-art-print",
+      "destination": "/posters/abstract/abstract-159-bauhaus-vinyl-record-piano-music-poster-bauhaus-vinyl-record-art-abstract-music-wall-decor",
+      "permanent": true
+    },
+    {
+      "source": "/posters/abstract/abstract-161-keep-your-self-weird-psychedelic-art",
+      "destination": "/posters/abstract/abstract-161-keep-your-self-weird-psychedelic-art-poster-keep-your-self-weird-psychedelic-trippy-wall-decor",
+      "permanent": true
+    },
+    {
+      "source": "/posters/abstract/abstract-166-you-must-create-it-vintage-artist-studio-print",
+      "destination": "/posters/abstract/abstract-166-you-must-create-it-vintage-studio-poster-you-must-create-it-vintage-art-studio-decor-print",
+      "permanent": true
+    },
+    {
+      "source": "/posters/abstract/abstract-167-hard-work-burnout-satirical-red-art-print",
+      "destination": "/posters/abstract/abstract-167-hard-work-burnout-satirical-red-art-poster-hard-work-burnout-satirical-red-risograph-wall-art",
+      "permanent": true
+    },
+    {
+      "source": "/posters/abstract/abstract-170-the-batman-2022-robert-pattinson-halftone-art",
+      "destination": "/posters/abstract/abstract-170-the-batman-2022-robert-pattinson-halftone-poster-the-batman-2022-robert-pattinson-dark-knight-art",
+      "permanent": true
+    },
+    {
+      "source": "/posters/abstract/abstract-174-mediterranean-sardines-mosaic-tile-art-print",
+      "destination": "/posters/abstract/abstract-174-mediterranean-sardines-mosaic-tile-poster-mediterranean-sardines-mosaic-coastal-tile-wall-art",
+      "permanent": true
+    },
+    {
+      "source": "/posters/abstract/abstract-175-rooh-afza-mohabbat-ka-sharbat-vintage-stamp",
+      "destination": "/posters/abstract/abstract-175-rooh-afza-mohabbat-ka-sharbat-vintage-stamp-poster-rooh-afza-mohabbat-ka-sharbat-vintage-indian-art",
+      "permanent": true
+    },
+    {
+      "source": "/posters/anime/death-note-l-light-ryuk-vintage-manga-print-poster",
+      "destination": "/posters/anime/anime-009-death-note-l-light-ryuk-vintage-manga-poster-death-note-l-light-ryuk-vintage-manga-art-anime",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
-      "source": "/((?!.*\\.[a-zA-Z0-9]+$).*)",
-      "destination": "/index.html"
-    }
+      "source": "/category/:cat([a-z0-9_-]+)",
+      "destination": "/category/:cat.html"
+    },
+    {
+      "source": "/posters/:cat([a-z0-9_-]+)/:slug([a-z0-9_-]+)",
+      "destination": "/posters/:cat/:slug.html"
+    },
+    { "source": "/content-policy", "destination": "/content-policy.html" },
+    { "source": "/shipping-policy", "destination": "/shipping-policy.html" },
+    { "source": "/return-policy", "destination": "/return-policy.html" },
+    { "source": "/cancellation-policy", "destination": "/cancellation-policy.html" },
+    { "source": "/policies", "destination": "/policies.html" },
+    { "source": "/checkout", "destination": "/checkout.html" }
   ],
   "headers": [
     {
@@ -36,4 +120,3 @@
     }
   ]
 }
-

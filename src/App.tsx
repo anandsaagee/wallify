@@ -21,21 +21,27 @@ import { Footer } from './components/Footer';
 import { ContentPolicyPage } from './components/ContentPolicyPage';
 import { Search, X, Gift, ShoppingBag } from 'lucide-react';
 import { trackProductClick } from './utils/bestSellerTracker';
-import { getCleanPosterName, getProductSlug } from './utils/seoHelpers';
+import {
+  getCleanPosterName,
+  getCanonicalProductPath,
+  getCanonicalProductUrl,
+  resolveProductFromPath,
+} from './utils/seoHelpers';
 import { getImageUrl } from './utils/imageUrl';
-import { FALLBACK_IMAGE } from './data/config';
+import { FALLBACK_IMAGE, SITE_URL } from './data/config';
 import { getSearchSuggestions, SearchSuggestion } from './utils/productSearch';
 import { buildOrganizationSchema, WEBSITE_ID } from './data/ecommercePolicy';
 
 type View = 'store' | 'checkout' | 'content-policy';
 
 function isPolicyPath(path: string): boolean {
+  const normalized = path.length > 1 && path.endsWith('/') ? path.slice(0, -1) : path;
   return (
-    path === '/content-policy' ||
-    path === '/policies' ||
-    path === '/shipping-policy' ||
-    path === '/return-policy' ||
-    path === '/cancellation-policy'
+    normalized === '/content-policy' ||
+    normalized === '/policies' ||
+    normalized === '/shipping-policy' ||
+    normalized === '/return-policy' ||
+    normalized === '/cancellation-policy'
   );
 }
 
@@ -44,7 +50,7 @@ function getInitialView(): View {
   if (typeof window === 'undefined') return 'store';
   const path = window.location.pathname.toLowerCase();
   if (isPolicyPath(path)) return 'content-policy';
-  if (path === '/checkout') return 'checkout';
+  if (path === '/checkout' || path === '/checkout/') return 'checkout';
   return 'store';
 }
 
@@ -58,35 +64,19 @@ interface ProductData {
   seoAltText?: string;
 }
 
-// Deep linking: resolve poster if landing directly on /posters/:category/:slug
-// Supports rich SEO slugs (e.g., automotive-001-jeep-wrangler...), bare slugs, and IDs
+// Deep linking: category-scoped, priority-ordered resolution for /posters/:category/:slug
 function getInitialProduct(): ProductData | null {
   if (typeof window === 'undefined') return null;
-  const path = window.location.pathname.toLowerCase();
-  const match = path.match(/^\/posters\/[a-z0-9_-]+\/([a-z0-9_-]+)/);
-  if (match) {
-    const slug = match[1];
-    const found = products.find((p) => {
-      // 1. Exact match with generated slug
-      const pSlug = getProductSlug(p);
-      if (pSlug === slug) return true;
+  return resolveProductFromPath(products, window.location.pathname);
+}
 
-      // 2. Match with bare clean title (e.g. "automotive-001")
-      const cleanName = getCleanPosterName(p.title);
-      const bareSlug = cleanName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '');
-      if (bareSlug === slug) return true;
-
-      // 3. Match if slug starts with bareSlug prefix (e.g. "automotive-001-...")
-      if (bareSlug && slug.startsWith(bareSlug + '-')) return true;
-
-      // 4. Match product ID
-      if (p.id.toLowerCase() === slug) return true;
-
-      return false;
-    });
-    if (found) return found;
-  }
-  return null;
+function isUnmatchedStorePath(pathname: string, selectedCategory: string, selectedProduct: ProductData | null): boolean {
+  const path = pathname.toLowerCase();
+  if (path === '/' || path === '') return false;
+  if (isPolicyPath(path) || path === '/checkout' || path === '/checkout/') return false;
+  if (selectedProduct) return false;
+  if (selectedCategory !== 'All') return false;
+  return true;
 }
 
 const SuggestionThumbnail: React.FC<{ src: string; alt?: string }> = ({ src, alt = '' }) => {
@@ -129,6 +119,13 @@ const AppContent: React.FC = () => {
   } = useProductFilters();
 
   const [selectedProduct, setSelectedProduct] = useState<ProductData | null>(getInitialProduct);
+  const [notFoundPath, setNotFoundPath] = useState<string | null>(() => {
+    if (typeof window === 'undefined') return null;
+    const initProd = getInitialProduct();
+    return isUnmatchedStorePath(window.location.pathname, selectedCategory, initProd)
+      ? window.location.pathname
+      : null;
+  });
   const [cartToast, setCartToast] = useState<{ title: string; image: string; size: string } | null>(null);
   const [cartBouncing, setCartBouncing] = useState(false);
   const toastTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -177,6 +174,32 @@ const AppContent: React.FC = () => {
     }, 3200);
   }, []);
 
+  // Canonicalize legacy / trailing-slash / alias URLs on initial load when resolved cleanly
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    if (selectedProduct) {
+      const canonicalPath = getCanonicalProductPath(selectedProduct);
+      if (window.location.pathname !== canonicalPath) {
+        window.history.replaceState(
+          { posterId: selectedProduct.id },
+          '',
+          `${canonicalPath}${window.location.search}`
+        );
+      }
+      return;
+    }
+    if (view === 'store' && selectedCategory !== 'All') {
+      const canonicalCatPath = `/category/${selectedCategory.toLowerCase()}`;
+      if (window.location.pathname !== canonicalCatPath) {
+        window.history.replaceState(
+          { category: selectedCategory },
+          '',
+          `${canonicalCatPath}${window.location.search}`
+        );
+      }
+    }
+  }, [selectedProduct, view, selectedCategory]);
+
   // Sync view and modal state with browser back/forward buttons
   useEffect(() => {
     const handlePopState = () => {
@@ -184,21 +207,36 @@ const AppContent: React.FC = () => {
       if (isPolicyPath(path)) {
         setView('content-policy');
         setSelectedProduct(null);
+        setNotFoundPath(null);
         return;
       }
-      if (path === '/checkout') {
+      if (path === '/checkout' || path === '/checkout/') {
         setView('checkout');
         setSelectedProduct(null);
+        setNotFoundPath(null);
         return;
       }
       if (path.startsWith('/posters/')) {
         setView('store');
         const prod = getInitialProduct();
-        if (prod) setSelectedProduct(prod);
+        setSelectedProduct(prod);
+        setNotFoundPath(prod ? null : window.location.pathname);
         return;
       }
       setView('store');
       setSelectedProduct(null);
+      if (path === '/' || path === '' || path.match(/^\/category\/[a-z0-9_-]+\/?$/) || path.match(/^\/[a-z0-9_-]+-wall-posters\/?$/)) {
+        // Check against valid categories
+        const isCat = path === '/' || path === '' || (() => {
+          const m1 = path.match(/^\/category\/([a-z0-9_-]+)\/?$/);
+          const m2 = path.match(/^\/([a-z0-9_-]+)-wall-posters\/?$/);
+          const slug = (m1?.[1] || m2?.[1] || '').toLowerCase();
+          return Boolean(slug && Object.keys(CATEGORY_SEO).some((k) => k !== 'All' && k.toLowerCase() === slug));
+        })();
+        setNotFoundPath(isCat ? null : window.location.pathname);
+      } else {
+        setNotFoundPath(window.location.pathname);
+      }
     };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
@@ -214,15 +252,16 @@ const AppContent: React.FC = () => {
       console.warn('Click tracking failed:', err);
     }
 
-    const slug = getProductSlug(product);
-    const url = `/posters/${product.category.toLowerCase()}/${slug}`;
+    const url = getCanonicalProductPath(product);
     window.history.pushState({ posterId: product.id }, '', url);
 
+    setNotFoundPath(null);
     setSelectedProduct(product);
   }, []);
 
   const handleCloseProduct = useCallback(() => {
     setSelectedProduct(null);
+    setNotFoundPath(null);
     if (window.history.state?.posterId) {
       window.history.back();
     } else {
@@ -231,6 +270,8 @@ const AppContent: React.FC = () => {
   }, []);
 
   const handleSetView = useCallback((nextView: View) => {
+    setSelectedProduct(null);
+    setNotFoundPath(null);
     setView(nextView);
     const pathMap: Record<View, string> = {
       store: '/',
@@ -240,6 +281,19 @@ const AppContent: React.FC = () => {
     window.history.pushState({}, '', pathMap[nextView]);
     window.scrollTo({ top: 0, behavior: 'instant' });
   }, []);
+
+  const handleSelectCategory = useCallback(
+    (category: string) => {
+      setNotFoundPath(null);
+      setSelectedCategory(category);
+    },
+    [setSelectedCategory]
+  );
+
+  const handleClearFiltersWithRoute = useCallback(() => {
+    setNotFoundPath(null);
+    handleClearFilters();
+  }, [handleClearFilters]);
 
   const scrollToCollection = useCallback(() => {
     document.getElementById('collection-header')?.scrollIntoView({ behavior: 'smooth' });
@@ -251,64 +305,77 @@ const AppContent: React.FC = () => {
   const activeCategorySeo = CATEGORY_SEO[selectedCategory] || CATEGORY_SEO['All'];
   const categoryCanonicalUrl =
     selectedCategory === 'All'
-      ? 'https://wallifystore.in'
-      : `https://wallifystore.in/category/${selectedCategory.toLowerCase()}`;
+      ? `${SITE_URL}/`
+      : `${SITE_URL}/category/${selectedCategory.toLowerCase()}`;
 
-  const seoJsonLd = {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'WebSite',
-        '@id': WEBSITE_ID,
-        name: 'WallifyStore',
-        url: 'https://wallifystore.in',
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: 'https://wallifystore.in/?search={search_term_string}',
-          'query-input': 'required name=search_term_string',
+  const seoJsonLd = useMemo(
+    () => ({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'WebSite',
+          '@id': WEBSITE_ID,
+          name: 'WallifyStore',
+          url: `${SITE_URL}/`,
+          potentialAction: {
+            '@type': 'SearchAction',
+            target: `${SITE_URL}/?search={search_term_string}`,
+            'query-input': 'required name=search_term_string',
+          },
         },
-      },
-      ...(selectedCategory === 'All'
-        ? [buildOrganizationSchema()]
-        : [
-            {
-              '@type': 'BreadcrumbList',
-              itemListElement: [
-                {
-                  '@type': 'ListItem',
-                  position: 1,
-                  name: 'Home',
-                  item: 'https://wallifystore.in',
-                },
-                {
-                  '@type': 'ListItem',
-                  position: 2,
-                  name: `${selectedCategory} Posters`,
-                  item: categoryCanonicalUrl,
-                },
-              ],
-            },
-            {
-              '@type': 'ItemList',
-              name: `${selectedCategory} Wall Posters`,
-              itemListElement: filteredProducts.slice(0, 12).map((item, idx) => {
-                const cleanName = getCleanPosterName(item.title);
-                const s = getProductSlug(item);
-                return {
-                  '@type': 'ListItem',
-                  position: idx + 1,
-                  url: `https://wallifystore.in/posters/${item.category.toLowerCase()}/${s}`,
-                  name: item.seoTitle || `${cleanName} Poster`,
-                };
-              }),
-            },
-          ]),
-    ],
-  };
+        ...(selectedCategory === 'All'
+          ? [buildOrganizationSchema()]
+          : [
+              {
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                  {
+                    '@type': 'ListItem',
+                    position: 1,
+                    name: 'Home',
+                    item: `${SITE_URL}/`,
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 2,
+                    name: `${selectedCategory} Posters`,
+                    item: categoryCanonicalUrl,
+                  },
+                ],
+              },
+              {
+                '@type': 'ItemList',
+                name: `${selectedCategory} Wall Posters`,
+                itemListElement: products
+                  .filter((p) => p.category === selectedCategory)
+                  .slice(0, 12)
+                  .map((item, idx) => {
+                    const cleanName = getCleanPosterName(item.title);
+                    return {
+                      '@type': 'ListItem',
+                      position: idx + 1,
+                      url: getCanonicalProductUrl(item),
+                      name: item.seoTitle || `${cleanName} Poster`,
+                    };
+                  }),
+              },
+            ]),
+      ],
+    }),
+    [selectedCategory, categoryCanonicalUrl]
+  );
 
   return (
     <div className="min-h-screen bg-background text-black flex flex-col">
-      {view === 'store' && !selectedProduct && (
+      {view === 'store' && !selectedProduct && notFoundPath && (
+        <SEO
+          title="404: Poster Not Found | WallifyStore"
+          description="The requested poster or category could not be found."
+          canonicalUrl={`${SITE_URL}${notFoundPath}`}
+          noindex={true}
+        />
+      )}
+      {view === 'store' && !selectedProduct && !notFoundPath && (
         <SEO
           title={activeCategorySeo.metaTitle}
           description={activeCategorySeo.metaDescription}
@@ -339,14 +406,14 @@ const AppContent: React.FC = () => {
             <Hero 
               onShopNow={scrollToCollection} 
               onExplore={scrollToCollection} 
-              isMainH1={selectedCategory === 'All'}
+              isMainH1={selectedCategory === 'All' && !selectedProduct}
             />
 
             {/* Customer Reviews — right below hero trust strip, above Shop by Category */}
             <ReviewCarousel />
 
             {/* Categories first so users orient quickly */}
-            <FeaturedCategories onSelectCategory={setSelectedCategory} />
+            <FeaturedCategories onSelectCategory={handleSelectCategory} />
 
             {/* Best sellers strip */}
             <HeroBestSellers
@@ -504,7 +571,7 @@ const AppContent: React.FC = () => {
                   </div>
                 </div>
 
-                <CategoryFilter selectedCategory={selectedCategory} onSelectCategory={setSelectedCategory} />
+                <CategoryFilter selectedCategory={selectedCategory} onSelectCategory={handleSelectCategory} />
 
                 {/* Bulk offer details under categories */}
                 <BulkOffers />
@@ -520,7 +587,7 @@ const AppContent: React.FC = () => {
                     <span className="text-5xl mb-4">🎨</span>
                     <p className="text-black font-bold text-base">No posters found</p>
                     <button
-                      onClick={handleClearFilters}
+                      onClick={handleClearFiltersWithRoute}
                       className="mt-5 px-6 py-2.5 rounded-full bg-primary text-black font-bold text-sm shadow-md shadow-primary/20"
                     >
                       Clear filters

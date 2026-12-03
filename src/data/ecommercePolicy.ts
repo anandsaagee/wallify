@@ -1,6 +1,8 @@
-export const ORGANIZATION_ID = 'https://wallifystore.in/#organization';
-export const WEBSITE_ID = 'https://wallifystore.in/#website';
-export const MERCHANT_RETURN_POLICY_ID = 'https://wallifystore.in/#merchant-return-policy';
+import { SITE_URL } from './config';
+
+export const ORGANIZATION_ID = `${SITE_URL}/#organization`;
+export const WEBSITE_ID = `${SITE_URL}/#website`;
+export const MERCHANT_RETURN_POLICY_ID = `${SITE_URL}/#merchant-return-policy`;
 
 /**
  * Single source of truth for confirmed WallifyStore fulfilment, shipping,
@@ -178,8 +180,8 @@ export function buildOrganizationSchema() {
     '@type': 'Organization',
     '@id': ORGANIZATION_ID,
     name: 'WallifyStore',
-    url: 'https://wallifystore.in',
-    logo: 'https://wallifystore.in/wallify-logo.jpg',
+    url: `${SITE_URL}/`,
+    logo: `${SITE_URL}/wallify-logo.jpg`,
     description:
       'Premium HD wall posters in India — Malayalam movie posters, Mollywood posters of Mohanlal & Mammootty, movie posters for wall and room makeover, Anime, Automotive, Hollywood, Football, Quotes and more.',
     contactPoint: {

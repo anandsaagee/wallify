@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { SEO } from './SEO';
 import { ExternalLink, Info, AlertTriangle, BookOpen, Truck, ShieldAlert, Ban } from 'lucide-react';
 import { ecommercePolicy, ORGANIZATION_ID } from '../data/ecommercePolicy';
+import { SITE_URL } from '../data/config';
 
 /**
  * ContentPolicyPage — renders WallifyStore's consolidated Store & Content Policies
@@ -16,7 +17,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
   name: 'Store, Shipping, Return & Content Policies | WallifyStore',
-  url: 'https://wallifystore.in/content-policy',
+  url: `${SITE_URL}/content-policy`,
   description:
     'WallifyStore official policies covering free India prepaid shipping (no COD), 1-2 day order processing, 48-hour replacement with unboxing video, cancellations, and copyright/content guidelines.',
   publisher: {
@@ -100,7 +101,7 @@ export const ContentPolicyPage: React.FC = () => {
       <SEO
         title="Store, Shipping, Return & Content Policies | WallifyStore"
         description="Official WallifyStore policies: free prepaid shipping across India (no COD), 1–2 business days processing, 3–6 business days delivery, no general returns, 48-hour replacement with unboxing video, cancellations, and content rights."
-        canonicalUrl="https://wallifystore.in/content-policy"
+        canonicalUrl={`${SITE_URL}/content-policy`}
         type="website"
         jsonLd={jsonLd}
       />

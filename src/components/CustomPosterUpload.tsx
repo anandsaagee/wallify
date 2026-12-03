@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { UploadCloud, CheckSquare, Square, FileImage, AlertCircle } from 'lucide-react';
 import { SEO } from './SEO';
+import { SITE_URL } from '../data/config';
 
 /**
  * CustomPosterUpload — standalone upload-flow component for the /custom-poster
@@ -42,7 +43,7 @@ export const CustomPosterUpload: React.FC = () => {
       <SEO
         title="Custom Poster Upload | WallifyStore"
         description="Upload your own artwork to print as a custom poster. By submitting, you confirm you own the rights to your image."
-        canonicalUrl="https://wallifystore.in/custom-poster"
+        canonicalUrl={`${SITE_URL}/custom-poster`}
         type="website"
       />
 

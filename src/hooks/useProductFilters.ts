@@ -13,17 +13,17 @@ function getInitialCategory(): string {
   if (typeof window === 'undefined') return 'All';
   const path = window.location.pathname.toLowerCase();
 
-  const matchCategory = path.match(/^\/category\/([a-z0-9_-]+)/);
+  const matchCategory = path.match(/^\/category\/([a-z0-9_-]+)\/?$/);
   if (matchCategory) {
     const slug = matchCategory[1];
-    const found = CATEGORIES.find((c) => c.toLowerCase() === slug);
+    const found = CATEGORIES.find((c) => c !== 'All' && c.toLowerCase() === slug);
     if (found) return found;
   }
 
-  const matchWallPosters = path.match(/^\/([a-z0-9_-]+)-wall-posters/);
+  const matchWallPosters = path.match(/^\/([a-z0-9_-]+)-wall-posters\/?$/);
   if (matchWallPosters) {
     const slug = matchWallPosters[1];
-    const found = CATEGORIES.find((c) => c.toLowerCase() === slug);
+    const found = CATEGORIES.find((c) => c !== 'All' && c.toLowerCase() === slug);
     if (found) return found;
   }
 

@@ -1,19 +1,20 @@
 import React, { useState, useCallback } from 'react';
 import { ShoppingBag, Zap, Check, Gift, Frame, Share2 } from 'lucide-react';
-import { SIZES, BULK_OFFERS, getFramePrice, getFrameStrikePrice } from '../data/config';
+import { SIZES, BULK_OFFERS, SITE_URL, getFramePrice, getFrameStrikePrice } from '../data/config';
 import { useCart } from '../hooks/useCart';
 import { OptimizedImage } from './OptimizedImage';
 import { SEO } from './SEO';
 import { FanArtNotice } from './FanArtNotice';
 import {
   getCleanPosterName,
-  getProductSlug,
+  getCanonicalProductUrl,
   buildPosterMetaTitle,
   buildPosterMetaDescription,
   generatePosterAltText,
   generatePosterCaption,
   generatePosterProductDescription,
 } from '../utils/seoHelpers';
+import { getImageUrl } from '../utils/imageUrl';
 import { buildProductOfferSchema } from '../data/ecommercePolicy';
 
 interface Product {
@@ -88,10 +89,9 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({ product, initial
   const totalStrikePrice = (currentSize.strikePrice || 0) + (withFrame && frameStrikePrice ? frameStrikePrice : 0);
 
   const handleShare = useCallback(async () => {
-    // Use SEO slug with accurate subject name for shareable link
+    // Use canonical SEO product URL for shareable link
     const cleanName = getCleanPosterName(product.title);
-    const slug = getProductSlug(product);
-    const fullUrl = `https://wallifystore.in/posters/${product.category.toLowerCase()}/${slug}`;
+    const fullUrl = getCanonicalProductUrl(product);
     const shareTitle = product.seoTitle ? `${product.seoTitle} | WallifyStore` : `${cleanName} Poster | WallifyStore`;
     const shareText = product.seoTitle
       ? `Check out ${product.seoTitle} on Wallify!`
@@ -157,59 +157,61 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({ product, initial
   const cleanTitle = getCleanPosterName(product.title);
   const seoTitle = product.seoTitle || buildPosterMetaTitle(product.title, product.category, currentSize.label);
   const seoDesc = product.metaDescription || buildPosterMetaDescription(product.title, product.category);
-  const rawSlug = getProductSlug(product);
-  const seoUrl = `https://wallifystore.in/posters/${product.category.toLowerCase()}/${rawSlug}`;
-  const seoImage = `https://wallifystore.in${product.image}`;
+  const seoUrl = getCanonicalProductUrl(product);
+  const seoImage = getImageUrl(product.image, { width: 1200 });
   const altText = product.seoAltText || generatePosterAltText(product.title, product.category);
   const captionText = generatePosterCaption(product.title, product.category, currentSize.label);
   const productDescription = product.metaDescription 
     ? `${product.metaDescription} Available in ${currentSize.label} size.` 
     : generatePosterProductDescription(product.title, product.category);
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Product",
-        "name": `${cleanTitle} Poster`,
-        "image": [seoImage],
-        "description": seoDesc,
-        "sku": product.id,
-        "brand": {
-          "@type": "Brand",
-          "name": "WallifyStore"
+  const jsonLd = React.useMemo(
+    () => ({
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Product",
+          "name": `${cleanTitle} Poster`,
+          "image": [seoImage],
+          "description": seoDesc,
+          "sku": product.id,
+          "brand": {
+            "@type": "Brand",
+            "name": "WallifyStore"
+          },
+          "offers": buildProductOfferSchema({
+            price: currentSize.price,
+            url: seoUrl,
+            priceValidUntil: "2027-12-31",
+          }),
         },
-        "offers": buildProductOfferSchema({
-          price: currentSize.price,
-          url: seoUrl,
-          priceValidUntil: "2027-12-31",
-        }),
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://wallifystore.in"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": `${product.category} Posters`,
-            "item": `https://wallifystore.in/category/${product.category.toLowerCase()}`
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": `${cleanTitle} Poster`,
-            "item": seoUrl
-          }
-        ]
-      }
-    ]
-  };
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": `${SITE_URL}/`
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": `${product.category} Posters`,
+              "item": `${SITE_URL}/category/${product.category.toLowerCase()}`
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": `${cleanTitle} Poster`,
+              "item": seoUrl
+            }
+          ]
+        }
+      ]
+    }),
+    [cleanTitle, seoImage, seoDesc, product.id, product.category, currentSize.price, seoUrl]
+  );
 
   return (
     <article className="flex flex-col h-full min-h-0">

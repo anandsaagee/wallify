@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react';
+import { SITE_URL } from '../data/config';
 
 interface SEOProps {
   title: string;
@@ -15,8 +16,8 @@ export const SEO: React.FC<SEOProps> = ({
   title,
   description,
   keywords,
-  canonicalUrl = 'https://wallifystore.in',
-  image = 'https://wallifystore.in/wallify-logo.jpg',
+  canonicalUrl = `${SITE_URL}/`,
+  image = `${SITE_URL}/wallify-logo.jpg`,
   type = 'website',
   jsonLd,
   noindex = false,
@@ -68,22 +69,22 @@ export const SEO: React.FC<SEOProps> = ({
     }
     canonical.setAttribute('href', canonicalUrl);
 
-    // 5. hreflang links (en-IN, en, x-default all point to same URL for India-first store)
-    const hreflangLocales = [
-      { hreflang: 'en-IN', href: canonicalUrl },
-      { hreflang: 'en', href: canonicalUrl },
-      { hreflang: 'x-default', href: 'https://wallifystore.in' },
-    ];
-    // Remove old hreflang tags
+    // 5. hreflang links (en-IN, en, x-default all self-reference canonicalUrl for indexable pages)
     document.querySelectorAll('link[rel="alternate"][hreflang]').forEach((el) => el.remove());
-    // Add fresh ones
-    hreflangLocales.forEach(({ hreflang, href }) => {
-      const link = document.createElement('link');
-      link.setAttribute('rel', 'alternate');
-      link.setAttribute('hreflang', hreflang);
-      link.setAttribute('href', href);
-      document.head.appendChild(link);
-    });
+    if (!noindex) {
+      const hreflangLocales = [
+        { hreflang: 'en-IN', href: canonicalUrl },
+        { hreflang: 'en', href: canonicalUrl },
+        { hreflang: 'x-default', href: canonicalUrl },
+      ];
+      hreflangLocales.forEach(({ hreflang, href }) => {
+        const link = document.createElement('link');
+        link.setAttribute('rel', 'alternate');
+        link.setAttribute('hreflang', hreflang);
+        link.setAttribute('href', href);
+        document.head.appendChild(link);
+      });
+    }
 
     // 6. Open Graph
     const updateOgTag = (property: string, content: string) => {
