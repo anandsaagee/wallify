@@ -22,6 +22,7 @@ import { Search, X, Gift, ShoppingBag } from 'lucide-react';
 import { trackProductClick } from './utils/bestSellerTracker';
 import {
   getCleanPosterName,
+  ensureSinglePosterSuffix,
   getCanonicalProductPath,
   getCanonicalProductUrl,
   resolveProductFromPath,
@@ -568,7 +569,7 @@ const AppContent: React.FC = () => {
                   itemListElement: listItemsSource.slice(0, 12).map((item, idx) => {
                     const cleanName = isAutomotiveView
                       ? buildAutomotiveProductDisplayName(item)
-                      : `${getCleanPosterName(item.title)} Poster`;
+                      : ensureSinglePosterSuffix(getCleanPosterName(item.title), `${item.category} Wall Poster`);
                     return {
                       '@type': 'ListItem',
                       position: idx + 1,

@@ -27,12 +27,60 @@ export function getCleanPosterName(rawTitle: string): string {
     .trim();
 }
 
+const CATALOG_CODE_PATTERN = '(?:[A-Za-z]+\\s+(?:[A-Za-z0-9]+-)?\\d{2,})';
+const TRAILING_CODE_RE = new RegExp(`^(.*?)\\s+[–-]\\s+(${CATALOG_CODE_PATTERN})$`);
+const LEADING_CODE_RE = new RegExp(`^(${CATALOG_CODE_PATTERN})\\s+[–-]\\s+(.*)$`);
+
+/**
+ * Split a standardized poster title into its descriptive display name and catalog ID code.
+ * Supports both "<Display Name> – <ID Code>" and legacy "<ID Code> – <Display Name>" formats.
+ */
+export function splitPosterTitle(rawTitle: string): { displayName: string; idCode: string } {
+  const clean = getCleanPosterName(rawTitle);
+  if (!clean) return { displayName: '', idCode: '' };
+
+  const trailing = clean.match(TRAILING_CODE_RE);
+  if (trailing) {
+    return {
+      displayName: trailing[1].trim(),
+      idCode: trailing[2].trim(),
+    };
+  }
+
+  const leading = clean.match(LEADING_CODE_RE);
+  if (leading) {
+    return {
+      idCode: leading[1].trim(),
+      displayName: leading[2].trim(),
+    };
+  }
+
+  const sepIdx = clean.indexOf(' – ');
+  if (sepIdx !== -1) {
+    return {
+      displayName: clean.slice(0, sepIdx).trim(),
+      idCode: clean.slice(sepIdx + 3).trim(),
+    };
+  }
+
+  return { displayName: clean, idCode: '' };
+}
+
+/**
+ * Reconstruct legacy "<ID Code> – <Display Name>" string so canonical URL slugs
+ * remain stable when visible titles use "<Display Name> – <ID Code>".
+ */
+function getLegacySlugBase(rawTitle: string): string {
+  const { displayName, idCode } = splitPosterTitle(rawTitle);
+  return idCode ? `${idCode} – ${displayName}` : displayName;
+}
+
 /**
  * Generates an SEO-optimized URL slug that incorporates the descriptive subject/car name
  * while preserving the folder/collection identifier.
  */
 export function getProductSlug(product: { id?: string; title: string; seoTitle?: string }): string {
-  const cleanName = getCleanPosterName(product.title);
+  const cleanName = getLegacySlugBase(product.title);
 
   if (product.seoTitle && product.seoTitle.trim().length > 0) {
     const cleanSeo = product.seoTitle
@@ -53,21 +101,19 @@ export function getProductSlug(product: { id?: string; title: string; seoTitle?:
 
 /** Slug from the bare clean product title without seoTitle concatenation (e.g. Dec 2 sitemap slugs). */
 export function getBareTitleSlug(product: { title: string }): string {
-  return slugifyText(getCleanPosterName(product.title));
+  return slugifyText(getLegacySlugBase(product.title));
 }
 
-/** Slug of the leading catalog code before " – " (e.g. "automotive-001", "automotive-a1-001", "mollywood-001"). */
+/** Slug of the catalog code (e.g. "automotive-001", "automotive-a1-001", "mollywood-001"). */
 export function getIdCodeSlug(product: { title: string }): string {
-  const clean = getCleanPosterName(product.title);
-  const sepIdx = clean.indexOf(' – ');
-  return sepIdx === -1 ? '' : slugifyText(clean.slice(0, sepIdx));
+  const { idCode } = splitPosterTitle(product.title);
+  return idCode ? slugifyText(idCode) : '';
 }
 
-/** Slug of the descriptive part after " – " (used by pre-Dec-2 Anime URLs). */
+/** Slug of the descriptive poster name without the catalog code (used by pre-Dec-2 Anime URLs). */
 export function getDisplayTitleSlug(product: { title: string }): string {
-  const clean = getCleanPosterName(product.title);
-  const sepIdx = clean.indexOf(' – ');
-  return sepIdx === -1 ? slugifyText(clean) : slugifyText(clean.slice(sepIdx + 3));
+  const { displayName } = splitPosterTitle(product.title);
+  return slugifyText(displayName);
 }
 
 /** Build canonical pathname (/posters/:category/:slug) for a product. */
@@ -119,6 +165,7 @@ export function resolveProductFromPath<
   return (
     inCategory.find((p) => getProductSlug(p) === slug) ||
     inCategory.find((p) => getBareTitleSlug(p) === slug) ||
+    inCategory.find((p) => slugifyText(getCleanPosterName(p.title)) === slug) ||
     inCategory.find((p) => getIdCodeSlug(p) === slug) ||
     inCategory.find((p) => getDisplayTitleSlug(p) === slug) ||
     inCategory.find((p) => {
@@ -136,10 +183,13 @@ export function resolveProductFromPath<
  * Pattern: "[Poster Name] Poster – [Size/Type] Wall Art | WallifyStore"
  */
 export function buildPosterMetaTitle(rawTitle: string, category: string, sizeLabel: string): string {
-  const cleanName = getCleanPosterName(rawTitle);
-  const base = `${cleanName} Poster – ${sizeLabel} Wall Art | WallifyStore`;
+  const cleanName = ensureSinglePosterSuffix(
+    getCleanPosterName(rawTitle),
+    `${category} Wall Poster`
+  );
+  const base = `${cleanName} – ${sizeLabel} Wall Art | WallifyStore`;
   if (base.length <= 60) return base;
-  return `${cleanName} Wall Poster – ${sizeLabel} | WallifyStore`;
+  return `${cleanName} – ${sizeLabel} | WallifyStore`;
 }
 
 /**
@@ -373,26 +423,28 @@ export function matchesAutomotiveSubcollection(
 }
 
 /**
- * Strip internal catalog prefix (e.g. "Automotive A1-042 – ") from an Automotive title.
+ * Strip internal catalog code (e.g. "Automotive A1-042 – " or " – Automotive A1-042") from an Automotive title.
  */
 export function stripAutomotiveSkuPrefix(rawTitle: string): string {
-  return getCleanPosterName(rawTitle)
+  const { displayName } = splitPosterTitle(rawTitle);
+  return displayName
     .replace(/^Automotive\s+[A-Za-z0-9-]+\s+[–-]\s+/i, '')
+    .replace(/\s+[–-]\s+Automotive\s+[A-Za-z0-9-]+$/i, '')
     .trim();
 }
 
 /**
  * Ensure "Poster" is not appended twice (fixes "... Poster Poster").
  */
-export function ensureSinglePosterSuffix(name: string): string {
+export function ensureSinglePosterSuffix(name: string, fallback = 'Automotive Wall Poster'): string {
   const trimmed = (name || '').trim();
-  if (!trimmed) return 'Automotive Wall Poster';
+  if (!trimmed) return fallback;
   return /\bposters?\b/i.test(trimmed) ? trimmed : `${trimmed} Poster`;
 }
 
 /**
  * Clean human-facing product display name for Automotive H1, Breadcrumb, cards, and Product schema.
- * Preserves "[Category] [ID] – [Subject]" format (e.g. "Automotive A1-042 – ...") without duplicating "Poster".
+ * Preserves "[Subject] – [Category] [ID]" format without duplicating "Poster".
  */
 export function buildAutomotiveProductDisplayName(product: { title: string; seoTitle?: string }): string {
   const clean = getCleanPosterName(product.title);

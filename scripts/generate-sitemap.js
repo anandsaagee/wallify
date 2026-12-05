@@ -11,6 +11,7 @@ const { SITE_URL } = loadTsModule(path.join(ROOT, 'src/data/config.ts'));
 const { products } = loadTsModule(path.join(ROOT, 'src/data/products.ts'));
 const {
   getCleanPosterName,
+  ensureSinglePosterSuffix,
   getCanonicalProductUrl,
   AUTOMOTIVE_SUBCOLLECTIONS,
   getAutomotiveSubcollectionUrl,
@@ -144,9 +145,7 @@ function buildCategorySitemap(categoryName, categoryProducts) {
     const escapedTitle = escapeXml(cleanTitle);
     const imageTitle = isAutomotive
       ? escapeXml(buildAutomotiveProductDisplayName(p))
-      : /poster$/i.test(cleanTitle)
-        ? escapedTitle
-        : `${escapedTitle} Poster`;
+      : escapeXml(ensureSinglePosterSuffix(cleanTitle, `${categoryName} Wall Poster`));
     const imageCaption = isAutomotive
       ? escapeXml(buildAutomotiveConciseAltText(p))
       : `${escapedTitle} ${escapeXml(categoryName)} wall art print`;

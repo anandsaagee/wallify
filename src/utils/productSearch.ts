@@ -1,4 +1,5 @@
 import type { ProductItem } from '../data/products';
+import { splitPosterTitle } from './seoHelpers';
 
 const CATEGORY_ALIASES: Record<string, readonly string[]> = {
   Automotive: ['car', 'cars', 'auto', 'automobile', 'automobiles', 'supercar', 'supercars', 'vehicle', 'motorsport', 'jdm'],
@@ -76,16 +77,13 @@ interface ParsedToken {
   synonymWords: readonly string[] | null;
 }
 
-/** Extract "[ID Code] – [Display Title]" from standardized poster titles. */
+/** Extract display title and catalog ID code from standardized poster titles. */
 export function parsePosterTitle(rawTitle: string): { idCode: string; displayTitle: string } {
   if (!rawTitle) return { idCode: '', displayTitle: '' };
-  const sepIdx = rawTitle.indexOf(' – ');
-  if (sepIdx === -1) {
-    return { idCode: rawTitle.trim(), displayTitle: rawTitle.trim() };
-  }
+  const { displayName, idCode } = splitPosterTitle(rawTitle);
   return {
-    idCode: rawTitle.slice(0, sepIdx).trim(),
-    displayTitle: rawTitle.slice(sepIdx + 3).trim(),
+    idCode: idCode || displayName,
+    displayTitle: displayName,
   };
 }
 

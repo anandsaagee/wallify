@@ -7,6 +7,7 @@ import { SEO } from './SEO';
 import { FanArtNotice } from './FanArtNotice';
 import {
   getCleanPosterName,
+  ensureSinglePosterSuffix,
   getCanonicalProductPath,
   getCanonicalProductUrl,
   buildPosterMetaTitle,
@@ -180,7 +181,9 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({
   const cleanTitle = isAutomotive
     ? buildAutomotiveProductDisplayName(product)
     : getCleanPosterName(product.title);
-  const schemaName = isAutomotive ? cleanTitle : `${cleanTitle} Poster`;
+  const schemaName = isAutomotive
+    ? cleanTitle
+    : ensureSinglePosterSuffix(cleanTitle, `${product.category} Wall Poster`);
   const seoTitle = isAutomotive
     ? buildAutomotiveMetaTitle(product, currentSize.label)
     : product.seoTitle || buildPosterMetaTitle(product.title, product.category, currentSize.label);

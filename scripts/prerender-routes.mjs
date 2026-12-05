@@ -24,6 +24,7 @@ const {
 } = loadTsModule(path.join(ROOT, 'src/data/ecommercePolicy.ts'));
 const {
   getCleanPosterName,
+  ensureSinglePosterSuffix,
   getProductSlug,
   getBareTitleSlug,
   getIdCodeSlug,
@@ -225,7 +226,7 @@ function buildCategoryJsonLd(catName, catProducts, canonicalUrl) {
           url: getCanonicalProductUrl(item),
           name: isAutomotive
             ? buildAutomotiveProductDisplayName(item)
-            : item.seoTitle || `${getCleanPosterName(item.title)} Poster`,
+            : item.seoTitle || ensureSinglePosterSuffix(getCleanPosterName(item.title), `${catName} Wall Poster`),
         })),
       },
     ],
@@ -480,6 +481,7 @@ function buildProductMeta(product) {
   }
 
   const cleanTitle = getCleanPosterName(product.title);
+  const schemaName = ensureSinglePosterSuffix(cleanTitle, `${product.category} Wall Poster`);
   const seoTitle =
     product.seoTitle || buildPosterMetaTitle(product.title, product.category, defaultSize.label);
   const seoDesc =
@@ -495,7 +497,7 @@ function buildProductMeta(product) {
     '@graph': [
       {
         '@type': 'Product',
-        name: `${cleanTitle} Poster`,
+        name: schemaName,
         image: [seoImage],
         description: seoDesc,
         sku: product.id,
@@ -516,7 +518,7 @@ function buildProductMeta(product) {
             name: `${product.category} Posters`,
             item: `${SITE_URL}/category/${catSlug}`,
           },
-          { '@type': 'ListItem', position: 3, name: `${cleanTitle} Poster`, item: canonicalUrl },
+          { '@type': 'ListItem', position: 3, name: schemaName, item: canonicalUrl },
         ],
       },
     ],
