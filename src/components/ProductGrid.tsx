@@ -5,7 +5,6 @@ import { OptimizedImage } from './OptimizedImage';
 import {
   getCleanPosterName,
   getProductSlug,
-  stripAutomotiveSkuPrefix,
   buildAutomotiveConciseAltText,
 } from '../utils/seoHelpers';
 
@@ -60,13 +59,7 @@ const ProductCard: React.FC<{ product: Product; onClick: () => void; index: numb
 
     const animDelay = useMemo(() => `${Math.min(index, 12) * 30}ms`, [index]);
     const isAutomotive = product.category === 'Automotive';
-    const cleanName = useMemo(
-      () =>
-        isAutomotive
-          ? stripAutomotiveSkuPrefix(product.title)
-          : getCleanPosterName(product.title),
-      [product.title, isAutomotive]
-    );
+    const cleanName = useMemo(() => getCleanPosterName(product.title), [product.title]);
     const cardAlt = useMemo(
       () =>
         isAutomotive

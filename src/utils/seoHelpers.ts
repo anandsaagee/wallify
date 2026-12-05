@@ -391,11 +391,12 @@ export function ensureSinglePosterSuffix(name: string): string {
 }
 
 /**
- * Clean human-facing product display name for Automotive H1, Breadcrumb, and Product schema.
+ * Clean human-facing product display name for Automotive H1, Breadcrumb, cards, and Product schema.
+ * Preserves "[Category] [ID] – [Subject]" format (e.g. "Automotive A1-042 – ...") without duplicating "Poster".
  */
 export function buildAutomotiveProductDisplayName(product: { title: string; seoTitle?: string }): string {
-  const withoutSku = stripAutomotiveSkuPrefix(product.title);
-  return ensureSinglePosterSuffix(withoutSku || product.seoTitle || '');
+  const clean = getCleanPosterName(product.title);
+  return ensureSinglePosterSuffix(clean || product.seoTitle || '');
 }
 
 /**
@@ -450,13 +451,13 @@ export function buildAutomotiveConciseAltText(product: {
 }
 
 /**
- * Clean caption without internal SKU prefix.
+ * Clean caption preserving the section name and catalog ID.
  */
 export function buildAutomotiveCaption(
   product: { title: string },
   sizeLabel: string
 ): string {
-  const cleanName = stripAutomotiveSkuPrefix(product.title).replace(/\s+Poster$/i, '').trim();
+  const cleanName = getCleanPosterName(product.title);
   return `${cleanName} • Automotive Wall Art • ${sizeLabel} & Custom Sizes`;
 }
 
