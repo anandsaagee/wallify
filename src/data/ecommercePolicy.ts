@@ -88,6 +88,7 @@ export function buildMerchantReturnPolicySchema() {
     '@id': MERCHANT_RETURN_POLICY_ID,
     applicableCountry: ecommercePolicy.country,
     returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
+    merchantReturnLink: `${SITE_URL}/content-policy#return-policy`,
   };
 }
 

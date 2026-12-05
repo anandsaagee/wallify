@@ -7,21 +7,32 @@ import { SEO } from './SEO';
 import { FanArtNotice } from './FanArtNotice';
 import {
   getCleanPosterName,
+  getCanonicalProductPath,
   getCanonicalProductUrl,
   buildPosterMetaTitle,
   buildPosterMetaDescription,
   generatePosterAltText,
   generatePosterCaption,
   generatePosterProductDescription,
+  buildAutomotiveProductDisplayName,
+  buildAutomotiveMetaTitle,
+  buildAutomotiveMetaKeywords,
+  buildAutomotiveConciseAltText,
+  buildAutomotiveCaption,
+  buildAutomotiveProductLongDescription,
+  getAutomotiveSubcollection,
+  getAutomotiveSubcollectionPath,
+  getRelatedAutomotiveProducts,
 } from '../utils/seoHelpers';
 import { getImageUrl } from '../utils/imageUrl';
-import { buildProductOfferSchema } from '../data/ecommercePolicy';
+import { buildProductOfferSchema, buildMerchantReturnPolicySchema } from '../data/ecommercePolicy';
 
 interface Product {
   id: string;
   title: string;
   category: string;
   image: string;
+  description?: string;
   seoTitle?: string;
   metaDescription?: string;
   seoAltText?: string;
@@ -29,10 +40,13 @@ interface Product {
 
 interface ProductPreviewProps {
   product: Product;
+  catalog?: readonly Product[];
   /** If provided (e.g. from SizeFilter), pre-selects this size on open */
   initialSizeId?: string;
   onClose?: () => void;
   onAddedToCart?: (product: Product, sizeLabel: string) => void;
+  onSelectProduct?: (product: Product) => void;
+  onExploreCategory?: (category: string, subcollectionId?: string) => void;
 }
 
 const SizeButton: React.FC<{
@@ -64,7 +78,15 @@ const SizeButton: React.FC<{
 
 // BULK_OFFERS is imported from ../data/config — single source of truth
 
-export const ProductPreview: React.FC<ProductPreviewProps> = ({ product, initialSizeId, onClose, onAddedToCart }) => {
+export const ProductPreview: React.FC<ProductPreviewProps> = ({
+  product,
+  catalog = [],
+  initialSizeId,
+  onClose,
+  onAddedToCart,
+  onSelectProduct,
+  onExploreCategory,
+}) => {
   const defaultSize = SIZES.find((s) => s.id === initialSizeId) ?? SIZES[1];
   const [selectedSize, setSelectedSize] = useState(defaultSize.id);
   const [withFrame, setWithFrame] = useState(false);
@@ -154,16 +176,38 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({ product, initial
   }, [addToCart, product, selectedSize, withFrame, onClose, onAddedToCart, currentSize.label]);
 
   // History & URL changes are now managed centrally in App.tsx  // SEO values
-  const cleanTitle = getCleanPosterName(product.title);
-  const seoTitle = product.seoTitle || buildPosterMetaTitle(product.title, product.category, currentSize.label);
+  const isAutomotive = product.category === 'Automotive';
+  const cleanTitle = isAutomotive
+    ? buildAutomotiveProductDisplayName(product)
+    : getCleanPosterName(product.title);
+  const schemaName = isAutomotive ? cleanTitle : `${cleanTitle} Poster`;
+  const seoTitle = isAutomotive
+    ? buildAutomotiveMetaTitle(product, currentSize.label)
+    : product.seoTitle || buildPosterMetaTitle(product.title, product.category, currentSize.label);
   const seoDesc = product.metaDescription || buildPosterMetaDescription(product.title, product.category);
+  const seoKeywords = isAutomotive ? buildAutomotiveMetaKeywords(product) : undefined;
   const seoUrl = getCanonicalProductUrl(product);
-  const seoImage = getImageUrl(product.image, { width: 1200 });
-  const altText = product.seoAltText || generatePosterAltText(product.title, product.category);
-  const captionText = generatePosterCaption(product.title, product.category, currentSize.label);
-  const productDescription = product.metaDescription 
-    ? `${product.metaDescription} Available in ${currentSize.label} size.` 
-    : generatePosterProductDescription(product.title, product.category);
+  const seoImage = getImageUrl(product.image, { width: 1200, limit: isAutomotive });
+  const altText = isAutomotive
+    ? buildAutomotiveConciseAltText(product)
+    : product.seoAltText || generatePosterAltText(product.title, product.category);
+  const captionText = isAutomotive
+    ? buildAutomotiveCaption(product, currentSize.label)
+    : generatePosterCaption(product.title, product.category, currentSize.label);
+  const productDescription = isAutomotive
+    ? buildAutomotiveProductLongDescription(product, currentSize.label)
+    : product.metaDescription
+      ? `${product.metaDescription} Available in ${currentSize.label} size.`
+      : generatePosterProductDescription(product.title, product.category);
+
+  const relatedAutomotive = React.useMemo(
+    () => (isAutomotive ? getRelatedAutomotiveProducts(catalog, product, 6) : []),
+    [isAutomotive, catalog, product]
+  );
+  const automotiveSubcollection = React.useMemo(
+    () => (isAutomotive ? getAutomotiveSubcollection(product) : null),
+    [isAutomotive, product]
+  );
 
   const jsonLd = React.useMemo(
     () => ({
@@ -171,20 +215,34 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({ product, initial
       "@graph": [
         {
           "@type": "Product",
-          "name": `${cleanTitle} Poster`,
+          "name": schemaName,
           "image": [seoImage],
           "description": seoDesc,
           "sku": product.id,
+          ...(isAutomotive ? { "material": "300 GSM Archival Matte Art Paper" } : {}),
           "brand": {
             "@type": "Brand",
             "name": "WallifyStore"
           },
-          "offers": buildProductOfferSchema({
-            price: currentSize.price,
-            url: seoUrl,
-            priceValidUntil: "2027-12-31",
-          }),
+          "offers": {
+            ...buildProductOfferSchema({
+              price: currentSize.price,
+              url: seoUrl,
+              priceValidUntil: "2027-12-31",
+            }),
+            ...(isAutomotive && currentSize.strikePrice
+              ? {
+                  priceSpecification: {
+                    "@type": "UnitPriceSpecification",
+                    priceType: "https://schema.org/StrikethroughPrice",
+                    price: currentSize.strikePrice,
+                    priceCurrency: "INR",
+                  },
+                }
+              : {}),
+          },
         },
+        ...(isAutomotive ? [buildMerchantReturnPolicySchema()] : []),
         {
           "@type": "BreadcrumbList",
           "itemListElement": [
@@ -203,14 +261,14 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({ product, initial
             {
               "@type": "ListItem",
               "position": 3,
-              "name": `${cleanTitle} Poster`,
+              "name": schemaName,
               "item": seoUrl
             }
           ]
         }
       ]
     }),
-    [cleanTitle, seoImage, seoDesc, product.id, product.category, currentSize.price, seoUrl]
+    [schemaName, isAutomotive, seoImage, seoDesc, product.id, product.category, currentSize.price, currentSize.strikePrice, seoUrl]
   );
 
   return (
@@ -218,6 +276,7 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({ product, initial
       <SEO 
         title={seoTitle}
         description={seoDesc}
+        keywords={seoKeywords}
         canonicalUrl={seoUrl}
         image={seoImage}
         type="product"
@@ -236,6 +295,7 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({ product, initial
                 src={product.image}
                 alt={altText}
                 priority={true}
+                limit={isAutomotive}
                 containerClassName="w-full h-full"
                 className="w-full h-full"
               />
@@ -425,15 +485,66 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({ product, initial
         </div>
 
         {/* Internal Link to Category — crawlable anchor for link equity */}
-        <div className="px-4 pt-3">
+        <div className="px-4 pt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5">
           <a
             href={`/category/${product.category.toLowerCase()}`}
-            onClick={(e) => { e.preventDefault(); onClose?.(); }}
+            onClick={(e) => {
+              e.preventDefault();
+              if (onExploreCategory) {
+                onExploreCategory(product.category);
+              } else {
+                onClose?.();
+              }
+            }}
             className="inline-flex items-center gap-1 text-xs font-bold text-black hover:underline decoration-primary decoration-2"
           >
             Explore more {product.category} Wall Art →
           </a>
+          {isAutomotive && automotiveSubcollection && (
+            <a
+              href={getAutomotiveSubcollectionPath(automotiveSubcollection.id)}
+              onClick={(e) => {
+                if (onExploreCategory) {
+                  e.preventDefault();
+                  onExploreCategory('Automotive', automotiveSubcollection.id);
+                }
+              }}
+              className="inline-flex items-center gap-1 text-xs font-bold text-black/75 hover:text-black hover:underline decoration-primary decoration-2"
+            >
+              Browse {automotiveSubcollection.label} →
+            </a>
+          )}
         </div>
+
+        {/* Related Automotive Posters for topical internal linking */}
+        {isAutomotive && relatedAutomotive.length > 0 && (
+          <div className="px-4 pt-3">
+            <p className="text-[11px] font-black text-black/70 uppercase tracking-widest mb-2">
+              Related Car &amp; Motorsport Posters
+            </p>
+            <div className="flex flex-wrap gap-1.5">
+              {relatedAutomotive.map((rel) => {
+                const relHref = getCanonicalProductPath(rel);
+                const relName = buildAutomotiveProductDisplayName(rel);
+                return (
+                  <a
+                    key={rel.id}
+                    href={relHref}
+                    onClick={(e) => {
+                      if (onSelectProduct) {
+                        e.preventDefault();
+                        onSelectProduct(rel);
+                      }
+                    }}
+                    className="text-[11px] font-semibold text-black/80 bg-black/[0.04] hover:bg-primary/20 border border-black/10 rounded-full px-2.5 py-1 transition-colors no-underline"
+                  >
+                    {relName}
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+        )}
 
         {/* Delivery & Policy Info */}
         <div className="px-4 pt-2.5 space-y-1.5">

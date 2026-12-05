@@ -1,5 +1,11 @@
-import React, { useState, useCallback, useEffect, useRef, useMemo } from 'react';
-import { products } from './data/products';
+import React, { useState, useCallback, useEffect, useRef, useMemo, lazy, Suspense } from 'react';
+import type { ProductItem } from './data/products';
+import {
+  loadCategoryProducts,
+  loadAllProducts,
+  hasAllProductsLoaded,
+  getCachedCategoryProducts,
+} from './data/catalogLoader';
 import { useProductFilters } from './hooks/useProductFilters';
 import { Header } from './components/Header';
 import { CategoryFilter } from './components/CategoryFilter';
@@ -7,18 +13,11 @@ import { ProductGrid } from './components/ProductGrid';
 import { BottomSheet } from './components/BottomSheet';
 import { ProductPreview } from './components/ProductPreview';
 import { SEO } from './components/SEO';
-import { FAQ } from './components/FAQ';
 import { CATEGORY_SEO } from './data/categorySeo';
 
 import { CartProvider, useCart } from './hooks/useCart';
-import { Hero } from './components/Hero';
-import { HeroBestSellers } from './components/HeroBestSellers';
-import { FeaturedCategories } from './components/FeaturedCategories';
-import { ReviewCarousel } from './components/ReviewCarousel';
 import { BulkOffers } from './components/BulkOffers';
-import { Checkout } from './components/Checkout';
 import { Footer } from './components/Footer';
-import { ContentPolicyPage } from './components/ContentPolicyPage';
 import { Search, X, Gift, ShoppingBag } from 'lucide-react';
 import { trackProductClick } from './utils/bestSellerTracker';
 import {
@@ -26,11 +25,33 @@ import {
   getCanonicalProductPath,
   getCanonicalProductUrl,
   resolveProductFromPath,
+  AUTOMOTIVE_SUBCOLLECTIONS,
+  buildAutomotiveProductDisplayName,
+  getAutomotiveSubcollectionById,
+  getAutomotiveSubcollectionPath,
+  getAutomotiveSubcollectionUrl,
+  matchesAutomotiveSubcollection,
 } from './utils/seoHelpers';
 import { getImageUrl } from './utils/imageUrl';
-import { FALLBACK_IMAGE, SITE_URL } from './data/config';
+import { CATEGORIES, FALLBACK_IMAGE, SIZES, SITE_URL } from './data/config';
 import { getSearchSuggestions, SearchSuggestion } from './utils/productSearch';
 import { buildOrganizationSchema, WEBSITE_ID } from './data/ecommercePolicy';
+
+const Hero = lazy(() => import('./components/Hero').then((m) => ({ default: m.Hero })));
+const HeroBestSellers = lazy(() =>
+  import('./components/HeroBestSellers').then((m) => ({ default: m.HeroBestSellers }))
+);
+const FeaturedCategories = lazy(() =>
+  import('./components/FeaturedCategories').then((m) => ({ default: m.FeaturedCategories }))
+);
+const ReviewCarousel = lazy(() =>
+  import('./components/ReviewCarousel').then((m) => ({ default: m.ReviewCarousel }))
+);
+const FAQ = lazy(() => import('./components/FAQ').then((m) => ({ default: m.FAQ })));
+const Checkout = lazy(() => import('./components/Checkout').then((m) => ({ default: m.Checkout })));
+const ContentPolicyPage = lazy(() =>
+  import('./components/ContentPolicyPage').then((m) => ({ default: m.ContentPolicyPage }))
+);
 
 type View = 'store' | 'checkout' | 'content-policy';
 
@@ -54,28 +75,89 @@ function getInitialView(): View {
   return 'store';
 }
 
+function isValidCategoryRoutePath(path: string): boolean {
+  const autoSubMatch = path.match(/^\/category\/automotive\/([a-z0-9_-]+)\/?$/);
+  if (autoSubMatch) {
+    return Boolean(getAutomotiveSubcollectionById(autoSubMatch[1]));
+  }
+  const catMatch = path.match(/^\/category\/([a-z0-9_-]+)\/?$/);
+  if (catMatch) {
+    const slug = catMatch[1];
+    return CATEGORIES.some((c) => c !== 'All' && c.toLowerCase() === slug);
+  }
+  const legacyCatMatch = path.match(/^\/([a-z0-9_-]+)-wall-posters\/?$/);
+  if (legacyCatMatch) {
+    const slug = legacyCatMatch[1];
+    return CATEGORIES.some((c) => c !== 'All' && c.toLowerCase() === slug);
+  }
+  return false;
+}
+
+function getRouteCatalogScope(pathname: string): string {
+  const path = pathname.toLowerCase();
+  const posterMatch = path.match(/^\/posters\/([a-z0-9_-]+)\/[a-z0-9_-]+\/?$/);
+  if (posterMatch) {
+    const slug = posterMatch[1];
+    if (CATEGORIES.some((c) => c !== 'All' && c.toLowerCase() === slug)) {
+      return slug;
+    }
+  }
+  if (path.match(/^\/category\/automotive\/([a-z0-9_-]+)\/?$/)) {
+    return 'automotive';
+  }
+  const catMatch = path.match(/^\/category\/([a-z0-9_-]+)\/?$/);
+  if (catMatch) {
+    const slug = catMatch[1];
+    if (CATEGORIES.some((c) => c !== 'All' && c.toLowerCase() === slug)) {
+      return slug;
+    }
+  }
+  const legacyMatch = path.match(/^\/([a-z0-9_-]+)-wall-posters\/?$/);
+  if (legacyMatch) {
+    const slug = legacyMatch[1];
+    if (CATEGORIES.some((c) => c !== 'All' && c.toLowerCase() === slug)) {
+      return slug;
+    }
+  }
+  return 'all';
+}
+
+const initialCatalogScope =
+  typeof window !== 'undefined' ? getRouteCatalogScope(window.location.pathname) : 'all';
+
+const initialCatalogPromise: Promise<ProductItem[]> =
+  typeof window !== 'undefined'
+    ? initialCatalogScope === 'all'
+      ? loadAllProducts()
+      : loadCategoryProducts(initialCatalogScope)
+    : Promise.resolve([]);
+
 interface ProductData {
   id: string;
   title: string;
   category: string;
   image: string;
+  description?: string;
   seoTitle?: string;
   metaDescription?: string;
   seoAltText?: string;
 }
 
-// Deep linking: category-scoped, priority-ordered resolution for /posters/:category/:slug
-function getInitialProduct(): ProductData | null {
-  if (typeof window === 'undefined') return null;
-  return resolveProductFromPath(products, window.location.pathname);
+/** Read optional ?size=A6|A5|A4|A3 from URL query string for Merchant Center variation landing */
+function getInitialSizeFromSearch(search: string = typeof window !== 'undefined' ? window.location.search : ''): string | undefined {
+  if (!search) return undefined;
+  const raw = new URLSearchParams(search).get('size');
+  if (!raw) return undefined;
+  const normalized = raw.trim().toUpperCase();
+  return SIZES.some((s) => s.id === normalized) ? normalized : undefined;
 }
 
-function isUnmatchedStorePath(pathname: string, selectedCategory: string, selectedProduct: ProductData | null): boolean {
+function isUnmatchedStorePath(pathname: string, selectedProduct: ProductData | null): boolean {
   const path = pathname.toLowerCase();
   if (path === '/' || path === '') return false;
   if (isPolicyPath(path) || path === '/checkout' || path === '/checkout/') return false;
   if (selectedProduct) return false;
-  if (selectedCategory !== 'All') return false;
+  if (isValidCategoryRoutePath(path)) return false;
   return true;
 }
 
@@ -108,24 +190,87 @@ const AppContent: React.FC = () => {
   const [view, setView] = useState<View>(getInitialView);
   const { totals } = useCart();
 
+  const [catalog, setCatalog] = useState<ProductItem[]>(
+    () => getCachedCategoryProducts(initialCatalogScope === 'all' ? 'All' : initialCatalogScope) || []
+  );
+  const [catalogReady, setCatalogReady] = useState<boolean>(() => catalog.length > 0);
+
   const {
     selectedCategory,
     setSelectedCategory,
+    automotiveSubcollection,
+    setAutomotiveSubcollection,
     searchQuery,
     setSearchQuery,
     applySearchSuggestion,
     filteredProducts,
     handleClearFilters
-  } = useProductFilters();
+  } = useProductFilters(catalog);
 
-  const [selectedProduct, setSelectedProduct] = useState<ProductData | null>(getInitialProduct);
+  const [selectedProduct, setSelectedProduct] = useState<ProductData | null>(() => {
+    if (typeof window === 'undefined' || catalog.length === 0) return null;
+    return resolveProductFromPath(catalog, window.location.pathname);
+  });
+  const [selectedProductSizeId, setSelectedProductSizeId] = useState<string | undefined>(() =>
+    getInitialSizeFromSearch()
+  );
   const [notFoundPath, setNotFoundPath] = useState<string | null>(() => {
     if (typeof window === 'undefined') return null;
-    const initProd = getInitialProduct();
-    return isUnmatchedStorePath(window.location.pathname, selectedCategory, initProd)
+    const path = window.location.pathname.toLowerCase();
+    if (path.startsWith('/posters/')) {
+      if (catalog.length === 0) return null;
+      return resolveProductFromPath(catalog, window.location.pathname)
+        ? null
+        : window.location.pathname;
+    }
+    return isUnmatchedStorePath(window.location.pathname, null)
       ? window.location.pathname
       : null;
   });
+
+  // Resolve initial preloaded catalog chunk (or full catalog on homepage)
+  useEffect(() => {
+    let active = true;
+    initialCatalogPromise.then((items) => {
+      if (!active) return;
+      setCatalog(items);
+      setCatalogReady(true);
+      if (typeof window !== 'undefined' && window.location.pathname.toLowerCase().startsWith('/posters/')) {
+        const prod = resolveProductFromPath(items, window.location.pathname);
+        setSelectedProduct(prod);
+        setNotFoundPath(prod ? null : window.location.pathname);
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  // Ensure full catalog is fetched when browsing All, searching globally, or switching categories
+  const ensureFullCatalog = useCallback(() => {
+    if (hasAllProductsLoaded()) return;
+    loadAllProducts().then((all) => setCatalog(all));
+  }, []);
+
+  useEffect(() => {
+    if (selectedCategory === 'All' || searchQuery.trim().length > 0) {
+      ensureFullCatalog();
+      return;
+    }
+    const slug = selectedCategory.toLowerCase();
+    if (!hasAllProductsLoaded() && !getCachedCategoryProducts(slug)) {
+      loadCategoryProducts(slug).then((items) => {
+        setCatalog((prev) => {
+          const seen = new Set(prev.map((p) => p.id));
+          const merged = [...prev];
+          for (const item of items) {
+            if (!seen.has(item.id)) merged.push(item);
+          }
+          return merged;
+        });
+      });
+    }
+  }, [selectedCategory, searchQuery, ensureFullCatalog]);
   const [cartToast, setCartToast] = useState<{ title: string; image: string; size: string } | null>(null);
   const [cartBouncing, setCartBouncing] = useState(false);
   const toastTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -136,10 +281,10 @@ const AppContent: React.FC = () => {
   const searchContainerRef = useRef<HTMLDivElement>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
-  // Build ranked suggestions from the full product catalog
+  // Build ranked suggestions from the loaded catalog
   const suggestions = useMemo(
-    () => getSearchSuggestions(searchQuery, selectedCategory, 8),
-    [searchQuery, selectedCategory]
+    () => getSearchSuggestions(searchQuery, selectedCategory, 8, catalog),
+    [searchQuery, selectedCategory, catalog]
   );
 
   const handleSelectSuggestion = useCallback(
@@ -176,7 +321,7 @@ const AppContent: React.FC = () => {
 
   // Canonicalize legacy / trailing-slash / alias URLs on initial load when resolved cleanly
   useEffect(() => {
-    if (typeof window === 'undefined') return;
+    if (typeof window === 'undefined' || !catalogReady) return;
     if (selectedProduct) {
       const canonicalPath = getCanonicalProductPath(selectedProduct);
       if (window.location.pathname !== canonicalPath) {
@@ -188,17 +333,23 @@ const AppContent: React.FC = () => {
       }
       return;
     }
-    if (view === 'store' && selectedCategory !== 'All') {
-      const canonicalCatPath = `/category/${selectedCategory.toLowerCase()}`;
+    if (view === 'store' && selectedCategory !== 'All' && !notFoundPath) {
+      const validSub =
+        selectedCategory === 'Automotive' && automotiveSubcollection !== 'all'
+          ? getAutomotiveSubcollectionById(automotiveSubcollection)
+          : null;
+      const canonicalCatPath = validSub
+        ? getAutomotiveSubcollectionPath(validSub.id)
+        : `/category/${selectedCategory.toLowerCase()}`;
       if (window.location.pathname !== canonicalCatPath) {
         window.history.replaceState(
-          { category: selectedCategory },
+          { category: selectedCategory, subcollection: validSub?.id || 'all' },
           '',
           `${canonicalCatPath}${window.location.search}`
         );
       }
     }
-  }, [selectedProduct, view, selectedCategory]);
+  }, [catalogReady, selectedProduct, view, selectedCategory, automotiveSubcollection, notFoundPath]);
 
   // Sync view and modal state with browser back/forward buttons
   useEffect(() => {
@@ -218,29 +369,38 @@ const AppContent: React.FC = () => {
       }
       if (path.startsWith('/posters/')) {
         setView('store');
-        const prod = getInitialProduct();
-        setSelectedProduct(prod);
-        setNotFoundPath(prod ? null : window.location.pathname);
+        const prod = resolveProductFromPath(catalog, window.location.pathname);
+        if (prod) {
+          setSelectedProduct(prod);
+          setSelectedProductSizeId(getInitialSizeFromSearch(window.location.search));
+          setNotFoundPath(null);
+        } else if (!hasAllProductsLoaded()) {
+          const scope = getRouteCatalogScope(path);
+          const loader = scope === 'all' ? loadAllProducts() : loadCategoryProducts(scope);
+          loader.then((items) => {
+            setCatalog((prev) => (prev.length >= items.length ? prev : items));
+            const resolved = resolveProductFromPath(items, window.location.pathname);
+            setSelectedProduct(resolved);
+            setSelectedProductSizeId(getInitialSizeFromSearch(window.location.search));
+            setNotFoundPath(resolved ? null : window.location.pathname);
+          });
+        } else {
+          setSelectedProduct(null);
+          setNotFoundPath(window.location.pathname);
+        }
         return;
       }
       setView('store');
       setSelectedProduct(null);
-      if (path === '/' || path === '' || path.match(/^\/category\/[a-z0-9_-]+\/?$/) || path.match(/^\/[a-z0-9_-]+-wall-posters\/?$/)) {
-        // Check against valid categories
-        const isCat = path === '/' || path === '' || (() => {
-          const m1 = path.match(/^\/category\/([a-z0-9_-]+)\/?$/);
-          const m2 = path.match(/^\/([a-z0-9_-]+)-wall-posters\/?$/);
-          const slug = (m1?.[1] || m2?.[1] || '').toLowerCase();
-          return Boolean(slug && Object.keys(CATEGORY_SEO).some((k) => k !== 'All' && k.toLowerCase() === slug));
-        })();
-        setNotFoundPath(isCat ? null : window.location.pathname);
+      if (path === '/' || path === '' || isValidCategoryRoutePath(path)) {
+        setNotFoundPath(null);
       } else {
         setNotFoundPath(window.location.pathname);
       }
     };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
-  }, []);
+  }, [catalog]);
 
   // SMART CLICK HANDLER
   const handleProductClick = useCallback((product: ProductData) => {
@@ -256,6 +416,7 @@ const AppContent: React.FC = () => {
     window.history.pushState({ posterId: product.id }, '', url);
 
     setNotFoundPath(null);
+    setSelectedProductSizeId(undefined);
     setSelectedProduct(product);
   }, []);
 
@@ -283,9 +444,9 @@ const AppContent: React.FC = () => {
   }, []);
 
   const handleSelectCategory = useCallback(
-    (category: string) => {
+    (category: string, subcollectionId?: string) => {
       setNotFoundPath(null);
-      setSelectedCategory(category);
+      setSelectedCategory(category, subcollectionId);
     },
     [setSelectedCategory]
   );
@@ -301,73 +462,131 @@ const AppContent: React.FC = () => {
 
   const showFreeGiftBanner = totals.eligibleFreeGifts > 0 && totals.freeGiftCount < totals.eligibleFreeGifts;
 
-  // Dynamic SEO configuration based on active category
+  // Dynamic SEO configuration based on active category & Automotive sub-collection
   const activeCategorySeo = CATEGORY_SEO[selectedCategory] || CATEGORY_SEO['All'];
+  const isAutomotiveView = selectedCategory === 'Automotive';
+  const activeSubcollection = isAutomotiveView
+    ? getAutomotiveSubcollectionById(automotiveSubcollection)
+    : null;
+  const hasUrlSearchQuery =
+    typeof window !== 'undefined' &&
+    Boolean(new URLSearchParams(window.location.search).get('search')?.trim());
+  const isPendingProductResolution =
+    !catalogReady &&
+    typeof window !== 'undefined' &&
+    window.location.pathname.toLowerCase().startsWith('/posters/');
+
+  const effectiveSeoTitle = activeSubcollection
+    ? activeSubcollection.metaTitle
+    : activeCategorySeo.metaTitle;
+  const effectiveSeoDescription = activeSubcollection
+    ? activeSubcollection.metaDescription
+    : activeCategorySeo.metaDescription;
+  const effectiveSeoKeywords = activeSubcollection
+    ? activeSubcollection.metaKeywords
+    : activeCategorySeo.metaKeywords;
+  const effectiveH1 = activeSubcollection ? activeSubcollection.h1 : activeCategorySeo.h1;
+  const effectiveSnippet = activeSubcollection
+    ? activeSubcollection.description
+    : activeCategorySeo.snippet;
+
   const categoryCanonicalUrl =
     selectedCategory === 'All'
       ? `${SITE_URL}/`
-      : `${SITE_URL}/category/${selectedCategory.toLowerCase()}`;
+      : activeSubcollection
+        ? getAutomotiveSubcollectionUrl(activeSubcollection.id)
+        : `${SITE_URL}/category/${selectedCategory.toLowerCase()}`;
 
   const seoJsonLd = useMemo(
-    () => ({
-      '@context': 'https://schema.org',
-      '@graph': [
-        {
-          '@type': 'WebSite',
-          '@id': WEBSITE_ID,
-          name: 'WallifyStore',
-          url: `${SITE_URL}/`,
-          potentialAction: {
-            '@type': 'SearchAction',
-            target: `${SITE_URL}/?search={search_term_string}`,
-            'query-input': 'required name=search_term_string',
+    () => {
+      const listItemsSource = activeSubcollection
+        ? catalog.filter(
+            (p) => p.category === 'Automotive' && matchesAutomotiveSubcollection(activeSubcollection, p)
+          )
+        : catalog.filter((p) => p.category === selectedCategory);
+
+      return {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'WebSite',
+            '@id': WEBSITE_ID,
+            name: 'WallifyStore',
+            url: `${SITE_URL}/`,
+            potentialAction: {
+              '@type': 'SearchAction',
+              target: `${SITE_URL}/?search={search_term_string}`,
+              'query-input': 'required name=search_term_string',
+            },
           },
-        },
-        ...(selectedCategory === 'All'
-          ? [buildOrganizationSchema()]
-          : [
-              {
-                '@type': 'BreadcrumbList',
-                itemListElement: [
-                  {
-                    '@type': 'ListItem',
-                    position: 1,
-                    name: 'Home',
-                    item: `${SITE_URL}/`,
-                  },
-                  {
-                    '@type': 'ListItem',
-                    position: 2,
-                    name: `${selectedCategory} Posters`,
-                    item: categoryCanonicalUrl,
-                  },
-                ],
-              },
-              {
-                '@type': 'ItemList',
-                name: `${selectedCategory} Wall Posters`,
-                itemListElement: products
-                  .filter((p) => p.category === selectedCategory)
-                  .slice(0, 12)
-                  .map((item, idx) => {
-                    const cleanName = getCleanPosterName(item.title);
+          ...(selectedCategory === 'All'
+            ? [buildOrganizationSchema()]
+            : [
+                {
+                  '@type': 'BreadcrumbList',
+                  itemListElement: activeSubcollection
+                    ? [
+                        {
+                          '@type': 'ListItem',
+                          position: 1,
+                          name: 'Home',
+                          item: `${SITE_URL}/`,
+                        },
+                        {
+                          '@type': 'ListItem',
+                          position: 2,
+                          name: 'Automotive Posters',
+                          item: `${SITE_URL}/category/automotive`,
+                        },
+                        {
+                          '@type': 'ListItem',
+                          position: 3,
+                          name: activeSubcollection.label,
+                          item: categoryCanonicalUrl,
+                        },
+                      ]
+                    : [
+                        {
+                          '@type': 'ListItem',
+                          position: 1,
+                          name: 'Home',
+                          item: `${SITE_URL}/`,
+                        },
+                        {
+                          '@type': 'ListItem',
+                          position: 2,
+                          name: `${selectedCategory} Posters`,
+                          item: categoryCanonicalUrl,
+                        },
+                      ],
+                },
+                {
+                  '@type': 'ItemList',
+                  name: activeSubcollection
+                    ? activeSubcollection.label
+                    : `${selectedCategory} Wall Posters`,
+                  itemListElement: listItemsSource.slice(0, 12).map((item, idx) => {
+                    const cleanName = isAutomotiveView
+                      ? buildAutomotiveProductDisplayName(item)
+                      : `${getCleanPosterName(item.title)} Poster`;
                     return {
                       '@type': 'ListItem',
                       position: idx + 1,
                       url: getCanonicalProductUrl(item),
-                      name: item.seoTitle || `${cleanName} Poster`,
+                      name: isAutomotiveView ? cleanName : item.seoTitle || cleanName,
                     };
                   }),
-              },
-            ]),
-      ],
-    }),
-    [selectedCategory, categoryCanonicalUrl]
+                },
+              ]),
+        ],
+      };
+    },
+    [catalog, selectedCategory, isAutomotiveView, activeSubcollection, categoryCanonicalUrl]
   );
 
   return (
     <div className="min-h-screen bg-background text-black flex flex-col">
-      {view === 'store' && !selectedProduct && notFoundPath && (
+      {view === 'store' && !selectedProduct && notFoundPath && !isPendingProductResolution && (
         <SEO
           title="404: Poster Not Found | WallifyStore"
           description="The requested poster or category could not be found."
@@ -375,13 +594,14 @@ const AppContent: React.FC = () => {
           noindex={true}
         />
       )}
-      {view === 'store' && !selectedProduct && !notFoundPath && (
+      {view === 'store' && !selectedProduct && !notFoundPath && !isPendingProductResolution && (
         <SEO
-          title={activeCategorySeo.metaTitle}
-          description={activeCategorySeo.metaDescription}
-          keywords={activeCategorySeo.metaKeywords}
+          title={effectiveSeoTitle}
+          description={effectiveSeoDescription}
+          keywords={effectiveSeoKeywords}
           canonicalUrl={categoryCanonicalUrl}
           type="website"
+          noindex={hasUrlSearchQuery}
           jsonLd={seoJsonLd}
         />
       )}
@@ -390,36 +610,79 @@ const AppContent: React.FC = () => {
       <div className={view === 'store' ? 'flex-1' : 'pt-24 flex-1'}>
         {/* CONTENT POLICY PAGE */}
         {view === 'content-policy' && (
-          <ContentPolicyPage />
+          <Suspense fallback={<div className="py-24 text-center text-xs font-semibold text-black/50">Loading policies...</div>}>
+            <ContentPolicyPage />
+          </Suspense>
         )}
 
         {/* CHECKOUT */}
         {view === 'checkout' && (
           <div>
-            <Checkout onBack={() => handleSetView('store')} />
+            <Suspense fallback={<div className="py-24 text-center text-xs font-semibold text-black/50">Loading checkout...</div>}>
+              <Checkout onBack={() => handleSetView('store')} />
+            </Suspense>
           </div>
         )}
 
         {/* STORE */}
         {view === 'store' && (
           <div>
-            <Hero 
-              onShopNow={scrollToCollection} 
-              onExplore={scrollToCollection} 
-              isMainH1={selectedCategory === 'All' && !selectedProduct}
-            />
+            {!isAutomotiveView ? (
+              <Suspense fallback={<div className="min-h-[380px]" />}>
+                <Hero 
+                  onShopNow={scrollToCollection} 
+                  onExplore={scrollToCollection} 
+                  isMainH1={selectedCategory === 'All' && !selectedProduct}
+                />
 
-            {/* Customer Reviews — right below hero trust strip, above Shop by Category */}
-            <ReviewCarousel />
+                {/* Customer Reviews — right below hero trust strip, above Shop by Category */}
+                <ReviewCarousel />
 
-            {/* Categories first so users orient quickly */}
-            <FeaturedCategories onSelectCategory={handleSelectCategory} />
+                {/* Categories first so users orient quickly */}
+                <FeaturedCategories products={catalog} onSelectCategory={handleSelectCategory} />
 
-            {/* Best sellers strip */}
-            <HeroBestSellers
-              products={products}
-              onClick={handleProductClick}
-            />
+                {/* Best sellers strip */}
+                <HeroBestSellers
+                  products={catalog}
+                  onClick={handleProductClick}
+                />
+              </Suspense>
+            ) : (
+              <div className="pt-20 px-4 max-w-screen-xl mx-auto">
+                <nav aria-label="Breadcrumb" className="text-xs font-semibold text-black/55 flex items-center gap-1.5 flex-wrap">
+                  <a
+                    href="/"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      handleSetView('store');
+                      handleSelectCategory('All');
+                    }}
+                    className="hover:text-black underline-offset-2 hover:underline"
+                  >
+                    Home
+                  </a>
+                  <span>/</span>
+                  {activeSubcollection ? (
+                    <>
+                      <a
+                        href="/category/automotive"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          setAutomotiveSubcollection('all');
+                        }}
+                        className="hover:text-black underline-offset-2 hover:underline"
+                      >
+                        Automotive Posters
+                      </a>
+                      <span>/</span>
+                      <span className="text-black">{activeSubcollection.label}</span>
+                    </>
+                  ) : (
+                    <span className="text-black">Automotive Posters</span>
+                  )}
+                </nav>
+              </div>
+            )}
 
             {/* Inline Reward Banner */}
             {showFreeGiftBanner && (
@@ -449,22 +712,22 @@ const AppContent: React.FC = () => {
               <main className="pb-24">
 
                 <div id="collection-header" className="px-4 mb-3 mt-8">
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-center justify-between gap-3">
                     {selectedCategory === 'All' ? (
                       <h2 className="text-2xl sm:text-3xl font-display text-black tracking-tight">
-                        {activeCategorySeo.h1}
+                        {effectiveH1}
                       </h2>
                     ) : (
                       <h1 className="text-2xl sm:text-3xl font-display text-black tracking-tight">
-                        {activeCategorySeo.h1}
+                        {effectiveH1}
                       </h1>
                     )}
-                    <span className="text-xs text-muted font-body font-medium bg-black/5 px-3 py-1 rounded-full border border-black/10">
-                      {filteredProducts.length} poster{filteredProducts.length !== 1 ? 's' : ''}
+                    <span className="text-xs text-muted font-body font-medium bg-black/5 px-3 py-1 rounded-full border border-black/10 shrink-0">
+                      {catalogReady ? `${filteredProducts.length} poster${filteredProducts.length !== 1 ? 's' : ''}` : 'Loading...'}
                     </span>
                   </div>
                   <p className="text-sm text-gray-700 font-body mt-2 leading-relaxed max-w-2xl">
-                    {activeCategorySeo.snippet}
+                    {effectiveSnippet}
                   </p>
                 </div>
 
@@ -483,8 +746,14 @@ const AppContent: React.FC = () => {
                         setSearchQuery(e.target.value);
                         setShowSuggestions(true);
                         setActiveSuggestion(-1);
+                        if (e.target.value.trim().length >= 2) {
+                          ensureFullCatalog();
+                        }
                       }}
-                      onFocus={() => searchQuery.trim().length >= 2 && setShowSuggestions(true)}
+                      onFocus={() => {
+                        ensureFullCatalog();
+                        if (searchQuery.trim().length >= 2) setShowSuggestions(true);
+                      }}
                       onKeyDown={(e) => {
                         if (e.key === 'Escape') {
                           setShowSuggestions(false);
@@ -573,14 +842,61 @@ const AppContent: React.FC = () => {
 
                 <CategoryFilter selectedCategory={selectedCategory} onSelectCategory={handleSelectCategory} />
 
+                {/* Automotive crawlable sub-collection navigation */}
+                {isAutomotiveView && (
+                  <nav className="px-4 pb-2" aria-label="Filter Automotive posters by make or series">
+                    <div className="flex items-center gap-1.5 overflow-x-auto py-1 hide-scrollbar">
+                      <a
+                        href="/category/automotive"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          setAutomotiveSubcollection('all');
+                        }}
+                        aria-current={automotiveSubcollection === 'all' ? 'page' : undefined}
+                        className={`whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs font-bold border transition-colors shrink-0 no-underline ${
+                          automotiveSubcollection === 'all'
+                            ? 'bg-black text-primary border-black'
+                            : 'bg-black/[0.04] text-black/75 border-black/10 hover:bg-black/10'
+                        }`}
+                      >
+                        All Automotive
+                      </a>
+                      {AUTOMOTIVE_SUBCOLLECTIONS.map((sub) => (
+                        <a
+                          key={sub.id}
+                          href={getAutomotiveSubcollectionPath(sub.id)}
+                          onClick={(e) => {
+                            e.preventDefault();
+                            setAutomotiveSubcollection(sub.id);
+                          }}
+                          aria-current={automotiveSubcollection === sub.id ? 'page' : undefined}
+                          className={`whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs font-bold border transition-colors shrink-0 no-underline ${
+                            automotiveSubcollection === sub.id
+                              ? 'bg-black text-primary border-black'
+                              : 'bg-black/[0.04] text-black/75 border-black/10 hover:bg-black/10'
+                          }`}
+                        >
+                          {sub.shortLabel}
+                        </a>
+                      ))}
+                    </div>
+                  </nav>
+                )}
+
                 {/* Bulk offer details under categories */}
                 <BulkOffers />
 
                 {/* ✅ GRID UPDATED */}
-                {filteredProducts.length > 0 ? (
+                {!catalogReady ? (
+                  <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3 sm:gap-4 px-4 sm:px-5 lg:px-7">
+                    {Array.from({ length: 12 }).map((_, i) => (
+                      <div key={i} className="aspect-[3/4] rounded-xl bg-black/[0.05] animate-pulse" />
+                    ))}
+                  </div>
+                ) : filteredProducts.length > 0 ? (
                   <ProductGrid
                     products={filteredProducts}
-                    onProductClick={handleProductClick} // ✅ UPDATED
+                    onProductClick={handleProductClick}
                   />
                 ) : (
                   <div className="flex flex-col items-center justify-center py-24 px-4 text-center">
@@ -597,8 +913,10 @@ const AppContent: React.FC = () => {
 
               </main>
 
-              {/* SEO FAQ Section with FAQPage Schema */}
-              <FAQ />
+              {/* SEO FAQ Section */}
+              <Suspense fallback={null}>
+                <FAQ category={selectedCategory} />
+              </Suspense>
           </div>
         )}
       </div>
@@ -659,9 +977,17 @@ const AppContent: React.FC = () => {
       <BottomSheet isOpen={!!selectedProduct} onClose={handleCloseProduct}>
         {selectedProduct && (
           <ProductPreview 
+            key={`${selectedProduct.id}-${selectedProductSizeId || 'default'}`}
             product={selectedProduct} 
+            catalog={catalog}
+            initialSizeId={selectedProductSizeId}
             onClose={handleCloseProduct} 
             onAddedToCart={handleAddedToCart}
+            onSelectProduct={handleProductClick}
+            onExploreCategory={(cat, subId) => {
+              setSelectedProduct(null);
+              handleSelectCategory(cat, subId);
+            }}
           />
         )}
       </BottomSheet>

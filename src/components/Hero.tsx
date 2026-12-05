@@ -1,6 +1,9 @@
-import React, { useMemo } from 'react';
-import { SaleBanner } from './SaleBanner';
+import React, { useMemo, lazy, Suspense } from 'react';
 import { isSaleActive, SALE } from '../utils/sale';
+
+const SaleBanner = lazy(() =>
+  import('./SaleBanner').then((m) => ({ default: m.SaleBanner }))
+);
 
 // ── Stable live-stats helpers ─────────────────────────────────────────────────
 function seedRandom(seed: number): number {
@@ -284,8 +287,12 @@ export const Hero: React.FC<{
           padding: 'clamp(20px, 5vw, 40px) clamp(16px, 4vw, 32px)',
         }}
       >
-        {/* Anniversary Sale modal — pops in after 700ms */}
-        <SaleBanner onShopNow={onShopNow} />
+        {/* Anniversary Sale modal — lazy-loaded only when active */}
+        {isSaleActive() && (
+          <Suspense fallback={null}>
+            <SaleBanner onShopNow={onShopNow} />
+          </Suspense>
+        )}
 
         {isMainH1 ? (
           <h1

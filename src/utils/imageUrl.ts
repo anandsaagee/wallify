@@ -22,6 +22,8 @@ interface ImageOptions {
   quality?: number | 'auto';
   /** Format: 'auto' serves AVIF/WebP based on browser support */
   format?: 'auto' | 'webp' | 'avif' | 'jpg' | 'png';
+  /** Prevent upscaling smaller originals past requested width via c_limit */
+  limit?: boolean;
 }
 
 /**
@@ -51,6 +53,9 @@ export function getImageUrl(localPath: string, options?: ImageOptions): string {
   const transforms: string[] = [`f_${format}`, `q_${quality}`];
 
   if (options?.width) {
+    if (options.limit) {
+      transforms.push('c_limit');
+    }
     transforms.push(`w_${options.width}`);
   }
 

@@ -2,7 +2,12 @@ import React, { memo, useState, useMemo, useCallback, useEffect, useRef } from '
 import { TrendingUp, Flame } from 'lucide-react';
 import { ITEMS_PER_PAGE, SIZES } from '../data/config';
 import { OptimizedImage } from './OptimizedImage';
-import { getCleanPosterName, getProductSlug } from '../utils/seoHelpers';
+import {
+  getCleanPosterName,
+  getProductSlug,
+  stripAutomotiveSkuPrefix,
+  buildAutomotiveConciseAltText,
+} from '../utils/seoHelpers';
 
 const FROM_PRICE = SIZES[0].price;
 
@@ -54,7 +59,21 @@ const ProductCard: React.FC<{ product: Product; onClick: () => void; index: numb
     }, [product.id]);
 
     const animDelay = useMemo(() => `${Math.min(index, 12) * 30}ms`, [index]);
-    const cleanName = useMemo(() => getCleanPosterName(product.title), [product.title]);
+    const isAutomotive = product.category === 'Automotive';
+    const cleanName = useMemo(
+      () =>
+        isAutomotive
+          ? stripAutomotiveSkuPrefix(product.title)
+          : getCleanPosterName(product.title),
+      [product.title, isAutomotive]
+    );
+    const cardAlt = useMemo(
+      () =>
+        isAutomotive
+          ? buildAutomotiveConciseAltText(product)
+          : `${product.title} ${product.category} HD wall poster print`,
+      [product, isAutomotive]
+    );
     const slug = useMemo(() => getProductSlug(product), [product]);
     const productHref = `/posters/${product.category.toLowerCase()}/${slug}`;
 
@@ -65,7 +84,7 @@ const ProductCard: React.FC<{ product: Product; onClick: () => void; index: numb
           e.preventDefault();
           onClick();
         }}
-        aria-label={`View ${product.title} ${product.category} Poster`}
+        aria-label={`View ${cleanName} ${product.category} Poster`}
         className="group cursor-pointer flex flex-col gap-1.5 active:scale-[0.97] transition-transform duration-150 will-change-transform no-underline"
         style={{ animationDelay: animDelay, contain: 'layout style paint' }}
       >
@@ -80,8 +99,9 @@ const ProductCard: React.FC<{ product: Product; onClick: () => void; index: numb
           )}
           <OptimizedImage
             src={product.image}
-            alt={`${product.title} ${product.category} HD wall poster print`}
+            alt={cardAlt}
             priority={index < 6}
+            limit={isAutomotive}
             onLoad={() => setLoaded(true)}
             onError={() => setError(true)}
             containerClassName="absolute inset-0 w-full h-full"

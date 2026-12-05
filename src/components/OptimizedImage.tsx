@@ -11,7 +11,7 @@ interface OptimizedImageProps extends React.ImgHTMLAttributes<HTMLImageElement> 
   containerClassName?: string;
 }
 
-export const OptimizedImage: React.FC<OptimizedImageProps & { priority?: boolean }> = ({
+export const OptimizedImage: React.FC<OptimizedImageProps & { priority?: boolean; limit?: boolean }> = ({
   src,
   alt,
   width = 600,
@@ -19,6 +19,7 @@ export const OptimizedImage: React.FC<OptimizedImageProps & { priority?: boolean
   className = '',
   containerClassName = '',
   priority = false,
+  limit = false,
   ...props
 }) => {
   const [isLoaded, setIsLoaded] = useState(false);
@@ -26,19 +27,19 @@ export const OptimizedImage: React.FC<OptimizedImageProps & { priority?: boolean
 
   // Transform local paths to Cloudinary CDN URLs (base src)
   const cloudinarySrc = useMemo(
-    () => getImageUrl(src, { width: typeof width === 'number' ? width : undefined }),
-    [src, width]
+    () => getImageUrl(src, { width: typeof width === 'number' ? width : undefined, limit }),
+    [src, width, limit]
   );
 
   // Generate responsive srcset for Cloudinary images
   const srcSet = useMemo(() => {
     if (!src || src.startsWith('data:')) return undefined;
     const w = typeof width === 'number' ? width : 600;
-    const s1 = getImageUrl(src, { width: Math.round(w * 0.5) });
-    const s2 = getImageUrl(src, { width: w });
-    const s3 = getImageUrl(src, { width: Math.round(w * 1.5) });
+    const s1 = getImageUrl(src, { width: Math.round(w * 0.5), limit });
+    const s2 = getImageUrl(src, { width: w, limit });
+    const s3 = getImageUrl(src, { width: Math.round(w * 1.5), limit });
     return `${s1} ${Math.round(w * 0.5)}w, ${s2} ${w}w, ${s3} ${Math.round(w * 1.5)}w`;
-  }, [src, width]);
+  }, [src, width, limit]);
 
   return (
     <div

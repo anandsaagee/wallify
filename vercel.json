@@ -75,6 +75,10 @@
   ],
   "rewrites": [
     {
+      "source": "/category/automotive/:sub([a-z0-9_-]+)",
+      "destination": "/category/automotive/:sub.html"
+    },
+    {
       "source": "/category/:cat([a-z0-9_-]+)",
       "destination": "/category/:cat.html"
     },

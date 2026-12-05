@@ -9,9 +9,14 @@ const ROOT = path.join(__dirname, '..');
 
 const { SITE_URL } = loadTsModule(path.join(ROOT, 'src/data/config.ts'));
 const { products } = loadTsModule(path.join(ROOT, 'src/data/products.ts'));
-const { getCleanPosterName, getCanonicalProductUrl } = loadTsModule(
-  path.join(ROOT, 'src/utils/seoHelpers.ts')
-);
+const {
+  getCleanPosterName,
+  getCanonicalProductUrl,
+  AUTOMOTIVE_SUBCOLLECTIONS,
+  getAutomotiveSubcollectionUrl,
+  buildAutomotiveProductDisplayName,
+  buildAutomotiveConciseAltText,
+} = loadTsModule(path.join(ROOT, 'src/utils/seoHelpers.ts'));
 const { getImageUrl } = loadTsModule(path.join(ROOT, 'src/utils/imageUrl.ts'));
 
 const OUTPUT_DIRS = [
@@ -30,22 +35,50 @@ function escapeXml(value) {
     .replace(/'/g, '&apos;');
 }
 
-function writeToAll(filename, content) {
+function stripLastmod(xml) {
+  return xml.replace(/<lastmod>[^<]*<\/lastmod>/g, '<lastmod>DATE</lastmod>');
+}
+
+function extractFirstLastmod(xml) {
+  const m = xml.match(/<lastmod>([^<]+)<\/lastmod>/);
+  return m ? m[1] : null;
+}
+
+function writeIfChanged(filename, content) {
+  const primaryPath = path.join(OUTPUT_DIRS[0], filename);
+  if (fs.existsSync(primaryPath)) {
+    const existing = fs.readFileSync(primaryPath, 'utf-8');
+    if (stripLastmod(existing) === stripLastmod(content)) {
+      return extractFirstLastmod(existing) || TODAY;
+    }
+  }
   for (const dir of OUTPUT_DIRS) {
     fs.writeFileSync(path.join(dir, filename), content, 'utf-8');
   }
+  return TODAY;
 }
 
-function buildSitemapIndex(categoryNames) {
+function writeRobotsIfChanged(filename, content) {
+  const stripHeaderDate = (txt) => txt.replace(/^# WallifyStore robots\.txt - Generated: .*$/m, '');
+  const primaryPath = path.join(OUTPUT_DIRS[0], filename);
+  if (fs.existsSync(primaryPath)) {
+    const existing = fs.readFileSync(primaryPath, 'utf-8');
+    if (stripHeaderDate(existing) === stripHeaderDate(content)) {
+      return false;
+    }
+  }
+  for (const dir of OUTPUT_DIRS) {
+    fs.writeFileSync(path.join(dir, filename), content, 'utf-8');
+  }
+  return true;
+}
+
+function buildSitemapIndex(entries) {
   const lines = [];
-  lines.push('  <sitemap>');
-  lines.push(`    <loc>${SITE_URL}/sitemap-core.xml</loc>`);
-  lines.push(`    <lastmod>${TODAY}</lastmod>`);
-  lines.push('  </sitemap>');
-  for (const cat of categoryNames) {
+  for (const entry of entries) {
     lines.push('  <sitemap>');
-    lines.push(`    <loc>${SITE_URL}/sitemap-${cat.toLowerCase()}.xml</loc>`);
-    lines.push(`    <lastmod>${TODAY}</lastmod>`);
+    lines.push(`    <loc>${SITE_URL}/${entry.filename}</loc>`);
+    lines.push(`    <lastmod>${entry.lastmod}</lastmod>`);
     lines.push('  </sitemap>');
   }
   return [
@@ -90,16 +123,36 @@ function buildCoreSitemap(categoryNames) {
 }
 
 function buildCategorySitemap(categoryName, categoryProducts) {
+  const isAutomotive = categoryName === 'Automotive';
   const lines = [];
   lines.push('<?xml version="1.0" encoding="UTF-8"?>');
   lines.push('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"');
   lines.push('        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">');
+  if (isAutomotive) {
+    for (const sub of AUTOMOTIVE_SUBCOLLECTIONS) {
+      lines.push('  <url>');
+      lines.push(`    <loc>${escapeXml(getAutomotiveSubcollectionUrl(sub.id))}</loc>`);
+      lines.push(`    <lastmod>${TODAY}</lastmod>`);
+      lines.push('    <changefreq>weekly</changefreq>');
+      lines.push('    <priority>0.85</priority>');
+      lines.push('  </url>');
+    }
+  }
   for (const p of categoryProducts) {
     const productUrl = getCanonicalProductUrl(p);
     const cleanTitle = getCleanPosterName(p.title);
     const escapedTitle = escapeXml(cleanTitle);
-    const imageTitle = /poster$/i.test(cleanTitle) ? escapedTitle : `${escapedTitle} Poster`;
-    const imgUrl = p.image ? escapeXml(getImageUrl(p.image, { width: 1200 })) : '';
+    const imageTitle = isAutomotive
+      ? escapeXml(buildAutomotiveProductDisplayName(p))
+      : /poster$/i.test(cleanTitle)
+        ? escapedTitle
+        : `${escapedTitle} Poster`;
+    const imageCaption = isAutomotive
+      ? escapeXml(buildAutomotiveConciseAltText(p))
+      : `${escapedTitle} ${escapeXml(categoryName)} wall art print`;
+    const imgUrl = p.image
+      ? escapeXml(getImageUrl(p.image, { width: 1200, limit: isAutomotive }))
+      : '';
     lines.push('  <url>');
     lines.push(`    <loc>${escapeXml(productUrl)}</loc>`);
     lines.push(`    <lastmod>${TODAY}</lastmod>`);
@@ -109,7 +162,7 @@ function buildCategorySitemap(categoryName, categoryProducts) {
       lines.push('    <image:image>');
       lines.push(`      <image:loc>${imgUrl}</image:loc>`);
       lines.push(`      <image:title>${imageTitle}</image:title>`);
-      lines.push(`      <image:caption>${escapedTitle} ${escapeXml(categoryName)} wall art print</image:caption>`);
+      lines.push(`      <image:caption>${imageCaption}</image:caption>`);
       lines.push('    </image:image>');
     }
     lines.push('  </url>');
@@ -157,20 +210,29 @@ function generateAll() {
   }
   const categoryNames = Object.keys(byCategory).sort();
 
-  writeToAll('sitemap.xml', buildSitemapIndex(categoryNames));
-  console.log('sitemap.xml (index) - written');
-
-  writeToAll('sitemap-core.xml', buildCoreSitemap(categoryNames));
-  console.log(`sitemap-core.xml (homepage + ${categoryNames.length} categories + policy) - written`);
+  const indexEntries = [];
+  const coreLastmod = writeIfChanged('sitemap-core.xml', buildCoreSitemap(categoryNames));
+  indexEntries.push({ filename: 'sitemap-core.xml', lastmod: coreLastmod });
+  console.log(`sitemap-core.xml (homepage + ${categoryNames.length} categories + policy) - lastmod ${coreLastmod}`);
 
   for (const cat of categoryNames) {
     const filename = `sitemap-${cat.toLowerCase()}.xml`;
-    writeToAll(filename, buildCategorySitemap(cat, byCategory[cat]));
-    console.log(`${filename} (${byCategory[cat].length} products) - written`);
+    const lastmod = writeIfChanged(filename, buildCategorySitemap(cat, byCategory[cat]));
+    indexEntries.push({ filename, lastmod });
+    console.log(`${filename} (${byCategory[cat].length} products) - lastmod ${lastmod}`);
   }
 
-  writeToAll('robots.txt', buildRobotsTxt());
-  console.log('robots.txt - written');
+  const indexContent = buildSitemapIndex(indexEntries);
+  const primaryIndexPath = path.join(OUTPUT_DIRS[0], 'sitemap.xml');
+  if (!fs.existsSync(primaryIndexPath) || fs.readFileSync(primaryIndexPath, 'utf-8') !== indexContent) {
+    for (const dir of OUTPUT_DIRS) {
+      fs.writeFileSync(path.join(dir, 'sitemap.xml'), indexContent, 'utf-8');
+    }
+  }
+  console.log('sitemap.xml (index) - updated');
+
+  writeRobotsIfChanged('robots.txt', buildRobotsTxt());
+  console.log('robots.txt - checked');
 
   const total = products.length + categoryNames.length + 2;
   console.log(`Done! ${total} total canonical URLs across ${categoryNames.length} categories.`);

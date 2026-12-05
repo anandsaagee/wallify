@@ -198,3 +198,356 @@ export function generatePosterProductDescription(rawTitle: string, category: str
 
   return `Transform your walls with the ${cleanName} ${category} wall poster from WallifyStore. Precision-printed on premium 300 GSM thick archival art paper, this print delivers vivid colors, deep contrast, and a glare-free matte finish designed to resist fading for years. Perfect for styling your ${roomPlacement}, it brings a ${vibe} to any interior. Available in A6, A5, A4, and A3 formats with optional crystal-clear acrylic framing for instant, hassle-free display.`;
 }
+
+// ---------------------------------------------------------------------------
+// Automotive-scoped SEO & topical clustering helpers
+// ---------------------------------------------------------------------------
+
+export interface AutomotiveSubcollection {
+  id: string;
+  label: string;
+  shortLabel: string;
+  h1: string;
+  metaTitle: string;
+  metaDescription: string;
+  metaKeywords: string;
+  description: string;
+  matches: (text: string) => boolean;
+}
+
+export const AUTOMOTIVE_SUBCOLLECTIONS: readonly AutomotiveSubcollection[] = [
+  {
+    id: 'jdm',
+    label: 'JDM & Japanese Legends',
+    shortLabel: 'JDM',
+    h1: 'JDM Car Posters – Skyline GT-R, Supra MK4 & RX-7',
+    metaTitle: 'JDM Posters India – Skyline GT-R, Supra MK4 & RX-7 | WallifyStore',
+    metaDescription:
+      'Shop 120+ JDM car wall posters online in India: Nissan Skyline GT-R R34/R35, Toyota Supra MK4, Mazda RX-7, NSX & Evo on 300 GSM matte paper.',
+    metaKeywords:
+      'jdm posters india, nissan skyline gtr poster, r34 wall poster, toyota supra mk4 poster, rx7 poster, japanese car wall art',
+    description: 'Nissan Skyline GT-R R34/R35, Toyota Supra MK4, Mazda RX-7, Honda NSX, Celica & Mitsubishi Evo posters.',
+    matches: (t) =>
+      /\b(jdm|skyline|gt-?r|r34|r35|r32|supra|mk4|rx-?7|nsx|silvia|s15|s13|240sx|evo|lancer|impreza|miata|mx-5|ae86|civic|3000gt|fairlady|350z|370z|datsun|nissan|toyota|mazda|honda|subaru|mitsubishi|lexus\s+lfa)\b/i.test(t),
+  },
+  {
+    id: 'porsche',
+    label: 'Porsche Wall Art',
+    shortLabel: 'Porsche',
+    h1: 'Porsche 911 GT3 RS, Carrera & Turbo Wall Posters',
+    metaTitle: 'Porsche Posters India – 911 GT3 RS, Carrera & 962 Art | WallifyStore',
+    metaDescription:
+      'Buy 120+ Porsche wall posters in India featuring 911 GT3 RS, Carrera, Turbo S & classic air-cooled prints on 300 GSM matte paper with optional frames.',
+    metaKeywords:
+      'porsche poster india, porsche 911 gt3 rs poster, porsche wall art, porsche blueprint poster, porsche framed poster india',
+    description: 'Porsche 911 GT3 RS, Carrera, Turbo S, 918 Spyder, 962 & classic air-cooled prints.',
+    matches: (t) => /\b(porsche|gt3|gt2|911|carrera|taycan|918|cayman|boxster|964|992|962)\b/i.test(t),
+  },
+  {
+    id: 'f1',
+    label: 'Formula 1 & Motorsport',
+    shortLabel: 'F1',
+    h1: 'Formula 1 & F1 Driver Wall Posters',
+    metaTitle: 'Formula 1 & F1 Posters India – Ferrari, Red Bull & Drivers | WallifyStore',
+    metaDescription:
+      'Shop Formula 1 wall posters in India: Charles Leclerc, Max Verstappen, Ayrton Senna, Ferrari SF-24, Red Bull & Mercedes F1 prints on 300 GSM matte paper.',
+    metaKeywords:
+      'f1 posters india, formula 1 wall posters, max verstappen poster, charles leclerc poster, ayrton senna poster, f1 room decor',
+    description: 'Formula 1 race cars, Scuderia Ferrari, Red Bull Racing, Mercedes-AMG Petronas, Verstappen, Leclerc & Senna art.',
+    matches: (t) =>
+      /\b(f1|formula\s*1|formula\s*one|verstappen|hamilton|leclerc|ayrton\s*senna|schumacher|red\s*bull\s*racing|petronas|w15|sf-?24|mcl38|grand\s*prix|scuderia\s*ferrari\s*#?16|ferrari\s*no\s*16)\b/i.test(t),
+  },
+  {
+    id: 'bmw',
+    label: 'BMW M Series',
+    shortLabel: 'BMW',
+    h1: 'BMW M3 E30, M4 & M5 Wall Posters',
+    metaTitle: 'BMW Posters India – E30 M3, M4 Competition & M5 Art | WallifyStore',
+    metaDescription:
+      'Explore 100+ BMW wall posters in India: E30 M3, M4 Competition, M5 E28, E46 & Motorsport spec art printed on thick 300 GSM matte paper.',
+    metaKeywords:
+      'bmw poster india, bmw m3 e30 poster, bmw m4 poster, bmw m5 wall art, bmw car posters for room',
+    description: 'BMW E30 M3, M4 Competition, M5, E36, E46 & Motorsport heritage posters.',
+    matches: (t) => /\b(bmw|e30|e36|e46|e92|m3|m4|m5|m8|3\.0\s*csl)\b/i.test(t),
+  },
+  {
+    id: 'ferrari',
+    label: 'Ferrari Supercars',
+    shortLabel: 'Ferrari',
+    h1: 'Ferrari F40, LaFerrari & Scuderia Wall Posters',
+    metaTitle: 'Ferrari Posters India – F40, LaFerrari, SF90 & F1 Art | WallifyStore',
+    metaDescription:
+      'Shop 45+ Ferrari wall posters online in India: Ferrari F40 Rosso Corsa, LaFerrari, SF90, F8 & Scuderia prints on 300 GSM archival matte paper.',
+    metaKeywords:
+      'ferrari poster india, ferrari f40 poster, laferrari wall art, scuderia ferrari poster, red supercar poster',
+    description: 'Ferrari F40, LaFerrari, SF90, 488 Pista, F8, Testarossa & Maranello icons.',
+    matches: (t) => /\b(ferrari|f40|f50|laferrari|enzo|sf90|488|458|296|testarossa|monza)\b/i.test(t),
+  },
+  {
+    id: 'lamborghini',
+    label: 'Lamborghini Posters',
+    shortLabel: 'Lamborghini',
+    h1: 'Lamborghini Aventador SVJ, Countach & Diablo Posters',
+    metaTitle: 'Lamborghini Posters India – Aventador SVJ & Countach | WallifyStore',
+    metaDescription:
+      'Buy Lamborghini wall posters in India featuring Aventador SVJ, Countach, Diablo & Huracán prints on 300 GSM matte paper with free India delivery.',
+    metaKeywords:
+      'lamborghini poster india, aventador svj poster, countach wall poster, lamborghini diablo art, supercar room posters',
+    description: 'Lamborghini Aventador SVJ, Countach, Diablo, Huracán & Revuelto wall prints.',
+    matches: (t) => /\b(lamborghini|aventador|huracan|countach|diablo|revuelto|svj|murcielago|gallardo)\b/i.test(t),
+  },
+  {
+    id: 'mercedes-mclaren',
+    label: 'Mercedes-AMG & McLaren',
+    shortLabel: 'AMG & McLaren',
+    h1: 'Mercedes-AMG & McLaren Supercar Posters',
+    metaTitle: 'Mercedes-AMG & McLaren Posters India – G63, GT & 765LT | WallifyStore',
+    metaDescription:
+      'Shop 50+ Mercedes-AMG & McLaren posters online in India: AMG GT Black Series, Brabus G63, 190E Evo II, McLaren Senna & 765LT on 300 GSM matte paper.',
+    metaKeywords:
+      'mercedes amg poster india, brabus g63 poster, mclaren senna poster, mclaren 765lt wall art, amg gt black series poster',
+    description: 'Mercedes-AMG GT Black Series, G63 Brabus, 190E Evo II, McLaren 765LT, P1 & Senna posters.',
+    matches: (t) => /\b(mercedes|amg|brabus|g-?63|g-?wagon|w140|w124|190e|mclaren|765lt|720s|mclaren\s+p1|mclaren\s+senna)\b/i.test(t),
+  },
+  {
+    id: 'muscle',
+    label: 'Muscle Cars & Ford',
+    shortLabel: 'Muscle',
+    h1: 'Mustang, Shelby & American Muscle Car Posters',
+    metaTitle: 'Mustang & Muscle Car Posters India – Shelby, Charger & Camaro | WallifyStore',
+    metaDescription:
+      'Buy 90+ Ford Mustang Shelby GT350/GT500, Dark Horse, Dodge Challenger, Charger & Corvette wall posters in India on 300 GSM matte paper.',
+    metaKeywords:
+      'mustang poster india, ford mustang shelby poster, dodge challenger poster, american muscle car wall art, camaro corvette poster',
+    description: 'Ford Mustang Shelby GT350/GT500, Dark Horse, Dodge Challenger Hellcat, Charger, Camaro & Corvette prints.',
+    matches: (t) =>
+      /\b(mustang|shelby|gt350|gt500|ford\s+gt|dodge|challenger|charger|hellcat|viper|camaro|corvette|chevrolet|plymouth|pontiac|oldsmobile)\b/i.test(t),
+  },
+  {
+    id: 'hypercars',
+    label: 'Hypercars & Exotics',
+    shortLabel: 'Hypercars',
+    h1: 'Koenigsegg, Bugatti & Pagani Hypercar Posters',
+    metaTitle: 'Hypercar Posters India – Koenigsegg, Bugatti & Pagani | WallifyStore',
+    metaDescription:
+      'Shop Koenigsegg Jesko & Regera, Bugatti Chiron, Pagani Utopia & Huayra hypercar wall posters in India on 300 GSM matte paper.',
+    metaKeywords:
+      'hypercar posters india, koenigsegg jesko poster, bugatti chiron poster, pagani wall art, exotic car posters',
+    description: 'Koenigsegg Jesko & Regera, Bugatti Chiron, Pagani Huayra/Utopia & Aston Martin prints.',
+    matches: (t) => /\b(koenigsegg|jesko|regera|agera|bugatti|chiron|veyron|pagani|huayra|zonda|utopia|aston\s*martin|maserati)\b/i.test(t),
+  },
+  {
+    id: 'blueprint-spec',
+    label: 'Spec & Blueprint Posters',
+    shortLabel: 'Spec & Blueprint',
+    h1: 'Car Spec Sheet & Technical Blueprint Posters',
+    metaTitle: 'Car Spec & Blueprint Posters India – Telemetry Wall Art | WallifyStore',
+    metaDescription:
+      'Explore 70+ car spec sheet and chassis blueprint posters in India featuring horsepower, top-speed telemetry & CAD layouts on 300 GSM matte paper.',
+    metaKeywords:
+      'car spec poster india, car blueprint poster, automotive telemetry wall art, supercar spec sheet poster',
+    description: 'Technical car spec sheets, horsepower telemetry & CAD blueprint artwork.',
+    matches: (t) => /\b(blueprint|spec|telemetry|cad|chassis)\b/i.test(t),
+  },
+];
+
+export function getAutomotiveSubcollectionById(id: string | null | undefined): AutomotiveSubcollection | null {
+  if (!id) return null;
+  const normalized = id.toLowerCase().trim();
+  return AUTOMOTIVE_SUBCOLLECTIONS.find((s) => s.id === normalized) || null;
+}
+
+export function getAutomotiveSubcollectionPath(id: string): string {
+  return `/category/automotive/${id.toLowerCase()}`;
+}
+
+export function getAutomotiveSubcollectionUrl(id: string): string {
+  return `${SITE_URL}${getAutomotiveSubcollectionPath(id)}`;
+}
+
+export function matchesAutomotiveSubcollection(
+  sub: AutomotiveSubcollection,
+  product: { title: string; seoTitle?: string }
+): boolean {
+  return sub.matches(`${product.title} ${product.seoTitle || ''}`);
+}
+
+/**
+ * Strip internal catalog prefix (e.g. "Automotive A1-042 – ") from an Automotive title.
+ */
+export function stripAutomotiveSkuPrefix(rawTitle: string): string {
+  return getCleanPosterName(rawTitle)
+    .replace(/^Automotive\s+[A-Za-z0-9-]+\s+[–-]\s+/i, '')
+    .trim();
+}
+
+/**
+ * Ensure "Poster" is not appended twice (fixes "... Poster Poster").
+ */
+export function ensureSinglePosterSuffix(name: string): string {
+  const trimmed = (name || '').trim();
+  if (!trimmed) return 'Automotive Wall Poster';
+  return /\bposters?\b/i.test(trimmed) ? trimmed : `${trimmed} Poster`;
+}
+
+/**
+ * Clean human-facing product display name for Automotive H1, Breadcrumb, and Product schema.
+ */
+export function buildAutomotiveProductDisplayName(product: { title: string; seoTitle?: string }): string {
+  const withoutSku = stripAutomotiveSkuPrefix(product.title);
+  return ensureSinglePosterSuffix(withoutSku || product.seoTitle || '');
+}
+
+/**
+ * Brand-aware Automotive <title> tag keeping keywords front-loaded and length <= 65 chars when possible.
+ */
+export function buildAutomotiveMetaTitle(
+  product: { title: string; seoTitle?: string },
+  sizeLabel: string
+): string {
+  const base =
+    product.seoTitle && product.seoTitle.trim().length > 0
+      ? product.seoTitle.trim()
+      : buildPosterMetaTitle(stripAutomotiveSkuPrefix(product.title), 'Automotive', sizeLabel);
+
+  if (/wallify/i.test(base)) return base;
+  if (base.length + ' | WallifyStore'.length <= 65) return `${base} | WallifyStore`;
+  if (base.length + ' | Wallify'.length <= 65) return `${base} | Wallify`;
+  return base;
+}
+
+/**
+ * Automotive-specific meta keywords (replaces inherited index.html Malayalam keywords).
+ */
+export function buildAutomotiveMetaKeywords(product: { title: string; seoTitle?: string }): string {
+  const subject = stripAutomotiveSkuPrefix(product.title).replace(/\s+Poster$/i, '').trim();
+  const sub = getAutomotiveSubcollection(product);
+  const subPart = sub ? `${sub.shortLabel} posters, ` : '';
+  return `${subject} poster, buy ${subject} wall art india, ${subPart}car posters for room, automotive posters 300 gsm, framed car posters india`;
+}
+
+/**
+ * Concise, Google-Images-friendly alt text (<= 150 chars) avoiding multi-sentence fluff.
+ */
+export function buildAutomotiveConciseAltText(product: {
+  title: string;
+  seoTitle?: string;
+  seoAltText?: string;
+}): string {
+  const rawAlt = (product.seoAltText || '').trim();
+  if (rawAlt.length > 0 && rawAlt.length <= 150) {
+    return rawAlt;
+  }
+  if (rawAlt.length > 150) {
+    const firstSentence = rawAlt.split(/(?<=[.!?])\s+/)[0] || rawAlt;
+    if (firstSentence.length <= 150) return firstSentence;
+    const clipped = rawAlt.slice(0, 147);
+    const lastSpace = clipped.lastIndexOf(' ');
+    return `${(lastSpace > 80 ? clipped.slice(0, lastSpace) : clipped).replace(/[,\s]+$/, '')}.`;
+  }
+  const cleanSubject = stripAutomotiveSkuPrefix(product.title).replace(/\s+Poster$/i, '').trim();
+  return `${cleanSubject} automotive wall poster printed on 300 GSM matte art paper`;
+}
+
+/**
+ * Clean caption without internal SKU prefix.
+ */
+export function buildAutomotiveCaption(
+  product: { title: string },
+  sizeLabel: string
+): string {
+  const cleanName = stripAutomotiveSkuPrefix(product.title).replace(/\s+Poster$/i, '').trim();
+  return `${cleanName} • Automotive Wall Art • ${sizeLabel} & Custom Sizes`;
+}
+
+/**
+ * Rich, unique Automotive product copy combining per-poster description,
+ * metaDescription, paper specs, and size/frame options for non-thin HTML.
+ */
+export function buildAutomotiveProductLongDescription(
+  product: { title: string; description?: string; metaDescription?: string },
+  sizeLabel: string
+): string {
+  const parts: string[] = [];
+  const meta = (product.metaDescription || '').trim();
+  const desc = (product.description || '').trim();
+
+  if (meta) parts.push(meta.endsWith('.') ? meta : `${meta}.`);
+  if (desc && desc.toLowerCase() !== meta.toLowerCase()) {
+    parts.push(desc.endsWith('.') ? desc : `${desc}.`);
+  }
+  if (parts.length === 0) {
+    parts.push(generatePosterProductDescription(stripAutomotiveSkuPrefix(product.title), 'Automotive'));
+    return parts[0];
+  }
+
+  parts.push(
+    `Printed to order on 300 GSM archival matte art paper with fade-resistant HD inks, ideal for garage, bedroom, study, or gaming setups. Default ${sizeLabel} option shown; available in A6, A5, A4, and A3 sizes with optional matte black acrylic framing and free prepaid shipping across India.`
+  );
+  return parts.join(' ');
+}
+
+/**
+ * Match an Automotive product to its primary sub-collection.
+ */
+export function getAutomotiveSubcollection(product: {
+  title: string;
+  seoTitle?: string;
+  description?: string;
+}): AutomotiveSubcollection | null {
+  const text = `${product.title} ${product.seoTitle || ''}`;
+  for (const sub of AUTOMOTIVE_SUBCOLLECTIONS) {
+    if (sub.id !== 'blueprint-spec' && sub.matches(text)) {
+      return sub;
+    }
+  }
+  const blueprint = AUTOMOTIVE_SUBCOLLECTIONS.find((s) => s.id === 'blueprint-spec');
+  if (blueprint && blueprint.matches(text)) return blueprint;
+  return null;
+}
+
+const TOKEN_STOPWORDS = new Set([
+  'automotive', 'poster', 'wall', 'art', 'print', 'spec', 'studio', 'edition',
+  'classic', 'retro', 'vintage', 'matte', 'black', 'white', 'red', 'blue',
+  'yellow', 'silver', 'grey', 'green', 'orange', 'purple', 'side', 'rear', 'front',
+]);
+
+/**
+ * Deterministic related Automotive products (make/model/subcollection overlap)
+ * for internal linking and crawl depth reduction.
+ */
+export function getRelatedAutomotiveProducts<
+  T extends { id: string; title: string; category: string; seoTitle?: string; description?: string }
+>(catalog: readonly T[], currentProduct: T, limit = 8): T[] {
+  const autoItems = catalog.filter(
+    (p) => p.category === 'Automotive' && p.id !== currentProduct.id
+  );
+  if (autoItems.length === 0) return [];
+
+  const currentTokens = new Set(
+    stripAutomotiveSkuPrefix(currentProduct.title)
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((w) => w.length >= 2 && !TOKEN_STOPWORDS.has(w))
+  );
+  const currentSub = getAutomotiveSubcollection(currentProduct);
+
+  const scored = autoItems.map((candidate, idx) => {
+    const candTokens = stripAutomotiveSkuPrefix(candidate.title)
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((w) => w.length >= 2 && !TOKEN_STOPWORDS.has(w));
+    let score = 0;
+    for (const tok of candTokens) {
+      if (currentTokens.has(tok)) score += 3;
+    }
+    const candSub = getAutomotiveSubcollection(candidate);
+    if (currentSub && candSub && currentSub.id === candSub.id) {
+      score += 2;
+    }
+    return { candidate, score, idx };
+  });
+
+  scored.sort((a, b) => b.score - a.score || a.idx - b.idx);
+  return scored.slice(0, limit).map((s) => s.candidate);
+}

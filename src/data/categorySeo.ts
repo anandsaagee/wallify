@@ -34,12 +34,14 @@ export const CATEGORY_SEO: Record<string, CategorySeoData> = {
   Automotive: {
     name: 'Automotive',
     slug: 'automotive',
-    h1: 'Premium Automotive & Supercar Posters',
-    metaTitle: 'Car Posters for Room – JDM, Supercars & F1 Wall Art | WallifyStore',
+    h1: 'Car, JDM, Supercar & F1 Wall Posters',
+    metaTitle: 'Car Posters India – JDM, Porsche, Supercars & F1 Art | WallifyStore',
     metaDescription:
-      'Buy high quality car posters online in India. Featuring iconic JDM legends (GTR, Supra, RX-7), Porsche, Ferrari, BMW, and Formula 1 track art printed in vivid HD detail.',
+      'Shop 600+ car & automotive wall posters online in India. JDM (GTR, Supra, RX-7), Porsche 911, Ferrari, BMW, Formula 1 & superbike prints on 300 GSM matte paper.',
+    metaKeywords:
+      'car posters india, car posters for room, automotive wall posters, jdm posters india, porsche 911 poster, nissan skyline gtr poster, supra wall poster, f1 posters india, supercar posters framed',
     snippet:
-      'Fuel your passion with high-octane automotive wall art. From Japanese JDM classics to legendary European supercars and F1 circuits.',
+      'Explore 600+ automotive wall posters printed on 300 GSM matte paper — from JDM legends (Skyline GT-R, Supra MK4, RX-7) and Porsche 911 GT3 specs to Ferrari, BMW M, Formula 1, and superbikes with free prepaid India shipping.',
   },
   Mollywood: {
     name: 'Mollywood',

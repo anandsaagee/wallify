@@ -35,15 +35,18 @@ export const SEO: React.FC<SEOProps> = ({
     }
     metaDesc.setAttribute('content', description);
 
-    // 2b. Meta keywords (when provided)
+    // 2b. Meta keywords (when provided; remove stale inherited keywords otherwise)
+    const existingKeywords = document.querySelector('meta[name="keywords"]');
     if (keywords) {
-      let metaKeywords = document.querySelector('meta[name="keywords"]');
+      let metaKeywords = existingKeywords;
       if (!metaKeywords) {
         metaKeywords = document.createElement('meta');
         metaKeywords.setAttribute('name', 'keywords');
         document.head.appendChild(metaKeywords);
       }
       metaKeywords.setAttribute('content', keywords);
+    } else if (existingKeywords) {
+      existingKeywords.remove();
     }
 
     // 3. Robots meta

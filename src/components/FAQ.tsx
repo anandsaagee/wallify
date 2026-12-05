@@ -6,7 +6,7 @@ export interface FAQItem {
   answer: string;
 }
 
-export const FAQS: FAQItem[] = [
+const FAQS: FAQItem[] = [
   {
     question: 'What paper and print quality are Wallify posters?',
     answer:
@@ -44,33 +44,77 @@ export const FAQS: FAQItem[] = [
   },
 ];
 
-export const FAQ: React.FC = () => {
+const AUTOMOTIVE_FAQS: FAQItem[] = [
+  {
+    question: 'What paper and print quality are Wallify car & bike posters?',
+    answer:
+      'Every Automotive wall poster is printed on ultra-thick 300 GSM archival matte art paper using fade-resistant HD pigment inks. The glare-free matte finish keeps supercar body lines, JDM liveries, and technical blueprint typography sharp under bedroom, garage, or gaming-room lighting.',
+  },
+  {
+    question: 'Do automotive posters come framed or unframed?',
+    answer:
+      'You can order unframed car prints in A6, A5, A4, and A3, or add a lightweight matte black frame with shatterproof crystal-clear acrylic glass on A5 (+₹299) and A4 (+₹399) posters, delivered ready to hang.',
+  },
+  {
+    question: 'Which poster sizes work best for a garage, bedroom, or gaming setup?',
+    answer:
+      'A6 (10.5 × 14.8 cm, ₹29) fits desk shelves and tool cabinets; A5 (14.8 × 21 cm, ₹49) suits compact JDM or F1 grid collages; A4 (21 × 29.7 cm, ₹79) is the most popular wall size; and A3 (29.7 × 42 cm, ₹149) makes a bold statement piece for Porsche 911, Skyline GT-R, Supra, or Formula 1 telemetry prints.',
+  },
+  {
+    question: 'How do bulk car poster packs and free bonus posters work?',
+    answer:
+      'Bulk garage and room bundles unlock free posters automatically in your bag: Buy 5 Get 1 FREE, Buy 7 Get 2 FREE, Buy 10 Get 3 FREE, and Buy 20 Get 7 FREE — no coupon code needed.',
+  },
+  {
+    question: 'How long does shipping take across India and Kerala?',
+    answer:
+      'Prepaid shipping is free across India (COD is not available). Orders print after payment confirmation, dispatch in 1–2 business days, and typically arrive within 3–6 business days after dispatch (remote locations may take slightly longer).',
+  },
+  {
+    question: 'What is your return, replacement, and cancellation policy?',
+    answer:
+      'Because every poster is printed to order, general returns, change-of-mind exchanges, and cancellations after placement are not accepted. Transit-damaged, defective, wrong, or missing items reported within 48 hours of delivery with a continuous unboxing video are replaced after verification.',
+  },
+  {
+    question: 'Can I print a custom poster of my own car, bike, or spec sheet?',
+    answer:
+      'Yes! Send your high-resolution car or motorcycle photo via WhatsApp and we can print it on our 300 GSM matte stock in your chosen size.',
+  },
+];
+
+export const FAQ: React.FC<{ category?: string }> = ({ category }) => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
+  const isAutomotive = category === 'Automotive';
+  const items = isAutomotive ? AUTOMOTIVE_FAQS : FAQS;
 
   const toggle = (index: number) => {
     setOpenIndex((prev) => (prev === index ? null : index));
   };
 
-  // Structured data for Google FAQPage schema
-  const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: FAQS.map((item) => ({
-      '@type': 'Question',
-      name: item.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.answer,
-      },
-    })),
-  };
+  // Structured data for non-Automotive views left unchanged; Google retired FAQPage rich results in May 2026
+  const faqSchema = !isAutomotive
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: FAQS.map((item) => ({
+          '@type': 'Question',
+          name: item.question,
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: item.answer,
+          },
+        })),
+      }
+    : null;
 
   return (
     <section className="px-4 py-12 max-w-4xl mx-auto w-full" aria-labelledby="faq-heading">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       
       <div className="text-center mb-8">
         <div className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary/20 border border-primary/40 text-black text-xs font-black uppercase tracking-wider mb-3 shadow-sm">
@@ -86,7 +130,7 @@ export const FAQ: React.FC = () => {
       </div>
 
       <div className="space-y-3">
-        {FAQS.map((item, index) => {
+        {items.map((item, index) => {
           const isOpen = openIndex === index;
           return (
             <div

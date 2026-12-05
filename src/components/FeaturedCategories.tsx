@@ -1,10 +1,11 @@
 import React, { useMemo, useCallback, useRef, useState } from 'react';
-import { products } from '../data/products';
+import type { ProductItem } from '../data/products';
 import { ArrowRight, ChevronRight } from 'lucide-react';
 import { OptimizedImage } from './OptimizedImage';
 import { SIZES } from '../data/config';
 
 interface FeaturedCategoriesProps {
+  products: readonly ProductItem[];
   onSelectCategory: (category: string) => void;
 }
 
@@ -33,7 +34,7 @@ const scrollToCollection = () => {
 // Cheapest poster price for display
 const FROM_PRICE = SIZES[0].price;
 
-export const FeaturedCategories: React.FC<FeaturedCategoriesProps> = ({ onSelectCategory }) => {
+export const FeaturedCategories: React.FC<FeaturedCategoriesProps> = ({ products, onSelectCategory }) => {
   /** Build thumbnail map: category name → random product image for that category on each visit */
   const thumbnails = useMemo(() => {
     const map: Record<string, string> = {};
@@ -51,7 +52,7 @@ export const FeaturedCategories: React.FC<FeaturedCategoriesProps> = ({ onSelect
       }
     });
     return map;
-  }, []);
+  }, [products]);
 
   const handleSelect = useCallback(
     (name: string) => {

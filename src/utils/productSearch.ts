@@ -1,4 +1,4 @@
-import { products, ProductItem } from '../data/products';
+import type { ProductItem } from '../data/products';
 
 const CATEGORY_ALIASES: Record<string, readonly string[]> = {
   Automotive: ['car', 'cars', 'auto', 'automobile', 'automobiles', 'supercar', 'supercars', 'vehicle', 'motorsport', 'jdm'],
@@ -131,26 +131,36 @@ function buildIndexedField(rawText: string, includeBigrams = false): IndexedFiel
   };
 }
 
-const SEARCH_INDEX: SearchablePoster[] = products.map((product) => {
-  const { idCode, displayTitle } = parsePosterTitle(product.title);
-  const cleanSeoTitle = (product.seoTitle || '')
-    .replace(/\s*\|\s*Wallify.*$/i, '')
-    .replace(/\s+–\s+.*$/, '')
-    .trim();
-  const labelStem = (product.label || '').replace(/\.[^.]+$/, '');
-  const catAliases = CATEGORY_ALIASES[product.category] || [];
+const SEARCH_INDEX_CACHE = new WeakMap<readonly ProductItem[], SearchablePoster[]>();
 
-  return {
-    product,
-    idCode,
-    displayTitle,
-    codeField: buildIndexedField(`${idCode} ${product.id} ${labelStem}`),
-    primaryField: buildIndexedField(displayTitle, true),
-    seoField: buildIndexedField(cleanSeoTitle || product.seoTitle || '', true),
-    categoryField: buildIndexedField(`${product.category} ${catAliases.join(' ')}`),
-    detailField: buildIndexedField(`${product.description || ''} ${product.seoAltText || ''}`),
-  };
-});
+function getSearchIndex(catalog: readonly ProductItem[]): SearchablePoster[] {
+  const cached = SEARCH_INDEX_CACHE.get(catalog);
+  if (cached) return cached;
+
+  const built: SearchablePoster[] = catalog.map((product) => {
+    const { idCode, displayTitle } = parsePosterTitle(product.title);
+    const cleanSeoTitle = (product.seoTitle || '')
+      .replace(/\s*\|\s*Wallify.*$/i, '')
+      .replace(/\s+–\s+.*$/, '')
+      .trim();
+    const labelStem = (product.label || '').replace(/\.[^.]+$/, '');
+    const catAliases = CATEGORY_ALIASES[product.category] || [];
+
+    return {
+      product,
+      idCode,
+      displayTitle,
+      codeField: buildIndexedField(`${idCode} ${product.id} ${labelStem}`),
+      primaryField: buildIndexedField(displayTitle, true),
+      seoField: buildIndexedField(cleanSeoTitle || product.seoTitle || '', true),
+      categoryField: buildIndexedField(`${product.category} ${catAliases.join(' ')}`),
+      detailField: buildIndexedField(`${product.description || ''} ${product.seoAltText || ''}`),
+    };
+  });
+
+  SEARCH_INDEX_CACHE.set(catalog, built);
+  return built;
+}
 
 function parseQuery(rawQuery: string): {
   tokens: ParsedToken[];
@@ -368,6 +378,7 @@ export interface SearchProductsOptions {
   /** Optional product ID pinned to rank 1 (e.g. chosen from suggestions). */
   pinnedProductId?: string | null;
   limit?: number;
+  catalog?: readonly ProductItem[];
 }
 
 /** Search and relevance-rank products across all fields cleanly. */
@@ -375,16 +386,23 @@ export function searchProducts(
   rawQuery: string,
   options: SearchProductsOptions = {}
 ): ProductItem[] {
-  const { categoryFilter = 'All', activeCategory = 'All', pinnedProductId = null, limit } = options;
+  const {
+    categoryFilter = 'All',
+    activeCategory = 'All',
+    pinnedProductId = null,
+    limit,
+    catalog = [],
+  } = options;
   const parsed = parseQuery(rawQuery);
   if (!parsed) {
     return categoryFilter === 'All'
-      ? products
-      : products.filter((p) => p.category === categoryFilter);
+      ? [...catalog]
+      : catalog.filter((p) => p.category === categoryFilter);
   }
 
+  const index = getSearchIndex(catalog);
   const scored: Array<{ score: number; product: ProductItem }> = [];
-  for (const entry of SEARCH_INDEX) {
+  for (const entry of index) {
     if (categoryFilter !== 'All' && entry.product.category !== categoryFilter) continue;
     const score = scoreEntry(entry, parsed, activeCategory);
     if (score > 0) {
@@ -402,7 +420,8 @@ export function searchProducts(
 export function getSearchSuggestions(
   rawQuery: string,
   activeCategory = 'All',
-  limit = 8
+  limit = 8,
+  catalog: readonly ProductItem[] = []
 ): SearchSuggestion[] {
   const parsed = parseQuery(rawQuery);
   if (!parsed) return [];
@@ -410,8 +429,9 @@ export function getSearchSuggestions(
   // Require at least 2 alphanumeric chars total to avoid noisy 1-letter dropdowns
   if (parsed.phraseCompact.length < 2) return [];
 
+  const index = getSearchIndex(catalog);
   const scored: Array<{ score: number; entry: SearchablePoster }> = [];
-  for (const entry of SEARCH_INDEX) {
+  for (const entry of index) {
     const score = scoreEntry(entry, parsed, activeCategory);
     if (score > 0) {
       scored.push({ score, entry });
