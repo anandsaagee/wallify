@@ -67,9 +67,47 @@ export const ecommercePolicy = {
   },
 } as const;
 
+export type SchemaAvailabilityValue =
+  | 'InStock'
+  | 'OutOfStock'
+  | 'PreOrder'
+  | 'BackOrder'
+  | 'Discontinued';
+
+const SCHEMA_AVAILABILITY_URLS: Record<SchemaAvailabilityValue, string> = {
+  InStock: 'https://schema.org/InStock',
+  OutOfStock: 'https://schema.org/OutOfStock',
+  PreOrder: 'https://schema.org/PreOrder',
+  BackOrder: 'https://schema.org/BackOrder',
+  Discontinued: 'https://schema.org/Discontinued',
+};
+
+/** Resolve inventory status to a canonical Schema.org availability URL. */
+export function resolveSchemaAvailability(
+  availability?: string,
+  inStock?: boolean
+): string {
+  if (availability && availability.trim().length > 0) {
+    const trimmed = availability.trim();
+    if (/^https?:\/\/schema\.org\//i.test(trimmed)) {
+      return trimmed.replace(/^http:\/\//i, 'https://');
+    }
+    const normalized = trimmed.replace(/[^a-z]/gi, '').toLowerCase();
+    for (const [key, url] of Object.entries(SCHEMA_AVAILABILITY_URLS)) {
+      if (key.toLowerCase() === normalized) return url;
+    }
+  }
+  if (inStock === false) return SCHEMA_AVAILABILITY_URLS.OutOfStock;
+  return SCHEMA_AVAILABILITY_URLS.InStock;
+}
+
 export interface OfferSchemaInput {
   price: number;
   url: string;
+  availability?: string;
+  inStock?: boolean;
+  strikePrice?: number;
+  includeSeller?: boolean;
   priceValidUntil?: string;
   /** Only supply when this exact offer price has a genuine scheduled start timestamp. */
   scheduledValidFrom?: string;
@@ -139,11 +177,15 @@ function isValidIsoSchedule(validFrom?: string, validThrough?: string): validFro
 
 /**
  * Build an Offer JSON-LD object with shippingDetails, Organization-linked
- * hasMerchantReturnPolicy reference, and conditional genuine validFrom.
+ * hasMerchantReturnPolicy reference, optional strikethrough price, and conditional genuine validFrom/validUntil.
  */
 export function buildProductOfferSchema({
   price,
   url,
+  availability,
+  inStock,
+  strikePrice,
+  includeSeller = false,
   priceValidUntil,
   scheduledValidFrom,
   scheduledValidThrough,
@@ -154,7 +196,7 @@ export function buildProductOfferSchema({
     url,
     priceCurrency: ecommercePolicy.currency,
     price,
-    availability: 'https://schema.org/InStock',
+    availability: resolveSchemaAvailability(availability, inStock),
     itemCondition: 'https://schema.org/NewCondition',
     hasMerchantReturnPolicy: {
       '@id': MERCHANT_RETURN_POLICY_ID,
@@ -162,7 +204,20 @@ export function buildProductOfferSchema({
     shippingDetails: buildOfferShippingDetailsSchema(),
   };
 
-  if (effectiveEnd) {
+  if (includeSeller) {
+    offer.seller = { '@id': ORGANIZATION_ID };
+  }
+
+  if (typeof strikePrice === 'number' && strikePrice > price) {
+    offer.priceSpecification = {
+      '@type': 'UnitPriceSpecification',
+      priceType: 'https://schema.org/StrikethroughPrice',
+      price: strikePrice,
+      priceCurrency: ecommercePolicy.currency,
+    };
+  }
+
+  if (effectiveEnd && !Number.isNaN(Date.parse(effectiveEnd))) {
     offer.priceValidUntil = effectiveEnd;
   }
 
@@ -176,7 +231,7 @@ export function buildProductOfferSchema({
 /**
  * Shared Organization JSON-LD node referencing the storewide MerchantReturnPolicy.
  */
-export function buildOrganizationSchema() {
+export function buildOrganizationSchema(options: { referenceReturnPolicy?: boolean } = {}) {
   return {
     '@type': 'Organization',
     '@id': ORGANIZATION_ID,
@@ -191,6 +246,8 @@ export function buildOrganizationSchema() {
       areaServed: ecommercePolicy.country,
       availableLanguage: ['en', 'ml'],
     },
-    hasMerchantReturnPolicy: buildMerchantReturnPolicySchema(),
+    hasMerchantReturnPolicy: options.referenceReturnPolicy
+      ? { '@id': MERCHANT_RETURN_POLICY_ID }
+      : buildMerchantReturnPolicySchema(),
   };
 }

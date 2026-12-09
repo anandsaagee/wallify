@@ -1,13 +1,13 @@
 import React, { useState, useCallback } from 'react';
 import { ShoppingBag, Zap, Check, Gift, Frame, Share2 } from 'lucide-react';
-import { SIZES, BULK_OFFERS, SITE_URL, getFramePrice, getFrameStrikePrice } from '../data/config';
+import { SIZES, BULK_OFFERS, getFramePrice, getFrameStrikePrice } from '../data/config';
 import { useCart } from '../hooks/useCart';
 import { OptimizedImage } from './OptimizedImage';
 import { SEO } from './SEO';
 import { FanArtNotice } from './FanArtNotice';
 import {
   getCleanPosterName,
-  ensureSinglePosterSuffix,
+  getProductDisplayName,
   getCanonicalProductPath,
   getCanonicalProductUrl,
   buildPosterMetaTitle,
@@ -26,18 +26,9 @@ import {
   getRelatedAutomotiveProducts,
 } from '../utils/seoHelpers';
 import { getImageUrl } from '../utils/imageUrl';
-import { buildProductOfferSchema, buildMerchantReturnPolicySchema } from '../data/ecommercePolicy';
+import { buildProductPageJsonLd, type SchemaProductInput } from '../utils/productSchema';
 
-interface Product {
-  id: string;
-  title: string;
-  category: string;
-  image: string;
-  description?: string;
-  seoTitle?: string;
-  metaDescription?: string;
-  seoAltText?: string;
-}
+type Product = SchemaProductInput;
 
 interface ProductPreviewProps {
   product: Product;
@@ -178,12 +169,7 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({
 
   // History & URL changes are now managed centrally in App.tsx  // SEO values
   const isAutomotive = product.category === 'Automotive';
-  const cleanTitle = isAutomotive
-    ? buildAutomotiveProductDisplayName(product)
-    : getCleanPosterName(product.title);
-  const schemaName = isAutomotive
-    ? cleanTitle
-    : ensureSinglePosterSuffix(cleanTitle, `${product.category} Wall Poster`);
+  const cleanTitle = getProductDisplayName(product);
   const seoTitle = isAutomotive
     ? buildAutomotiveMetaTitle(product, currentSize.label)
     : product.seoTitle || buildPosterMetaTitle(product.title, product.category, currentSize.label);
@@ -212,67 +198,7 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({
     [isAutomotive, product]
   );
 
-  const jsonLd = React.useMemo(
-    () => ({
-      "@context": "https://schema.org",
-      "@graph": [
-        {
-          "@type": "Product",
-          "name": schemaName,
-          "image": [seoImage],
-          "description": seoDesc,
-          "sku": product.id,
-          ...(isAutomotive ? { "material": "300 GSM Archival Matte Art Paper" } : {}),
-          "brand": {
-            "@type": "Brand",
-            "name": "WallifyStore"
-          },
-          "offers": {
-            ...buildProductOfferSchema({
-              price: currentSize.price,
-              url: seoUrl,
-              priceValidUntil: "2027-12-31",
-            }),
-            ...(isAutomotive && currentSize.strikePrice
-              ? {
-                  priceSpecification: {
-                    "@type": "UnitPriceSpecification",
-                    priceType: "https://schema.org/StrikethroughPrice",
-                    price: currentSize.strikePrice,
-                    priceCurrency: "INR",
-                  },
-                }
-              : {}),
-          },
-        },
-        ...(isAutomotive ? [buildMerchantReturnPolicySchema()] : []),
-        {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {
-              "@type": "ListItem",
-              "position": 1,
-              "name": "Home",
-              "item": `${SITE_URL}/`
-            },
-            {
-              "@type": "ListItem",
-              "position": 2,
-              "name": `${product.category} Posters`,
-              "item": `${SITE_URL}/category/${product.category.toLowerCase()}`
-            },
-            {
-              "@type": "ListItem",
-              "position": 3,
-              "name": schemaName,
-              "item": seoUrl
-            }
-          ]
-        }
-      ]
-    }),
-    [schemaName, isAutomotive, seoImage, seoDesc, product.id, product.category, currentSize.price, currentSize.strikePrice, seoUrl]
-  );
+  const jsonLd = React.useMemo(() => buildProductPageJsonLd(product), [product]);
 
   return (
     <article className="flex flex-col h-full min-h-0">

@@ -1,3 +1,39 @@
+export interface ProductVariantMetadata {
+    id?: string;
+    sku?: string;
+    label: string;
+    dim?: string;
+    price: number;
+    strikePrice?: number;
+    color?: string;
+    material?: string;
+    image?: string;
+    availability?: string;
+    inStock?: boolean;
+    priceValidUntil?: string;
+    mpn?: string;
+    gtin8?: string;
+    gtin12?: string;
+    gtin13?: string;
+    gtin14?: string;
+}
+
+export interface ProductReviewMetadata {
+    author: string;
+    ratingValue: number;
+    reviewBody?: string;
+    datePublished?: string;
+    bestRating?: number;
+    worstRating?: number;
+}
+
+export interface ProductAggregateRatingMetadata {
+    ratingValue: number;
+    reviewCount: number;
+    bestRating?: number;
+    worstRating?: number;
+}
+
 export interface ProductItem {
     id: string;
     title: string;
@@ -9,6 +45,22 @@ export interface ProductItem {
     seoTitle?: string;
     metaDescription?: string;
     seoAltText?: string;
+    brand?: string;
+    material?: string;
+    sku?: string;
+    mpn?: string;
+    gtin8?: string;
+    gtin12?: string;
+    gtin13?: string;
+    gtin14?: string;
+    inStock?: boolean;
+    availability?: string;
+    price?: number;
+    strikePrice?: number;
+    priceValidUntil?: string;
+    variants?: readonly ProductVariantMetadata[];
+    reviews?: readonly ProductReviewMetadata[];
+    rating?: ProductAggregateRatingMetadata;
 }
 
 const productsPart1: ProductItem[] = [

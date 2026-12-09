@@ -17,14 +17,14 @@ const { products } = loadTsModule(path.join(ROOT, 'src/data/products.ts'));
 const { CATEGORY_SEO } = loadTsModule(path.join(ROOT, 'src/data/categorySeo.ts'));
 const {
   buildOrganizationSchema,
-  buildMerchantReturnPolicySchema,
-  buildProductOfferSchema,
   ORGANIZATION_ID,
   WEBSITE_ID,
 } = loadTsModule(path.join(ROOT, 'src/data/ecommercePolicy.ts'));
+const { buildProductPageJsonLd } = loadTsModule(path.join(ROOT, 'src/utils/productSchema.ts'));
 const {
   slugifyText,
   getCleanPosterName,
+  getProductDisplayName,
   ensureSinglePosterSuffix,
   getProductSlug,
   getBareTitleSlug,
@@ -392,9 +392,10 @@ function buildProductMeta(product) {
   const isAutomotive = product.category === 'Automotive';
   const catSlug = product.category.toLowerCase();
   const canonicalUrl = getCanonicalProductUrl(product);
+  const displayName = getProductDisplayName(product);
+  const jsonLd = buildProductPageJsonLd(product);
 
   if (isAutomotive) {
-    const displayName = buildAutomotiveProductDisplayName(product);
     const seoTitle = buildAutomotiveMetaTitle(product, defaultSize.label);
     const seoDesc = product.metaDescription || buildPosterMetaDescription(product.title, product.category);
     const seoKeywords = buildAutomotiveMetaKeywords(product);
@@ -403,50 +404,6 @@ function buildProductMeta(product) {
     const captionText = buildAutomotiveCaption(product, defaultSize.label);
     const longDesc = buildAutomotiveProductLongDescription(product, defaultSize.label);
     const related = getRelatedAutomotiveProducts(products, product, 6);
-
-    const offer = buildProductOfferSchema({
-      price: defaultSize.price,
-      url: canonicalUrl,
-      priceValidUntil: '2027-12-31',
-    });
-    if (defaultSize.strikePrice) {
-      offer.priceSpecification = {
-        '@type': 'UnitPriceSpecification',
-        priceType: 'https://schema.org/StrikethroughPrice',
-        price: defaultSize.strikePrice,
-        priceCurrency: 'INR',
-      };
-    }
-
-    const jsonLd = {
-      '@context': 'https://schema.org',
-      '@graph': [
-        {
-          '@type': 'Product',
-          name: displayName,
-          image: [seoImage],
-          description: seoDesc,
-          sku: product.id,
-          material: '300 GSM Archival Matte Art Paper',
-          brand: { '@type': 'Brand', name: 'WallifyStore' },
-          offers: offer,
-        },
-        buildMerchantReturnPolicySchema(),
-        {
-          '@type': 'BreadcrumbList',
-          itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-            {
-              '@type': 'ListItem',
-              position: 2,
-              name: 'Automotive Posters',
-              item: `${SITE_URL}/category/automotive`,
-            },
-            { '@type': 'ListItem', position: 3, name: displayName, item: canonicalUrl },
-          ],
-        },
-      ],
-    };
 
     const sizesListHtml = SIZES.map((s) => {
       const frameNote = FRAME_SIZES[s.id] ? ` (Framed: ₹${s.price + FRAME_SIZES[s.id].price})` : '';
@@ -496,8 +453,6 @@ function buildProductMeta(product) {
     };
   }
 
-  const cleanTitle = getCleanPosterName(product.title);
-  const schemaName = ensureSinglePosterSuffix(cleanTitle, `${product.category} Wall Poster`);
   const seoTitle =
     product.seoTitle || buildPosterMetaTitle(product.title, product.category, defaultSize.label);
   const seoDesc =
@@ -508,42 +463,10 @@ function buildProductMeta(product) {
     ? `${product.metaDescription} Available in ${defaultSize.label} size.`
     : generatePosterProductDescription(product.title, product.category);
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'Product',
-        name: schemaName,
-        image: [seoImage],
-        description: seoDesc,
-        sku: product.id,
-        brand: { '@type': 'Brand', name: 'WallifyStore' },
-        offers: buildProductOfferSchema({
-          price: defaultSize.price,
-          url: canonicalUrl,
-          priceValidUntil: '2027-12-31',
-        }),
-      },
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
-          {
-            '@type': 'ListItem',
-            position: 2,
-            name: `${product.category} Posters`,
-            item: `${SITE_URL}/category/${catSlug}`,
-          },
-          { '@type': 'ListItem', position: 3, name: schemaName, item: canonicalUrl },
-        ],
-      },
-    ],
-  };
-
   const bodyHtml = `
       <main style="max-width:720px;margin:0 auto;padding:32px 16px;font-family:sans-serif">
         <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/${escapeHtml(catSlug)}">${escapeHtml(product.category)} Posters</a></nav>
-        <h1>${escapeHtml(cleanTitle)}</h1>
+        <h1>${escapeHtml(displayName)}</h1>
         <img src="${escapeHtml(seoImage)}" alt="${escapeHtml(altText)}" style="max-width:320px;height:auto" />
         <p>From ₹${SIZES[0].price} · ${escapeHtml(defaultSize.label)} ₹${defaultSize.price}</p>
         <p>${escapeHtml(longDesc)}</p>

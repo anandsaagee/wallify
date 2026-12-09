@@ -8,7 +8,8 @@
     "build": "node scripts/split-catalog.mjs && node scripts/generate-sitemap.js && vite build && node scripts/prerender-routes.mjs",
     "merchant:feed": "node scripts/generate-google-merchant-feed.cjs",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test scripts/test-product-schema.mjs"
   },
   "dependencies": {
     "cloudinary": "^2.11.0",

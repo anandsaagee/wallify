@@ -133,16 +133,7 @@ const initialCatalogPromise: Promise<ProductItem[]> =
       : loadCategoryProducts(initialCatalogScope)
     : Promise.resolve([]);
 
-interface ProductData {
-  id: string;
-  title: string;
-  category: string;
-  image: string;
-  description?: string;
-  seoTitle?: string;
-  metaDescription?: string;
-  seoAltText?: string;
-}
+type ProductData = ProductItem;
 
 /** Read optional ?size=A6|A5|A4|A3 from URL query string for Merchant Center variation landing */
 function getInitialSizeFromSearch(search: string = typeof window !== 'undefined' ? window.location.search : ''): string | undefined {

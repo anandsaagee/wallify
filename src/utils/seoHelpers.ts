@@ -458,12 +458,25 @@ export function ensureSinglePosterSuffix(name: string, fallback = 'Automotive Wa
 }
 
 /**
+ * Clean human-facing product display name shared across H1, Breadcrumb, cards, and JSON-LD.
+ * Preserves "[Subject] – [Category] [ID]" format without duplicating "Poster".
+ */
+export function getProductDisplayName(product: {
+  title: string;
+  category?: string;
+  seoTitle?: string;
+}): string {
+  const clean = getCleanPosterName(product.title);
+  const fallback = product.category ? `${product.category} Wall Poster` : 'Wall Poster';
+  return ensureSinglePosterSuffix(clean || product.seoTitle || '', fallback);
+}
+
+/**
  * Clean human-facing product display name for Automotive H1, Breadcrumb, cards, and Product schema.
  * Preserves "[Subject] – [Category] [ID]" format without duplicating "Poster".
  */
 export function buildAutomotiveProductDisplayName(product: { title: string; seoTitle?: string }): string {
-  const clean = getCleanPosterName(product.title);
-  return ensureSinglePosterSuffix(clean || product.seoTitle || '');
+  return getProductDisplayName({ ...product, category: 'Automotive' });
 }
 
 /**
