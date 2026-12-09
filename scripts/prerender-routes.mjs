@@ -23,12 +23,14 @@ const {
   WEBSITE_ID,
 } = loadTsModule(path.join(ROOT, 'src/data/ecommercePolicy.ts'));
 const {
+  slugifyText,
   getCleanPosterName,
   ensureSinglePosterSuffix,
   getProductSlug,
   getBareTitleSlug,
   getIdCodeSlug,
   getDisplayTitleSlug,
+  getDisplayTitlePlusSeoSlug,
   getCanonicalProductPath,
   getCanonicalProductUrl,
   buildPosterMetaTitle,
@@ -49,6 +51,20 @@ const {
   getRelatedAutomotiveProducts,
 } = loadTsModule(path.join(ROOT, 'src/utils/seoHelpers.ts'));
 const { getImageUrl } = loadTsModule(path.join(ROOT, 'src/utils/imageUrl.ts'));
+const { LEGACY_PRODUCT_ALIASES } = loadTsModule(path.join(ROOT, 'src/data/legacyProductAliases.ts'));
+
+function loadRedirectSources() {
+  const vercelPath = path.join(ROOT, 'vercel.json');
+  if (!fs.existsSync(vercelPath)) return new Set();
+  const cfg = JSON.parse(fs.readFileSync(vercelPath, 'utf-8'));
+  return new Set((cfg.redirects || []).map((r) => r.source));
+}
+
+function loadExtraCodeAliases() {
+  const filePath = path.join(ROOT, 'scripts/legacy-code-aliases.json');
+  if (!fs.existsSync(filePath)) return {};
+  return JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+}
 
 function escapeHtml(value) {
   return String(value ?? '')
@@ -623,6 +639,9 @@ function prerender() {
   let canonicalCount = 0;
   let aliasCount = 0;
 
+  const redirectSources = loadRedirectSources();
+  const renderedHtmlById = new Map();
+
   for (const product of products) {
     const meta = buildProductMeta(product);
     const html = renderHtml(template, meta);
@@ -630,28 +649,46 @@ function prerender() {
     const relCanonical = canonicalPath.slice(1) + '.html';
     writeHtmlFile(relCanonical, html);
     writtenProductPaths.add(canonicalPath);
+    renderedHtmlById.set(product.id, html);
     canonicalCount++;
   }
 
   for (const product of products) {
     const catSlug = product.category.toLowerCase();
+    const codeSlug = getIdCodeSlug(product);
     const aliasSlugs = new Set([
       getBareTitleSlug(product),
-      getIdCodeSlug(product),
-      ...(catSlug === 'anime' ? [getDisplayTitleSlug(product)] : []),
+      slugifyText(getCleanPosterName(product.title)),
+      codeSlug,
+      ...(catSlug === 'anime' || catSlug === 'automotive'
+        ? [getDisplayTitleSlug(product), getDisplayTitlePlusSeoSlug(product)]
+        : []),
+      ...(codeSlug
+        ? [
+            `${codeSlug}-minimalist-${catSlug}-poster-premium-matte-finish`,
+            `${codeSlug}-poster-premium-matte-finish`,
+          ]
+        : []),
     ]);
 
-    let meta = null;
-    let html = null;
-
+    const html = renderedHtmlById.get(product.id);
     for (const aliasSlug of aliasSlugs) {
       if (!aliasSlug) continue;
       const aliasPath = `/posters/${catSlug}/${aliasSlug}`;
-      if (writtenProductPaths.has(aliasPath)) continue;
-      if (!html) {
-        meta = buildProductMeta(product);
-        html = renderHtml(template, meta);
-      }
+      if (writtenProductPaths.has(aliasPath) || redirectSources.has(aliasPath)) continue;
+      writeHtmlFile(aliasPath.slice(1) + '.html', html);
+      writtenProductPaths.add(aliasPath);
+      aliasCount++;
+    }
+  }
+
+  const historicalMaps = [LEGACY_PRODUCT_ALIASES, loadExtraCodeAliases()];
+  for (const aliasMap of historicalMaps) {
+    for (const [key, productId] of Object.entries(aliasMap)) {
+      const aliasPath = `/posters/${key}`;
+      if (writtenProductPaths.has(aliasPath) || redirectSources.has(aliasPath)) continue;
+      const html = renderedHtmlById.get(productId);
+      if (!html) continue;
       writeHtmlFile(aliasPath.slice(1) + '.html', html);
       writtenProductPaths.add(aliasPath);
       aliasCount++;

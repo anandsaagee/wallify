@@ -6,6 +6,7 @@
  */
 
 import { SITE_URL } from '../data/config';
+import { LEGACY_PRODUCT_ALIASES } from '../data/legacyProductAliases';
 
 /** Normalize arbitrary text into a lowercase hyphenated URL slug. */
 export function slugifyText(text: string): string {
@@ -75,28 +76,30 @@ function getLegacySlugBase(rawTitle: string): string {
   return idCode ? `${idCode} – ${displayName}` : displayName;
 }
 
-/**
- * Generates an SEO-optimized URL slug that incorporates the descriptive subject/car name
- * while preserving the folder/collection identifier.
- */
-export function getProductSlug(product: { id?: string; title: string; seoTitle?: string }): string {
-  const cleanName = getLegacySlugBase(product.title);
-
-  if (product.seoTitle && product.seoTitle.trim().length > 0) {
-    const cleanSeo = product.seoTitle
+function combineBaseAndSeoSlug(baseName: string, seoTitle?: string): string {
+  if (seoTitle && seoTitle.trim().length > 0) {
+    const cleanSeo = seoTitle
       .replace(/\s+–\s+.*$/g, '')
       .replace(/Wall\s+Poster/gi, '')
       .replace(/Poster/gi, '')
       .trim();
 
-    const prefix = cleanName.toLowerCase();
+    const prefix = baseName.toLowerCase();
     const seoLower = cleanSeo.toLowerCase();
-    const combined = seoLower.includes(prefix) ? cleanSeo : `${cleanName} ${cleanSeo}`;
+    const combined = seoLower.includes(prefix) ? cleanSeo : `${baseName} ${cleanSeo}`;
 
     return slugifyText(combined);
   }
 
-  return slugifyText(cleanName);
+  return slugifyText(baseName);
+}
+
+/**
+ * Generates an SEO-optimized URL slug that incorporates the descriptive subject/car name
+ * while preserving the folder/collection identifier.
+ */
+export function getProductSlug(product: { id?: string; title: string; seoTitle?: string }): string {
+  return combineBaseAndSeoSlug(getLegacySlugBase(product.title), product.seoTitle);
 }
 
 /** Slug from the bare clean product title without seoTitle concatenation (e.g. Dec 2 sitemap slugs). */
@@ -110,10 +113,16 @@ export function getIdCodeSlug(product: { title: string }): string {
   return idCode ? slugifyText(idCode) : '';
 }
 
-/** Slug of the descriptive poster name without the catalog code (used by pre-Dec-2 Anime URLs). */
+/** Slug of the descriptive poster name without the catalog code (used by pre-Dec-2 Anime/Auto URLs). */
 export function getDisplayTitleSlug(product: { title: string }): string {
   const { displayName } = splitPosterTitle(product.title);
   return slugifyText(displayName);
+}
+
+/** Pre-Dec-2 slug combining descriptive poster name and seoTitle without the catalog code. */
+export function getDisplayTitlePlusSeoSlug(product: { title: string; seoTitle?: string }): string {
+  const { displayName } = splitPosterTitle(product.title);
+  return combineBaseAndSeoSlug(displayName, product.seoTitle);
 }
 
 /** Build canonical pathname (/posters/:category/:slug) for a product. */
@@ -156,18 +165,24 @@ export function resolveProductFromPath<
   const inCategory = catalog.filter((p) => p.category.toLowerCase() === catSlug);
   if (inCategory.length === 0) return null;
 
-  const legacyId = LEGACY_PRODUCT_ID_BY_KEY[`${catSlug}:${slug}`];
+  const directMatch =
+    inCategory.find((p) => getProductSlug(p) === slug) ||
+    inCategory.find((p) => getBareTitleSlug(p) === slug) ||
+    inCategory.find((p) => slugifyText(getCleanPosterName(p.title)) === slug) ||
+    inCategory.find((p) => getIdCodeSlug(p) === slug) ||
+    inCategory.find((p) => getDisplayTitleSlug(p) === slug) ||
+    inCategory.find((p) => getDisplayTitlePlusSeoSlug(p) === slug);
+  if (directMatch) return directMatch;
+
+  const legacyId =
+    LEGACY_PRODUCT_ID_BY_KEY[`${catSlug}:${slug}`] ||
+    LEGACY_PRODUCT_ALIASES[`${catSlug}/${slug}`];
   if (legacyId) {
     const legacyMatch = inCategory.find((p) => p.id.toLowerCase() === legacyId);
     if (legacyMatch) return legacyMatch;
   }
 
   return (
-    inCategory.find((p) => getProductSlug(p) === slug) ||
-    inCategory.find((p) => getBareTitleSlug(p) === slug) ||
-    inCategory.find((p) => slugifyText(getCleanPosterName(p.title)) === slug) ||
-    inCategory.find((p) => getIdCodeSlug(p) === slug) ||
-    inCategory.find((p) => getDisplayTitleSlug(p) === slug) ||
     inCategory.find((p) => {
       const code = getIdCodeSlug(p);
       return Boolean(code) && slug.startsWith(`${code}-`);
