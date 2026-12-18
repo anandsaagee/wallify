@@ -20,6 +20,7 @@ import { BulkOffers } from './components/BulkOffers';
 import { Footer } from './components/Footer';
 import { Search, X, Gift, ShoppingBag } from 'lucide-react';
 import { trackProductClick } from './utils/bestSellerTracker';
+import { trackMetaPageView, trackMetaSearch } from './utils/metaPixel';
 import {
   getCleanPosterName,
   ensureSinglePosterSuffix,
@@ -272,6 +273,29 @@ const AppContent: React.FC = () => {
   const [activeSuggestion, setActiveSuggestion] = useState(-1);
   const searchContainerRef = useRef<HTMLDivElement>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const lastTrackedSearchRef = useRef('');
+
+  const emitSearchTrack = useCallback((rawQuery: string) => {
+    const normalized = rawQuery.trim();
+    if (normalized.length < 2) return;
+    const lowered = normalized.toLowerCase();
+    if (lastTrackedSearchRef.current === lowered) return;
+    lastTrackedSearchRef.current = lowered;
+    trackMetaSearch(normalized);
+  }, []);
+
+  useEffect(() => {
+    const trimmed = searchQuery.trim();
+    if (trimmed.length === 0) {
+      lastTrackedSearchRef.current = '';
+      return;
+    }
+    if (trimmed.length < 2) return;
+    const timer = setTimeout(() => {
+      emitSearchTrack(trimmed);
+    }, 850);
+    return () => clearTimeout(timer);
+  }, [searchQuery, emitSearchTrack]);
 
   // Build ranked suggestions from the loaded catalog
   const suggestions = useMemo(
@@ -281,12 +305,13 @@ const AppContent: React.FC = () => {
 
   const handleSelectSuggestion = useCallback(
     (suggestion: SearchSuggestion) => {
+      emitSearchTrack(searchQuery.trim() || suggestion.displayTitle);
       applySearchSuggestion(suggestion.product, suggestion.displayTitle);
       setShowSuggestions(false);
       setActiveSuggestion(-1);
       searchInputRef.current?.blur();
     },
-    [applySearchSuggestion]
+    [applySearchSuggestion, emitSearchTrack, searchQuery]
   );
 
   // Close suggestions when tapping or clicking outside
@@ -467,6 +492,34 @@ const AppContent: React.FC = () => {
     !catalogReady &&
     typeof window !== 'undefined' &&
     window.location.pathname.toLowerCase().startsWith('/posters/');
+
+  // Track SPA route changes as Meta Pixel PageView (initial load is tracked by index.html)
+  const currentRouteKey = useMemo(() => {
+    if (view === 'checkout') return 'checkout';
+    if (view === 'content-policy') return 'content-policy';
+    if (selectedProduct) return `product:${selectedProduct.id}`;
+    if (notFoundPath) return `404:${notFoundPath}`;
+    if (selectedCategory === 'Automotive' && automotiveSubcollection !== 'all') {
+      return `category:automotive:${automotiveSubcollection}`;
+    }
+    if (selectedCategory !== 'All') {
+      return `category:${selectedCategory.toLowerCase()}`;
+    }
+    return 'home';
+  }, [view, selectedProduct, notFoundPath, selectedCategory, automotiveSubcollection]);
+
+  const lastTrackedRouteKeyRef = useRef<string | null>(null);
+  useEffect(() => {
+    if (isPendingProductResolution) return;
+    if (lastTrackedRouteKeyRef.current === null) {
+      lastTrackedRouteKeyRef.current = currentRouteKey;
+      return;
+    }
+    if (lastTrackedRouteKeyRef.current !== currentRouteKey) {
+      lastTrackedRouteKeyRef.current = currentRouteKey;
+      trackMetaPageView();
+    }
+  }, [currentRouteKey, isPendingProductResolution]);
 
   const effectiveSeoTitle = activeSubcollection
     ? activeSubcollection.metaTitle
@@ -757,6 +810,7 @@ const AppContent: React.FC = () => {
                             e.preventDefault();
                             handleSelectSuggestion(suggestions[activeSuggestion]);
                           } else {
+                            emitSearchTrack(searchQuery);
                             setShowSuggestions(false);
                             setActiveSuggestion(-1);
                             searchInputRef.current?.blur();

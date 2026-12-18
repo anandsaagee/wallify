@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { ShoppingBag, ChevronLeft, Truck, ShieldCheck, MapPin, Phone, User, CheckCircle2, Info, Gift, Tag } from 'lucide-react';
 import { useCart } from '../hooks/useCart';
 import { OptimizedImage } from './OptimizedImage';
@@ -7,6 +7,7 @@ import { isSaleActive, SALE } from '../utils/sale';
 import { ecommercePolicy } from '../data/ecommercePolicy';
 import { SITE_URL } from '../data/config';
 import { SEO } from './SEO';
+import { trackMetaInitiateCheckout, trackMetaPurchase } from '../utils/metaPixel';
 
 interface CheckoutProps {
   onBack: () => void;
@@ -67,6 +68,28 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
   const saleOn = isSaleActive();
   const shippingCharge = ecommercePolicy.shippingFee;
   const finalTotalWithShipping = totals.finalTotal + shippingCharge;
+  const paidItems = useMemo(() => cart.filter((item) => !item.isFreeGift), [cart]);
+  const freeItems = useMemo(() => cart.filter((item) => item.isFreeGift), [cart]);
+  const metaLineItems = useMemo(
+    () =>
+      paidItems.map((item) => ({
+        productId: item.productId,
+        title: item.title,
+        sizeId: item.sizeId,
+        quantity: item.quantity,
+        unitPrice: item.price + (item.withFrame ? item.framePrice : 0),
+      })),
+    [paidItems]
+  );
+
+  const hasTrackedCheckoutRef = useRef(false);
+  useEffect(() => {
+    if (hasTrackedCheckoutRef.current) return;
+    if (step === 'details' && metaLineItems.length > 0 && totals.totalPaidItems > 0) {
+      hasTrackedCheckoutRef.current = true;
+      trackMetaInitiateCheckout(metaLineItems, finalTotalWithShipping, totals.totalPaidItems);
+    }
+  }, [step, metaLineItems, finalTotalWithShipping, totals.totalPaidItems]);
 
   const handleInputChange = React.useCallback((e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
@@ -86,6 +109,7 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
 
       // Generate WhatsApp message
       const orderId = Math.random().toString(36).substring(2, 9).toUpperCase();
+      trackMetaPurchase(metaLineItems, finalTotalWithShipping, totals.totalPaidItems, orderId);
       
       let message = `🛍️ *NEW ORDER: #${orderId}*\n`;
       message += `--------------------------\n`;
@@ -130,9 +154,6 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
       }, 1500);
     }
   };
-
-  const paidItems = cart.filter((item) => !item.isFreeGift);
-  const freeItems = cart.filter((item) => item.isFreeGift);
 
   const checkoutSeo = (
     <SEO

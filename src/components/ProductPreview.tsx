@@ -1,10 +1,11 @@
-import React, { useState, useCallback } from 'react';
+import React, { useState, useCallback, useEffect, useRef } from 'react';
 import { ShoppingBag, Zap, Check, Gift, Frame, Share2 } from 'lucide-react';
 import { SIZES, BULK_OFFERS, getFramePrice, getFrameStrikePrice } from '../data/config';
 import { useCart } from '../hooks/useCart';
 import { OptimizedImage } from './OptimizedImage';
 import { SEO } from './SEO';
 import { FanArtNotice } from './FanArtNotice';
+import { trackMetaAddToCart, trackMetaViewContent } from '../utils/metaPixel';
 import {
   getCleanPosterName,
   getProductDisplayName,
@@ -85,6 +86,13 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({
   const [cartState, setCartState] = useState<'idle' | 'added'>('idle');
   const [copied, setCopied] = useState(false);
   const { addToCart, totals } = useCart();
+  const trackedViewProductIdRef = useRef<string | null>(null);
+
+  useEffect(() => {
+    if (trackedViewProductIdRef.current === product.id) return;
+    trackedViewProductIdRef.current = product.id;
+    trackMetaViewContent(product, defaultSize.id, defaultSize.price);
+  }, [product, defaultSize.id, defaultSize.price]);
 
   const currentSize = SIZES.find((s) => s.id === selectedSize) ?? SIZES[1];
   const framePrice = getFramePrice(selectedSize);
@@ -147,6 +155,7 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({
 
   const handleAddToCart = useCallback(() => {
     addToCart(product, selectedSize, withFrame);
+    trackMetaAddToCart(product, selectedSize, totalPrice, 1);
     setCartState('added');
 
     // Optional haptic vibration on mobile
@@ -165,7 +174,7 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({
       onClose?.();
       setCartState('idle');
     }, 450);
-  }, [addToCart, product, selectedSize, withFrame, onClose, onAddedToCart, currentSize.label]);
+  }, [addToCart, product, selectedSize, withFrame, totalPrice, onClose, onAddedToCart, currentSize.label]);
 
   // History & URL changes are now managed centrally in App.tsx  // SEO values
   const isAutomotive = product.category === 'Automotive';

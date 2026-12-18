@@ -1,5 +1,6 @@
 import React, { useMemo, lazy, Suspense } from 'react';
 import { isSaleActive, SALE } from '../utils/sale';
+import { trackMetaContact } from '../utils/metaPixel';
 
 const SaleBanner = lazy(() =>
   import('./SaleBanner').then((m) => ({ default: m.SaleBanner }))
@@ -350,6 +351,7 @@ export const Hero: React.FC<{
           href="https://wa.me/917736497186?text=Hi!%20I%27d%20like%20to%20customize%20my%20own%20poster%20or%20car%20frame%20%F0%9F%9A%97%F0%9F%96%BC%EF%B8%8F"
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => trackMetaContact('hero_custom_poster_whatsapp')}
           className="flex items-center gap-2.5 px-4 py-2.5 rounded-xl border border-[#25D366]/30 bg-[#25D366]/10 hover:bg-[#25D366]/20 active:scale-95 transition-all duration-200 group w-full max-w-[300px] sm:max-w-[320px]"
         >
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" className="w-6 h-6 shrink-0" aria-hidden="true">
