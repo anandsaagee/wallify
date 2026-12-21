@@ -1019,7 +1019,7 @@ async function main() {
     networkChecksExecuted: !SKIP_NETWORK,
     websiteUrl: `${SITE_URL}/`,
     pricingPolicy: {
-      feedPricingSource: 'src/data/config.ts SIZES displayed unit prices (A6=29, A5=49, A4=79, A3=149 INR)',
+      feedPricingSource: `src/data/config.ts SIZES displayed unit prices (${sizeEntries.map((s) => `${s.label}=${s.price}`).join(', ')} INR)`,
       activeCheckoutSaleDetected: saleCurrentlyActive,
       saleDetails: saleCurrentlyActive
         ? {

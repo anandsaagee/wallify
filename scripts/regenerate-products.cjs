@@ -26,16 +26,16 @@ const FOLDER_TO_CATEGORY = {
 
 // Map folder name → base price
 const FOLDER_TO_PRICE = {
-  'abstract':   49,
-  'anime':      49,
-  'automotive': 49,
-  'football':   49,
-  'hollywood':  49,
-  'mollywood':  49,
-  'MUSIC':      49,
-  'SPIRITUAL':  49,
-  'quotes':     49,
-  'tamil':      49,
+  'abstract':   35,
+  'anime':      35,
+  'automotive': 35,
+  'football':   35,
+  'hollywood':  35,
+  'mollywood':  35,
+  'MUSIC':      35,
+  'SPIRITUAL':  35,
+  'quotes':     35,
+  'tamil':      35,
 };
 
 function naturalSort(a, b) {
@@ -63,7 +63,7 @@ function generateProducts() {
     }
 
     const category = FOLDER_TO_CATEGORY[folder];
-    const basePrice = FOLDER_TO_PRICE[folder] || 49;
+    const basePrice = FOLDER_TO_PRICE[folder] || 35;
     
     // Read all .webp files, sort naturally
     const files = fs.readdirSync(folderPath)

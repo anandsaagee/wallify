@@ -302,12 +302,14 @@ function buildAutomotiveCategoryBodyHtml(catSeo, catProducts) {
     })
     .join('');
 
+  const sizePricesSummary = SIZES.map((s) => `${escapeHtml(s.label)} (₹${s.price})`).join(', ');
+
   return `
       <main style="max-width:960px;margin:0 auto;padding:32px 16px;font-family:sans-serif">
         <nav aria-label="Breadcrumb"><a href="/">Home</a> / Automotive Posters</nav>
         <h1>${escapeHtml(catSeo.h1)}</h1>
         <p>${escapeHtml(catSeo.snippet)}</p>
-        <p>Available sizes: A6 (₹29), A5 (₹49), A4 (₹79), A3 (₹149). Optional matte black acrylic framing for A5 (+₹${FRAME_SIZES.A5.price}) and A4 (+₹${FRAME_SIZES.A4.price}). Free prepaid shipping across India.</p>
+        <p>Available sizes: ${sizePricesSummary}. Optional matte black acrylic framing for A5 (+₹${FRAME_SIZES.A5.price}) and A4 (+₹${FRAME_SIZES.A4.price}). Free prepaid shipping across India.</p>
         <nav aria-label="Automotive Subcollections"><h2>Browse by Car Brand &amp; Series</h2><ul>${subcollectionNav}</ul></nav>
         ${sectionsHtml}
       </main>`;
@@ -370,12 +372,18 @@ function buildAutomotiveSubcollectionBodyHtml(sub, subProducts) {
     )
     .join('');
 
+  const sizeLabels = SIZES.map((s) => `${escapeHtml(s.label)} (₹${s.price})`);
+  const sizeSentenceList =
+    sizeLabels.length > 1
+      ? `${sizeLabels.slice(0, -1).join(', ')}, and ${sizeLabels[sizeLabels.length - 1]}`
+      : sizeLabels[0] || '';
+
   return `
       <main style="max-width:960px;margin:0 auto;padding:32px 16px;font-family:sans-serif">
         <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/automotive">Automotive Posters</a> / ${escapeHtml(sub.label)}</nav>
         <h1>${escapeHtml(sub.h1)}</h1>
         <p>${escapeHtml(sub.description)}</p>
-        <p>Available in A6 (₹29), A5 (₹49), A4 (₹79), and A3 (₹149) on 300 GSM archival matte paper, with optional matte black acrylic framing on A5 and A4 and free prepaid shipping across India.</p>
+        <p>Available in ${sizeSentenceList} on 300 GSM archival matte paper, with optional matte black acrylic framing on A5 and A4 and free prepaid shipping across India.</p>
         <section style="margin-top:20px">
           <h2>${escapeHtml(sub.label)} Posters (${subProducts.length})</h2>
           <ul>${productLinks}</ul>

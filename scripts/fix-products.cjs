@@ -98,7 +98,7 @@ function main() {
       allProducts.push({
         title,
         category: categoryName,
-        basePrice: 49,
+        basePrice: 35,
         image: relativePath,
         description: `Premium ${categoryName} wall art poster`,
         label: file,

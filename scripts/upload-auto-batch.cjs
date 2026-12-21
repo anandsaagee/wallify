@@ -99,7 +99,7 @@ function buildProductEntry(id, subfolder, filename) {
         "id": "p${id}",
         "title": "${title}",
         "category": "Automotive",
-        "basePrice": 49,
+        "basePrice": 35,
         "image": "/assets/automotive/${subfolder}/${filename}",
         "description": "High-quality automotive poster – ${title}.",
         "label": "${filename}"

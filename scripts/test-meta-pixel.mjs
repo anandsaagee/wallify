@@ -75,16 +75,16 @@ test('Meta Pixel event helpers emit expected standard events and payloads', () =
     };
 
     trackMetaPageView();
-    trackMetaViewContent(sampleProduct, 'A5', 49);
-    trackMetaAddToCart(sampleProduct, 'A4', 478, 1);
+    trackMetaViewContent(sampleProduct, 'A5', 35);
+    trackMetaAddToCart(sampleProduct, 'A4', 469, 1);
     trackMetaInitiateCheckout(
-      [{ productId: 'p211', title: sampleProduct.title, sizeId: 'A4', quantity: 2, unitPrice: 79 }],
-      142,
+      [{ productId: 'p211', title: sampleProduct.title, sizeId: 'A4', quantity: 2, unitPrice: 70 }],
+      126,
       2
     );
     trackMetaPurchase(
-      [{ productId: 'p211', title: sampleProduct.title, sizeId: 'A4', quantity: 2, unitPrice: 79 }],
-      142,
+      [{ productId: 'p211', title: sampleProduct.title, sizeId: 'A4', quantity: 2, unitPrice: 70 }],
+      126,
       2,
       'ORD123'
     );
@@ -103,7 +103,7 @@ test('Meta Pixel event helpers emit expected standard events and payloads', () =
       content_name: 'Choso Blood Manipulation Jujutsu Kaisen Anime Poster – Anime 001',
       content_category: 'Anime',
       content_type: 'product',
-      value: 49,
+      value: 35,
       currency: 'INR',
     },
   ]);
@@ -115,9 +115,9 @@ test('Meta Pixel event helpers emit expected standard events and payloads', () =
       content_name: 'Choso Blood Manipulation Jujutsu Kaisen Anime Poster – Anime 001',
       content_category: 'Anime',
       content_type: 'product',
-      contents: [{ id: 'anime-001-a4', quantity: 1, item_price: 478 }],
+      contents: [{ id: 'anime-001-a4', quantity: 1, item_price: 469 }],
       num_items: 1,
-      value: 478,
+      value: 469,
       currency: 'INR',
     },
   ]);
@@ -126,10 +126,10 @@ test('Meta Pixel event helpers emit expected standard events and payloads', () =
     'InitiateCheckout',
     {
       content_ids: ['anime-001-a4'],
-      contents: [{ id: 'anime-001-a4', quantity: 2, item_price: 79 }],
+      contents: [{ id: 'anime-001-a4', quantity: 2, item_price: 70 }],
       content_type: 'product',
       num_items: 2,
-      value: 142,
+      value: 126,
       currency: 'INR',
     },
   ]);
@@ -138,10 +138,10 @@ test('Meta Pixel event helpers emit expected standard events and payloads', () =
     'Purchase',
     {
       content_ids: ['anime-001-a4'],
-      contents: [{ id: 'anime-001-a4', quantity: 2, item_price: 79 }],
+      contents: [{ id: 'anime-001-a4', quantity: 2, item_price: 70 }],
       content_type: 'product',
       num_items: 2,
-      value: 142,
+      value: 126,
       currency: 'INR',
       order_id: 'ORD123',
     },
@@ -164,8 +164,8 @@ test('Meta Pixel helpers fail safely when fbq is blocked or throws', () => {
       assert.doesNotThrow(() => trackMetaPageView());
       assert.doesNotThrow(() =>
         trackMetaPurchase(
-          [{ productId: 'p1', title: 'Test – Abstract 001', sizeId: 'A5', quantity: 1, unitPrice: 49 }],
-          49,
+          [{ productId: 'p1', title: 'Test – Abstract 001', sizeId: 'A5', quantity: 1, unitPrice: 35 }],
+          35,
           1,
           'ORDERR'
         )

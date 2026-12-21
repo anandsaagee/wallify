@@ -1,10 +1,10 @@
 export const SITE_URL = 'https://www.wallifystore.in';
 
 export const SIZES = [
-  { id: 'A6', label: 'A6', dim: '10.5 x 14.8 cm', price: 29, strikePrice: 49 },
-  { id: 'A5', label: 'A5', dim: '14.8 x 21 cm', price: 49, strikePrice: 79 },
-  { id: 'A4', label: 'A4', dim: '21 x 29.7 cm', price: 79, strikePrice: 129 },
-  { id: 'A3', label: 'A3', dim: '29.7 x 42 cm', price: 149, strikePrice: 199 },
+  { id: 'A6', label: 'A6', dim: '10.5 x 14.8 cm', price: 19, strikePrice: 49 },
+  { id: 'A5', label: 'A5', dim: '14.8 x 21 cm', price: 35, strikePrice: 79 },
+  { id: 'A4', label: 'A4', dim: '21 x 29.7 cm', price: 70, strikePrice: 129 },
+  { id: 'A3', label: 'A3', dim: '29.7 x 42 cm', price: 145, strikePrice: 199 },
 ];
 
 /** Frame add-on: only A5 and A4 sizes are available with frames */

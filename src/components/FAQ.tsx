@@ -1,5 +1,8 @@
 import React, { useState } from 'react';
 import { ChevronDown, HelpCircle } from 'lucide-react';
+import { FRAME_SIZES, SIZES } from '../data/config';
+
+const PRICE_BY_SIZE = Object.fromEntries(SIZES.map((s) => [s.id, s.price])) as Record<string, number>;
 
 export interface FAQItem {
   question: string;
@@ -15,12 +18,12 @@ const FAQS: FAQItem[] = [
   {
     question: 'Do posters come with frames or unframed?',
     answer:
-      'You have complete flexibility! You can order posters unframed or with our sleek, lightweight matte black frames featuring shatterproof crystal-clear acrylic glass. Framing add-ons are available for A5 (+₹299) and A4 (+₹399) sizes and come ready to hang.',
+      `You have complete flexibility! You can order posters unframed or with our sleek, lightweight matte black frames featuring shatterproof crystal-clear acrylic glass. Framing add-ons are available for A5 (+₹${FRAME_SIZES.A5.price}) and A4 (+₹${FRAME_SIZES.A4.price}) sizes and come ready to hang.`,
   },
   {
     question: 'What sizes are available for room makeover wall posters?',
     answer:
-      'We offer 4 popular sizes for bedroom and hostel room makeovers: A6 (10.5 × 14.8 cm, ₹29) for phone cases and desk shelves; A5 (14.8 × 21 cm, ₹49) for compact collages; A4 (21 × 29.7 cm, ₹79) – our most popular size for movie posters for wall grids; and A3 (29.7 × 42 cm, ₹149) for statement Malayalam movie posters, Mohanlal, Mammootty, anime, and car prints.',
+      `We offer 4 popular sizes for bedroom and hostel room makeovers: A6 (10.5 × 14.8 cm, ₹${PRICE_BY_SIZE.A6}) for phone cases and desk shelves; A5 (14.8 × 21 cm, ₹${PRICE_BY_SIZE.A5}) for compact collages; A4 (21 × 29.7 cm, ₹${PRICE_BY_SIZE.A4}) – our most popular size for movie posters for wall grids; and A3 (29.7 × 42 cm, ₹${PRICE_BY_SIZE.A3}) for statement Malayalam movie posters, Mohanlal, Mammootty, anime, and car prints.`,
   },
   {
     question: 'How do bulk offers and free posters work?',
@@ -53,12 +56,12 @@ const AUTOMOTIVE_FAQS: FAQItem[] = [
   {
     question: 'Do automotive posters come framed or unframed?',
     answer:
-      'You can order unframed car prints in A6, A5, A4, and A3, or add a lightweight matte black frame with shatterproof crystal-clear acrylic glass on A5 (+₹299) and A4 (+₹399) posters, delivered ready to hang.',
+      `You can order unframed car prints in A6, A5, A4, and A3, or add a lightweight matte black frame with shatterproof crystal-clear acrylic glass on A5 (+₹${FRAME_SIZES.A5.price}) and A4 (+₹${FRAME_SIZES.A4.price}) posters, delivered ready to hang.`,
   },
   {
     question: 'Which poster sizes work best for a garage, bedroom, or gaming setup?',
     answer:
-      'A6 (10.5 × 14.8 cm, ₹29) fits desk shelves and tool cabinets; A5 (14.8 × 21 cm, ₹49) suits compact JDM or F1 grid collages; A4 (21 × 29.7 cm, ₹79) is the most popular wall size; and A3 (29.7 × 42 cm, ₹149) makes a bold statement piece for Porsche 911, Skyline GT-R, Supra, or Formula 1 telemetry prints.',
+      `A6 (10.5 × 14.8 cm, ₹${PRICE_BY_SIZE.A6}) fits desk shelves and tool cabinets; A5 (14.8 × 21 cm, ₹${PRICE_BY_SIZE.A5}) suits compact JDM or F1 grid collages; A4 (21 × 29.7 cm, ₹${PRICE_BY_SIZE.A4}) is the most popular wall size; and A3 (29.7 × 42 cm, ₹${PRICE_BY_SIZE.A3}) makes a bold statement piece for Porsche 911, Skyline GT-R, Supra, or Formula 1 telemetry prints.`,
   },
   {
     question: 'How do bulk car poster packs and free bonus posters work?',

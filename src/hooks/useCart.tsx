@@ -45,7 +45,19 @@ const STORAGE_KEY = 'wallify_cart_v4';
 function loadCart(): CartItem[] {
   try {
     const saved = localStorage.getItem(STORAGE_KEY);
-    return saved ? (JSON.parse(saved) as CartItem[]) : [];
+    if (!saved) return [];
+    const parsed = JSON.parse(saved) as CartItem[];
+    if (!Array.isArray(parsed)) return [];
+    return parsed.map((item) => {
+      if (item.isFreeGift) return item;
+      const sizeConfig = SIZES.find((s) => s.id === item.sizeId);
+      const framePrice = item.withFrame ? getFramePrice(item.sizeId) : 0;
+      return {
+        ...item,
+        price: sizeConfig ? sizeConfig.price : item.price,
+        framePrice: framePrice ?? item.framePrice,
+      };
+    });
   } catch {
     return [];
   }

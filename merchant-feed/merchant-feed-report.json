@@ -1,0 +1,362 @@
+{
+  "generatedAt": "2026-12-21T19:15:27.261Z",
+  "startedAt": "2026-12-21T19:15:23.778Z",
+  "networkChecksExecuted": false,
+  "websiteUrl": "https://www.wallifystore.in/",
+  "pricingPolicy": {
+    "feedPricingSource": "src/data/config.ts SIZES displayed unit prices (A6=19, A5=35, A4=70, A3=145 INR)",
+    "activeCheckoutSaleDetected": true,
+    "saleDetails": {
+      "name": "1st Anniversary Sale 🎉",
+      "discountPct": 10,
+      "window": "2026-11-14T18:30:00.000Z to 2026-12-31T18:29:59.000Z",
+      "singleUnitCheckoutPricesINR": {
+        "A6": 17,
+        "A5": 31,
+        "A4": 63,
+        "A3": 130
+      }
+    },
+    "freeShippingIndia": true,
+    "shippingFormat": "IN:::0.00 INR"
+  },
+  "summary": {
+    "totalOriginalProducts": 1850,
+    "eligibleProducts": 1850,
+    "excludedProductsCount": 0,
+    "totalVariationsGenerated": 7400,
+    "readyVariations": 0,
+    "warningVariations": 7400,
+    "errorVariations": 0,
+    "missingPrices": 0,
+    "invalidImageUrls": 0,
+    "brokenProductUrls": 0,
+    "duplicateVariationIds": 0
+  },
+  "fileValidation": {
+    "xlsxExists": true,
+    "xlsxBytes": 1320260,
+    "csv": {
+      "headerMatch": true,
+      "rowCount": 7400,
+      "expectedRowCount": 7400,
+      "badColumnWidths": 0,
+      "uniqueIdCount": 7400,
+      "valid": true
+    },
+    "xml": {
+      "hasRssRoot": true,
+      "itemCount": 7400,
+      "expectedCount": 7400,
+      "uniqueIdCount": 7400,
+      "unescapedAmpersands": false,
+      "valid": true
+    }
+  },
+  "excludedProducts": [],
+  "warningsSample": [
+    {
+      "id": "abstract-001-a6",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-001-a5",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-001-a4",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-001-a3",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-002-a6",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-002-a5",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-002-a4",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-002-a3",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-003-a6",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-003-a5",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-003-a4",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-003-a3",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-004-a6",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-004-a5",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-004-a4",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-004-a3",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-005-a6",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-005-a5",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-005-a4",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-005-a3",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-006-a6",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-006-a5",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-006-a4",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-006-a3",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-007-a6",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-007-a5",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-007-a4",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-007-a3",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-008-a6",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-008-a5",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-008-a4",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-008-a3",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-009-a6",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-009-a5",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-009-a4",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-009-a3",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-010-a6",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-010-a5",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-010-a4",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-010-a3",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-011-a6",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-011-a5",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-011-a4",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-011-a3",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-012-a6",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-012-a5",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-012-a4",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-012-a3",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-013-a6",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    },
+    {
+      "id": "abstract-013-a5",
+      "warnings": [
+        "Image HTTP check skipped"
+      ]
+    }
+  ],
+  "warningsCount": 7400,
+  "errorsSample": [],
+  "errorsCount": 0
+}
