@@ -171,6 +171,14 @@ test('simplified Hero removes randomized Cloudinary mosaic while Header & App en
   const featCatSrc = fs.readFileSync(path.join(ROOT, 'src/components/FeaturedCategories.tsx'), 'utf8');
   assert.ok(!featCatSrc.includes('Math.random'), 'FeaturedCategories must use deterministic fixed posters');
   assert.ok(featCatSrc.includes('FIXED_CATEGORY_THUMBNAILS'), 'FeaturedCategories must define fixed category thumbnails');
+  const primarySectionMatch = featCatSrc.match(/const PRIMARY = \[([\s\S]*?)\] as const;/);
+  assert.ok(primarySectionMatch, 'FeaturedCategories must define PRIMARY list');
+  assert.ok(
+    primarySectionMatch[1].includes("name: 'Anime'") &&
+      primarySectionMatch[1].includes("name: 'Mollywood'") &&
+      primarySectionMatch[1].includes("name: 'Automotive'"),
+    'PRIMARY highlighted categories must include Anime, Mollywood, and Automotive'
+  );
 
   const filterSrc = fs.readFileSync(path.join(ROOT, 'src/hooks/useProductFilters.ts'), 'utf8');
   assert.ok(!filterSrc.includes('Math.random'), 'useProductFilters must not randomize category posters');

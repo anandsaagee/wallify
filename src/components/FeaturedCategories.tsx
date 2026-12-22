@@ -11,14 +11,14 @@ interface FeaturedCategoriesProps {
 
 // ── Primary categories (large cards) ─────────────────────────────────────────
 const PRIMARY = [
-  { name: 'Anime',      label: 'Anime Posters',  sub: 'Anime & Manga',    emoji: '⚡' },
-  { name: 'Hollywood',  label: 'Movie Posters',   sub: 'Hollywood Hits',   emoji: '🎬' },
-  { name: 'Automotive', label: 'Car Posters',     sub: 'Speed & Power',    emoji: '🏎️' },
+  { name: 'Anime',      label: 'Anime Posters',     sub: 'Anime & Manga', emoji: '⚡' },
+  { name: 'Mollywood',  label: 'Mollywood Posters', sub: 'Cinema Icons',  emoji: '🎬' },
+  { name: 'Automotive', label: 'Car Posters',       sub: 'Speed & Power', emoji: '🏎️' },
 ] as const;
 
 // ── Secondary categories (small grid) ────────────────────────────────────────
 const SECONDARY = [
-  { name: 'Mollywood', label: 'Mollywood', sub: 'Cinema Icons'        },
+  { name: 'Hollywood', label: 'Hollywood', sub: 'Hollywood Hits'      },
   { name: 'Tamil',     label: 'Kollywood', sub: 'Tamil Icons'         },
   { name: 'Football',  label: 'Football',  sub: 'Football Legends'    },
   { name: 'Music',     label: 'Music',     sub: 'Rock & Pop Vibes'    },
