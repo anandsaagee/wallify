@@ -1,4 +1,4 @@
-import { useState, useMemo, useCallback, useEffect } from 'react';
+import { useState, useMemo, useCallback, useEffect, useRef } from 'react';
 import type { ProductItem } from '../data/products';
 import { CATEGORIES } from '../data/config';
 import { searchProducts } from '../utils/productSearch';
@@ -65,6 +65,7 @@ export function useProductFilters(catalog: readonly ProductItem[]) {
   );
   const [searchQuery, setSearchQueryState] = useState<string>(getInitialSearchQuery);
   const [pinnedProductId, setPinnedProductId] = useState<string | null>(null);
+  const sessionOrderCacheRef = useRef<Map<string, ProductItem[]>>(new Map());
 
   const setSearchQuery = useCallback((nextQuery: string) => {
     setSearchQueryState(nextQuery);
@@ -109,8 +110,18 @@ export function useProductFilters(catalog: readonly ProductItem[]) {
       return filtered;
     }
 
-    // Randomize browsing order when no search query is active
-    return shuffleArray(filtered);
+    // Cache randomized browsing order per category & catalog size in this session so
+    // switching categories or clearing search reuses already-cached grid thumbnails.
+    const cacheKey = `${selectedCategory}:${filtered.length}`;
+    const cachedOrder = sessionOrderCacheRef.current.get(cacheKey);
+    if (cachedOrder) {
+      return cachedOrder;
+    }
+    const shuffled = shuffleArray(filtered);
+    if (shuffled.length > 0) {
+      sessionOrderCacheRef.current.set(cacheKey, shuffled);
+    }
+    return shuffled;
   }, [catalog, selectedCategory, searchQuery, pinnedProductId, automotiveSubcollection]);
 
   const handleClearFilters = useCallback(() => {

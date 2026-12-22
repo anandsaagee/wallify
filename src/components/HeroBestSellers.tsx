@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import React, { useMemo, useRef } from 'react';
 import { Product } from './ProductGrid';
 import { OptimizedImage } from './OptimizedImage';
 import { getTopProducts } from '../utils/bestSellerTracker';
@@ -10,7 +10,17 @@ interface Props {
 }
 
 export const HeroBestSellers: React.FC<Props> = ({ products, onClick }) => {
-  const bestSellers = useMemo(() => getTopProducts(products, 8), [products]);
+  const cachedBestSellersRef = useRef<Product[] | null>(null);
+  const bestSellers = useMemo(() => {
+    if (cachedBestSellersRef.current && cachedBestSellersRef.current.length > 0) {
+      return cachedBestSellersRef.current;
+    }
+    const picked = getTopProducts(products, 8);
+    if (picked.length > 0) {
+      cachedBestSellersRef.current = picked;
+    }
+    return picked;
+  }, [products]);
 
   if (!bestSellers.length) return null;
 
@@ -45,7 +55,11 @@ export const HeroBestSellers: React.FC<Props> = ({ products, onClick }) => {
               <OptimizedImage
                 src={product.image}
                 alt={cleanName}
-                priority={index < 4}
+                variant="thumb"
+                width={300}
+                height={400}
+                limit={product.category === 'Automotive'}
+                priority={false}
                 containerClassName="absolute inset-0 w-full h-full"
                 className="object-cover w-full h-full transition-transform duration-500 group-hover:scale-110"
               />

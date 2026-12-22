@@ -232,6 +232,9 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({
               <OptimizedImage
                 src={product.image}
                 alt={altText}
+                variant="preview"
+                width={600}
+                height={800}
                 priority={true}
                 limit={isAutomotive}
                 containerClassName="w-full h-full"

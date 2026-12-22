@@ -34,15 +34,12 @@ import {
   getAutomotiveSubcollectionUrl,
   matchesAutomotiveSubcollection,
 } from './utils/seoHelpers';
-import { getImageUrl } from './utils/imageUrl';
+import { getImageUrl, CLOUDINARY_WIDTHS } from './utils/imageUrl';
 import { CATEGORIES, FALLBACK_IMAGE, SIZES, SITE_URL } from './data/config';
 import { getSearchSuggestions, SearchSuggestion } from './utils/productSearch';
 import { buildOrganizationSchema, WEBSITE_ID } from './data/ecommercePolicy';
 
 const Hero = lazy(() => import('./components/Hero').then((m) => ({ default: m.Hero })));
-const HeroBestSellers = lazy(() =>
-  import('./components/HeroBestSellers').then((m) => ({ default: m.HeroBestSellers }))
-);
 const FeaturedCategories = lazy(() =>
   import('./components/FeaturedCategories').then((m) => ({ default: m.FeaturedCategories }))
 );
@@ -155,8 +152,13 @@ function isUnmatchedStorePath(pathname: string, selectedProduct: ProductData | n
 }
 
 const SuggestionThumbnail: React.FC<{ src: string; alt?: string }> = ({ src, alt = '' }) => {
-  const [imgSrc, setImgSrc] = useState(() => getImageUrl(src, { width: 120 }));
+  const [imgSrc, setImgSrc] = useState(() => getImageUrl(src, { width: CLOUDINARY_WIDTHS.micro }));
   const [loaded, setLoaded] = useState(false);
+
+  useEffect(() => {
+    setImgSrc(getImageUrl(src, { width: CLOUDINARY_WIDTHS.micro }));
+    setLoaded(false);
+  }, [src]);
 
   return (
     <div className="w-10 shrink-0 aspect-[3/4] rounded-lg overflow-hidden bg-black/5 border border-black/[0.06] relative">
@@ -164,6 +166,8 @@ const SuggestionThumbnail: React.FC<{ src: string; alt?: string }> = ({ src, alt
       <img
         src={imgSrc}
         alt={alt}
+        width={40}
+        height={53}
         loading="eager"
         decoding="async"
         onLoad={() => setLoaded(true)}
@@ -264,7 +268,7 @@ const AppContent: React.FC = () => {
       });
     }
   }, [selectedCategory, searchQuery, ensureFullCatalog]);
-  const [cartToast, setCartToast] = useState<{ title: string; image: string; size: string } | null>(null);
+  const [cartToast, setCartToast] = useState<{ title: string; image: string; size: string; category: string } | null>(null);
   const [cartBouncing, setCartBouncing] = useState(false);
   const toastTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -326,7 +330,7 @@ const AppContent: React.FC = () => {
   }, []);
 
   const handleAddedToCart = useCallback((product: ProductData, sizeLabel: string) => {
-    setCartToast({ title: product.title, image: product.image, size: sizeLabel });
+    setCartToast({ title: product.title, image: product.image, size: sizeLabel, category: product.category });
     setCartBouncing(true);
     setTimeout(() => setCartBouncing(false), 800);
 
@@ -673,24 +677,18 @@ const AppContent: React.FC = () => {
         {view === 'store' && (
           <div>
             {!isAutomotiveView ? (
-              <Suspense fallback={<div className="min-h-[380px]" />}>
+              <Suspense fallback={<div className="min-h-[260px] bg-white" />}>
                 <Hero 
                   onShopNow={scrollToCollection} 
                   onExplore={scrollToCollection} 
                   isMainH1={selectedCategory === 'All' && !selectedProduct}
                 />
 
-                {/* Customer Reviews — right below hero trust strip, above Shop by Category */}
-                <ReviewCarousel />
-
-                {/* Categories first so users orient quickly */}
+                {/* Top categories first so customers browse immediately */}
                 <FeaturedCategories products={catalog} onSelectCategory={handleSelectCategory} />
 
-                {/* Best sellers strip */}
-                <HeroBestSellers
-                  products={catalog}
-                  onClick={handleProductClick}
-                />
+                {/* Customer Reviews below categories */}
+                <ReviewCarousel />
               </Suspense>
             ) : (
               <div className="pt-20 px-4 max-w-screen-xl mx-auto">
@@ -943,6 +941,7 @@ const AppContent: React.FC = () => {
                   <ProductGrid
                     products={filteredProducts}
                     onProductClick={handleProductClick}
+                    prioritizeAboveFold={isAutomotiveView}
                   />
                 ) : (
                   <div className="flex flex-col items-center justify-center py-24 px-4 text-center">
@@ -975,7 +974,17 @@ const AppContent: React.FC = () => {
           className="fixed top-20 left-1/2 z-[90] flex items-center gap-3 px-4 py-3 bg-white border-2 border-primary rounded-2xl shadow-[0_12px_40px_rgba(0,0,0,0.18)] backdrop-blur-xl animate-toastIn max-w-[92vw]"
         >
           <div className="w-8 h-10 rounded-lg overflow-hidden bg-surface border border-black/10 shrink-0">
-            <img src={getImageUrl(cartToast.image, { width: 120 })} alt={cartToast.title} className="w-full h-full object-cover" />
+            <img
+              src={getImageUrl(cartToast.image, {
+                width: CLOUDINARY_WIDTHS.thumb,
+                limit: cartToast.category === 'Automotive',
+              })}
+              alt={cartToast.title}
+              width={32}
+              height={40}
+              decoding="async"
+              className="w-full h-full object-cover"
+            />
           </div>
           <div className="text-left min-w-0 pr-1">
             <p className="text-xs font-black text-black flex items-center gap-1.5">

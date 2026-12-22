@@ -42,8 +42,13 @@ function useIntersectionObserver(
   }, [ref, options]);
 }
 
-const ProductCard: React.FC<{ product: Product; onClick: () => void; index: number }> = memo(
-  ({ product, onClick, index }) => {
+const ProductCard: React.FC<{
+  product: Product;
+  onClick: () => void;
+  index: number;
+  prioritizeAboveFold: boolean;
+}> = memo(
+  ({ product, onClick, index, prioritizeAboveFold }) => {
     const [loaded, setLoaded] = useState(false);
     const [error, setError] = useState(false);
 
@@ -93,7 +98,10 @@ const ProductCard: React.FC<{ product: Product; onClick: () => void; index: numb
           <OptimizedImage
             src={product.image}
             alt={cardAlt}
-            priority={index < 6}
+            variant="listing"
+            width={300}
+            height={400}
+            priority={prioritizeAboveFold && index < 4}
             limit={isAutomotive}
             onLoad={() => setLoaded(true)}
             onError={() => setError(true)}
@@ -146,9 +154,14 @@ ProductCard.displayName = 'ProductCard';
 interface ProductGridProps {
   products: Product[];
   onProductClick: (product: Product) => void;
+  prioritizeAboveFold?: boolean;
 }
 
-export const ProductGrid: React.FC<ProductGridProps> = ({ products, onProductClick }) => {
+export const ProductGrid: React.FC<ProductGridProps> = ({
+  products,
+  onProductClick,
+  prioritizeAboveFold = false,
+}) => {
   const [displayedCount, setDisplayedCount] = useState(ITEMS_PER_PAGE);
 
   useEffect(() => {
@@ -170,7 +183,7 @@ export const ProductGrid: React.FC<ProductGridProps> = ({ products, onProductCli
     [displayedCount, products.length]
   );
 
-  const observerOptions = useMemo(() => ({ rootMargin: '600px' }), []);
+  const observerOptions = useMemo(() => ({ rootMargin: '300px' }), []);
   
   useIntersectionObserver(
     sentinelRef as React.RefObject<Element>,
@@ -198,6 +211,7 @@ export const ProductGrid: React.FC<ProductGridProps> = ({ products, onProductCli
             product={product}
             onClick={cardClickHandlers.get(product.id)!}
             index={index}
+            prioritizeAboveFold={prioritizeAboveFold}
           />
         ))}
       </div>

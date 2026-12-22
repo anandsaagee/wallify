@@ -11,6 +11,10 @@ export const Footer: React.FC = () => {
           <img
             src="/wallify-logo.jpg"
             alt="Wallify logo"
+            width={36}
+            height={36}
+            loading="lazy"
+            decoding="async"
             className="w-9 h-9 rounded-xl object-cover"
           />
           <h3 className="font-display text-2xl sm:text-3xl text-gray-900">

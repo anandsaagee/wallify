@@ -727,7 +727,8 @@ async function main() {
     const itemGroupId = idCodeSlug || String(product.id || '').toLowerCase();
     const canonicalUrl = getCanonicalProductUrl(product);
     const canonicalPath = getCanonicalProductPath(product);
-    const imageUrl = getImageUrl(product.image, { width: 1200 });
+    const isAutomotive = product.category === 'Automotive';
+    const imageUrl = getImageUrl(product.image, { width: 1200, limit: isAutomotive });
     const manifestKey = String(product.image || '').replace(/^\/+/, '');
     const inCloudinaryManifest = Boolean(cloudinaryManifest[manifestKey]);
     const localDistCheck = checkLocalDistCanonical(canonicalUrl);

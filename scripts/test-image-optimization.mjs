@@ -1,0 +1,168 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { loadTsModule } from './lib/loadTsModule.mjs';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const ROOT = path.join(__dirname, '..');
+
+const {
+  CLOUDINARY_WIDTHS,
+  VARIANT_CONFIG,
+  getImageUrl,
+  getMosaicThumbnailUrl,
+  getResponsiveImageAttributes,
+  getThumbnailUrl,
+  getPreviewUrl,
+  getHeroUrl,
+} = loadTsModule(path.join(ROOT, 'src/utils/imageUrl.ts'));
+
+const { buildProductPageJsonLd } = loadTsModule(path.join(ROOT, 'src/utils/productSchema.ts'));
+const { SIZES } = loadTsModule(path.join(ROOT, 'src/data/config.ts'));
+
+test('getImageUrl adds f_auto and q_auto for local paths and raw Cloudinary URLs', () => {
+  assert.equal(
+    getImageUrl('/assets/anime/anime-001.webp'),
+    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto/wallify/assets/anime/anime-001.webp'
+  );
+  assert.equal(
+    getImageUrl('/assets/automotive/automotive-001.webp', { width: 300, limit: true }),
+    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto,c_limit,w_300/wallify/assets/automotive/automotive-001.webp'
+  );
+
+  // Raw Cloudinary delivery URL without transforms gets optimized
+  const rawCloudinary =
+    'https://res.cloudinary.com/dkwx4bacj/image/upload/v1790879347/wallify/assets/SPIRITUAL/SPIRITUAL-007.webp';
+  assert.equal(
+    getImageUrl(rawCloudinary, { width: 300 }),
+    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto,w_300/v1790879347/wallify/assets/SPIRITUAL/SPIRITUAL-007.webp'
+  );
+
+  // Already-transformed Cloudinary URL is preserved without double-transforming
+  const alreadyOptimized =
+    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto,w_600/wallify/assets/anime/anime-001.webp';
+  assert.equal(getImageUrl(alreadyOptimized, { width: 300 }), alreadyOptimized);
+
+  // Data URIs and non-Cloudinary URLs pass through unchanged
+  assert.equal(getImageUrl('data:image/svg+xml,<svg/>'), 'data:image/svg+xml,<svg/>');
+  assert.equal(getImageUrl('https://example.com/poster.jpg'), 'https://example.com/poster.jpg');
+});
+
+test('getMosaicThumbnailUrl applies low-bandwidth Hero transform without double-transforming', () => {
+  const raw =
+    'https://res.cloudinary.com/dkwx4bacj/image/upload/v1790879347/wallify/assets/SPIRITUAL/SPIRITUAL-007.webp';
+  const expected =
+    'https://res.cloudinary.com/dkwx4bacj/image/upload/w_90,h_126,c_fill,q_auto:low,f_auto/v1790879347/wallify/assets/SPIRITUAL/SPIRITUAL-007.webp';
+
+  assert.equal(getMosaicThumbnailUrl(raw), expected);
+  assert.equal(getMosaicThumbnailUrl(expected), expected);
+});
+
+test('getResponsiveImageAttributes reuses canonical widths and avoids 900w bloat', () => {
+  const thumb = getResponsiveImageAttributes('/assets/anime/anime-001.webp', 'thumb');
+  assert.equal(
+    thumb.src,
+    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto,w_300/wallify/assets/anime/anime-001.webp'
+  );
+  assert.equal(thumb.srcSet, undefined);
+
+  const listing = getResponsiveImageAttributes('/assets/anime/anime-001.webp', 'listing');
+  assert.equal(listing.src, thumb.src);
+  assert.ok(listing.srcSet?.includes('w_300/wallify/assets/anime/anime-001.webp 300w'));
+  assert.ok(listing.srcSet?.includes('w_600/wallify/assets/anime/anime-001.webp 600w'));
+  assert.ok(!listing.srcSet?.includes('w_900'), 'listing srcSet must not generate 900w');
+
+  const preview = getResponsiveImageAttributes('/assets/anime/anime-001.webp', 'preview');
+  assert.equal(
+    preview.src,
+    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto,w_1200/wallify/assets/anime/anime-001.webp'
+  );
+  assert.ok(preview.srcSet?.includes('w_600/wallify/assets/anime/anime-001.webp 600w'));
+  assert.ok(preview.srcSet?.includes('w_1200/wallify/assets/anime/anime-001.webp 1200w'));
+  assert.ok(!preview.srcSet?.includes('q_auto:low'), 'preview must preserve high quality');
+
+  // Automotive uses c_limit consistently across presets
+  const autoListing = getResponsiveImageAttributes('/assets/automotive/automotive-001.webp', 'listing', {
+    limit: true,
+  });
+  assert.ok(autoListing.src.includes('f_auto,q_auto,c_limit,w_300'));
+  assert.ok(autoListing.srcSet?.includes('f_auto,q_auto,c_limit,w_600'));
+
+  // Legacy helper exports stay intact
+  assert.equal(CLOUDINARY_WIDTHS.thumb, 300);
+  assert.equal(VARIANT_CONFIG.preview.srcWidth, 1200);
+  assert.ok(getThumbnailUrl('/assets/anime/anime-001.webp').includes('w_400'));
+  assert.ok(getPreviewUrl('/assets/anime/anime-001.webp').includes('w_800'));
+  assert.ok(getHeroUrl('/assets/anime/anime-001.webp').includes('w_1200'));
+});
+
+test('A6, A5, A4, and A3 variants share consistent preview image URLs', () => {
+  const autoDoc = buildProductPageJsonLd({
+    id: 'p242',
+    title: 'Jeep Wrangler Rubicon Overland Poster – Automotive 001',
+    category: 'Automotive',
+    image: '/assets/automotive/automotive-001.webp',
+    description: 'Trail-ready overland muscle.',
+  });
+  const group = autoDoc['@graph'].find((n) => n['@type'] === 'ProductGroup');
+  assert.equal(group.hasVariant.length, SIZES.length);
+  const expectedUrl =
+    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto,c_limit,w_1200/wallify/assets/automotive/automotive-001.webp';
+  assert.equal(group.image[0], expectedUrl);
+  for (const variant of group.hasVariant) {
+    assert.equal(variant.image[0], expectedUrl);
+  }
+});
+
+test('feed generator aligns Automotive c_limit with ProductPreview and schema', () => {
+  const feedScript = fs.readFileSync(
+    path.join(ROOT, 'scripts/generate-google-merchant-feed.cjs'),
+    'utf8'
+  );
+  assert.ok(
+    feedScript.includes('getImageUrl(product.image, { width: 1200, limit: isAutomotive })'),
+    'Merchant feed must pass limit: isAutomotive for URL reuse'
+  );
+});
+
+test('index.html preconnects to Cloudinary, optimizes fonts, and vercel.json configures cache headers', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  assert.ok(html.includes('href="https://res.cloudinary.com"'), 'Missing Cloudinary preconnect');
+  assert.ok(
+    html.includes('family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700;800&display=swap'),
+    'Fonts URL should load only needed DM Serif Display and DM Sans weights with swap'
+  );
+
+  const vercelCfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'vercel.json'), 'utf8'));
+  const assetsHeader = vercelCfg.headers.find((h) => h.source === '/assets/(.*)');
+  assert.ok(assetsHeader, 'Missing /assets/(.*) cache header rule in vercel.json');
+  assert.ok(
+    assetsHeader.headers.some(
+      (hdr) => hdr.key === 'Cache-Control' && hdr.value.includes('immutable')
+    ),
+    '/assets/(.*) must specify immutable caching'
+  );
+});
+
+test('simplified Hero removes randomized Cloudinary mosaic while Header & App enforce layout order', () => {
+  const heroSrc = fs.readFileSync(path.join(ROOT, 'src/components/Hero.tsx'), 'utf8');
+  assert.ok(!heroSrc.includes('POSTER_POOL'), 'Hero must not contain randomized POSTER_POOL');
+  assert.ok(!heroSrc.includes('res.cloudinary.com'), 'Hero must not load Cloudinary poster mosaic');
+  assert.ok(heroSrc.includes('6500+ posters delivered'), 'Hero must show 6500+ posters delivered');
+  assert.ok(heroSrc.includes('ordering now'), 'Hero must show live ordering status');
+  assert.ok(heroSrc.includes('this week'), 'Hero must show weekly order status');
+
+  const headerSrc = fs.readFileSync(path.join(ROOT, 'src/components/Header.tsx'), 'utf8');
+  assert.ok(headerSrc.includes('#25D366'), 'Header must include green WhatsApp icon');
+  assert.ok(headerSrc.includes('Instagram'), 'Header must include Instagram link');
+  assert.ok(headerSrc.includes('View cart'), 'Header must include Cart button');
+
+  const appSrc = fs.readFileSync(path.join(ROOT, 'src/App.tsx'), 'utf8');
+  assert.ok(!appSrc.includes('HeroBestSellers'), 'App must remove Best Sellers section');
+  const catIdx = appSrc.indexOf('<FeaturedCategories');
+  const revIdx = appSrc.indexOf('<ReviewCarousel');
+  assert.ok(catIdx !== -1 && revIdx !== -1 && catIdx < revIdx, 'Categories must render before Reviews');
+});

@@ -105,6 +105,7 @@ export const SaleBanner: React.FC<{ onShopNow?: () => void }> = ({ onShopNow }) 
           <img
             src={anniversaryImg}
             alt="1st Anniversary Sale"
+            decoding="async"
             style={{ display: 'block', width: '100%', height: 'auto' }}
             draggable={false}
           />

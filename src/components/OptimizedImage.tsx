@@ -1,6 +1,9 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useRef, useEffect } from 'react';
 import { LoadingSkeleton } from './LoadingSkeleton';
-import { getImageUrl } from '../utils/imageUrl';
+import {
+  getResponsiveImageAttributes,
+  type ImageVariant,
+} from '../utils/imageUrl';
 
 interface OptimizedImageProps extends React.ImgHTMLAttributes<HTMLImageElement> {
   src: string;
@@ -9,37 +12,54 @@ interface OptimizedImageProps extends React.ImgHTMLAttributes<HTMLImageElement> 
   height?: number | string;
   className?: string;
   containerClassName?: string;
+  variant?: ImageVariant;
+  priority?: boolean;
+  limit?: boolean;
 }
 
-export const OptimizedImage: React.FC<OptimizedImageProps & { priority?: boolean; limit?: boolean }> = ({
+export const OptimizedImage: React.FC<OptimizedImageProps> = ({
   src,
   alt,
-  width = 600,
-  height = 800,
+  width = 300,
+  height = 400,
   className = '',
   containerClassName = '',
+  variant = 'listing',
+  sizes,
   priority = false,
   limit = false,
+  onLoad: propOnLoad,
+  onError: propOnError,
   ...props
 }) => {
   const [isLoaded, setIsLoaded] = useState(false);
   const [hasError, setHasError] = useState(false);
+  const imgRef = useRef<HTMLImageElement>(null);
 
-  // Transform local paths to Cloudinary CDN URLs (base src)
-  const cloudinarySrc = useMemo(
-    () => getImageUrl(src, { width: typeof width === 'number' ? width : undefined, limit }),
-    [src, width, limit]
+  const { src: cloudinarySrc, srcSet, defaultSizes } = useMemo(
+    () =>
+      getResponsiveImageAttributes(src, variant, {
+        limit,
+        width: variant === 'micro' || variant === 'thumb'
+          ? typeof width === 'number'
+            ? width
+            : undefined
+          : undefined,
+      }),
+    [src, variant, limit, width]
   );
 
-  // Generate responsive srcset for Cloudinary images
-  const srcSet = useMemo(() => {
-    if (!src || src.startsWith('data:')) return undefined;
-    const w = typeof width === 'number' ? width : 600;
-    const s1 = getImageUrl(src, { width: Math.round(w * 0.5), limit });
-    const s2 = getImageUrl(src, { width: w, limit });
-    const s3 = getImageUrl(src, { width: Math.round(w * 1.5), limit });
-    return `${s1} ${Math.round(w * 0.5)}w, ${s2} ${w}w, ${s3} ${Math.round(w * 1.5)}w`;
-  }, [src, width, limit]);
+  // Reset loading state on source change and handle instant memory-cache hits
+  useEffect(() => {
+    setHasError(false);
+    if (imgRef.current?.complete && imgRef.current.naturalWidth > 0) {
+      setIsLoaded(true);
+    } else {
+      setIsLoaded(false);
+    }
+  }, [cloudinarySrc]);
+
+  const resolvedSizes = srcSet ? sizes ?? defaultSizes : undefined;
 
   return (
     <div
@@ -53,9 +73,10 @@ export const OptimizedImage: React.FC<OptimizedImageProps & { priority?: boolean
       )}
 
       <img
+        ref={imgRef}
         src={cloudinarySrc}
         srcSet={srcSet}
-        sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 300px"
+        sizes={resolvedSizes}
         alt={alt}
         width={width}
         height={height}
@@ -63,8 +84,14 @@ export const OptimizedImage: React.FC<OptimizedImageProps & { priority?: boolean
         // @ts-expect-error: fetchpriority is not yet in React types
         fetchpriority={priority ? 'high' : 'auto'}
         decoding="async"
-        onLoad={() => setIsLoaded(true)}
-        onError={() => setHasError(true)}
+        onLoad={(e) => {
+          setIsLoaded(true);
+          propOnLoad?.(e);
+        }}
+        onError={(e) => {
+          setHasError(true);
+          propOnError?.(e);
+        }}
         className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ${
           isLoaded ? 'opacity-100' : 'opacity-0'
         } ${className}`}

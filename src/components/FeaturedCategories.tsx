@@ -35,14 +35,16 @@ const scrollToCollection = () => {
 const FROM_PRICE = SIZES[0].price;
 
 export const FeaturedCategories: React.FC<FeaturedCategoriesProps> = ({ products, onSelectCategory }) => {
-  /** Build thumbnail map: category name → random product image for that category on each visit */
+  /** Build thumbnail map: category name -> random product image, cached once per category visit */
+  const thumbnailCacheRef = useRef<Record<string, string>>({});
   const thumbnails = useMemo(() => {
-    const map: Record<string, string> = {};
+    const map: Record<string, string> = { ...thumbnailCacheRef.current };
     const allCats = [
       ...PRIMARY.map((c) => c.name),
       ...SECONDARY.map((c) => c.name),
     ];
     allCats.forEach((name) => {
+      if (map[name]) return;
       const catProducts = products.filter(
         (p) => p.category.toLowerCase() === name.toLowerCase() && p.image
       );
@@ -51,6 +53,7 @@ export const FeaturedCategories: React.FC<FeaturedCategoriesProps> = ({ products
         map[name] = catProducts[randomIndex].image;
       }
     });
+    thumbnailCacheRef.current = map;
     return map;
   }, [products]);
 
@@ -103,6 +106,11 @@ export const FeaturedCategories: React.FC<FeaturedCategoriesProps> = ({ products
               <OptimizedImage
                 src={thumbnails[cat.name]}
                 alt={`${cat.label} wall art`}
+                variant="listing"
+                width={300}
+                height={400}
+                sizes="(max-width: 640px) 31vw, 32vw"
+                limit={cat.name === 'Automotive'}
                 containerClassName="absolute inset-0 w-full h-full"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
               />
@@ -130,12 +138,12 @@ export const FeaturedCategories: React.FC<FeaturedCategoriesProps> = ({ products
             className="absolute right-4 top-0 bottom-0 z-10 flex items-center justify-end pointer-events-none"
             style={{
               width: 72,
-              background: 'linear-gradient(to right, transparent 0%, rgba(245,245,245,0.9) 50%, #f5f5f5 100%)',
+              background: 'linear-gradient(to right, transparent 0%, rgba(255,255,255,0.9) 50%, #ffffff 100%)',
             }}
           >
             <div className="flex flex-col items-center gap-0.5 pr-1.5">
-              <ChevronRight className="w-4 h-4 text-gray-500 animate-bounce" style={{ animationDuration: '1.1s' }} />
-              <span className="text-[10px] text-gray-400 font-body font-semibold uppercase tracking-widest">more</span>
+              <ChevronRight className="w-4 h-4 text-gray-600 animate-bounce" style={{ animationDuration: '1.1s' }} />
+              <span className="text-[10px] text-gray-600 font-body font-semibold uppercase tracking-widest">more</span>
             </div>
           </div>
         )}
@@ -158,6 +166,9 @@ export const FeaturedCategories: React.FC<FeaturedCategoriesProps> = ({ products
                 <OptimizedImage
                   src={thumbnails[cat.name]}
                   alt={`${cat.label} posters`}
+                  variant="thumb"
+                  width={300}
+                  height={400}
                   containerClassName="absolute inset-0 w-full h-full"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />

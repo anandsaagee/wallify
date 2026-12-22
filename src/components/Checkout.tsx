@@ -269,7 +269,16 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
                     className="flex items-center gap-4 bg-black/[0.03] border border-black/[0.06] rounded-2xl p-3"
                   >
                     <div className="shrink-0 w-16 h-20 rounded-xl overflow-hidden bg-surface">
-                      <OptimizedImage src={item.image} alt={item.title} containerClassName="w-full h-full" className="w-full h-full" />
+                      <OptimizedImage
+                        src={item.image}
+                        alt={item.title}
+                        variant="thumb"
+                        width={300}
+                        height={400}
+                        limit={item.category === 'Automotive'}
+                        containerClassName="w-full h-full"
+                        className="w-full h-full"
+                      />
                     </div>
                     <div className="flex-1 min-w-0">
                       <p className="text-sm font-bold text-black truncate">{item.title}</p>

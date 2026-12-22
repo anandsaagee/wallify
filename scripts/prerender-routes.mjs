@@ -437,7 +437,7 @@ function buildProductMeta(product) {
         <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/automotive">Automotive Posters</a>${primarySub ? ` / <a href="${escapeHtml(getAutomotiveSubcollectionPath(primarySub.id))}">${escapeHtml(primarySub.label)}</a>` : ''}</nav>
         <h1>${escapeHtml(displayName)}</h1>
         <figure>
-          <img src="${escapeHtml(seoImage)}" alt="${escapeHtml(altText)}" style="max-width:320px;height:auto" />
+          <img src="${escapeHtml(seoImage)}" alt="${escapeHtml(altText)}" decoding="async" style="max-width:320px;width:100%;height:auto" />
           <figcaption>${escapeHtml(captionText)}</figcaption>
         </figure>
         <p>From ₹${SIZES[0].price} · ${escapeHtml(defaultSize.label)} ₹${defaultSize.price} (MRP ₹${defaultSize.strikePrice}) · Free prepaid India shipping</p>
@@ -475,7 +475,7 @@ function buildProductMeta(product) {
       <main style="max-width:720px;margin:0 auto;padding:32px 16px;font-family:sans-serif">
         <nav aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/${escapeHtml(catSlug)}">${escapeHtml(product.category)} Posters</a></nav>
         <h1>${escapeHtml(displayName)}</h1>
-        <img src="${escapeHtml(seoImage)}" alt="${escapeHtml(altText)}" style="max-width:320px;height:auto" />
+        <img src="${escapeHtml(seoImage)}" alt="${escapeHtml(altText)}" decoding="async" style="max-width:320px;width:100%;height:auto" />
         <p>From ₹${SIZES[0].price} · ${escapeHtml(defaultSize.label)} ₹${defaultSize.price}</p>
         <p>${escapeHtml(longDesc)}</p>
         <p><a href="/category/${escapeHtml(catSlug)}">Explore more ${escapeHtml(product.category)} Wall Art</a></p>
