@@ -41,6 +41,7 @@ export function getEligibleFreeItems(paidCount: number): number {
 }
 
 export const ITEMS_PER_PAGE = 24;
+export const MAIN_FEED_ROWS = 10;
 
 export const CATEGORIES = [
   'All',

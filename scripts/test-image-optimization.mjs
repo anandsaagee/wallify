@@ -25,7 +25,9 @@ const {
 } = loadTsModule(path.join(ROOT, 'src/utils/imageUrl.ts'));
 
 const { buildProductPageJsonLd } = loadTsModule(path.join(ROOT, 'src/utils/productSchema.ts'));
-const { SIZES } = loadTsModule(path.join(ROOT, 'src/data/config.ts'));
+const { SIZES, MAIN_FEED_ROWS } = loadTsModule(path.join(ROOT, 'src/data/config.ts'));
+const { getGridColumnCount } = loadTsModule(path.join(ROOT, 'src/utils/gridLayout.ts'));
+const { shuffleArray } = loadTsModule(path.join(ROOT, 'src/utils/shuffle.ts'));
 
 test('getImageUrl adds f_auto and q_auto for local paths and raw Cloudinary URLs', () => {
   assert.equal(
@@ -252,4 +254,30 @@ test('instant preview rendering reuses best cached image resolution and preloads
 
   const gridSrc = fs.readFileSync(path.join(ROOT, 'src/components/ProductGrid.tsx'), 'utf8');
   assert.ok(gridSrc.includes('preloadImageVariant'), 'ProductGrid must preload preview on card pointer/hover interaction');
+  assert.ok(gridSrc.includes('maxRows'), 'ProductGrid must support maxRows limit without infinite scroll');
+});
+
+test('main All feed randomizes per visit and caps strictly at 10 rows while categories stay deterministic', () => {
+  assert.equal(MAIN_FEED_ROWS, 10);
+  assert.equal(getGridColumnCount(375), 2);
+  assert.equal(getGridColumnCount(640), 3);
+  assert.equal(getGridColumnCount(768), 4);
+  assert.equal(getGridColumnCount(1024), 5);
+  assert.equal(getGridColumnCount(1280), 6);
+
+  const sample = Array.from({ length: 120 }, (_, i) => ({ id: `p${i}` }));
+  const shuffled = shuffleArray(sample);
+  assert.equal(shuffled.length, sample.length);
+  assert.equal(new Set(shuffled.map((x) => x.id)).size, sample.length);
+  assert.notDeepEqual(shuffled.map((x) => x.id), sample.map((x) => x.id));
+
+  const filterSrc = fs.readFileSync(path.join(ROOT, 'src/hooks/useProductFilters.ts'), 'utf8');
+  assert.ok(filterSrc.includes('shuffleArray(catalog)'), 'All feed must randomize per visit via shuffleArray');
+  assert.ok(filterSrc.includes('visitFeedCacheRef'), 'All feed shuffle must remain stable within a visit');
+
+  const appSrc = fs.readFileSync(path.join(ROOT, 'src/App.tsx'), 'utf8');
+  assert.ok(
+    appSrc.includes('maxRows={isMainAllFeed ? MAIN_FEED_ROWS : undefined}'),
+    'App must cap only the main All feed to MAIN_FEED_ROWS (10 rows)'
+  );
 });

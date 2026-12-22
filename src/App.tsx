@@ -36,7 +36,7 @@ import {
   matchesAutomotiveSubcollection,
 } from './utils/seoHelpers';
 import { getImageUrl, preloadImageVariant, CLOUDINARY_WIDTHS } from './utils/imageUrl';
-import { CATEGORIES, SIZES, SITE_URL } from './data/config';
+import { CATEGORIES, MAIN_FEED_ROWS, SIZES, SITE_URL } from './data/config';
 import { getSearchSuggestions, searchProducts, SearchSuggestion } from './utils/productSearch';
 import { buildOrganizationSchema, WEBSITE_ID } from './data/ecommercePolicy';
 
@@ -670,6 +670,7 @@ const AppContent: React.FC = () => {
   // Dynamic SEO configuration based on active category & Automotive sub-collection
   const activeCategorySeo = CATEGORY_SEO[selectedCategory] || CATEGORY_SEO['All'];
   const isAutomotiveView = selectedCategory === 'Automotive';
+  const isMainAllFeed = selectedCategory === 'All' && searchQuery.trim().length === 0;
   const activeSubcollection = isAutomotiveView
     ? getAutomotiveSubcollectionById(automotiveSubcollection)
     : null;
@@ -921,7 +922,7 @@ const AppContent: React.FC = () => {
             {/* Inline Reward Banner */}
             <RewardUnlockedBanner onViewBag={handleGoToCheckout} />
 
-              <main className="pb-24">
+              <main className={isMainAllFeed ? 'pb-8' : 'pb-24'}>
 
                 <div id="collection-header" className="px-4 mb-3 mt-8">
                   <div className="flex items-center justify-between gap-3">
@@ -1008,6 +1009,7 @@ const AppContent: React.FC = () => {
                     products={filteredProducts}
                     onProductClick={handleProductClick}
                     prioritizeAboveFold={isAutomotiveView}
+                    maxRows={isMainAllFeed ? MAIN_FEED_ROWS : undefined}
                   />
                 ) : (
                   <div className="flex flex-col items-center justify-center py-24 px-4 text-center">

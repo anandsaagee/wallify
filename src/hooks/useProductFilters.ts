@@ -1,7 +1,8 @@
-import { useState, useMemo, useCallback, useEffect } from 'react';
+import { useState, useMemo, useCallback, useEffect, useRef } from 'react';
 import type { ProductItem } from '../data/products';
 import { CATEGORIES } from '../data/config';
 import { searchProducts } from '../utils/productSearch';
+import { shuffleArray } from '../utils/shuffle';
 import {
   getAutomotiveSubcollectionById,
   matchesAutomotiveSubcollection,
@@ -47,34 +48,6 @@ function getInitialAutomotiveSubcollection(): string {
   return found ? found.id : 'all';
 }
 
-// Deterministic round-robin interleaving across categories for 'All' browsing
-function interleaveByCategory(items: readonly ProductItem[]): ProductItem[] {
-  const buckets = new Map<string, ProductItem[]>();
-  for (const item of items) {
-    const list = buckets.get(item.category);
-    if (list) {
-      list.push(item);
-    } else {
-      buckets.set(item.category, [item]);
-    }
-  }
-  const queues = Array.from(buckets.values());
-  const result: ProductItem[] = [];
-  let idx = 0;
-  while (result.length < items.length) {
-    let pushed = false;
-    for (const q of queues) {
-      if (idx < q.length) {
-        result.push(q[idx]);
-        pushed = true;
-      }
-    }
-    if (!pushed) break;
-    idx++;
-  }
-  return result;
-}
-
 export function useProductFilters(catalog: readonly ProductItem[]) {
   const [selectedCategory, setSelectedCategory] = useState<string>(getInitialCategory);
   const [selectedSize, setSelectedSize] = useState('All');
@@ -83,6 +56,9 @@ export function useProductFilters(catalog: readonly ProductItem[]) {
   );
   const [searchQuery, setSearchQueryState] = useState<string>(getInitialSearchQuery);
   const [pinnedProductId, setPinnedProductId] = useState<string | null>(null);
+  const visitFeedCacheRef = useRef<{ source: readonly ProductItem[]; items: ProductItem[] } | null>(
+    null
+  );
 
   const setSearchQuery = useCallback((nextQuery: string) => {
     setSearchQueryState(nextQuery);
@@ -128,7 +104,13 @@ export function useProductFilters(catalog: readonly ProductItem[]) {
     }
 
     if (selectedCategory === 'All') {
-      return interleaveByCategory(filtered);
+      if (catalog.length === 0) return [];
+      if (visitFeedCacheRef.current?.source === catalog) {
+        return visitFeedCacheRef.current.items;
+      }
+      const shuffled = shuffleArray(catalog);
+      visitFeedCacheRef.current = { source: catalog, items: shuffled };
+      return shuffled;
     }
 
     // Keep every category in deterministic catalog order (no randomization across visits)

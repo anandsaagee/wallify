@@ -3,6 +3,7 @@ import { TrendingUp, Flame } from 'lucide-react';
 import { ITEMS_PER_PAGE, SIZES } from '../data/config';
 import { OptimizedImage } from './OptimizedImage';
 import { preloadImageVariant } from '../utils/imageUrl';
+import { getGridColumnCount } from '../utils/gridLayout';
 import {
   getCleanPosterName,
   getProductSlug,
@@ -177,32 +178,52 @@ interface ProductGridProps {
   products: Product[];
   onProductClick: (product: Product) => void;
   prioritizeAboveFold?: boolean;
+  /** When set, caps the grid strictly to this many rows (no infinite scroll) */
+  maxRows?: number;
 }
 
 export const ProductGrid: React.FC<ProductGridProps> = memo(({
   products,
   onProductClick,
   prioritizeAboveFold = false,
+  maxRows,
 }) => {
   const [displayedCount, setDisplayedCount] = useState(ITEMS_PER_PAGE);
+  const [columns, setColumns] = useState(() =>
+    typeof window !== 'undefined' ? getGridColumnCount(window.innerWidth) : 2
+  );
+  const isRowLimited = typeof maxRows === 'number' && maxRows > 0;
 
   useEffect(() => {
     setDisplayedCount(ITEMS_PER_PAGE);
   }, [products]);
 
+  useEffect(() => {
+    if (!isRowLimited || typeof window === 'undefined') return;
+    const handleResize = () => {
+      const nextCols = getGridColumnCount(window.innerWidth);
+      setColumns((prev) => (prev === nextCols ? prev : nextCols));
+    };
+    handleResize();
+    window.addEventListener('resize', handleResize, { passive: true });
+    return () => window.removeEventListener('resize', handleResize);
+  }, [isRowLimited]);
+
   const pageProducts = useMemo(() => {
-    return products.slice(0, displayedCount);
-  }, [products, displayedCount]);
+    const limit = isRowLimited ? maxRows * columns : displayedCount;
+    return products.slice(0, limit);
+  }, [products, isRowLimited, maxRows, columns, displayedCount]);
 
   const sentinelRef = useRef<HTMLDivElement>(null);
 
   const observerCallback = useCallback(
     (visible: boolean) => {
+      if (isRowLimited) return;
       if (visible && displayedCount < products.length) {
         setDisplayedCount((prev) => Math.min(prev + ITEMS_PER_PAGE, products.length));
       }
     },
-    [displayedCount, products.length]
+    [isRowLimited, displayedCount, products.length]
   );
 
   const observerOptions = useMemo(() => ({ rootMargin: '300px' }), []);
@@ -233,9 +254,17 @@ export const ProductGrid: React.FC<ProductGridProps> = memo(({
         ))}
       </div>
 
-      <div ref={sentinelRef} className="h-10 w-full mt-4" aria-hidden="true" />
-      
-      {displayedCount >= products.length && products.length > 0 && (
+      {!isRowLimited && (
+        <div ref={sentinelRef} className="h-10 w-full mt-4" aria-hidden="true" />
+      )}
+
+      {isRowLimited && products.length > 0 && (
+        <p className="text-center text-xs text-muted font-medium mt-6 mb-2 px-4">
+          Showing {maxRows} randomized rows ({pageProducts.length} posters) · Select a category or search above to browse all {products.length} posters
+        </p>
+      )}
+
+      {!isRowLimited && displayedCount >= products.length && products.length > 0 && (
         <p className="text-center text-xs text-muted font-medium mt-3 mb-8">
           Showing all {products.length} posters
         </p>
