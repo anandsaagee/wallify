@@ -11,26 +11,66 @@ const CATEGORY_ALIASES: Record<string, readonly string[]> = {
   Spiritual: ['spiritual', 'devotional', 'god', 'calm', 'meditation'],
   Music: ['music', 'album', 'band', 'singer', 'song', 'songs'],
   Anime: ['anime', 'manga', 'otaku'],
-  Abstract: ['abstract', 'aesthetic', 'modern'],
+  Abstract: ['abstract', 'aesthetic', 'modern', 'minimal', 'minimalist'],
 };
 
-const TOKEN_SYNONYMS: Record<string, readonly string[]> = {
-  cr7: ['cristiano', 'ronaldo'],
-  jjk: ['jujutsu', 'kaisen'],
-  aot: ['attack', 'on', 'titan'],
-  mha: ['my', 'hero', 'academia'],
-  dq: ['dulquer'],
-  lalettan: ['mohanlal'],
-  mammukka: ['mammootty'],
-  ikkaka: ['mammootty'],
-  fafa: ['fahadh'],
-  malayalm: ['malayalam'],
-  molywood: ['mollywood'],
-  mohanlaal: ['mohanlal'],
-  mammoty: ['mammootty'],
-  mamootty: ['mammootty'],
-  wallposter: ['wall', 'poster'],
-  wallposters: ['wall', 'poster'],
+const TOKEN_SYNONYMS: Record<string, readonly (readonly string[])[]> = {
+  cr7: [['cristiano', 'ronaldo']],
+  lm10: [['lionel', 'messi']],
+  njr: [['neymar']],
+  barca: [['barcelona']],
+  fcb: [['barcelona']],
+  manu: [['manchester', 'united']],
+  mufc: [['manchester', 'united']],
+  utd: [['united']],
+  lfc: [['liverpool']],
+  jjk: [['jujutsu', 'kaisen']],
+  aot: [['attack', 'on', 'titan']],
+  snk: [['attack', 'on', 'titan']],
+  mha: [['my', 'hero', 'academia']],
+  bnha: [['my', 'hero', 'academia']],
+  dbz: [['dragon', 'ball']],
+  dragonball: [['dragon', 'ball']],
+  op: [['one', 'piece']],
+  onepiece: [['one', 'piece']],
+  opm: [['one', 'punch', 'man']],
+  csm: [['chainsaw', 'man']],
+  kny: [['demon', 'slayer']],
+  ds: [['demon', 'slayer']],
+  f1: [['formula', '1'], ['formula', 'one']],
+  formula1: [['f1']],
+  formulaone: [['f1']],
+  gt3rs: [['gt3', 'rs']],
+  gtr: [['gt', 'r']],
+  rx7: [['rx', '7']],
+  merc: [['mercedes']],
+  chevy: [['chevrolet']],
+  bike: [['motorcycle']],
+  bikes: [['motorcycle']],
+  himym: [['how', 'i', 'met', 'your', 'mother']],
+  bb: [['breaking', 'bad']],
+  spidey: [['spider', 'man'], ['spiderman']],
+  spiderman: [['spider', 'man']],
+  ironman: [['iron', 'man']],
+  batman: [['dark', 'knight']],
+  srk: [['shah', 'rukh']],
+  dq: [['dulquer']],
+  lalettan: [['mohanlal']],
+  a10: [['mohanlal']],
+  mammukka: [['mammootty']],
+  ikka: [['mammootty']],
+  ikkaka: [['mammootty']],
+  fafa: [['fahadh']],
+  thalapathy: [['vijay']],
+  thala: [['ajith']],
+  rajini: [['rajinikanth']],
+  malayalm: [['malayalam']],
+  molywood: [['mollywood']],
+  mohanlaal: [['mohanlal']],
+  mammoty: [['mammootty']],
+  mamootty: [['mammootty']],
+  wallposter: [['wall', 'poster']],
+  wallposters: [['wall', 'poster']],
 };
 
 const STOP_WORDS = new Set(['for', 'the', 'a', 'an', 'of', 'in', 'on', 'to', 'and', 'with']);
@@ -74,7 +114,7 @@ interface ParsedToken {
   spaced: string;
   compact: string;
   singular: string | null;
-  synonymWords: readonly string[] | null;
+  synonymGroups: readonly (readonly string[])[] | null;
 }
 
 /** Extract display title and catalog ID code from standardized poster titles. */
@@ -139,7 +179,6 @@ function getSearchIndex(catalog: readonly ProductItem[]): SearchablePoster[] {
     const { idCode, displayTitle } = parsePosterTitle(product.title);
     const cleanSeoTitle = (product.seoTitle || '')
       .replace(/\s*\|\s*Wallify.*$/i, '')
-      .replace(/\s+–\s+.*$/, '')
       .trim();
     const labelStem = (product.label || '').replace(/\.[^.]+$/, '');
     const catAliases = CATEGORY_ALIASES[product.category] || [];
@@ -152,7 +191,10 @@ function getSearchIndex(catalog: readonly ProductItem[]): SearchablePoster[] {
       primaryField: buildIndexedField(displayTitle, true),
       seoField: buildIndexedField(cleanSeoTitle || product.seoTitle || '', true),
       categoryField: buildIndexedField(`${product.category} ${catAliases.join(' ')}`),
-      detailField: buildIndexedField(`${product.description || ''} ${product.seoAltText || ''}`),
+      detailField: buildIndexedField(
+        `${product.metaDescription || ''} ${product.description || ''} ${product.seoAltText || ''}`,
+        true
+      ),
     };
   });
 
@@ -183,7 +225,7 @@ function parseQuery(rawQuery: string): {
       spaced,
       compact,
       singular,
-      synonymWords: TOKEN_SYNONYMS[compact] || null,
+      synonymGroups: TOKEN_SYNONYMS[compact] || null,
     });
   }
 
@@ -209,7 +251,10 @@ function scoreSingleTerm(
   allowPrefix: boolean,
   allowSubstring: boolean
 ): number {
-  if (field.exactWords.has(compact) || (spaced && field.padded.includes(` ${spaced} `))) {
+  if (
+    field.exactWords.has(compact) ||
+    (spaced && spaced !== compact && field.padded.includes(` ${spaced} `))
+  ) {
     return wExact;
   }
   if (allowPrefix && compact.length >= 2) {
@@ -264,13 +309,28 @@ function scoreFieldForToken(
     if (singularScore > 0) return singularScore;
   }
 
-  if (token.synonymWords) {
-    const allPresent = token.synonymWords.every((sw) => field.exactWords.has(sw));
-    if (allPresent) {
-      return Math.round(wExact * 0.85);
+  if (token.synonymGroups) {
+    for (const group of token.synonymGroups) {
+      if (group.every((sw) => field.exactWords.has(sw))) {
+        return Math.round(wExact * 0.85);
+      }
     }
   }
 
+  return 0;
+}
+
+function scorePhraseFallback(
+  entry: SearchablePoster,
+  phraseCompact: string
+): number {
+  const candidates = [phraseCompact, ...(TOKEN_SYNONYMS[phraseCompact]?.map((g) => g.join('')) || [])];
+  for (const term of candidates) {
+    if (!term) continue;
+    if (entry.primaryField.exactWords.has(term)) return 420;
+    if (entry.seoField.exactWords.has(term)) return 320;
+    if (entry.detailField.exactWords.has(term)) return 90;
+  }
   return 0;
 }
 
@@ -313,6 +373,12 @@ function scoreEntry(
         allPrimaryOrCategory = false;
         total += 8;
         continue;
+      }
+      if (query.tokens.length > 1) {
+        const phraseScore = scorePhraseFallback(entry, query.phraseCompact);
+        if (phraseScore > 0) {
+          return phraseScore + (activeCategory !== 'All' && entry.product.category === activeCategory ? 45 : 0);
+        }
       }
       return 0;
     }

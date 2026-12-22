@@ -18,7 +18,8 @@ import { CATEGORY_SEO } from './data/categorySeo';
 import { CartProvider, useCart } from './hooks/useCart';
 import { BulkOffers } from './components/BulkOffers';
 import { Footer } from './components/Footer';
-import { Search, X, Gift, ShoppingBag } from 'lucide-react';
+import { Gift, ShoppingBag } from 'lucide-react';
+import { PosterSearchBar, type PosterSearchBarProps } from './components/PosterSearchBar';
 import { trackProductClick } from './utils/bestSellerTracker';
 import { trackMetaPageView, trackMetaSearch } from './utils/metaPixel';
 import {
@@ -35,8 +36,8 @@ import {
   matchesAutomotiveSubcollection,
 } from './utils/seoHelpers';
 import { getImageUrl, CLOUDINARY_WIDTHS } from './utils/imageUrl';
-import { CATEGORIES, FALLBACK_IMAGE, SIZES, SITE_URL } from './data/config';
-import { getSearchSuggestions, SearchSuggestion } from './utils/productSearch';
+import { CATEGORIES, SIZES, SITE_URL } from './data/config';
+import { getSearchSuggestions, searchProducts, SearchSuggestion } from './utils/productSearch';
 import { buildOrganizationSchema, WEBSITE_ID } from './data/ecommercePolicy';
 
 const Hero = lazy(() => import('./components/Hero').then((m) => ({ default: m.Hero })));
@@ -151,38 +152,6 @@ function isUnmatchedStorePath(pathname: string, selectedProduct: ProductData | n
   return true;
 }
 
-const SuggestionThumbnail: React.FC<{ src: string; alt?: string }> = ({ src, alt = '' }) => {
-  const [imgSrc, setImgSrc] = useState(() => getImageUrl(src, { width: CLOUDINARY_WIDTHS.micro }));
-  const [loaded, setLoaded] = useState(false);
-
-  useEffect(() => {
-    setImgSrc(getImageUrl(src, { width: CLOUDINARY_WIDTHS.micro }));
-    setLoaded(false);
-  }, [src]);
-
-  return (
-    <div className="w-10 shrink-0 aspect-[3/4] rounded-lg overflow-hidden bg-black/5 border border-black/[0.06] relative">
-      {!loaded && <div className="absolute inset-0 bg-black/[0.06] animate-pulse" aria-hidden="true" />}
-      <img
-        src={imgSrc}
-        alt={alt}
-        width={40}
-        height={53}
-        loading="eager"
-        decoding="async"
-        onLoad={() => setLoaded(true)}
-        onError={() => {
-          if (imgSrc !== FALLBACK_IMAGE) {
-            setImgSrc(FALLBACK_IMAGE);
-          }
-          setLoaded(true);
-        }}
-        className={`w-full h-full object-cover transition-opacity duration-150 ${loaded ? 'opacity-100' : 'opacity-0'}`}
-      />
-    </div>
-  );
-};
-
 const AppContent: React.FC = () => {
   const [view, setView] = useState<View>(getInitialView);
   const { totals } = useCart();
@@ -272,11 +241,6 @@ const AppContent: React.FC = () => {
   const [cartBouncing, setCartBouncing] = useState(false);
   const toastTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  // Search autocomplete state
-  const [showSuggestions, setShowSuggestions] = useState(false);
-  const [activeSuggestion, setActiveSuggestion] = useState(-1);
-  const searchContainerRef = useRef<HTMLDivElement>(null);
-  const searchInputRef = useRef<HTMLInputElement>(null);
   const lastTrackedSearchRef = useRef('');
 
   const emitSearchTrack = useCallback((rawQuery: string) => {
@@ -301,33 +265,90 @@ const AppContent: React.FC = () => {
     return () => clearTimeout(timer);
   }, [searchQuery, emitSearchTrack]);
 
-  // Build ranked suggestions from the loaded catalog
+  // Build ranked suggestions from the full loaded catalog
   const suggestions = useMemo(
     () => getSearchSuggestions(searchQuery, selectedCategory, 8, catalog),
     [searchQuery, selectedCategory, catalog]
   );
 
+  const totalSearchMatches = useMemo(() => {
+    if (searchQuery.trim().length < 2) return 0;
+    return searchProducts(searchQuery, { catalog }).length;
+  }, [searchQuery, catalog]);
+
+  const scrollToCollection = useCallback(() => {
+    document.getElementById('collection-header')?.scrollIntoView({ behavior: 'smooth' });
+  }, []);
+
   const handleSelectSuggestion = useCallback(
     (suggestion: SearchSuggestion) => {
       emitSearchTrack(searchQuery.trim() || suggestion.displayTitle);
       applySearchSuggestion(suggestion.product, suggestion.displayTitle);
-      setShowSuggestions(false);
-      setActiveSuggestion(-1);
-      searchInputRef.current?.blur();
+      setTimeout(scrollToCollection, 60);
     },
-    [applySearchSuggestion, emitSearchTrack, searchQuery]
+    [applySearchSuggestion, emitSearchTrack, searchQuery, scrollToCollection]
   );
 
-  // Close suggestions when tapping or clicking outside
-  useEffect(() => {
-    const handleClickOutside = (e: PointerEvent) => {
-      if (searchContainerRef.current && !searchContainerRef.current.contains(e.target as Node)) {
-        setShowSuggestions(false);
+  const handleSearchChange = useCallback(
+    (nextQuery: string) => {
+      setSearchQuery(nextQuery);
+      if (nextQuery.trim().length >= 1) {
+        ensureFullCatalog();
       }
-    };
-    document.addEventListener('pointerdown', handleClickOutside);
-    return () => document.removeEventListener('pointerdown', handleClickOutside);
-  }, []);
+    },
+    [setSearchQuery, ensureFullCatalog]
+  );
+
+  const handleSubmitSearch = useCallback(() => {
+    const q = searchQuery.trim();
+    if (!q) {
+      scrollToCollection();
+      return;
+    }
+    emitSearchTrack(q);
+    ensureFullCatalog();
+    if (selectedCategory !== 'All') {
+      const inCurrentCat = searchProducts(q, {
+        categoryFilter: selectedCategory,
+        catalog,
+      });
+      if (inCurrentCat.length === 0) {
+        setSelectedCategory('All');
+      }
+    }
+    setTimeout(scrollToCollection, 60);
+  }, [
+    searchQuery,
+    emitSearchTrack,
+    ensureFullCatalog,
+    selectedCategory,
+    catalog,
+    setSelectedCategory,
+    scrollToCollection,
+  ]);
+
+  const searchBarProps: PosterSearchBarProps = useMemo(
+    () => ({
+      searchQuery,
+      onSearchChange: handleSearchChange,
+      onClearSearch: () => setSearchQuery(''),
+      suggestions,
+      totalMatches: totalSearchMatches,
+      onSelectSuggestion: handleSelectSuggestion,
+      onSubmitSearch: handleSubmitSearch,
+      onFocusSearch: ensureFullCatalog,
+    }),
+    [
+      searchQuery,
+      handleSearchChange,
+      setSearchQuery,
+      suggestions,
+      totalSearchMatches,
+      handleSelectSuggestion,
+      handleSubmitSearch,
+      ensureFullCatalog,
+    ]
+  );
 
   const handleAddedToCart = useCallback((product: ProductData, sizeLabel: string) => {
     setCartToast({ title: product.title, image: product.image, size: sizeLabel, category: product.category });
@@ -476,10 +497,6 @@ const AppContent: React.FC = () => {
     setNotFoundPath(null);
     handleClearFilters();
   }, [handleClearFilters]);
-
-  const scrollToCollection = useCallback(() => {
-    document.getElementById('collection-header')?.scrollIntoView({ behavior: 'smooth' });
-  }, []);
 
   const showFreeGiftBanner = totals.eligibleFreeGifts > 0 && totals.freeGiftCount < totals.eligibleFreeGifts;
 
@@ -682,6 +699,7 @@ const AppContent: React.FC = () => {
                   onShopNow={scrollToCollection} 
                   onExplore={scrollToCollection} 
                   isMainH1={selectedCategory === 'All' && !selectedProduct}
+                  searchBarProps={searchBarProps}
                 />
 
                 {/* Top categories first so customers browse immediately */}
@@ -775,114 +793,11 @@ const AppContent: React.FC = () => {
                 </div>
 
 
-                <div className="px-4 mt-3" ref={searchContainerRef}>
-                  <div className="relative">
-                    <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-black/50 pointer-events-none" />
-                    <input
-                      ref={searchInputRef}
-                      id="poster-search"
-                      type="search"
-                      placeholder="Search posters by name, style, or theme..."
-                      value={searchQuery}
-                      autoComplete="off"
-                      onChange={(e) => {
-                        setSearchQuery(e.target.value);
-                        setShowSuggestions(true);
-                        setActiveSuggestion(-1);
-                        if (e.target.value.trim().length >= 2) {
-                          ensureFullCatalog();
-                        }
-                      }}
-                      onFocus={() => {
-                        ensureFullCatalog();
-                        if (searchQuery.trim().length >= 2) setShowSuggestions(true);
-                      }}
-                      onKeyDown={(e) => {
-                        if (e.key === 'Escape') {
-                          setShowSuggestions(false);
-                          setActiveSuggestion(-1);
-                          return;
-                        }
-                        if (e.key === 'Enter') {
-                          if (showSuggestions && activeSuggestion >= 0 && suggestions[activeSuggestion]) {
-                            e.preventDefault();
-                            handleSelectSuggestion(suggestions[activeSuggestion]);
-                          } else {
-                            emitSearchTrack(searchQuery);
-                            setShowSuggestions(false);
-                            setActiveSuggestion(-1);
-                            searchInputRef.current?.blur();
-                          }
-                          return;
-                        }
-                        if (!showSuggestions || suggestions.length === 0) return;
-                        if (e.key === 'ArrowDown') {
-                          e.preventDefault();
-                          setActiveSuggestion((prev) => Math.min(prev + 1, suggestions.length - 1));
-                        } else if (e.key === 'ArrowUp') {
-                          e.preventDefault();
-                          setActiveSuggestion((prev) => Math.max(prev - 1, -1));
-                        }
-                      }}
-                      className="w-full pl-10 pr-10 py-3 text-sm rounded-2xl bg-black/[0.04] border border-black/10 text-black placeholder:text-black/40 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors"
-                    />
-                    {searchQuery && (
-                      <button
-                        type="button"
-                        onClick={() => {
-                          setSearchQuery('');
-                          setShowSuggestions(false);
-                          setActiveSuggestion(-1);
-                          searchInputRef.current?.focus();
-                        }}
-                        className="absolute right-3 top-1/2 -translate-y-1/2"
-                        aria-label="Clear search"
-                      >
-                        <X className="w-4 h-4 text-black/50" />
-                      </button>
-                    )}
-
-                    {/* Autocomplete Suggestions Dropdown */}
-                    {showSuggestions && suggestions.length > 0 && (
-                      <div
-                        role="listbox"
-                        aria-label="Search suggestions"
-                        className="absolute left-0 right-0 top-full mt-1.5 z-50 bg-white border border-black/10 rounded-2xl shadow-[0_8px_32px_rgba(0,0,0,0.12)] overflow-y-auto max-h-[60vh] overscroll-contain"
-                      >
-                        <p className="px-3.5 pt-2.5 pb-1 text-[10px] font-bold uppercase tracking-widest text-black/40">
-                          Matching Posters
-                        </p>
-                        {suggestions.map((s, i) => (
-                          <button
-                            key={s.product.id}
-                            type="button"
-                            role="option"
-                            aria-selected={i === activeSuggestion}
-                            onMouseDown={(e) => e.preventDefault()}
-                            onClick={() => handleSelectSuggestion(s)}
-                            className={`w-full flex items-center gap-3 px-3.5 py-2 text-left transition-colors ${
-                              i === activeSuggestion
-                                ? 'bg-primary/10 text-black'
-                                : 'hover:bg-black/[0.04] text-black/80'
-                            }`}
-                          >
-                            <SuggestionThumbnail
-                              key={s.product.id}
-                              src={s.product.image}
-                            />
-                            <div className="min-w-0 flex-1">
-                              <p className="text-sm font-semibold truncate leading-tight">{s.displayTitle}</p>
-                              <p className="text-[11px] text-black/45 font-medium truncate">
-                                {s.product.category} · {s.idCode}
-                              </p>
-                            </div>
-                            <Search className="w-3.5 h-3.5 text-black/20 shrink-0" />
-                          </button>
-                        ))}
-                      </div>
-                    )}
+                {isAutomotiveView && (
+                  <div className="px-4 mt-3">
+                    <PosterSearchBar {...searchBarProps} inputId="poster-search" />
                   </div>
-                </div>
+                )}
 
                 <CategoryFilter selectedCategory={selectedCategory} onSelectCategory={handleSelectCategory} />
 
