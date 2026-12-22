@@ -1,7 +1,6 @@
 import React, { lazy, Suspense } from 'react';
 import { isSaleActive, SALE } from '../utils/sale';
 import { trackMetaContact } from '../utils/metaPixel';
-import { PosterSearchBar, type PosterSearchBarProps } from './PosterSearchBar';
 
 const SaleBanner = lazy(() =>
   import('./SaleBanner').then((m) => ({ default: m.SaleBanner }))
@@ -53,11 +52,10 @@ export const Hero: React.FC<{
   onShopNow: () => void;
   onExplore: () => void;
   isMainH1?: boolean;
-  searchBarProps?: PosterSearchBarProps;
-}> = ({ onShopNow, onExplore, isMainH1 = true, searchBarProps }) => {
+}> = ({ onShopNow, onExplore, isMainH1 = true }) => {
   return (
     <section
-      className="relative z-20 bg-white border-b border-black/[0.06] flex items-center justify-center"
+      className="relative bg-white border-b border-black/[0.06] flex items-center justify-center"
       style={{
         paddingLeft: 'max(16px, env(safe-area-inset-left))',
         paddingRight: 'max(16px, env(safe-area-inset-right))',
@@ -94,11 +92,6 @@ export const Hero: React.FC<{
         </p>
 
         <LiveStats />
-
-        {/* Search bar in Hero — searches across all 1,850+ posters */}
-        {searchBarProps && (
-          <PosterSearchBar {...searchBarProps} inputId="hero-poster-search" className="pt-0.5" />
-        )}
 
         {/* Persistent sale pill — always visible during sale */}
         {isSaleActive() && (

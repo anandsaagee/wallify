@@ -699,8 +699,14 @@ const AppContent: React.FC = () => {
                   onShopNow={scrollToCollection} 
                   onExplore={scrollToCollection} 
                   isMainH1={selectedCategory === 'All' && !selectedProduct}
-                  searchBarProps={searchBarProps}
                 />
+
+                {/* Search bar right before Shop by Category */}
+                <div className="relative z-20 bg-white px-4 pt-4">
+                  <div className="max-w-lg mx-auto">
+                    <PosterSearchBar {...searchBarProps} inputId="poster-search" />
+                  </div>
+                </div>
 
                 {/* Top categories first so customers browse immediately */}
                 <FeaturedCategories products={catalog} onSelectCategory={handleSelectCategory} />

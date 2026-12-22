@@ -68,11 +68,10 @@ test('expanded synonyms and compound queries match across all categories', () =>
   );
 });
 
-test('Hero embeds PosterSearchBar and App wires global search fallback', () => {
-  const heroSrc = fs.readFileSync(path.join(ROOT, 'src/components/Hero.tsx'), 'utf8');
-  assert.ok(heroSrc.includes('<PosterSearchBar'), 'Hero must render PosterSearchBar');
-
+test('App renders PosterSearchBar right before Shop by Category and wires global search fallback', () => {
   const appSrc = fs.readFileSync(path.join(ROOT, 'src/App.tsx'), 'utf8');
-  assert.ok(appSrc.includes('searchBarProps={searchBarProps}'), 'App must pass searchBarProps to Hero');
+  const searchIdx = appSrc.indexOf('<PosterSearchBar');
+  const catIdx = appSrc.indexOf('<FeaturedCategories');
+  assert.ok(searchIdx !== -1 && catIdx !== -1 && searchIdx < catIdx, 'PosterSearchBar must render before FeaturedCategories');
   assert.ok(appSrc.includes('if (inCurrentCat.length === 0)'), 'App must fall back to All when category search has 0 hits');
 });
