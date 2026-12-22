@@ -20,6 +20,8 @@ const {
   getHeroUrl,
   isImageLoaded,
   markImageLoaded,
+  getBestCachedImageUrl,
+  preloadImageVariant,
 } = loadTsModule(path.join(ROOT, 'src/utils/imageUrl.ts'));
 
 const { buildProductPageJsonLd } = loadTsModule(path.join(ROOT, 'src/utils/productSchema.ts'));
@@ -220,4 +222,34 @@ test('state management, memoization, navigation preservation, and session consis
   assert.ok(appSrc.includes('hasVisitedStore'), 'App must keep visited storefront mounted across checkout/policy navigation');
   assert.ok(appSrc.includes('RewardUnlockedBanner'), 'App must isolate cart totals from AppContent root');
   assert.ok(appSrc.includes('FloatingCartButton'), 'App must isolate floating cart count from AppContent root');
+});
+
+test('instant preview rendering reuses best cached image resolution and preloads on interaction', () => {
+  const poster = '/assets/anime/anime-099.webp';
+  assert.equal(getBestCachedImageUrl(poster), null);
+
+  const thumbUrl = getImageUrl(poster, { width: CLOUDINARY_WIDTHS.thumb });
+  markImageLoaded(thumbUrl);
+  assert.equal(getBestCachedImageUrl(poster), thumbUrl);
+
+  const listingUrl = getImageUrl(poster, { width: CLOUDINARY_WIDTHS.listing });
+  markImageLoaded(listingUrl);
+  assert.equal(getBestCachedImageUrl(poster), listingUrl);
+
+  // Automotive respects c_limit consistently
+  const autoPoster = '/assets/automotive/automotive-099.webp';
+  const autoListing = getImageUrl(autoPoster, { width: CLOUDINARY_WIDTHS.listing, limit: true });
+  markImageLoaded(autoListing);
+  assert.equal(getBestCachedImageUrl(autoPoster, { limit: false }), null);
+  assert.equal(getBestCachedImageUrl(autoPoster, { limit: true }), autoListing);
+
+  // Safe no-op in non-browser environments
+  assert.doesNotThrow(() => preloadImageVariant(poster, 'preview'));
+
+  const optImgSrc = fs.readFileSync(path.join(ROOT, 'src/components/OptimizedImage.tsx'), 'utf8');
+  assert.ok(optImgSrc.includes('getBestCachedImageUrl'), 'OptimizedImage must render cached fallback immediately');
+  assert.ok(!optImgSrc.includes('duration-500'), 'OptimizedImage must not apply a 500ms fade delay on load');
+
+  const gridSrc = fs.readFileSync(path.join(ROOT, 'src/components/ProductGrid.tsx'), 'utf8');
+  assert.ok(gridSrc.includes('preloadImageVariant'), 'ProductGrid must preload preview on card pointer/hover interaction');
 });

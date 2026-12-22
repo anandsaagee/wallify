@@ -225,6 +225,8 @@ export function getHeroUrl(
 
 const MAX_LOADED_IMAGE_CACHE = 2500;
 const loadedImageUrls = new Set<string>();
+const preloadedVariantKeys = new Set<string>();
+const activePreloadImages = new Map<string, HTMLImageElement>();
 
 /**
  * Check whether an exact image URL has already finished loading in this session.
@@ -244,4 +246,100 @@ export function markImageLoaded(url: string): void {
     if (oldest !== undefined) loadedImageUrls.delete(oldest);
   }
   loadedImageUrls.add(url);
+}
+
+/**
+ * Return the highest-resolution Cloudinary URL for a given asset path that has
+ * already finished loading in this session (e.g. 600w or 300w from grid cards),
+ * allowing instant 0ms rendering in detail previews while higher widths load.
+ */
+export function getBestCachedImageUrl(
+  src: string,
+  options?: { limit?: boolean }
+): string | null {
+  if (!src) return null;
+  if (src.startsWith('data:')) return src;
+
+  const limit = options?.limit ?? false;
+  const candidateWidths = [
+    CLOUDINARY_WIDTHS.preview,
+    800,
+    CLOUDINARY_WIDTHS.listing,
+    400,
+    CLOUDINARY_WIDTHS.thumb,
+    CLOUDINARY_WIDTHS.micro,
+  ];
+
+  for (const width of candidateWidths) {
+    const url = getImageUrl(src, { width, limit });
+    if (isImageLoaded(url)) {
+      return url;
+    }
+  }
+
+  const baseUrl = getImageUrl(src, { limit });
+  if (isImageLoaded(baseUrl)) {
+    return baseUrl;
+  }
+
+  if (isImageLoaded(src)) {
+    return src;
+  }
+
+  return null;
+}
+
+/**
+ * Preload a responsive image variant (e.g. 'preview' on pointerdown/hover)
+ * using the exact same sizes + srcSet order as <OptimizedImage> so the browser
+ * picks and caches the matching width before the preview sheet finishes opening.
+ */
+export function preloadImageVariant(
+  src: string,
+  variant: ImageVariant = 'preview',
+  options?: { limit?: boolean; width?: number }
+): void {
+  if (typeof window === 'undefined' || typeof Image === 'undefined' || !src || src.startsWith('data:')) {
+    return;
+  }
+
+  const limit = options?.limit ?? false;
+  const { src: primarySrc, srcSet, defaultSizes } = getResponsiveImageAttributes(src, variant, {
+    limit,
+    width: options?.width,
+  });
+
+  if (!primarySrc || isImageLoaded(primarySrc)) return;
+
+  const key = `${variant}:${limit ? '1' : '0'}:${primarySrc}`;
+  if (preloadedVariantKeys.has(key) || activePreloadImages.has(key)) return;
+
+  if (preloadedVariantKeys.size >= MAX_LOADED_IMAGE_CACHE) {
+    const oldest = preloadedVariantKeys.values().next().value;
+    if (oldest !== undefined) preloadedVariantKeys.delete(oldest);
+  }
+  preloadedVariantKeys.add(key);
+
+  const img = new Image();
+  activePreloadImages.set(key, img);
+
+  const finish = (loaded: boolean) => {
+    if (loaded) {
+      markImageLoaded(img.currentSrc || primarySrc);
+    }
+    activePreloadImages.delete(key);
+  };
+
+  img.decoding = 'async';
+  img.onload = () => finish(true);
+  img.onerror = () => finish(false);
+
+  // Set sizes and srcset BEFORE src so the browser selects the right srcSet width immediately
+  if (defaultSizes) img.sizes = defaultSizes;
+  if (srcSet) img.srcset = srcSet;
+  img.src = primarySrc;
+
+  if (img.complete && img.naturalWidth > 0) {
+    finish(true);
+  }
 }

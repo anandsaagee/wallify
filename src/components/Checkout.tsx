@@ -99,6 +99,9 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (step === 'details') {
+      if (paidItems.length === 0 || !totals.meetsMinOrder) {
+        return;
+      }
       if (formData.pincode.length !== 6 || !shippingZone) {
         alert('Please enter a valid 6-digit pincode for delivery.');
         return;
@@ -246,7 +249,9 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
         <div className="flex flex-col items-center justify-center py-24 text-center">
           <ShoppingBag className="w-16 h-16 text-black/10 mb-4" />
           <p className="text-black font-bold text-base">Your bag is empty</p>
-          <p className="text-black/60 text-sm mt-1 font-medium">Add some posters to get started</p>
+          <p className="text-black/60 text-sm mt-1 font-medium">
+            Minimum order ₹{totals.minOrderAmount} worth of posters · Free prepaid shipping
+          </p>
           <button
             onClick={onBack}
             className="mt-6 px-6 py-3 bg-primary text-black font-bold rounded-full active:scale-95 transition-transform text-sm"
@@ -330,6 +335,62 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
             </div>
           )}
 
+          {/* Minimum Order Status */}
+          {!totals.meetsMinOrder && (
+            <div
+              role="status"
+              className="bg-amber-500/10 border border-amber-500/30 rounded-2xl p-4 space-y-3"
+            >
+              <div className="flex items-start justify-between gap-3">
+                <div className="flex items-start gap-2.5">
+                  <div className="shrink-0 w-8 h-8 rounded-xl bg-amber-500/20 flex items-center justify-center mt-0.5">
+                    <ShoppingBag className="w-4 h-4 text-amber-900" />
+                  </div>
+                  <div>
+                    <p className="text-xs font-black uppercase tracking-wider text-amber-950">
+                      Minimum Order: ₹{totals.minOrderAmount}
+                    </p>
+                    <p className="text-xs font-semibold text-amber-900 mt-0.5">
+                      Add <span className="font-black">₹{totals.amountToMinOrder}</span> more worth of posters to checkout
+                    </p>
+                  </div>
+                </div>
+                <span className="shrink-0 text-xs font-black text-amber-950 bg-amber-500/20 px-2.5 py-1 rounded-full">
+                  ₹{totals.subtotal} / ₹{totals.minOrderAmount}
+                </span>
+              </div>
+              <div className="w-full h-2 bg-amber-900/10 rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-amber-500 rounded-full transition-all duration-300"
+                  style={{
+                    width: `${Math.min(100, Math.round((totals.subtotal / totals.minOrderAmount) * 100))}%`,
+                  }}
+                />
+              </div>
+              <button
+                type="button"
+                onClick={onBack}
+                className="w-full py-2.5 px-4 rounded-xl bg-primary text-black font-black text-xs uppercase tracking-wider hover:brightness-105 active:scale-[0.98] transition-all"
+              >
+                + Add More Posters
+              </button>
+            </div>
+          )}
+
+          {paidItems.length > 0 && totals.meetsMinOrder && (
+            <div className="bg-emerald-500/10 border border-emerald-500/25 rounded-2xl px-4 py-3 flex items-center justify-between gap-3">
+              <div className="flex items-center gap-2.5">
+                <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" />
+                <p className="text-xs font-bold text-emerald-900">
+                  Minimum order of ₹{totals.minOrderAmount} met
+                </p>
+              </div>
+              <span className="text-[11px] font-black text-emerald-800 bg-emerald-500/15 px-2.5 py-0.5 rounded-full shrink-0">
+                Unlocked ✓
+              </span>
+            </div>
+          )}
+
           {/* Mystery Free Poster Notice */}
           {totals.eligibleFreeGifts > 0 && (
             <div
@@ -386,6 +447,17 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
                 <span className="text-emerald-700">₹0</span>
               </div>
             )}
+
+            <div className="flex justify-between text-sm font-bold">
+              <span className="text-black/70">Minimum Order</span>
+              {totals.meetsMinOrder ? (
+                <span className="text-emerald-700 font-black">₹{totals.minOrderAmount} Met ✓</span>
+              ) : (
+                <span className="text-amber-700 font-black">
+                  ₹{totals.minOrderAmount} (₹{totals.amountToMinOrder} short)
+                </span>
+              )}
+            </div>
 
             <div className="flex justify-between text-sm font-bold">
               <span className="text-black/70">Shipping (Prepaid across India)</span>
@@ -557,13 +629,15 @@ export const Checkout: React.FC<CheckoutProps> = ({ onBack }) => {
             >
               <button
                 type="submit"
-                disabled={paidItems.length === 0}
+                disabled={paidItems.length === 0 || !totals.meetsMinOrder}
                 className="w-full h-14 bg-primary text-black font-black rounded-2xl flex items-center justify-center gap-3 active:scale-[0.98] transition-all shadow-[0_20px_40px_rgba(250,203,21,0.3)] uppercase tracking-widest text-xs disabled:opacity-50 disabled:cursor-not-allowed border border-primary/20"
               >
                 <Truck size={16} />
-                {saleOn
-                  ? `Order via WhatsApp · ₹${finalTotalWithShipping} 🎉`
-                  : `Order via WhatsApp · ₹${finalTotalWithShipping}`}
+                {!totals.meetsMinOrder
+                  ? `Add ₹${totals.amountToMinOrder} more · Min. order ₹${totals.minOrderAmount}`
+                  : saleOn
+                    ? `Order via WhatsApp · ₹${finalTotalWithShipping} 🎉`
+                    : `Order via WhatsApp · ₹${finalTotalWithShipping}`}
               </button>
             </div>
           </form>

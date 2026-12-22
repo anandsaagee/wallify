@@ -26,7 +26,7 @@ import {
   getAutomotiveSubcollectionPath,
   getRelatedAutomotiveProducts,
 } from '../utils/seoHelpers';
-import { getImageUrl } from '../utils/imageUrl';
+import { getImageUrl, preloadImageVariant } from '../utils/imageUrl';
 import { buildProductPageJsonLd, type SchemaProductInput } from '../utils/productSchema';
 
 type Product = SchemaProductInput;
@@ -471,6 +471,9 @@ export const ProductPreview: React.FC<ProductPreviewProps> = ({
                   <a
                     key={rel.id}
                     href={relHref}
+                    onPointerDown={() => preloadImageVariant(rel.image, 'preview', { limit: true })}
+                    onTouchStart={() => preloadImageVariant(rel.image, 'preview', { limit: true })}
+                    onMouseEnter={() => preloadImageVariant(rel.image, 'preview', { limit: true })}
                     onClick={(e) => {
                       if (onSelectProduct) {
                         e.preventDefault();

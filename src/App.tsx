@@ -35,7 +35,7 @@ import {
   getAutomotiveSubcollectionUrl,
   matchesAutomotiveSubcollection,
 } from './utils/seoHelpers';
-import { getImageUrl, CLOUDINARY_WIDTHS } from './utils/imageUrl';
+import { getImageUrl, preloadImageVariant, CLOUDINARY_WIDTHS } from './utils/imageUrl';
 import { CATEGORIES, SIZES, SITE_URL } from './data/config';
 import { getSearchSuggestions, searchProducts, SearchSuggestion } from './utils/productSearch';
 import { buildOrganizationSchema, WEBSITE_ID } from './data/ecommercePolicy';
@@ -218,6 +218,58 @@ const FloatingCartButton: React.FC<{
 });
 
 FloatingCartButton.displayName = 'FloatingCartButton';
+
+const CartToastBanner: React.FC<{
+  cartToast: { title: string; image: string; size: string; category: string } | null;
+  onViewBag: () => void;
+}> = memo(({ cartToast, onViewBag }) => {
+  const { totals } = useCart();
+  if (!cartToast) return null;
+
+  return (
+    <div
+      role="status"
+      aria-live="polite"
+      className="fixed top-20 left-1/2 z-[90] flex items-center gap-3 px-4 py-3 bg-white border-2 border-primary rounded-2xl shadow-[0_12px_40px_rgba(0,0,0,0.18)] backdrop-blur-xl animate-toastIn max-w-[92vw]"
+    >
+      <div className="w-8 h-10 rounded-lg overflow-hidden bg-surface border border-black/10 shrink-0">
+        <img
+          src={getImageUrl(cartToast.image, {
+            width: CLOUDINARY_WIDTHS.thumb,
+            limit: cartToast.category === 'Automotive',
+          })}
+          alt={cartToast.title}
+          width={32}
+          height={40}
+          decoding="async"
+          className="w-full h-full object-cover"
+        />
+      </div>
+      <div className="text-left min-w-0 pr-1">
+        <p className="text-xs font-black text-black flex items-center gap-1.5">
+          <span className="w-2 h-2 rounded-full bg-primary inline-block animate-ping" />
+          Added to bag
+        </p>
+        <p className="text-[11px] text-black/70 font-medium truncate max-w-[170px] sm:max-w-[240px]">
+          {cartToast.title} <span className="text-black font-black">({cartToast.size})</span>
+        </p>
+        {!totals.meetsMinOrder && (
+          <p className="text-[10px] font-bold text-amber-800 mt-0.5">
+            Add ₹{totals.amountToMinOrder} more for ₹{totals.minOrderAmount} min. order
+          </p>
+        )}
+      </div>
+      <button
+        onClick={onViewBag}
+        className="shrink-0 px-3 py-1.5 rounded-xl bg-primary text-black font-black text-xs hover:brightness-110 active:scale-95 transition-all ml-1 shadow-sm"
+      >
+        View Bag →
+      </button>
+    </div>
+  );
+});
+
+CartToastBanner.displayName = 'CartToastBanner';
 
 const AppContent: React.FC = () => {
   const [view, setView] = useState<View>(getInitialView);
@@ -550,6 +602,10 @@ const AppContent: React.FC = () => {
   // SMART CLICK HANDLER
   const handleProductClick = useCallback((product: ProductData) => {
     if (!product?.id) return;
+
+    preloadImageVariant(product.image, 'preview', {
+      limit: product.category === 'Automotive',
+    });
 
     try {
       trackProductClick(product.id);
@@ -977,45 +1033,13 @@ const AppContent: React.FC = () => {
       </div>
 
       {/* Toast Notification when adding to cart */}
-      {cartToast && (
-        <div 
-          role="status"
-          aria-live="polite"
-          className="fixed top-20 left-1/2 z-[90] flex items-center gap-3 px-4 py-3 bg-white border-2 border-primary rounded-2xl shadow-[0_12px_40px_rgba(0,0,0,0.18)] backdrop-blur-xl animate-toastIn max-w-[92vw]"
-        >
-          <div className="w-8 h-10 rounded-lg overflow-hidden bg-surface border border-black/10 shrink-0">
-            <img
-              src={getImageUrl(cartToast.image, {
-                width: CLOUDINARY_WIDTHS.thumb,
-                limit: cartToast.category === 'Automotive',
-              })}
-              alt={cartToast.title}
-              width={32}
-              height={40}
-              decoding="async"
-              className="w-full h-full object-cover"
-            />
-          </div>
-          <div className="text-left min-w-0 pr-1">
-            <p className="text-xs font-black text-black flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-primary inline-block animate-ping" />
-              Added to bag
-            </p>
-            <p className="text-[11px] text-black/70 font-medium truncate max-w-[170px] sm:max-w-[240px]">
-              {cartToast.title} <span className="text-black font-black">({cartToast.size})</span>
-            </p>
-          </div>
-          <button
-            onClick={() => {
-              setCartToast(null);
-              handleGoToCheckout();
-            }}
-            className="shrink-0 px-3 py-1.5 rounded-xl bg-primary text-black font-black text-xs hover:brightness-110 active:scale-95 transition-all ml-1 shadow-sm"
-          >
-            View Bag →
-          </button>
-        </div>
-      )}
+      <CartToastBanner
+        cartToast={cartToast}
+        onViewBag={() => {
+          setCartToast(null);
+          handleGoToCheckout();
+        }}
+      />
 
       {/* Floating Cart Button */}
       <FloatingCartButton

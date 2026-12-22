@@ -1,5 +1,7 @@
 export const SITE_URL = 'https://www.wallifystore.in';
 
+export const MIN_ORDER_AMOUNT = 120;
+
 export const SIZES = [
   { id: 'A6', label: 'A6', dim: '10.5 x 14.8 cm', price: 19, strikePrice: 49 },
   { id: 'A5', label: 'A5', dim: '14.8 x 21 cm', price: 35, strikePrice: 79 },

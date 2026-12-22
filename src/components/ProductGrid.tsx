@@ -2,6 +2,7 @@ import React, { memo, useState, useMemo, useCallback, useEffect, useRef } from '
 import { TrendingUp, Flame } from 'lucide-react';
 import { ITEMS_PER_PAGE, SIZES } from '../data/config';
 import { OptimizedImage } from './OptimizedImage';
+import { preloadImageVariant } from '../utils/imageUrl';
 import {
   getCleanPosterName,
   getProductSlug,
@@ -73,10 +74,38 @@ const ProductCard: React.FC<{
     );
     const slug = useMemo(() => getProductSlug(product), [product]);
     const productHref = `/posters/${product.category.toLowerCase()}/${slug}`;
+    const hoverPreloadTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+    const preloadPreview = useCallback(() => {
+      preloadImageVariant(product.image, 'preview', { limit: isAutomotive });
+    }, [product.image, isAutomotive]);
+
+    const handleMouseEnter = useCallback(() => {
+      if (hoverPreloadTimerRef.current) clearTimeout(hoverPreloadTimerRef.current);
+      hoverPreloadTimerRef.current = setTimeout(preloadPreview, 50);
+    }, [preloadPreview]);
+
+    const handleMouseLeave = useCallback(() => {
+      if (hoverPreloadTimerRef.current) {
+        clearTimeout(hoverPreloadTimerRef.current);
+        hoverPreloadTimerRef.current = null;
+      }
+    }, []);
+
+    useEffect(() => {
+      return () => {
+        if (hoverPreloadTimerRef.current) clearTimeout(hoverPreloadTimerRef.current);
+      };
+    }, []);
 
     return (
       <a
         href={productHref}
+        onPointerDown={preloadPreview}
+        onTouchStart={preloadPreview}
+        onFocus={preloadPreview}
+        onMouseEnter={handleMouseEnter}
+        onMouseLeave={handleMouseLeave}
         onClick={(e) => {
           e.preventDefault();
           onSelect(product);

@@ -1,31 +1,8 @@
 import React, { createContext, useContext, useState, useEffect, useMemo, useCallback } from 'react';
 import { SIZES, getEligibleFreeItems, getFramePrice } from '../data/config';
-import { getSaleDiscount } from '../utils/sale';
+import { computeCartTotals, type CartItem, type CartTotals } from '../utils/cartTotals';
 
-export interface CartItem {
-  variantId: string;
-  productId: string;
-  title: string;
-  image: string;
-  category: string;
-  size: string;
-  sizeId: string;
-  price: number;
-  quantity: number;
-  isFreeGift: boolean;
-  withFrame: boolean;
-  framePrice: number;
-}
-
-export interface CartTotals {
-  totalPaidItems: number;
-  subtotal: number;
-  saleDiscount: number;      // amount saved via anniversary sale (0 when not active)
-  freeGiftCount: number;
-  eligibleFreeGifts: number;
-  totalItems: number;
-  finalTotal: number;        // subtotal − saleDiscount
-}
+export type { CartItem, CartTotals };
 
 interface CartContextType {
   cart: CartItem[];
@@ -61,31 +38,6 @@ function loadCart(): CartItem[] {
   } catch {
     return [];
   }
-}
-
-function computeTotals(cart: CartItem[]): CartTotals {
-  const paidItems = cart.filter((item) => !item.isFreeGift);
-  const freeItems = cart.filter((item) => item.isFreeGift);
-
-  const totalPaidItems = paidItems.reduce((sum, item) => sum + item.quantity, 0);
-  const subtotal = paidItems.reduce(
-    (sum, item) => sum + (item.price + (item.withFrame ? item.framePrice : 0)) * item.quantity,
-    0
-  );
-  const freeGiftCount = freeItems.reduce((sum, item) => sum + item.quantity, 0);
-  const eligibleFreeGifts = getEligibleFreeItems(totalPaidItems);
-
-  const saleDiscount = getSaleDiscount(subtotal);
-
-  return {
-    totalPaidItems,
-    subtotal,
-    saleDiscount,
-    freeGiftCount,
-    eligibleFreeGifts,
-    totalItems: totalPaidItems + freeGiftCount,
-    finalTotal: subtotal - saleDiscount,
-  };
 }
 
 export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
@@ -205,7 +157,7 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
     setCart((prev) => prev.filter((item) => item.variantId !== variantId));
   }, []);
 
-  const totals = useMemo(() => computeTotals(cart), [cart]);
+  const totals = useMemo(() => computeCartTotals(cart), [cart]);
 
   const freeSlots = useMemo(() => {
     return Math.max(0, totals.eligibleFreeGifts - totals.freeGiftCount);
