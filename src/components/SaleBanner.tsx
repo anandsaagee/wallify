@@ -3,13 +3,34 @@ import { createPortal } from 'react-dom';
 import { isSaleActive, SALE } from '../utils/sale';
 import anniversaryImg from '../assets/anniversary-sale.jpg';
 
+const SESSION_KEY = 'wallify_sale_modal_seen_v1';
+
+function hasSeenSalePopup(): boolean {
+  try {
+    return typeof sessionStorage !== 'undefined' && sessionStorage.getItem(SESSION_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function markSalePopupSeen(): void {
+  try {
+    if (typeof sessionStorage !== 'undefined') {
+      sessionStorage.setItem(SESSION_KEY, '1');
+    }
+  } catch {
+    // ignore storage errors in restricted contexts
+  }
+}
+
 export const SaleBanner: React.FC<{ onShopNow?: () => void }> = ({ onShopNow }) => {
   const [mounted, setMounted] = useState(false);
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    if (!isSaleActive()) return;
+    if (!isSaleActive() || hasSeenSalePopup()) return;
     const t = setTimeout(() => {
+      markSalePopupSeen();
       setMounted(true);
       requestAnimationFrame(() => requestAnimationFrame(() => setVisible(true)));
     }, 800);
@@ -17,6 +38,7 @@ export const SaleBanner: React.FC<{ onShopNow?: () => void }> = ({ onShopNow }) 
   }, []);
 
   const dismiss = () => {
+    markSalePopupSeen();
     setVisible(false);
     setTimeout(() => setMounted(false), 350);
   };
@@ -75,10 +97,17 @@ export const SaleBanner: React.FC<{ onShopNow?: () => void }> = ({ onShopNow }) 
         }}
         onClick={dismiss}
       >
-        {/* Modal card */}
+        {/* Modal card (25% smaller than 320px -> 240px) */}
         <div
           className={visible ? 'sale-in' : 'sale-out'}
-          style={{ width: '100%', maxWidth: 320, borderRadius: 20, overflow: 'hidden', boxShadow: '0 24px 64px rgba(0,0,0,0.5)' }}
+          style={{
+            position: 'relative',
+            width: '100%',
+            maxWidth: 240,
+            borderRadius: 15,
+            overflow: 'hidden',
+            boxShadow: '0 18px 48px rgba(0,0,0,0.5)',
+          }}
           onClick={e => e.stopPropagation()}
         >
           {/* Close btn */}
@@ -87,15 +116,15 @@ export const SaleBanner: React.FC<{ onShopNow?: () => void }> = ({ onShopNow }) 
             onClick={dismiss}
             style={{
               position: 'absolute',
-              top: 10, right: 10,
+              top: 8, right: 8,
               zIndex: 10,
-              width: 28, height: 28,
+              width: 22, height: 22,
               borderRadius: '50%',
               background: 'rgba(0,0,0,0.52)',
               border: '1.5px solid rgba(255,255,255,0.28)',
               color: '#fff',
               fontWeight: 900,
-              fontSize: 11,
+              fontSize: 10,
               cursor: 'pointer',
               display: 'flex', alignItems: 'center', justifyContent: 'center',
             }}
@@ -111,64 +140,64 @@ export const SaleBanner: React.FC<{ onShopNow?: () => void }> = ({ onShopNow }) 
           />
 
           {/* ── Dark details panel ── */}
-          <div style={{ background: 'linear-gradient(160deg,#1b0303,#280505)', padding: '14px 16px 16px' }}>
+          <div style={{ background: 'linear-gradient(160deg,#1b0303,#280505)', padding: '10px 12px 12px' }}>
 
             <p style={{ textAlign: 'center', margin: '0 0 2px' }}>
-              <span className="shimmer-gold" style={{ fontWeight: 900, fontSize: 13 }}>
+              <span className="shimmer-gold" style={{ fontWeight: 900, fontSize: 11 }}>
                 Exclusive Anniversary Offers
               </span>
             </p>
-            <p style={{ textAlign: 'center', color: 'rgba(255,255,255,0.4)', fontSize: 9, fontWeight: 600, letterSpacing: '0.08em', textTransform: 'uppercase', margin: '0 0 12px' }}>
-              Original prices unchanged · Auto-applied at checkout
+            <p style={{ textAlign: 'center', color: 'rgba(255,255,255,0.45)', fontSize: 8, fontWeight: 600, letterSpacing: '0.06em', textTransform: 'uppercase', margin: '0 0 9px' }}>
+              Original prices unchanged · Auto-applied
             </p>
 
             {/* 10% off row */}
             <div style={{
-              display: 'flex', alignItems: 'center', gap: 10,
+              display: 'flex', alignItems: 'center', gap: 7,
               background: 'rgba(255,255,255,0.07)', border: '1px solid rgba(255,255,255,0.1)',
-              borderRadius: 12, padding: '10px 12px', marginBottom: 8,
+              borderRadius: 9, padding: '7px 9px', marginBottom: 6,
             }}>
               <div style={{
-                flexShrink: 0, width: 36, height: 36, borderRadius: 10,
+                flexShrink: 0, width: 27, height: 27, borderRadius: 8,
                 background: 'linear-gradient(135deg,#b91c1c,#dc2626)',
-                boxShadow: '0 4px 10px rgba(185,28,28,0.5)',
+                boxShadow: '0 3px 8px rgba(185,28,28,0.5)',
                 display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
               }}>
-                <span style={{ color: '#fff', fontWeight: 900, fontSize: 13, lineHeight: 1 }}>{SALE.discountPct}%</span>
-                <span style={{ color: 'rgba(255,255,255,0.8)', fontWeight: 900, fontSize: 7, textTransform: 'uppercase', letterSpacing: '0.1em' }}>OFF</span>
+                <span style={{ color: '#fff', fontWeight: 900, fontSize: 10, lineHeight: 1 }}>{SALE.discountPct}%</span>
+                <span style={{ color: 'rgba(255,255,255,0.8)', fontWeight: 900, fontSize: 6, textTransform: 'uppercase', letterSpacing: '0.08em' }}>OFF</span>
               </div>
               <div style={{ flex: 1, minWidth: 0 }}>
-                <p style={{ color: '#fff', fontWeight: 900, fontSize: 11, margin: 0, lineHeight: 1.3 }}>10% Off on All Posters</p>
-                <p style={{ color: 'rgba(255,255,255,0.4)', fontSize: 9, fontWeight: 500, margin: '2px 0 0' }}>No coupon · Applied at checkout</p>
+                <p style={{ color: '#fff', fontWeight: 900, fontSize: 9.5, margin: 0, lineHeight: 1.25 }}>10% Off on All Posters</p>
+                <p style={{ color: 'rgba(255,255,255,0.45)', fontSize: 7.5, fontWeight: 500, margin: '1px 0 0' }}>No coupon · Applied at checkout</p>
               </div>
               <span style={{
-                flexShrink: 0, fontWeight: 900, fontSize: 9, color: '#4ade80',
+                flexShrink: 0, fontWeight: 900, fontSize: 7.5, color: '#4ade80',
                 background: 'rgba(74,222,128,0.14)', border: '1px solid rgba(74,222,128,0.28)',
-                borderRadius: 6, padding: '3px 6px',
+                borderRadius: 5, padding: '2px 5px',
               }}>AUTO</span>
             </div>
 
             {/* Free delivery row */}
             <div style={{
-              display: 'flex', alignItems: 'center', gap: 10,
+              display: 'flex', alignItems: 'center', gap: 7,
               background: 'rgba(255,255,255,0.07)', border: '1px solid rgba(255,255,255,0.1)',
-              borderRadius: 12, padding: '10px 12px', marginBottom: 12,
+              borderRadius: 9, padding: '7px 9px', marginBottom: 9,
             }}>
               <div style={{
-                flexShrink: 0, width: 36, height: 36, borderRadius: 10,
+                flexShrink: 0, width: 27, height: 27, borderRadius: 8,
                 background: 'linear-gradient(135deg,#047857,#059669)',
-                boxShadow: '0 4px 10px rgba(5,150,105,0.4)',
+                boxShadow: '0 3px 8px rgba(5,150,105,0.4)',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
-                fontSize: 16,
+                fontSize: 12,
               }}>🚚</div>
               <div style={{ flex: 1, minWidth: 0 }}>
-                <p style={{ color: '#fff', fontWeight: 900, fontSize: 11, margin: 0, lineHeight: 1.3 }}>Free Delivery on All Orders</p>
-                <p style={{ color: 'rgba(255,255,255,0.4)', fontSize: 9, fontWeight: 500, margin: '2px 0 0' }}>Anywhere in India · Zero charges</p>
+                <p style={{ color: '#fff', fontWeight: 900, fontSize: 9.5, margin: 0, lineHeight: 1.25 }}>Free Delivery on All Orders</p>
+                <p style={{ color: 'rgba(255,255,255,0.45)', fontSize: 7.5, fontWeight: 500, margin: '1px 0 0' }}>Anywhere in India · Zero charges</p>
               </div>
               <span style={{
-                flexShrink: 0, fontWeight: 900, fontSize: 9, color: '#4ade80',
+                flexShrink: 0, fontWeight: 900, fontSize: 7.5, color: '#4ade80',
                 background: 'rgba(74,222,128,0.14)', border: '1px solid rgba(74,222,128,0.28)',
-                borderRadius: 6, padding: '3px 6px',
+                borderRadius: 5, padding: '2px 5px',
               }}>FREE</span>
             </div>
 
@@ -177,11 +206,11 @@ export const SaleBanner: React.FC<{ onShopNow?: () => void }> = ({ onShopNow }) 
               className="cta-pulse"
               onClick={handleShopNow}
               style={{
-                width: '100%', padding: '12px 0',
-                borderRadius: 12, border: '1px solid rgba(255,255,255,0.12)',
+                width: '100%', padding: '9px 0',
+                borderRadius: 9, border: '1px solid rgba(255,255,255,0.12)',
                 background: 'linear-gradient(135deg,#b91c1c 0%,#dc2626 60%,#be123c 100%)',
-                color: '#fff', fontWeight: 900, fontSize: 11,
-                textTransform: 'uppercase', letterSpacing: '0.12em',
+                color: '#fff', fontWeight: 900, fontSize: 9.5,
+                textTransform: 'uppercase', letterSpacing: '0.1em',
                 cursor: 'pointer',
               }}
             >

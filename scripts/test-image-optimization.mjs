@@ -281,3 +281,10 @@ test('main All feed randomizes per visit and caps strictly at 10 rows while cate
     'App must cap only the main All feed to MAIN_FEED_ROWS (10 rows)'
   );
 });
+
+test('SaleBanner popup shows once per session (not on every refresh) and is 25% smaller', () => {
+  const saleSrc = fs.readFileSync(path.join(ROOT, 'src/components/SaleBanner.tsx'), 'utf8');
+  assert.ok(saleSrc.includes('sessionStorage'), 'SaleBanner must persist shown state in sessionStorage');
+  assert.ok(saleSrc.includes('hasSeenSalePopup'), 'SaleBanner must skip showing again on refresh');
+  assert.ok(saleSrc.includes('maxWidth: 240'), 'SaleBanner modal must be scaled down 25% (320 -> 240)');
+});
