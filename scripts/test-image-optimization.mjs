@@ -18,6 +18,8 @@ const {
   getThumbnailUrl,
   getPreviewUrl,
   getHeroUrl,
+  isImageLoaded,
+  markImageLoaded,
 } = loadTsModule(path.join(ROOT, 'src/utils/imageUrl.ts'));
 
 const { buildProductPageJsonLd } = loadTsModule(path.join(ROOT, 'src/utils/productSchema.ts'));
@@ -165,4 +167,49 @@ test('simplified Hero removes randomized Cloudinary mosaic while Header & App en
   const catIdx = appSrc.indexOf('<FeaturedCategories');
   const revIdx = appSrc.indexOf('<ReviewCarousel');
   assert.ok(catIdx !== -1 && revIdx !== -1 && catIdx < revIdx, 'Categories must render before Reviews');
+
+  const featCatSrc = fs.readFileSync(path.join(ROOT, 'src/components/FeaturedCategories.tsx'), 'utf8');
+  assert.ok(!featCatSrc.includes('Math.random'), 'FeaturedCategories must use deterministic fixed posters');
+  assert.ok(featCatSrc.includes('FIXED_CATEGORY_THUMBNAILS'), 'FeaturedCategories must define fixed category thumbnails');
+
+  const filterSrc = fs.readFileSync(path.join(ROOT, 'src/hooks/useProductFilters.ts'), 'utf8');
+  assert.ok(!filterSrc.includes('Math.random'), 'useProductFilters must not randomize category posters');
+});
+
+test('image memory cache tracks loaded deterministic Cloudinary URLs without query string busting', () => {
+  const sampleUrl = getImageUrl('/assets/anime/anime-001.webp', { width: CLOUDINARY_WIDTHS.listing });
+  assert.ok(!sampleUrl.includes('?'), 'Cloudinary URL must never append query string cache-busters');
+  assert.equal(isImageLoaded(sampleUrl), false);
+  markImageLoaded(sampleUrl);
+  assert.equal(isImageLoaded(sampleUrl), true);
+
+  const imageUrlSrc = fs.readFileSync(path.join(ROOT, 'src/utils/imageUrl.ts'), 'utf8');
+  assert.ok(!imageUrlSrc.includes('Math.random'), 'imageUrl.ts must never use random URL parameters');
+
+  const optImgSrc = fs.readFileSync(path.join(ROOT, 'src/components/OptimizedImage.tsx'), 'utf8');
+  assert.ok(optImgSrc.includes('isImageLoaded'), 'OptimizedImage must initialize from session loaded-image cache');
+  assert.ok(optImgSrc.includes('markImageLoaded'), 'OptimizedImage must record loaded image URLs');
+
+  const searchBarSrc = fs.readFileSync(path.join(ROOT, 'src/components/PosterSearchBar.tsx'), 'utf8');
+  assert.ok(searchBarSrc.includes('isImageLoaded'), 'PosterSearchBar must reuse already-cached poster URLs');
+  assert.ok(searchBarSrc.includes('markImageLoaded'), 'PosterSearchBar must record loaded suggestion URLs');
+});
+
+test('state management, memoization, navigation preservation, and session consistency', () => {
+  const cartSrc = fs.readFileSync(path.join(ROOT, 'src/hooks/useCart.tsx'), 'utf8');
+  assert.ok(cartSrc.includes('const contextValue = useMemo'), 'useCart must memoize CartContext provider value');
+
+  const reviewsSrc = fs.readFileSync(path.join(ROOT, 'src/components/ReviewCarousel.tsx'), 'utf8');
+  assert.ok(reviewsSrc.includes('SESSION_REVIEWS'), 'ReviewCarousel must keep shuffled order consistent for the session');
+  assert.ok(reviewsSrc.includes('memo('), 'ReviewCarousel must be memoized');
+
+  const gridSrc = fs.readFileSync(path.join(ROOT, 'src/components/ProductGrid.tsx'), 'utf8');
+  assert.ok(!gridSrc.includes('cardClickHandlers'), 'ProductGrid must pass stable handler instead of recreating Map per batch');
+  assert.ok(gridSrc.includes('memo('), 'ProductGrid must be memoized');
+
+  const appSrc = fs.readFileSync(path.join(ROOT, 'src/App.tsx'), 'utf8');
+  assert.ok(appSrc.includes('fullCatalogRequestedRef'), 'App must guard against duplicate loadAllProducts calls');
+  assert.ok(appSrc.includes('hasVisitedStore'), 'App must keep visited storefront mounted across checkout/policy navigation');
+  assert.ok(appSrc.includes('RewardUnlockedBanner'), 'App must isolate cart totals from AppContent root');
+  assert.ok(appSrc.includes('FloatingCartButton'), 'App must isolate floating cart count from AppContent root');
 });

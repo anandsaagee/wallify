@@ -44,12 +44,11 @@ function useIntersectionObserver(
 
 const ProductCard: React.FC<{
   product: Product;
-  onClick: () => void;
+  onSelect: (product: Product) => void;
   index: number;
   prioritizeAboveFold: boolean;
 }> = memo(
-  ({ product, onClick, index, prioritizeAboveFold }) => {
-    const [loaded, setLoaded] = useState(false);
+  ({ product, onSelect, index, prioritizeAboveFold }) => {
     const [error, setError] = useState(false);
 
     const isBestSeller = useMemo(() => {
@@ -80,18 +79,15 @@ const ProductCard: React.FC<{
         href={productHref}
         onClick={(e) => {
           e.preventDefault();
-          onClick();
+          onSelect(product);
         }}
         aria-label={`View ${cleanName} ${product.category} Poster`}
         className="group cursor-pointer flex flex-col gap-1.5 active:scale-[0.97] transition-transform duration-150 will-change-transform no-underline"
         style={{ animationDelay: animDelay, contain: 'layout style paint' }}
       >
         <div className="aspect-[3/4] rounded-xl overflow-hidden bg-gray-100 border border-black/8 relative">
-          {!loaded && !error && (
-            <div className="absolute inset-0 bg-black/5 animate-pulse" aria-hidden="true" />
-          )}
           {error && (
-            <div className="absolute inset-0 flex items-center justify-center bg-gray-100">
+            <div className="absolute inset-0 z-10 flex items-center justify-center bg-gray-100">
               <span className="text-xs text-muted">Image unavailable</span>
             </div>
           )}
@@ -103,12 +99,9 @@ const ProductCard: React.FC<{
             height={400}
             priority={prioritizeAboveFold && index < 4}
             limit={isAutomotive}
-            onLoad={() => setLoaded(true)}
             onError={() => setError(true)}
             containerClassName="absolute inset-0 w-full h-full"
-            className={`transition-transform duration-500 will-change-transform group-hover:scale-110 ${
-              loaded ? 'opacity-100' : 'opacity-0'
-            }`}
+            className="transition-transform duration-500 will-change-transform group-hover:scale-110"
           />
           <div className="absolute inset-0 bg-black/0 group-hover:bg-black/5 transition-colors duration-150" />
 
@@ -157,7 +150,7 @@ interface ProductGridProps {
   prioritizeAboveFold?: boolean;
 }
 
-export const ProductGrid: React.FC<ProductGridProps> = ({
+export const ProductGrid: React.FC<ProductGridProps> = memo(({
   products,
   onProductClick,
   prioritizeAboveFold = false,
@@ -191,11 +184,6 @@ export const ProductGrid: React.FC<ProductGridProps> = ({
     observerOptions
   );
 
-  const cardClickHandlers = useMemo(
-    () => new Map(pageProducts.map((p) => [p.id, () => onProductClick(p)])),
-    [pageProducts, onProductClick]
-  );
-
   return (
     <div
       id="collection"
@@ -209,7 +197,7 @@ export const ProductGrid: React.FC<ProductGridProps> = ({
           <ProductCard
             key={product.id}
             product={product}
-            onClick={cardClickHandlers.get(product.id)!}
+            onSelect={onProductClick}
             index={index}
             prioritizeAboveFold={prioritizeAboveFold}
           />
@@ -225,4 +213,6 @@ export const ProductGrid: React.FC<ProductGridProps> = ({
       )}
     </div>
   );
-};
+});
+
+ProductGrid.displayName = 'ProductGrid';

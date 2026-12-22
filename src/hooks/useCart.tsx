@@ -211,20 +211,33 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
     return Math.max(0, totals.eligibleFreeGifts - totals.freeGiftCount);
   }, [totals.eligibleFreeGifts, totals.freeGiftCount]);
 
+  const contextValue = useMemo<CartContextType>(
+    () => ({
+      cart,
+      addToCart,
+      removeFromCart,
+      updateQuantity,
+      totals,
+      clearCart,
+      selectFreePoster,
+      removeFreePoster,
+      freeSlots,
+    }),
+    [
+      cart,
+      addToCart,
+      removeFromCart,
+      updateQuantity,
+      totals,
+      clearCart,
+      selectFreePoster,
+      removeFreePoster,
+      freeSlots,
+    ]
+  );
+
   return (
-    <CartContext.Provider
-      value={{
-        cart,
-        addToCart,
-        removeFromCart,
-        updateQuantity,
-        totals,
-        clearCart,
-        selectFreePoster,
-        removeFreePoster,
-        freeSlots,
-      }}
-    >
+    <CartContext.Provider value={contextValue}>
       {children}
     </CartContext.Provider>
   );

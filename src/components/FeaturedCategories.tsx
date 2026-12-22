@@ -1,4 +1,4 @@
-import React, { useMemo, useCallback, useRef, useState } from 'react';
+import React, { memo, useMemo, useCallback, useRef, useState } from 'react';
 import type { ProductItem } from '../data/products';
 import { ArrowRight, ChevronRight } from 'lucide-react';
 import { OptimizedImage } from './OptimizedImage';
@@ -34,26 +34,39 @@ const scrollToCollection = () => {
 // Cheapest poster price for display
 const FROM_PRICE = SIZES[0].price;
 
-export const FeaturedCategories: React.FC<FeaturedCategoriesProps> = ({ products, onSelectCategory }) => {
-  /** Build thumbnail map: category name -> random product image, cached once per category visit */
-  const thumbnailCacheRef = useRef<Record<string, string>>({});
+const FIXED_CATEGORY_THUMBNAILS: Record<string, string> = {
+  Anime: '/assets/anime/anime-001.webp',
+  Hollywood: '/assets/hollywood/hollywood-001.webp',
+  Automotive: '/assets/automotive/automotive-001.webp',
+  Mollywood: '/assets/mollywood/mollywood-001.webp',
+  Tamil: '/assets/tamil/tamil-001.webp',
+  Football: '/assets/football/football-001.webp',
+  Music: '/assets/MUSIC/MUSIC-001.webp',
+  Abstract: '/assets/abstract/abstract-001.webp',
+  Quotes: '/assets/quotes/quotes-001.webp',
+  Spiritual: '/assets/SPIRITUAL/SPIRITUAL-001.webp',
+};
+
+export const FeaturedCategories: React.FC<FeaturedCategoriesProps> = memo(({ products, onSelectCategory }) => {
+  /** Deterministic fixed thumbnail per category — never randomizes across page loads */
   const thumbnails = useMemo(() => {
-    const map: Record<string, string> = { ...thumbnailCacheRef.current };
+    const map: Record<string, string> = {};
     const allCats = [
       ...PRIMARY.map((c) => c.name),
       ...SECONDARY.map((c) => c.name),
     ];
     allCats.forEach((name) => {
-      if (map[name]) return;
-      const catProducts = products.filter(
+      if (FIXED_CATEGORY_THUMBNAILS[name]) {
+        map[name] = FIXED_CATEGORY_THUMBNAILS[name];
+        return;
+      }
+      const firstMatch = products.find(
         (p) => p.category.toLowerCase() === name.toLowerCase() && p.image
       );
-      if (catProducts.length > 0) {
-        const randomIndex = Math.floor(Math.random() * catProducts.length);
-        map[name] = catProducts[randomIndex].image;
+      if (firstMatch) {
+        map[name] = firstMatch.image;
       }
     });
-    thumbnailCacheRef.current = map;
     return map;
   }, [products]);
 
@@ -189,4 +202,6 @@ export const FeaturedCategories: React.FC<FeaturedCategoriesProps> = ({ products
       </div>
     </section>
   );
-};
+}, (prev, next) => prev.onSelectCategory === next.onSelectCategory);
+
+FeaturedCategories.displayName = 'FeaturedCategories';

@@ -1,4 +1,4 @@
-import React, { lazy, Suspense } from 'react';
+import React, { lazy, memo, Suspense } from 'react';
 import { isSaleActive, SALE } from '../utils/sale';
 import { trackMetaContact } from '../utils/metaPixel';
 
@@ -52,7 +52,7 @@ export const Hero: React.FC<{
   onShopNow: () => void;
   onExplore: () => void;
   isMainH1?: boolean;
-}> = ({ onShopNow, onExplore, isMainH1 = true }) => {
+}> = memo(({ onShopNow, onExplore, isMainH1 = true }) => {
   return (
     <section
       className="relative bg-white border-b border-black/[0.06] flex items-center justify-center"
@@ -154,4 +154,6 @@ export const Hero: React.FC<{
       </div>
     </section>
   );
-};
+});
+
+Hero.displayName = 'Hero';

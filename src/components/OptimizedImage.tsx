@@ -2,6 +2,8 @@ import React, { useState, useMemo, useRef, useEffect } from 'react';
 import { LoadingSkeleton } from './LoadingSkeleton';
 import {
   getResponsiveImageAttributes,
+  isImageLoaded,
+  markImageLoaded,
   type ImageVariant,
 } from '../utils/imageUrl';
 
@@ -32,8 +34,6 @@ export const OptimizedImage: React.FC<OptimizedImageProps> = ({
   onError: propOnError,
   ...props
 }) => {
-  const [isLoaded, setIsLoaded] = useState(false);
-  const [hasError, setHasError] = useState(false);
   const imgRef = useRef<HTMLImageElement>(null);
 
   const { src: cloudinarySrc, srcSet, defaultSizes } = useMemo(
@@ -49,10 +49,20 @@ export const OptimizedImage: React.FC<OptimizedImageProps> = ({
     [src, variant, limit, width]
   );
 
+  const [isLoaded, setIsLoaded] = useState(() => isImageLoaded(cloudinarySrc));
+  const [hasError, setHasError] = useState(false);
+
   // Reset loading state on source change and handle instant memory-cache hits
   useEffect(() => {
     setHasError(false);
-    if (imgRef.current?.complete && imgRef.current.naturalWidth > 0) {
+    if (
+      isImageLoaded(cloudinarySrc) ||
+      (imgRef.current?.complete && imgRef.current.naturalWidth > 0)
+    ) {
+      markImageLoaded(cloudinarySrc);
+      if (imgRef.current?.currentSrc) {
+        markImageLoaded(imgRef.current.currentSrc);
+      }
       setIsLoaded(true);
     } else {
       setIsLoaded(false);
@@ -85,6 +95,10 @@ export const OptimizedImage: React.FC<OptimizedImageProps> = ({
         fetchpriority={priority ? 'high' : 'auto'}
         decoding="async"
         onLoad={(e) => {
+          markImageLoaded(cloudinarySrc);
+          if (e.currentTarget.currentSrc) {
+            markImageLoaded(e.currentTarget.currentSrc);
+          }
           setIsLoaded(true);
           propOnLoad?.(e);
         }}

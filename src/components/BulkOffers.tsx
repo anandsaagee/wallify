@@ -1,8 +1,8 @@
-import React from 'react';
+import React, { memo } from 'react';
 import { BULK_OFFERS } from '../data/config';
 import { Gift } from 'lucide-react';
 
-export const BulkOffers: React.FC = () => {
+export const BulkOffers: React.FC = memo(() => {
   return (
     <div className="px-4 py-4" id="offers">
       <div className="max-w-4xl mx-auto">
@@ -34,4 +34,6 @@ export const BulkOffers: React.FC = () => {
       </div>
     </div>
   );
-};
+});
+
+BulkOffers.displayName = 'BulkOffers';

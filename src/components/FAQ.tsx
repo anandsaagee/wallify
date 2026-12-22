@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { memo, useState } from 'react';
 import { ChevronDown, HelpCircle } from 'lucide-react';
 import { FRAME_SIZES, SIZES } from '../data/config';
 
@@ -85,7 +85,7 @@ const AUTOMOTIVE_FAQS: FAQItem[] = [
   },
 ];
 
-export const FAQ: React.FC<{ category?: string }> = ({ category }) => {
+export const FAQ: React.FC<{ category?: string }> = memo(({ category }) => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
   const isAutomotive = category === 'Automotive';
   const items = isAutomotive ? AUTOMOTIVE_FAQS : FAQS;
@@ -174,4 +174,6 @@ export const FAQ: React.FC<{ category?: string }> = ({ category }) => {
       </div>
     </section>
   );
-};
+});
+
+FAQ.displayName = 'FAQ';

@@ -1,7 +1,7 @@
-import React from 'react';
+import React, { memo } from 'react';
 import { Instagram } from 'lucide-react';
 
-export const Footer: React.FC = () => {
+export const Footer: React.FC = memo(() => {
   return (
     <footer className="w-full bg-surface border-t border-black/10 mt-auto">
       <div className="container mx-auto px-4 py-10 flex flex-col items-center justify-center gap-5">
@@ -100,4 +100,6 @@ export const Footer: React.FC = () => {
       </div>
     </footer>
   );
-};
+});
+
+Footer.displayName = 'Footer';

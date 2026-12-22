@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { memo } from 'react';
 import { CATEGORIES, Category } from '../data/config';
 
 interface CategoryFilterProps {
@@ -6,7 +6,7 @@ interface CategoryFilterProps {
   onSelectCategory: (category: string) => void;
 }
 
-export const CategoryFilter: React.FC<CategoryFilterProps> = ({
+export const CategoryFilter: React.FC<CategoryFilterProps> = memo(({
   selectedCategory,
   onSelectCategory,
 }) => (
@@ -39,4 +39,6 @@ export const CategoryFilter: React.FC<CategoryFilterProps> = ({
       })}
     </div>
   </nav>
-);
+));
+
+CategoryFilter.displayName = 'CategoryFilter';

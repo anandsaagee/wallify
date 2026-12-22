@@ -222,3 +222,26 @@ export function getHeroUrl(
 ): string {
   return getImageUrl(localPath, { ...options, width: CLOUDINARY_WIDTHS.preview });
 }
+
+const MAX_LOADED_IMAGE_CACHE = 2500;
+const loadedImageUrls = new Set<string>();
+
+/**
+ * Check whether an exact image URL has already finished loading in this session.
+ * Helps skip redundant loading skeletons and reuse already-cached assets across views.
+ */
+export function isImageLoaded(url: string): boolean {
+  return Boolean(url) && loadedImageUrls.has(url);
+}
+
+/**
+ * Record an exact image URL as loaded in session memory (FIFO bounded).
+ */
+export function markImageLoaded(url: string): void {
+  if (!url) return;
+  if (loadedImageUrls.size >= MAX_LOADED_IMAGE_CACHE) {
+    const oldest = loadedImageUrls.values().next().value;
+    if (oldest !== undefined) loadedImageUrls.delete(oldest);
+  }
+  loadedImageUrls.add(url);
+}

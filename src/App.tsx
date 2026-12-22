@@ -1,4 +1,4 @@
-import React, { useState, useCallback, useEffect, useRef, useMemo, lazy, Suspense } from 'react';
+import React, { memo, useState, useCallback, useEffect, useRef, useMemo, lazy, Suspense } from 'react';
 import type { ProductItem } from './data/products';
 import {
   loadCategoryProducts,
@@ -152,14 +152,87 @@ function isUnmatchedStorePath(pathname: string, selectedProduct: ProductData | n
   return true;
 }
 
+const RewardUnlockedBanner: React.FC<{ onViewBag: () => void }> = memo(({ onViewBag }) => {
+  const { totals } = useCart();
+  if (totals.eligibleFreeGifts <= 0 || totals.freeGiftCount >= totals.eligibleFreeGifts) {
+    return null;
+  }
+
+  return (
+    <div className="px-4 mb-6 transition-all duration-300">
+      <div className="bg-primary/10 border border-primary/20 rounded-2xl p-4 flex items-center gap-4">
+        <div className="shrink-0 w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center">
+          <Gift className="w-6 h-6 text-black" />
+        </div>
+        <div className="flex-1">
+          <p className="text-sm font-black text-black uppercase tracking-tight">
+            Reward Unlocked!
+          </p>
+          <p className="text-xs text-black/70 font-medium mt-0.5">
+            You have {totals.eligibleFreeGifts} free mystery poster{totals.eligibleFreeGifts > 1 ? 's' : ''} unlocked!{' '}
+            <button
+              onClick={onViewBag}
+              className="text-black font-black underline decoration-primary decoration-2 ml-1 hover:opacity-80"
+            >
+              View in bag →
+            </button>
+          </p>
+        </div>
+      </div>
+    </div>
+  );
+});
+
+RewardUnlockedBanner.displayName = 'RewardUnlockedBanner';
+
+const FloatingCartButton: React.FC<{
+  visible: boolean;
+  cartBouncing: boolean;
+  onOpenCheckout: () => void;
+}> = memo(({ visible, cartBouncing, onOpenCheckout }) => {
+  const { totals } = useCart();
+  if (!visible || totals.totalPaidItems <= 0) {
+    return null;
+  }
+
+  return (
+    <button
+      onClick={onOpenCheckout}
+      className={`fixed right-5 md:right-10 z-40 flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 bg-primary text-black rounded-full shadow-[0_4px_25px_rgba(255,255,255,0.25)] hover:shadow-[0_4px_30px_rgba(255,255,255,0.4)] transition-all duration-300 ${
+        cartBouncing ? 'scale-125 shadow-[0_0_35px_rgba(250,203,21,0.8)] ring-4 ring-primary/40' : 'scale-100'
+      }`}
+      style={{ bottom: 'max(24px, calc(env(safe-area-inset-bottom) + 16px))' }}
+      aria-label="View Cart"
+    >
+      <div className="relative">
+        <ShoppingBag className="w-6 h-6 sm:w-7 sm:h-7" />
+        <span
+          key={totals.totalPaidItems}
+          className="absolute -top-2 -right-2 bg-black text-primary text-[10px] font-black w-5 h-5 rounded-full flex items-center justify-center border border-primary/20 animate-[pulse_0.4s_ease-out]"
+        >
+          {totals.totalPaidItems}
+        </span>
+      </div>
+    </button>
+  );
+});
+
+FloatingCartButton.displayName = 'FloatingCartButton';
+
 const AppContent: React.FC = () => {
   const [view, setView] = useState<View>(getInitialView);
-  const { totals } = useCart();
+  const [hasVisitedStore, setHasVisitedStore] = useState<boolean>(() => getInitialView() === 'store');
+  const viewRef = useRef<View>(view);
+  viewRef.current = view;
+  const storeScrollYRef = useRef<number>(0);
 
   const [catalog, setCatalog] = useState<ProductItem[]>(
     () => getCachedCategoryProducts(initialCatalogScope === 'all' ? 'All' : initialCatalogScope) || []
   );
+  const catalogRef = useRef<ProductItem[]>(catalog);
+  catalogRef.current = catalog;
   const [catalogReady, setCatalogReady] = useState<boolean>(() => catalog.length > 0);
+  const fullCatalogRequestedRef = useRef<boolean>(initialCatalogScope === 'all');
 
   const {
     selectedCategory,
@@ -199,7 +272,7 @@ const AppContent: React.FC = () => {
     let active = true;
     initialCatalogPromise.then((items) => {
       if (!active) return;
-      setCatalog(items);
+      setCatalog((prev) => (prev === items ? prev : items));
       setCatalogReady(true);
       if (typeof window !== 'undefined' && window.location.pathname.toLowerCase().startsWith('/posters/')) {
         const prod = resolveProductFromPath(items, window.location.pathname);
@@ -212,10 +285,18 @@ const AppContent: React.FC = () => {
     };
   }, []);
 
-  // Ensure full catalog is fetched when browsing All, searching globally, or switching categories
+  // Ensure full catalog is fetched at most once when browsing All, searching globally, or switching categories
   const ensureFullCatalog = useCallback(() => {
-    if (hasAllProductsLoaded()) return;
-    loadAllProducts().then((all) => setCatalog(all));
+    if (hasAllProductsLoaded() || fullCatalogRequestedRef.current) return;
+    fullCatalogRequestedRef.current = true;
+    loadAllProducts()
+      .then((all) => {
+        setCatalog((prev) => (prev === all ? prev : all));
+        setCatalogReady(true);
+      })
+      .catch(() => {
+        fullCatalogRequestedRef.current = false;
+      });
   }, []);
 
   useEffect(() => {
@@ -228,11 +309,16 @@ const AppContent: React.FC = () => {
       loadCategoryProducts(slug).then((items) => {
         setCatalog((prev) => {
           const seen = new Set(prev.map((p) => p.id));
+          let added = false;
           const merged = [...prev];
           for (const item of items) {
-            if (!seen.has(item.id)) merged.push(item);
+            if (!seen.has(item.id)) {
+              seen.add(item.id);
+              merged.push(item);
+              added = true;
+            }
           }
-          return merged;
+          return added ? merged : prev;
         });
       });
     }
@@ -393,25 +479,42 @@ const AppContent: React.FC = () => {
     }
   }, [catalogReady, selectedProduct, view, selectedCategory, automotiveSubcollection, notFoundPath]);
 
+  const transitionView = useCallback((nextView: View, scrollToTopOnSameView: boolean) => {
+    const prevView = viewRef.current;
+    if (prevView === 'store' && nextView !== 'store') {
+      storeScrollYRef.current = window.scrollY;
+    }
+    if (nextView === 'store') {
+      setHasVisitedStore(true);
+    }
+    setView(nextView);
+    if (nextView === 'store' && prevView !== 'store') {
+      const savedScrollY = storeScrollYRef.current;
+      requestAnimationFrame(() => window.scrollTo({ top: savedScrollY, behavior: 'instant' }));
+    } else if (nextView !== 'store' || scrollToTopOnSameView) {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+  }, []);
+
   // Sync view and modal state with browser back/forward buttons
   useEffect(() => {
     const handlePopState = () => {
       const path = window.location.pathname.toLowerCase();
       if (isPolicyPath(path)) {
-        setView('content-policy');
+        transitionView('content-policy', false);
         setSelectedProduct(null);
         setNotFoundPath(null);
         return;
       }
       if (path === '/checkout' || path === '/checkout/') {
-        setView('checkout');
+        transitionView('checkout', false);
         setSelectedProduct(null);
         setNotFoundPath(null);
         return;
       }
       if (path.startsWith('/posters/')) {
-        setView('store');
-        const prod = resolveProductFromPath(catalog, window.location.pathname);
+        transitionView('store', false);
+        const prod = resolveProductFromPath(catalogRef.current, window.location.pathname);
         if (prod) {
           setSelectedProduct(prod);
           setSelectedProductSizeId(getInitialSizeFromSearch(window.location.search));
@@ -432,7 +535,7 @@ const AppContent: React.FC = () => {
         }
         return;
       }
-      setView('store');
+      transitionView('store', false);
       setSelectedProduct(null);
       if (path === '/' || path === '' || isValidCategoryRoutePath(path)) {
         setNotFoundPath(null);
@@ -442,7 +545,7 @@ const AppContent: React.FC = () => {
     };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
-  }, [catalog]);
+  }, [transitionView]);
 
   // SMART CLICK HANDLER
   const handleProductClick = useCallback((product: ProductData) => {
@@ -472,18 +575,28 @@ const AppContent: React.FC = () => {
     }
   }, []);
 
-  const handleSetView = useCallback((nextView: View) => {
-    setSelectedProduct(null);
-    setNotFoundPath(null);
-    setView(nextView);
-    const pathMap: Record<View, string> = {
-      store: '/',
-      checkout: '/checkout',
-      'content-policy': '/content-policy',
-    };
-    window.history.pushState({}, '', pathMap[nextView]);
-    window.scrollTo({ top: 0, behavior: 'instant' });
-  }, []);
+  const handleSetView = useCallback(
+    (nextView: View) => {
+      setSelectedProduct(null);
+      setNotFoundPath(null);
+      const pathMap: Record<View, string> = {
+        store: '/',
+        checkout: '/checkout',
+        'content-policy': '/content-policy',
+      };
+      window.history.pushState({}, '', pathMap[nextView]);
+      transitionView(nextView, true);
+    },
+    [transitionView]
+  );
+
+  const handleGoToCheckout = useCallback(() => {
+    handleSetView('checkout');
+  }, [handleSetView]);
+
+  const handleGoToStore = useCallback(() => {
+    handleSetView('store');
+  }, [handleSetView]);
 
   const handleSelectCategory = useCallback(
     (category: string, subcollectionId?: string) => {
@@ -497,8 +610,6 @@ const AppContent: React.FC = () => {
     setNotFoundPath(null);
     handleClearFilters();
   }, [handleClearFilters]);
-
-  const showFreeGiftBanner = totals.eligibleFreeGifts > 0 && totals.freeGiftCount < totals.eligibleFreeGifts;
 
   // Dynamic SEO configuration based on active category & Automotive sub-collection
   const activeCategorySeo = CATEGORY_SEO[selectedCategory] || CATEGORY_SEO['All'];
@@ -685,14 +796,14 @@ const AppContent: React.FC = () => {
         {view === 'checkout' && (
           <div>
             <Suspense fallback={<div className="py-24 text-center text-xs font-semibold text-black/50">Loading checkout...</div>}>
-              <Checkout onBack={() => handleSetView('store')} />
+              <Checkout onBack={handleGoToStore} />
             </Suspense>
           </div>
         )}
 
-        {/* STORE */}
-        {view === 'store' && (
-          <div>
+        {/* STORE — kept mounted after first visit to preserve loaded images & pagination */}
+        {hasVisitedStore && (
+          <div className={view === 'store' ? 'block' : 'hidden'} aria-hidden={view !== 'store'}>
             {!isAutomotiveView ? (
               <Suspense fallback={<div className="min-h-[260px] bg-white" />}>
                 <Hero 
@@ -752,29 +863,7 @@ const AppContent: React.FC = () => {
             )}
 
             {/* Inline Reward Banner */}
-            {showFreeGiftBanner && (
-              <div className="px-4 mb-6 transition-all duration-300">
-                <div className="bg-primary/10 border border-primary/20 rounded-2xl p-4 flex items-center gap-4">
-                  <div className="shrink-0 w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center">
-                    <Gift className="w-6 h-6 text-black" />
-                  </div>
-                  <div className="flex-1">
-                    <p className="text-sm font-black text-black uppercase tracking-tight">
-                      Reward Unlocked!
-                    </p>
-                    <p className="text-xs text-black/70 font-medium mt-0.5">
-                      You have {totals.eligibleFreeGifts} free mystery poster{totals.eligibleFreeGifts > 1 ? 's' : ''} unlocked!{' '}
-                      <button
-                        onClick={() => handleSetView('checkout')}
-                        className="text-black font-black underline decoration-primary decoration-2 ml-1 hover:opacity-80"
-                      >
-                        View in bag →
-                      </button>
-                    </p>
-                  </div>
-                </div>
-              </div>
-            )}
+            <RewardUnlockedBanner onViewBag={handleGoToCheckout} />
 
               <main className="pb-24">
 
@@ -919,7 +1008,7 @@ const AppContent: React.FC = () => {
           <button
             onClick={() => {
               setCartToast(null);
-              handleSetView('checkout');
+              handleGoToCheckout();
             }}
             className="shrink-0 px-3 py-1.5 rounded-xl bg-primary text-black font-black text-xs hover:brightness-110 active:scale-95 transition-all ml-1 shadow-sm"
           >
@@ -929,26 +1018,11 @@ const AppContent: React.FC = () => {
       )}
 
       {/* Floating Cart Button */}
-      {view === 'store' && totals.totalPaidItems > 0 && (
-        <button
-          onClick={() => handleSetView('checkout')}
-          className={`fixed right-5 md:right-10 z-40 flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 bg-primary text-black rounded-full shadow-[0_4px_25px_rgba(255,255,255,0.25)] hover:shadow-[0_4px_30px_rgba(255,255,255,0.4)] transition-all duration-300 ${
-            cartBouncing ? 'scale-125 shadow-[0_0_35px_rgba(250,203,21,0.8)] ring-4 ring-primary/40' : 'scale-100'
-          }`}
-          style={{ bottom: 'max(24px, calc(env(safe-area-inset-bottom) + 16px))' }}
-          aria-label="View Cart"
-        >
-          <div className="relative">
-            <ShoppingBag className="w-6 h-6 sm:w-7 sm:h-7" />
-            <span 
-              key={totals.totalPaidItems}
-              className="absolute -top-2 -right-2 bg-black text-primary text-[10px] font-black w-5 h-5 rounded-full flex items-center justify-center border border-primary/20 animate-[pulse_0.4s_ease-out]"
-            >
-              {totals.totalPaidItems}
-            </span>
-          </div>
-        </button>
-      )}
+      <FloatingCartButton
+        visible={view === 'store'}
+        cartBouncing={cartBouncing}
+        onOpenCheckout={handleGoToCheckout}
+      />
 
       <BottomSheet isOpen={!!selectedProduct} onClose={handleCloseProduct}>
         {selectedProduct && (

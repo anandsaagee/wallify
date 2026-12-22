@@ -1,40 +1,56 @@
-import React, { useState, useRef, useEffect, useCallback } from 'react';
+import React, { memo, useState, useRef, useEffect, useCallback } from 'react';
 import { Search, X } from 'lucide-react';
-import { getImageUrl, CLOUDINARY_WIDTHS } from '../utils/imageUrl';
+import { getImageUrl, isImageLoaded, markImageLoaded, CLOUDINARY_WIDTHS } from '../utils/imageUrl';
 import { FALLBACK_IMAGE } from '../data/config';
 import type { SearchSuggestion } from '../utils/productSearch';
 
-const SuggestionThumbnail: React.FC<{ src: string; alt?: string }> = ({ src, alt = '' }) => {
-  const [imgSrc, setImgSrc] = useState(() => getImageUrl(src, { width: CLOUDINARY_WIDTHS.micro }));
-  const [loaded, setLoaded] = useState(false);
+function resolveSuggestionImageUrl(src: string, isAutomotive: boolean): string {
+  const thumbUrl = getImageUrl(src, { width: CLOUDINARY_WIDTHS.thumb, limit: isAutomotive });
+  if (isImageLoaded(thumbUrl)) return thumbUrl;
+  const listingUrl = getImageUrl(src, { width: CLOUDINARY_WIDTHS.listing, limit: isAutomotive });
+  if (isImageLoaded(listingUrl)) return listingUrl;
+  return getImageUrl(src, { width: CLOUDINARY_WIDTHS.micro, limit: isAutomotive });
+}
 
-  useEffect(() => {
-    setImgSrc(getImageUrl(src, { width: CLOUDINARY_WIDTHS.micro }));
-    setLoaded(false);
-  }, [src]);
+const SuggestionThumbnail: React.FC<{ src: string; isAutomotive: boolean; alt?: string }> = memo(
+  ({ src, isAutomotive, alt = '' }) => {
+    const [imgSrc, setImgSrc] = useState(() => resolveSuggestionImageUrl(src, isAutomotive));
+    const [loaded, setLoaded] = useState(() => isImageLoaded(imgSrc));
 
-  return (
-    <div className="w-10 shrink-0 aspect-[3/4] rounded-lg overflow-hidden bg-black/5 border border-black/[0.06] relative">
-      {!loaded && <div className="absolute inset-0 bg-black/[0.06] animate-pulse" aria-hidden="true" />}
-      <img
-        src={imgSrc}
-        alt={alt}
-        width={40}
-        height={53}
-        loading="eager"
-        decoding="async"
-        onLoad={() => setLoaded(true)}
-        onError={() => {
-          if (imgSrc !== FALLBACK_IMAGE) {
-            setImgSrc(FALLBACK_IMAGE);
-          }
-          setLoaded(true);
-        }}
-        className={`w-full h-full object-cover transition-opacity duration-150 ${loaded ? 'opacity-100' : 'opacity-0'}`}
-      />
-    </div>
-  );
-};
+    useEffect(() => {
+      const nextUrl = resolveSuggestionImageUrl(src, isAutomotive);
+      setImgSrc(nextUrl);
+      setLoaded(isImageLoaded(nextUrl));
+    }, [src, isAutomotive]);
+
+    return (
+      <div className="w-10 shrink-0 aspect-[3/4] rounded-lg overflow-hidden bg-black/5 border border-black/[0.06] relative">
+        {!loaded && <div className="absolute inset-0 bg-black/[0.06] animate-pulse" aria-hidden="true" />}
+        <img
+          src={imgSrc}
+          alt={alt}
+          width={40}
+          height={53}
+          loading="eager"
+          decoding="async"
+          onLoad={(e) => {
+            markImageLoaded(e.currentTarget.currentSrc || imgSrc);
+            setLoaded(true);
+          }}
+          onError={() => {
+            if (imgSrc !== FALLBACK_IMAGE) {
+              setImgSrc(FALLBACK_IMAGE);
+            }
+            setLoaded(true);
+          }}
+          className={`w-full h-full object-cover transition-opacity duration-150 ${loaded ? 'opacity-100' : 'opacity-0'}`}
+        />
+      </div>
+    );
+  }
+);
+
+SuggestionThumbnail.displayName = 'SuggestionThumbnail';
 
 export interface PosterSearchBarProps {
   searchQuery: string;
@@ -50,7 +66,7 @@ export interface PosterSearchBarProps {
   className?: string;
 }
 
-export const PosterSearchBar: React.FC<PosterSearchBarProps> = ({
+export const PosterSearchBar: React.FC<PosterSearchBarProps> = memo(({
   searchQuery,
   onSearchChange,
   onClearSearch,
@@ -193,7 +209,11 @@ export const PosterSearchBar: React.FC<PosterSearchBarProps> = ({
                     : 'hover:bg-black/[0.04] text-black/85'
                 }`}
               >
-                <SuggestionThumbnail key={s.product.id} src={s.product.image} />
+                <SuggestionThumbnail
+                  key={s.product.id}
+                  src={s.product.image}
+                  isAutomotive={s.product.category === 'Automotive'}
+                />
                 <div className="min-w-0 flex-1">
                   <p className="text-sm font-semibold truncate leading-tight">{s.displayTitle}</p>
                   <p className="text-[11px] text-black/50 font-medium truncate">
@@ -218,4 +238,6 @@ export const PosterSearchBar: React.FC<PosterSearchBarProps> = ({
       </div>
     </div>
   );
-};
+});
+
+PosterSearchBar.displayName = 'PosterSearchBar';

@@ -1,4 +1,4 @@
-import React, { useMemo } from 'react';
+import React, { memo } from 'react';
 
 // ── All reviews pool — 25 reviews, ~4/10 are user_XXXXX ──────────────────────
 const ALL_REVIEWS = [
@@ -32,7 +32,7 @@ const ALL_REVIEWS = [
   { name: 'user_39271', platform: 'insta',    rating: 5, comment: 'No blurry edges, colours pop exactly like the preview. Impressed.' },
 ];
 
-// Seeded shuffle — different order every page load
+// Shuffle once per browser session so review order stays consistent across navigation
 function shuffleOnce<T>(arr: T[]): T[] {
   const seed = Math.floor(Date.now() / 1000);
   const a = [...arr];
@@ -44,6 +44,8 @@ function shuffleOnce<T>(arr: T[]): T[] {
   }
   return a;
 }
+
+const SESSION_REVIEWS = shuffleOnce(ALL_REVIEWS);
 
 // ── SVG icons ─────────────────────────────────────────────────────────────────
 const StarIcon: React.FC<{ filled: boolean }> = ({ filled }) => (
@@ -67,8 +69,8 @@ const InstaIcon = () => (
 );
 
 // ── Component ─────────────────────────────────────────────────────────────────
-export const ReviewCarousel: React.FC = () => {
-  const shuffled = useMemo(() => shuffleOnce(ALL_REVIEWS), []);
+export const ReviewCarousel: React.FC = memo(() => {
+  const shuffled = SESSION_REVIEWS;
 
   return (
     <section className="pt-5 pb-6 px-0" aria-label="Customer reviews">
@@ -130,4 +132,6 @@ export const ReviewCarousel: React.FC = () => {
       </div>
     </section>
   );
-};
+});
+
+ReviewCarousel.displayName = 'ReviewCarousel';

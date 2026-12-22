@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { memo, useState, useEffect } from 'react';
 import { ShoppingBag, Instagram } from 'lucide-react';
 import { useCart } from '../hooks/useCart';
 import { trackMetaContact } from '../utils/metaPixel';
@@ -9,7 +9,7 @@ interface HeaderProps {
   setView: (view: View) => void;
 }
 
-export const Header: React.FC<HeaderProps> = ({ setView }) => {
+export const Header: React.FC<HeaderProps> = memo(({ setView }) => {
   const [scrolled, setScrolled] = useState(false);
   const { totals } = useCart();
 
@@ -120,4 +120,6 @@ export const Header: React.FC<HeaderProps> = ({ setView }) => {
       </div>
     </header>
   );
-};
+});
+
+Header.displayName = 'Header';
