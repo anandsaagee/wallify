@@ -6,12 +6,9 @@
  * automatic format (f_auto) and quality (q_auto) optimization.
  */
 
-const CLOUDINARY_CLOUD_NAME = 'dkwx4bacj';
+const CLOUDINARY_CLOUD_NAME = 'f3zwhcks';
 
 const CLOUDINARY_BASE = `https://res.cloudinary.com/${CLOUDINARY_CLOUD_NAME}/image/upload`;
-
-// Folder prefix used during upload (matches the upload script)
-const UPLOAD_FOLDER = 'wallify';
 
 /**
  * Canonical image variants shared across the entire app so Cloudinary
@@ -70,8 +67,27 @@ function hasCloudinaryTransformSegment(afterUpload: string): boolean {
   const firstSegment = afterUpload.split('/')[0] || '';
   if (!firstSegment) return false;
   if (/^v\d+$/.test(firstSegment)) return false;
-  if (firstSegment === UPLOAD_FOLDER || firstSegment === 'assets') return false;
+  if (firstSegment === 'assets') return false;
   return /(^|,)(f_|q_|w_|h_|c_|dpr_|ar_|g_|fl_)/.test(firstSegment);
+}
+
+/**
+ * Normalize a local catalog image path (e.g. "/assets/anime/anime-001.webp" or
+ * "/assets/automotive/a1-001.jpg") to its exact Cloudinary asset path in the
+ * current account (root category folders, with a1/a2/a3 stored as .webp).
+ */
+function toCloudinaryAssetPath(localPath: string): string {
+  let cleanPath = localPath.replace(/^\/+/, '');
+  if (cleanPath.startsWith('assets/')) {
+    cleanPath = cleanPath.slice('assets/'.length);
+  }
+  const autoBatchMatch = cleanPath.match(/^automotive\/(a[123])-([^/]+)\.[^.]+$/i);
+  if (autoBatchMatch) {
+    const [, rawFolder, suffix] = autoBatchMatch;
+    const folder = rawFolder.toLowerCase();
+    return `${folder}/${folder}-${suffix}.webp`;
+  }
+  return cleanPath;
 }
 
 function buildTransformString(options?: ImageOptions): string {
@@ -95,10 +111,10 @@ function buildTransformString(options?: ImageOptions): string {
  *
  * @example
  *   getImageUrl('/assets/anime/anime-001.webp')
- *   // -> "https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto/wallify/assets/anime/anime-001.webp"
+ *   // -> "https://res.cloudinary.com/f3zwhcks/image/upload/f_auto,q_auto/anime/anime-001.webp"
  *
  *   getImageUrl('/assets/anime/anime-001.webp', { width: 300 })
- *   // -> "https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto,w_300/wallify/assets/anime/anime-001.webp"
+ *   // -> "https://res.cloudinary.com/f3zwhcks/image/upload/f_auto,q_auto,w_300/anime/anime-001.webp"
  */
 export function getImageUrl(localPath: string, options?: ImageOptions): string {
   if (!localPath) return '';
@@ -127,10 +143,9 @@ export function getImageUrl(localPath: string, options?: ImageOptions): string {
     return localPath;
   }
 
-  // Strip leading slash from the local path
-  const cleanPath = localPath.startsWith('/') ? localPath.slice(1) : localPath;
+  const assetPath = toCloudinaryAssetPath(localPath);
 
-  return `${CLOUDINARY_BASE}/${transformString}/${UPLOAD_FOLDER}/${cleanPath}`;
+  return `${CLOUDINARY_BASE}/${transformString}/${assetPath}`;
 }
 
 /**

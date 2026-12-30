@@ -33,7 +33,7 @@ for match in matches:
         continue # Already processed
     
     print(f"Analyzing {image_filename}...")
-    image_url = f"https://res.cloudinary.com/dkwx4bacj/image/upload/v1/wallify/assets/automotive/{image_filename}"
+    image_url = f"https://res.cloudinary.com/f3zwhcks/image/upload/v1/automotive/{image_filename}"
     
     try:
         # Download image

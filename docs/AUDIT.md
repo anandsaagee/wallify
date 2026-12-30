@@ -159,7 +159,7 @@ wallify-store/
 | `CLOUDINARY_API_KEY` | `scripts/upload-to-cloudinary.cjs` | Cloudinary upload |
 | `CLOUDINARY_API_SECRET` | `scripts/upload-to-cloudinary.cjs` | Cloudinary upload |
 
-> NOTE: The cloud name is ALSO hard-coded in `src/utils/imageUrl.ts:11` as `'dkwx4bacj'`.
+> NOTE: The cloud name is ALSO hard-coded in `src/utils/imageUrl.ts` as `'f3zwhcks'`.
 > The API key and secret are only needed for upload scripts (not at runtime).
 
 ---
@@ -209,7 +209,7 @@ wallify-store/
 |---|---|
 | WhatsApp phone `917736497186` | `Hero.tsx:169`, `Checkout.tsx:110`, `delivery-calc/index.html` |
 | Site URL `https://wallifystore.in` | `App.tsx` (7×), `ProductPreview.tsx` (5×), `SEO.tsx` (2×), `Footer.tsx` (1×) |
-| Cloudinary cloud name `dkwx4bacj` | `imageUrl.ts:11` (code) + `.env` (env var) — inconsistent |
+| Cloudinary cloud name `f3zwhcks` | `imageUrl.ts` (code) + `.env` (env var) |
 | Instagram URL `instagram.com/wallifystore.in` | `Header.tsx:49`, `Footer.tsx:50` |
 | Bulk surcharge threshold `25 posters / ₹10` | `Checkout.tsx:58`, mentioned in UI text at line 361 |
 | Shipping zones (Kerala, South India, etc.) | `Checkout.tsx` (inline logic), `delivery-calc/index.html`, `shipping-calculator/index.html` |
@@ -246,8 +246,8 @@ wallify-store/
 
 | Issue | Severity | Detail |
 |---|---|---|
-| **Cloudinary API Secret in `.env`** | 🔴 CRITICAL | `.env` contains `CLOUDINARY_API_SECRET=BoUqI5pFDkA_B7fyx1cKm0Z6nmM`. If `.env` is in git history or `.gitignore` ever missed it, this is a live exposed secret. Rotate immediately. |
-| **Cloudinary API Key in `.env`** | 🟠 HIGH | `CLOUDINARY_API_KEY=731255274874364` — same risk as above |
+| **Cloudinary API Secret in `.env`** | 🔴 CRITICAL | `.env` previously contained a live `CLOUDINARY_API_SECRET` (redacted after account migration). Rotate/revoke the old secret in Cloudinary console and keep `.env` untracked. |
+| **Cloudinary API Key in `.env`** | 🟠 HIGH | `.env` previously contained a live `CLOUDINARY_API_KEY` (redacted after account migration) — same risk as above. |
 | **Cloudinary cloud name hard-coded in source** | 🟡 MEDIUM | `imageUrl.ts:11` — cloud name is not sensitive, but inconsistent with env var approach |
 | **WhatsApp phone visible in source** | 🟡 MEDIUM | `917736497186` — not a secret (phone numbers are public), but it's scattered across files |
 

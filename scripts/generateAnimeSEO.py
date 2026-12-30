@@ -23,7 +23,7 @@ REPO_ROOT   = os.path.normpath(os.path.join(SCRIPT_DIR, '..'))
 PRODUCTS_TS = os.path.join(REPO_ROOT, 'src', 'data', 'products.ts')
 SCRATCH_BASE = os.path.join(SCRIPT_DIR, 'anime_scratch')
 
-CLOUDINARY_BASE = "https://res.cloudinary.com/dkwx4bacj/image/upload/v1/wallify/assets/anime/"
+CLOUDINARY_BASE = "https://res.cloudinary.com/f3zwhcks/image/upload/v1/anime/"
 BATCH_SIZE = 10
 
 # ── Gemini setup ────────────────────────────────────────────────────────────

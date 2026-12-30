@@ -32,24 +32,42 @@ const { shuffleArray } = loadTsModule(path.join(ROOT, 'src/utils/shuffle.ts'));
 test('getImageUrl adds f_auto and q_auto for local paths and raw Cloudinary URLs', () => {
   assert.equal(
     getImageUrl('/assets/anime/anime-001.webp'),
-    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto/wallify/assets/anime/anime-001.webp'
+    'https://res.cloudinary.com/f3zwhcks/image/upload/f_auto,q_auto/anime/anime-001.webp'
   );
   assert.equal(
     getImageUrl('/assets/automotive/automotive-001.webp', { width: 300, limit: true }),
-    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto,c_limit,w_300/wallify/assets/automotive/automotive-001.webp'
+    'https://res.cloudinary.com/f3zwhcks/image/upload/f_auto,q_auto,c_limit,w_300/automotive/automotive-001.webp'
+  );
+
+  // Automotive batch paths (a1/a2/a3) map to root folders with .webp format
+  assert.equal(
+    getImageUrl('/assets/automotive/a1-001.jpg', { width: 300, limit: true }),
+    'https://res.cloudinary.com/f3zwhcks/image/upload/f_auto,q_auto,c_limit,w_300/a1/a1-001.webp'
+  );
+  assert.equal(
+    getImageUrl('/assets/automotive/a2-015.jpg', { width: 600, limit: true }),
+    'https://res.cloudinary.com/f3zwhcks/image/upload/f_auto,q_auto,c_limit,w_600/a2/a2-015.webp'
+  );
+  assert.equal(
+    getImageUrl('/assets/automotive/a3-137.jpg', { width: 1200, limit: true }),
+    'https://res.cloudinary.com/f3zwhcks/image/upload/f_auto,q_auto,c_limit,w_1200/a3/a3-137.webp'
+  );
+  assert.equal(
+    getImageUrl('/assets/MUSIC/MUSIC-001.webp', { width: 300 }),
+    'https://res.cloudinary.com/f3zwhcks/image/upload/f_auto,q_auto,w_300/MUSIC/MUSIC-001.webp'
   );
 
   // Raw Cloudinary delivery URL without transforms gets optimized
   const rawCloudinary =
-    'https://res.cloudinary.com/dkwx4bacj/image/upload/v1790879347/wallify/assets/SPIRITUAL/SPIRITUAL-007.webp';
+    'https://res.cloudinary.com/f3zwhcks/image/upload/v1798663772/SPIRITUAL/SPIRITUAL-007.webp';
   assert.equal(
     getImageUrl(rawCloudinary, { width: 300 }),
-    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto,w_300/v1790879347/wallify/assets/SPIRITUAL/SPIRITUAL-007.webp'
+    'https://res.cloudinary.com/f3zwhcks/image/upload/f_auto,q_auto,w_300/v1798663772/SPIRITUAL/SPIRITUAL-007.webp'
   );
 
   // Already-transformed Cloudinary URL is preserved without double-transforming
   const alreadyOptimized =
-    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto,w_600/wallify/assets/anime/anime-001.webp';
+    'https://res.cloudinary.com/f3zwhcks/image/upload/f_auto,q_auto,w_600/anime/anime-001.webp';
   assert.equal(getImageUrl(alreadyOptimized, { width: 300 }), alreadyOptimized);
 
   // Data URIs and non-Cloudinary URLs pass through unchanged
@@ -59,9 +77,9 @@ test('getImageUrl adds f_auto and q_auto for local paths and raw Cloudinary URLs
 
 test('getMosaicThumbnailUrl applies low-bandwidth Hero transform without double-transforming', () => {
   const raw =
-    'https://res.cloudinary.com/dkwx4bacj/image/upload/v1790879347/wallify/assets/SPIRITUAL/SPIRITUAL-007.webp';
+    'https://res.cloudinary.com/f3zwhcks/image/upload/v1798663772/SPIRITUAL/SPIRITUAL-007.webp';
   const expected =
-    'https://res.cloudinary.com/dkwx4bacj/image/upload/w_90,h_126,c_fill,q_auto:low,f_auto/v1790879347/wallify/assets/SPIRITUAL/SPIRITUAL-007.webp';
+    'https://res.cloudinary.com/f3zwhcks/image/upload/w_90,h_126,c_fill,q_auto:low,f_auto/v1798663772/SPIRITUAL/SPIRITUAL-007.webp';
 
   assert.equal(getMosaicThumbnailUrl(raw), expected);
   assert.equal(getMosaicThumbnailUrl(expected), expected);
@@ -71,23 +89,23 @@ test('getResponsiveImageAttributes reuses canonical widths and avoids 900w bloat
   const thumb = getResponsiveImageAttributes('/assets/anime/anime-001.webp', 'thumb');
   assert.equal(
     thumb.src,
-    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto,w_300/wallify/assets/anime/anime-001.webp'
+    'https://res.cloudinary.com/f3zwhcks/image/upload/f_auto,q_auto,w_300/anime/anime-001.webp'
   );
   assert.equal(thumb.srcSet, undefined);
 
   const listing = getResponsiveImageAttributes('/assets/anime/anime-001.webp', 'listing');
   assert.equal(listing.src, thumb.src);
-  assert.ok(listing.srcSet?.includes('w_300/wallify/assets/anime/anime-001.webp 300w'));
-  assert.ok(listing.srcSet?.includes('w_600/wallify/assets/anime/anime-001.webp 600w'));
+  assert.ok(listing.srcSet?.includes('w_300/anime/anime-001.webp 300w'));
+  assert.ok(listing.srcSet?.includes('w_600/anime/anime-001.webp 600w'));
   assert.ok(!listing.srcSet?.includes('w_900'), 'listing srcSet must not generate 900w');
 
   const preview = getResponsiveImageAttributes('/assets/anime/anime-001.webp', 'preview');
   assert.equal(
     preview.src,
-    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto,w_1200/wallify/assets/anime/anime-001.webp'
+    'https://res.cloudinary.com/f3zwhcks/image/upload/f_auto,q_auto,w_1200/anime/anime-001.webp'
   );
-  assert.ok(preview.srcSet?.includes('w_600/wallify/assets/anime/anime-001.webp 600w'));
-  assert.ok(preview.srcSet?.includes('w_1200/wallify/assets/anime/anime-001.webp 1200w'));
+  assert.ok(preview.srcSet?.includes('w_600/anime/anime-001.webp 600w'));
+  assert.ok(preview.srcSet?.includes('w_1200/anime/anime-001.webp 1200w'));
   assert.ok(!preview.srcSet?.includes('q_auto:low'), 'preview must preserve high quality');
 
   // Automotive uses c_limit consistently across presets
@@ -116,7 +134,7 @@ test('A6, A5, A4, and A3 variants share consistent preview image URLs', () => {
   const group = autoDoc['@graph'].find((n) => n['@type'] === 'ProductGroup');
   assert.equal(group.hasVariant.length, SIZES.length);
   const expectedUrl =
-    'https://res.cloudinary.com/dkwx4bacj/image/upload/f_auto,q_auto,c_limit,w_1200/wallify/assets/automotive/automotive-001.webp';
+    'https://res.cloudinary.com/f3zwhcks/image/upload/f_auto,q_auto,c_limit,w_1200/automotive/automotive-001.webp';
   assert.equal(group.image[0], expectedUrl);
   for (const variant of group.hasVariant) {
     assert.equal(variant.image[0], expectedUrl);

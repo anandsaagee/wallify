@@ -2,7 +2,7 @@
  * Upload Script — New Automotive Batch (a1, a2, a3)
  *
  * Uploads all images from /home/anand-saagee/auto /a1, a2, a3
- * to Cloudinary under wallify/assets/automotive/a1/, a2/, a3/
+ * to Cloudinary under root folders a1/, a2/, a3/
  * preserving filenames exactly as-is.
  *
  * After upload:
@@ -29,7 +29,6 @@ cloudinary.config({
   api_secret: process.env.CLOUDINARY_API_SECRET,
 });
 
-const UPLOAD_FOLDER = 'wallify';
 const CONCURRENCY = 5;
 const IMAGE_EXTENSIONS = new Set(['.webp', '.jpg', '.jpeg', '.png', '.avif']);
 
@@ -65,14 +64,15 @@ function pLimit(concurrency) {
 
 async function uploadFile(filePath, subfolder, filename) {
   const filenameNoExt = path.basename(filename, path.extname(filename));
-  // Cloudinary public_id: wallify/assets/automotive/a1/a1-001
-  const publicId = `${UPLOAD_FOLDER}/assets/automotive/${subfolder}/${filenameNoExt}`;
+  // Cloudinary public_id: a1/a1-001 (root batch folder)
+  const publicId = `${subfolder}/${filenameNoExt}`;
   // Key for cloudinary-urls.json
-  const urlKey = `assets/automotive/${subfolder}/${filename}`;
+  const urlKey = `assets/automotive/${filename}`;
 
   try {
     const result = await cloudinary.uploader.upload(filePath, {
       public_id: publicId,
+      asset_folder: subfolder,
       overwrite: false,
       resource_type: 'image',
       use_filename: false,
@@ -82,8 +82,7 @@ async function uploadFile(filePath, subfolder, filename) {
   } catch (err) {
     if (err?.http_code === 409 || err?.message?.includes('already exists')) {
       // Build the expected URL for skipped files
-      const ext = path.extname(filename).replace('.', '');
-      const url = `https://res.cloudinary.com/${process.env.CLOUDINARY_CLOUD_NAME}/image/upload/${UPLOAD_FOLDER}/assets/automotive/${subfolder}/${filenameNoExt}.${ext}`;
+      const url = `https://res.cloudinary.com/${process.env.CLOUDINARY_CLOUD_NAME}/image/upload/${subfolder}/${filenameNoExt}.webp`;
       return { success: true, urlKey, url, skipped: true };
     }
     return { success: false, urlKey, error: err.message };
@@ -136,7 +135,7 @@ async function main() {
   console.log(`   a2: ${allFiles.filter(f => f.subfolder === 'a2').length} files`);
   console.log(`   a3: ${allFiles.filter(f => f.subfolder === 'a3').length} files`);
   console.log(`☁️  Cloud: ${process.env.CLOUDINARY_CLOUD_NAME}`);
-  console.log(`📁 Target: ${UPLOAD_FOLDER}/assets/automotive/{a1,a2,a3}/`);
+  console.log(`📁 Target: {a1,a2,a3}/`);
   console.log(`⚡ Concurrency: ${CONCURRENCY}\n`);
 
   const limit = pLimit(CONCURRENCY);

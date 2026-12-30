@@ -2,7 +2,7 @@
  * Bulk Upload Script — Cloudinary
  * 
  * Uploads all images from public/assets/ and public/custom-posters/ to Cloudinary,
- * preserving directory structure under the "wallify" folder.
+ * preserving category folders at the root of the account.
  * 
  * Usage:
  *   1. Create a .env file in the project root with your Cloudinary credentials:
@@ -33,7 +33,6 @@ cloudinary.config({
   api_secret: process.env.CLOUDINARY_API_SECRET,
 });
 
-const UPLOAD_FOLDER = 'wallify'; // Root folder on Cloudinary
 const CONCURRENCY = 5;           // Parallel uploads (be nice to free-tier rate limits)
 const IMAGE_EXTENSIONS = new Set(['.webp', '.jpg', '.jpeg', '.png', '.avif']);
 
@@ -91,14 +90,16 @@ function pLimit(concurrency) {
 async function uploadFile(filePath, projectRoot) {
   // Convert: public/assets/anime/anime-001.webp → assets/anime/anime-001.webp
   const relativePath = path.relative(path.join(projectRoot, 'public'), filePath);
+  const assetPath = relativePath.replace(/^assets\//, '');
   
-  // Cloudinary public_id: wallify/assets/anime/anime-001 (no extension)
-  const withoutExt = relativePath.replace(/\.[^.]+$/, '');
-  const publicId = `${UPLOAD_FOLDER}/${withoutExt}`;
+  // Cloudinary public_id: anime/anime-001 (no extension, root category folder)
+  const publicId = assetPath.replace(/\.[^.]+$/, '');
+  const assetFolder = path.posix.dirname(publicId.replace(/\\/g, '/'));
   
   try {
     const result = await cloudinary.uploader.upload(filePath, {
       public_id: publicId,
+      asset_folder: assetFolder === '.' ? undefined : assetFolder,
       overwrite: false,        // Skip if already uploaded
       resource_type: 'image',
       use_filename: false,     // We set public_id explicitly
@@ -137,7 +138,7 @@ async function main() {
 
   console.log(`\n📦 Found ${allFiles.length} images to upload`);
   console.log(`☁️  Cloud: ${process.env.CLOUDINARY_CLOUD_NAME}`);
-  console.log(`📁 Folder: ${UPLOAD_FOLDER}/`);
+  console.log(`📁 Folder: (root category folders)`);
   console.log(`⚡ Concurrency: ${CONCURRENCY}\n`);
 
   const limit = pLimit(CONCURRENCY);

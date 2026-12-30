@@ -43,7 +43,12 @@ async function analyzeAndGenerateSEO() {
         // Only process automotive posters that don't have seoTitle yet or have legacy titles
         if (p.category === 'Automotive' && (!p.seoTitle || p.title.includes('–'))) {
             const imageNumber = p.label.match(/\d+/)[0];
-            const imageUrl = `https://res.cloudinary.com/dkwx4bacj/image/upload/v1/wallify${p.image}`;
+            const cleanAsset = p.image.replace(/^\/+assets\//, '');
+            const batchMatch = cleanAsset.match(/^automotive\/(a[123])-([^/]+)\.[^.]+$/i);
+            const cloudinaryPath = batchMatch
+                ? `${batchMatch[1].toLowerCase()}/${batchMatch[1].toLowerCase()}-${batchMatch[2]}.webp`
+                : cleanAsset;
+            const imageUrl = `https://res.cloudinary.com/f3zwhcks/image/upload/v1/${cloudinaryPath}`;
             
             console.log(`Analyzing Automotive ${imageNumber}...`);
 
