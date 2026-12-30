@@ -51,173 +51,141 @@ export const SaleBanner: React.FC<{ onShopNow?: () => void }> = ({ onShopNow }) 
   return createPortal(
     <>
       <style>{`
-        @keyframes saleIn {
-          0%   { opacity:0; transform:scale(0.84) translateY(30px); }
-          65%  { transform:scale(1.03) translateY(-3px); }
-          100% { opacity:1; transform:scale(1) translateY(0); }
+        @keyframes saleNotifIn {
+          0%   { opacity:0; transform:translateY(-18px) scale(0.96); }
+          100% { opacity:1; transform:translateY(0) scale(1); }
         }
-        @keyframes saleOut {
-          to { opacity:0; transform:scale(0.9) translateY(16px); }
-        }
-        @keyframes pulseCta {
-          0%,100% { box-shadow:0 0 0 0 rgba(185,28,28,.55); }
-          50%      { box-shadow:0 0 0 10px rgba(185,28,28,0); }
+        @keyframes saleNotifOut {
+          to { opacity:0; transform:translateY(-14px) scale(0.97); }
         }
         @keyframes shimmerGold {
           0%   { background-position:-200% center; }
           100% { background-position: 200% center; }
         }
-        .sale-in  { animation:saleIn  .52s cubic-bezier(.34,1.4,.64,1) forwards; }
-        .sale-out { animation:saleOut .32s ease forwards; }
-        .cta-pulse { animation:pulseCta 2s ease-in-out infinite; }
+        .sale-notif-in  { animation:saleNotifIn  .34s cubic-bezier(.22,1,.36,1) forwards; }
+        .sale-notif-out { animation:saleNotifOut .24s ease forwards; }
         .shimmer-gold {
-          background:linear-gradient(90deg,#92400e 0%,#d97706 25%,#fef3c7 50%,#d97706 75%,#92400e 100%);
+          background:linear-gradient(90deg,#f59e0b 0%,#fef3c7 35%,#d97706 65%,#fef3c7 100%);
           background-size:200% auto;
           -webkit-background-clip:text; background-clip:text;
           -webkit-text-fill-color:transparent;
-          animation:shimmerGold 2.4s linear infinite;
+          animation:shimmerGold 2.8s linear infinite;
         }
       `}</style>
 
-      {/* Full-screen backdrop */}
+      {/* Non-blocking top notification wrapper */}
       <div
         style={{
           position: 'fixed',
-          inset: 0,
-          zIndex: 9999,
+          top: 'max(68px, calc(env(safe-area-inset-top) + 66px))',
+          left: 0,
+          right: 0,
+          zIndex: 60,
           display: 'flex',
-          alignItems: 'center',
           justifyContent: 'center',
-          padding: 16,
-          background: 'rgba(0,0,0,0.70)',
-          backdropFilter: 'blur(6px)',
-          transition: 'opacity .3s',
-          opacity: visible ? 1 : 0,
-          pointerEvents: visible ? 'auto' : 'none',
+          padding: '0 12px',
+          pointerEvents: 'none',
         }}
-        onClick={dismiss}
       >
-        {/* Modal card (25% smaller than 320px -> 240px) */}
         <div
-          className={visible ? 'sale-in' : 'sale-out'}
+          role="status"
+          aria-live="polite"
+          className={visible ? 'sale-notif-in' : 'sale-notif-out'}
           style={{
-            position: 'relative',
+            display: 'flex',
+            alignItems: 'center',
+            gap: 8,
             width: '100%',
-            maxWidth: 240,
-            borderRadius: 15,
-            overflow: 'hidden',
-            boxShadow: '0 18px 48px rgba(0,0,0,0.5)',
+            maxWidth: 360,
+            padding: '7px 8px',
+            borderRadius: 12,
+            background: 'linear-gradient(135deg,#1b0303,#2b0606)',
+            border: '1px solid rgba(255,255,255,0.16)',
+            boxShadow: '0 10px 28px rgba(0,0,0,0.34)',
+            pointerEvents: visible ? 'auto' : 'none',
           }}
-          onClick={e => e.stopPropagation()}
         >
-          {/* Close btn */}
+          <img
+            src={anniversaryImg}
+            alt="1st Anniversary Sale"
+            width={36}
+            height={36}
+            decoding="async"
+            draggable={false}
+            style={{
+              width: 36,
+              height: 36,
+              borderRadius: 8,
+              objectFit: 'cover',
+              flexShrink: 0,
+              border: '1px solid rgba(255,255,255,0.18)',
+            }}
+          />
+
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <p style={{ margin: 0, lineHeight: 1.15 }}>
+              <span className="shimmer-gold" style={{ fontWeight: 900, fontSize: 11 }}>
+                1st Anniversary Sale
+              </span>
+            </p>
+            <p
+              style={{
+                margin: '2px 0 0',
+                fontSize: 9.5,
+                fontWeight: 600,
+                lineHeight: 1.2,
+                color: 'rgba(255,255,255,0.8)',
+                whiteSpace: 'nowrap',
+                overflow: 'hidden',
+                textOverflow: 'ellipsis',
+              }}
+            >
+              {SALE.discountPct}% off + Free delivery · Auto
+            </p>
+          </div>
+
+          <button
+            onClick={handleShopNow}
+            style={{
+              flexShrink: 0,
+              padding: '5px 9px',
+              borderRadius: 7,
+              border: '1px solid rgba(255,255,255,0.14)',
+              background: 'linear-gradient(135deg,#b91c1c 0%,#dc2626 60%,#be123c 100%)',
+              color: '#fff',
+              fontWeight: 900,
+              fontSize: 9.5,
+              letterSpacing: '0.04em',
+              textTransform: 'uppercase',
+              whiteSpace: 'nowrap',
+              cursor: 'pointer',
+            }}
+          >
+            Shop →
+          </button>
+
           <button
             aria-label="Close"
             onClick={dismiss}
             style={{
-              position: 'absolute',
-              top: 8, right: 8,
-              zIndex: 10,
-              width: 22, height: 22,
+              flexShrink: 0,
+              width: 20,
+              height: 20,
               borderRadius: '50%',
-              background: 'rgba(0,0,0,0.52)',
-              border: '1.5px solid rgba(255,255,255,0.28)',
+              background: 'rgba(255,255,255,0.12)',
+              border: '1px solid rgba(255,255,255,0.2)',
               color: '#fff',
-              fontWeight: 900,
-              fontSize: 10,
+              fontWeight: 800,
+              fontSize: 9,
+              lineHeight: 1,
               cursor: 'pointer',
-              display: 'flex', alignItems: 'center', justifyContent: 'center',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
             }}
-          >✕</button>
-
-          {/* ── Full-width image ── */}
-          <img
-            src={anniversaryImg}
-            alt="1st Anniversary Sale"
-            decoding="async"
-            style={{ display: 'block', width: '100%', height: 'auto' }}
-            draggable={false}
-          />
-
-          {/* ── Dark details panel ── */}
-          <div style={{ background: 'linear-gradient(160deg,#1b0303,#280505)', padding: '10px 12px 12px' }}>
-
-            <p style={{ textAlign: 'center', margin: '0 0 2px' }}>
-              <span className="shimmer-gold" style={{ fontWeight: 900, fontSize: 11 }}>
-                Exclusive Anniversary Offers
-              </span>
-            </p>
-            <p style={{ textAlign: 'center', color: 'rgba(255,255,255,0.45)', fontSize: 8, fontWeight: 600, letterSpacing: '0.06em', textTransform: 'uppercase', margin: '0 0 9px' }}>
-              Original prices unchanged · Auto-applied
-            </p>
-
-            {/* 10% off row */}
-            <div style={{
-              display: 'flex', alignItems: 'center', gap: 7,
-              background: 'rgba(255,255,255,0.07)', border: '1px solid rgba(255,255,255,0.1)',
-              borderRadius: 9, padding: '7px 9px', marginBottom: 6,
-            }}>
-              <div style={{
-                flexShrink: 0, width: 27, height: 27, borderRadius: 8,
-                background: 'linear-gradient(135deg,#b91c1c,#dc2626)',
-                boxShadow: '0 3px 8px rgba(185,28,28,0.5)',
-                display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center',
-              }}>
-                <span style={{ color: '#fff', fontWeight: 900, fontSize: 10, lineHeight: 1 }}>{SALE.discountPct}%</span>
-                <span style={{ color: 'rgba(255,255,255,0.8)', fontWeight: 900, fontSize: 6, textTransform: 'uppercase', letterSpacing: '0.08em' }}>OFF</span>
-              </div>
-              <div style={{ flex: 1, minWidth: 0 }}>
-                <p style={{ color: '#fff', fontWeight: 900, fontSize: 9.5, margin: 0, lineHeight: 1.25 }}>10% Off on All Posters</p>
-                <p style={{ color: 'rgba(255,255,255,0.45)', fontSize: 7.5, fontWeight: 500, margin: '1px 0 0' }}>No coupon · Applied at checkout</p>
-              </div>
-              <span style={{
-                flexShrink: 0, fontWeight: 900, fontSize: 7.5, color: '#4ade80',
-                background: 'rgba(74,222,128,0.14)', border: '1px solid rgba(74,222,128,0.28)',
-                borderRadius: 5, padding: '2px 5px',
-              }}>AUTO</span>
-            </div>
-
-            {/* Free delivery row */}
-            <div style={{
-              display: 'flex', alignItems: 'center', gap: 7,
-              background: 'rgba(255,255,255,0.07)', border: '1px solid rgba(255,255,255,0.1)',
-              borderRadius: 9, padding: '7px 9px', marginBottom: 9,
-            }}>
-              <div style={{
-                flexShrink: 0, width: 27, height: 27, borderRadius: 8,
-                background: 'linear-gradient(135deg,#047857,#059669)',
-                boxShadow: '0 3px 8px rgba(5,150,105,0.4)',
-                display: 'flex', alignItems: 'center', justifyContent: 'center',
-                fontSize: 12,
-              }}>🚚</div>
-              <div style={{ flex: 1, minWidth: 0 }}>
-                <p style={{ color: '#fff', fontWeight: 900, fontSize: 9.5, margin: 0, lineHeight: 1.25 }}>Free Delivery on All Orders</p>
-                <p style={{ color: 'rgba(255,255,255,0.45)', fontSize: 7.5, fontWeight: 500, margin: '1px 0 0' }}>Anywhere in India · Zero charges</p>
-              </div>
-              <span style={{
-                flexShrink: 0, fontWeight: 900, fontSize: 7.5, color: '#4ade80',
-                background: 'rgba(74,222,128,0.14)', border: '1px solid rgba(74,222,128,0.28)',
-                borderRadius: 5, padding: '2px 5px',
-              }}>FREE</span>
-            </div>
-
-            {/* CTA */}
-            <button
-              className="cta-pulse"
-              onClick={handleShopNow}
-              style={{
-                width: '100%', padding: '9px 0',
-                borderRadius: 9, border: '1px solid rgba(255,255,255,0.12)',
-                background: 'linear-gradient(135deg,#b91c1c 0%,#dc2626 60%,#be123c 100%)',
-                color: '#fff', fontWeight: 900, fontSize: 9.5,
-                textTransform: 'uppercase', letterSpacing: '0.1em',
-                cursor: 'pointer',
-              }}
-            >
-              🎉 Shop the Sale Now →
-            </button>
-
-          </div>
+          >
+            ✕
+          </button>
         </div>
       </div>
     </>,

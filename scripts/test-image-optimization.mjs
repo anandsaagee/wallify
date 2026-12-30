@@ -300,9 +300,11 @@ test('main All feed randomizes per visit and caps strictly at 10 rows while cate
   );
 });
 
-test('SaleBanner popup shows once per session (not on every refresh) and is 25% smaller', () => {
+test('SaleBanner shows once per session as a compact non-blocking top notification', () => {
   const saleSrc = fs.readFileSync(path.join(ROOT, 'src/components/SaleBanner.tsx'), 'utf8');
   assert.ok(saleSrc.includes('sessionStorage'), 'SaleBanner must persist shown state in sessionStorage');
   assert.ok(saleSrc.includes('hasSeenSalePopup'), 'SaleBanner must skip showing again on refresh');
-  assert.ok(saleSrc.includes('maxWidth: 240'), 'SaleBanner modal must be scaled down 25% (320 -> 240)');
+  assert.ok(!saleSrc.includes('inset: 0'), 'SaleBanner must not render a full-screen backdrop');
+  assert.ok(saleSrc.includes("top: 'max(68px,"), 'SaleBanner must sit as a top notification below the header');
+  assert.ok(saleSrc.includes('maxWidth: 360'), 'SaleBanner notification must stay compact');
 });
