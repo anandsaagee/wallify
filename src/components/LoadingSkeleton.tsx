@@ -22,7 +22,7 @@ export const LoadingSkeleton: React.FC<LoadingSkeletonProps> = ({
       className={`${baseClasses} ${variantClasses[variant]} ${className}`}
       aria-hidden="true"
     >
-      <div className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-black/[0.04] to-transparent animate-[shimmer_1.5s_infinite]" />
+      <div className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/60 to-transparent animate-[shimmer_1.5s_infinite]" />
     </div>
   );
 };

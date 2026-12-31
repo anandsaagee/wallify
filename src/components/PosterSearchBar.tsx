@@ -14,19 +14,26 @@ function resolveSuggestionImageUrl(src: string, isAutomotive: boolean): string {
 
 const SuggestionThumbnail: React.FC<{ src: string; isAutomotive: boolean; alt?: string }> = memo(
   ({ src, isAutomotive, alt = '' }) => {
+    const imgRef = useRef<HTMLImageElement>(null);
     const [imgSrc, setImgSrc] = useState(() => resolveSuggestionImageUrl(src, isAutomotive));
     const [loaded, setLoaded] = useState(() => isImageLoaded(imgSrc));
 
     useEffect(() => {
       const nextUrl = resolveSuggestionImageUrl(src, isAutomotive);
       setImgSrc(nextUrl);
-      setLoaded(isImageLoaded(nextUrl));
+      if (isImageLoaded(nextUrl) || (imgRef.current?.complete && imgRef.current.naturalWidth > 0)) {
+        markImageLoaded(imgRef.current?.currentSrc || nextUrl);
+        setLoaded(true);
+      } else {
+        setLoaded(false);
+      }
     }, [src, isAutomotive]);
 
     return (
       <div className="w-10 shrink-0 aspect-[3/4] rounded-lg overflow-hidden bg-black/5 border border-black/[0.06] relative">
         {!loaded && <div className="absolute inset-0 bg-black/[0.06] animate-pulse" aria-hidden="true" />}
         <img
+          ref={imgRef}
           src={imgSrc}
           alt={alt}
           width={40}

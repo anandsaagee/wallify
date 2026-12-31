@@ -240,6 +240,7 @@ export function getHeroUrl(
 
 const MAX_LOADED_IMAGE_CACHE = 2500;
 const loadedImageUrls = new Set<string>();
+const loadedVariantUrls = new Map<string, string>();
 const preloadedVariantKeys = new Set<string>();
 const activePreloadImages = new Map<string, HTMLImageElement>();
 
@@ -261,6 +262,29 @@ export function markImageLoaded(url: string): void {
     if (oldest !== undefined) loadedImageUrls.delete(oldest);
   }
   loadedImageUrls.add(url);
+}
+
+/**
+ * Check whether a responsive variant key (primarySrc + sizes) already resolved
+ * to a loaded currentSrc in this session — avoids redundant skeleton/fallback layers
+ * when srcSet selects a width different from primarySrc (e.g. 600w instead of 300w).
+ */
+export function isVariantImageLoaded(variantKey: string): boolean {
+  if (!variantKey) return false;
+  const resolved = loadedVariantUrls.get(variantKey);
+  return Boolean(resolved && isImageLoaded(resolved));
+}
+
+/**
+ * Record which resolved URL satisfied a responsive variant key (FIFO bounded).
+ */
+export function markVariantImageLoaded(variantKey: string, resolvedUrl: string): void {
+  if (!variantKey || !resolvedUrl) return;
+  if (loadedVariantUrls.size >= MAX_LOADED_IMAGE_CACHE) {
+    const oldest = loadedVariantUrls.keys().next().value;
+    if (oldest !== undefined) loadedVariantUrls.delete(oldest);
+  }
+  loadedVariantUrls.set(variantKey, resolvedUrl);
 }
 
 /**
@@ -341,6 +365,8 @@ export function preloadImageVariant(
   const finish = (loaded: boolean) => {
     if (loaded) {
       markImageLoaded(img.currentSrc || primarySrc);
+    } else {
+      preloadedVariantKeys.delete(key);
     }
     activePreloadImages.delete(key);
   };

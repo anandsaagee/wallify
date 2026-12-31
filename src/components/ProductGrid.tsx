@@ -51,8 +51,6 @@ const ProductCard: React.FC<{
   prioritizeAboveFold: boolean;
 }> = memo(
   ({ product, onSelect, index, prioritizeAboveFold }) => {
-    const [error, setError] = useState(false);
-
     const isBestSeller = useMemo(() => {
       const numId = parseInt(product.id.replace(/\D/g, ''), 10);
       return !isNaN(numId) && numId > 0 && numId % 12 === 0;
@@ -116,11 +114,6 @@ const ProductCard: React.FC<{
         style={{ animationDelay: animDelay, contain: 'layout style paint' }}
       >
         <div className="aspect-[3/4] rounded-xl overflow-hidden bg-gray-100 border border-black/8 relative">
-          {error && (
-            <div className="absolute inset-0 z-10 flex items-center justify-center bg-gray-100">
-              <span className="text-xs text-muted">Image unavailable</span>
-            </div>
-          )}
           <OptimizedImage
             src={product.image}
             alt={cardAlt}
@@ -129,7 +122,6 @@ const ProductCard: React.FC<{
             height={400}
             priority={prioritizeAboveFold && index < 4}
             limit={isAutomotive}
-            onError={() => setError(true)}
             containerClassName="absolute inset-0 w-full h-full"
             className="transition-transform duration-500 will-change-transform group-hover:scale-110"
           />

@@ -20,6 +20,8 @@ const {
   getHeroUrl,
   isImageLoaded,
   markImageLoaded,
+  isVariantImageLoaded,
+  markVariantImageLoaded,
   getBestCachedImageUrl,
   preloadImageVariant,
 } = loadTsModule(path.join(ROOT, 'src/utils/imageUrl.ts'));
@@ -307,4 +309,36 @@ test('SaleBanner shows once per session as a compact non-blocking top notificati
   assert.ok(!saleSrc.includes('inset: 0'), 'SaleBanner must not render a full-screen backdrop');
   assert.ok(saleSrc.includes("top: 'max(68px,"), 'SaleBanner must sit as a top notification below the header');
   assert.ok(saleSrc.includes('maxWidth: 360'), 'SaleBanner notification must stay compact');
+});
+
+test('OptimizedImage avoids position conflicts, uses light skeleton, retries failures, and tracks srcSet variants', () => {
+  const w300 = getImageUrl('/assets/anime/anime-050.webp', { width: 300 });
+  const w600 = getImageUrl('/assets/anime/anime-050.webp', { width: 600 });
+  const variantKey = `${w300}|(max-width: 640px) 46vw`;
+  assert.equal(isVariantImageLoaded(variantKey), false);
+  markVariantImageLoaded(variantKey, w600);
+  // Not considered loaded until the resolved URL itself is in loadedImageUrls
+  assert.equal(isVariantImageLoaded(variantKey), false);
+  markImageLoaded(w600);
+  assert.equal(isVariantImageLoaded(variantKey), true);
+
+  const imageUrlSrc = fs.readFileSync(path.join(ROOT, 'src/utils/imageUrl.ts'), 'utf8');
+  assert.ok(
+    imageUrlSrc.includes('preloadedVariantKeys.delete(key)'),
+    'preloadImageVariant must clear failed preload keys so retries can occur'
+  );
+
+  const optImgSrc = fs.readFileSync(path.join(ROOT, 'src/components/OptimizedImage.tsx'), 'utf8');
+  assert.ok(!optImgSrc.includes('bg-[#121212]'), 'OptimizedImage must not hide light skeletons on dark #121212');
+  assert.ok(optImgSrc.includes('hasPositionClass'), 'OptimizedImage must not override caller absolute positioning with relative');
+  assert.ok(optImgSrc.includes('isVariantImageLoaded'), 'OptimizedImage must check resolved srcSet variant cache');
+  assert.ok(optImgSrc.includes('MAX_IMAGE_RETRIES'), 'OptimizedImage must retry transient load failures');
+  assert.ok(optImgSrc.includes('fallbackActive'), 'OptimizedImage must keep cached fallback instead of error box when high-res fails');
+
+  const gridSrc = fs.readFileSync(path.join(ROOT, 'src/components/ProductGrid.tsx'), 'utf8');
+  assert.ok(!gridSrc.includes('Image unavailable'), 'ProductCard must not render a permanent duplicate error overlay over OptimizedImage');
+
+  const featCatSrc = fs.readFileSync(path.join(ROOT, 'src/components/FeaturedCategories.tsx'), 'utf8');
+  assert.ok(featCatSrc.includes('priority={true}'), 'PRIMARY category cards should load with priority');
+  assert.ok(featCatSrc.includes('loading="eager"'), 'Horizontal SECONDARY category cards should load eagerly');
 });

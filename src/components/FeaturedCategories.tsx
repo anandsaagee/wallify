@@ -123,6 +123,7 @@ export const FeaturedCategories: React.FC<FeaturedCategoriesProps> = memo(({ pro
                 width={300}
                 height={400}
                 sizes="(max-width: 640px) 31vw, 32vw"
+                priority={true}
                 limit={cat.name === 'Automotive'}
                 containerClassName="absolute inset-0 w-full h-full"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
@@ -182,6 +183,7 @@ export const FeaturedCategories: React.FC<FeaturedCategoriesProps> = memo(({ pro
                   variant="thumb"
                   width={300}
                   height={400}
+                  loading="eager"
                   containerClassName="absolute inset-0 w-full h-full"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
